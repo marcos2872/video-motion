@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_piston_svg",
+  "asset_type": "svg",
+  "source_method": "generated",
+  "source_project": "demo_phase0",
+  "source_files": [
+    "artifacts/svg/piston_rig.svg"
+  ],
+  "render_files": [
+    "artifacts/svg/piston_rig.svg",
+    "artifacts/svg/piston_rig.preview.png"
+  ],
+  "units": "px",
+  "license": {
+    "type": "generated",
+    "source_url": "https://github.com/wheresryan22/anatomy",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 107958,
+    "visual_review": "passed"
+  },
+  "provenance": {
+    "generator": "skills/anatomy (kit/iso-kit.mjs + kit/lathe.mjs)",
+    "skill": "anatomy",
+    "license": "MIT",
+    "brief": "Ilustração isométrica de corte para o tema: Como funciona um pistão e virabrequim",
+    "input_hash": "4f2f7a6ba8965e981b7090570d3da3d67ed8ae5349b93b63a4964e09899f3082",
+    "created_at": "2026-12-28T13:29:35.601Z"
+  },
+  "hash": "sha256:fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1"
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://video-motion.local/schemas/scene-spec.schema.json",
+  "title": "SceneSpec",
+  "type": "object",
+  "required": ["schema_version", "scene_id", "title", "duration_frames", "visual_strategy", "assets"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "scene_id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string" },
+    "duration_frames": { "type": "integer", "minimum": 1 },
+    "narration_segment_id": { "type": "string" },
+    "learning_objective": { "type": "string" },
+    "visual_strategy": {
+      "enum": [
+        "svg_diagram",
+        "anatomy_isometric",
+        "cad_3d",
+        "hybrid_svg_3d",
+        "motion_graphics",
+        "existing_video_or_image",
+        "procedural_webgl"
+      ]
+    },
+    "assets": { "type": "array", "items": { "type": "string" } },
+    "camera": { "type": "object" },
+    "motion": { "type": "object" },
+    "overlays": { "type": "array" },
+    "transition_in": { "type": "string" },
+    "transition_out": { "type": "string" },
+    "fact_claim_ids": { "type": "array", "items": { "type": "string" } }
+  }
+}

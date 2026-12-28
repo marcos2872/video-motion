@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo_phase0",
+  "topic": "Como funciona um pistão e virabrequim",
+  "status": "COMPLETED",
+  "generated_at": "2026-12-28T13:41:36.269Z",
+  "video": {
+    "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 8,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "deliverables": [
+    {
+      "id": "video",
+      "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
+      "sha256": "9c055d62caa19c9772159ce6c56f278eb614cbda6e2860362de996227baca910",
+      "size": 2631199
+    },
+    {
+      "id": "svg",
+      "path": "projects/demo-phase0/artifacts/svg/piston_rig.svg",
+      "sha256": "fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
+      "size": 98219
+    },
+    {
+      "id": "svg_preview",
+      "path": "projects/demo-phase0/artifacts/svg/piston_rig.preview.png",
+      "sha256": "79c61f6c530955e84c0daebcb57658d2c36f8e615034f7bdda246d4547fec957",
+      "size": 107958
+    },
+    {
+      "id": "cad_step",
+      "path": "projects/demo-phase0/artifacts/cad/piston_rig.step",
+      "sha256": "b4b4f61f1d33744261d680be08ebf7947ea49cc4a638c04934b9bd8bfe3afcfb",
+      "size": 360250
+    },
+    {
+      "id": "cad_glb",
+      "path": "projects/demo-phase0/artifacts/cad/piston_rig.glb",
+      "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "size": 574420
+    },
+    {
+      "id": "preview_scene_001",
+      "path": "projects/demo-phase0/artifacts/previews/scene_001.png",
+      "sha256": "7b19f1e3525479b936a1e0434faf1a3020a032d0d024603f7fabd8b7eb4304c0",
+      "size": 567611
+    },
+    {
+      "id": "preview_scene_002",
+      "path": "projects/demo-phase0/artifacts/previews/scene_002.png",
+      "sha256": "a825f96b09678c1433d55f2b8502628e780cf6db8ccb832436ef67dd6135b26c",
+      "size": 919333
+    },
+    {
+      "id": "audio_bed",
+      "path": "projects/demo-phase0/artifacts/audio/bed.wav",
+      "sha256": "c6c90b00269a857c223814479e541a17d995004b2ce604fdac7aaab177f830c8",
+      "size": 1536078
+    },
+    {
+      "id": "quality_report",
+      "path": "projects/demo-phase0/artifacts/delivery/quality-report.json",
+      "sha256": "ed798bded59426ea1dc69b2c8d0e30301d6034d9c499c7369b23546b5262271c",
+      "size": 7177
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset_piston_svg",
+      "asset_type": "svg",
+      "license": {
+        "type": "generated",
+        "source_url": "https://github.com/wheresryan22/anatomy",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 107958,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
+      "metadata": "projects/demo-phase0/artifacts/metadata/asset_piston_svg.json"
+    },
+    {
+      "asset_id": "asset_piston_rig",
+      "asset_type": "cad_3d",
+      "license": {
+        "type": "generated",
+        "source_url": "https://build123d.readthedocs.io/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "geometry_valid": true,
+        "step_valid": true,
+        "glb_valid": true,
+        "expected_components_present": true,
+        "units": "mm",
+        "animatable_components_separated": [
+          "crankshaft",
+          "connecting_rod",
+          "piston"
+        ],
+        "dimensions_checked": true,
+        "visual_review": "pending_preview"
+      },
+      "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "metadata": "projects/demo-phase0/artifacts/metadata/asset_piston_rig.json"
+    },
+    {
+      "asset_id": "asset_audio_bed",
+      "asset_type": "audio",
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "audio_generated": true,
+        "duration_seconds": 8,
+        "provider": "ffmpeg-sine-synthesis"
+      },
+      "hash": "sha256:c6c90b00269a857c223814479e541a17d995004b2ce604fdac7aaab177f830c8",
+      "metadata": "projects/demo-phase0/artifacts/metadata/asset_audio_bed.json"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anatomy skill (MIT)",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "used_for": "SVG isométrico técnico",
+      "license": "MIT",
+      "attribution_required": false
+    },
+    {
+      "name": "build123d 0.15.0 / OpenCascade",
+      "url": "https://build123d.readthedocs.io/",
+      "used_for": "Modelo CAD paramétrico STEP/GLB",
+      "license": "Apache-2.0 (biblioteca)",
+      "attribution_required": false
+    },
+    {
+      "name": "Remotion + @remotion/three + Three.js",
+      "url": "https://www.remotion.dev/docs/three",
+      "used_for": "Composição da timeline e cena 3D sincronizada por frame",
+      "license": "Remotion License / MIT (Three.js)",
+      "attribution_required": false
+    },
+    {
+      "name": "FFmpeg",
+      "url": "https://ffmpeg.org/",
+      "used_for": "Trilha sintética, mux e pós-processamento MP4",
+      "license": "LGPL/GPL (ferramenta)",
+      "attribution_required": false
+    }
+  ],
+  "quality": {
+    "score": 100,
+    "passed": true,
+    "failures": [],
+    "report": "projects/demo-phase0/artifacts/delivery/quality-report.json"
+  },
+  "environment": {
+    "versions": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+      "chrome": "Google Chrome 159.0.8154.112",
+      "podman": "podman version 6.2.1",
+      "remotion": "4.0.552",
+      "three": "0.188.0",
+      "build123d": "0.15.0",
+      "python_cad_worker": "3.12 (python:3.12-slim)"
+    },
+    "containers": {
+      "cad_worker_image": "video-motion/cad-worker:phase0",
+      "cad_worker_image_id": "060cc0e65ff4c0236f757e8ca455b10af5f2b38ddb889de489365df4a99615eb"
+    },
+    "limitations": [
+      "Fase 0: projeto fixture com 2 cenas e 8 s; pipeline editorial completo (pesquisa, roteiro, fact-check, narração TTS) fica para as fases seguintes.",
+      "Áudio da Fase 0 é uma trilha sintética determinística gerada por FFmpeg, não narração TTS.",
+      "Pi Durable não está integrado nesta entrega; o estado durável é um checkpoint JSON com idempotência e retry.",
+      "Render linear local (Chromium via Remotion + FFmpeg); sem filas distribuídas nem Dashboard."
+    ]
+  },
+  "cad_summary": {
+    "cad_id": "cad_piston_rig_v1",
+    "units": "mm",
+    "components": [
+      "base_plate",
+      "base_bolts",
+      "crank_stand",
+      "crankshaft",
+      "connecting_rod",
+      "piston",
+      "cylinder_block"
+    ],
+    "assembly_bbox_mm": {
+      "min": [
+        -120,
+        -60,
+        0
+      ],
+      "max": [
+        120,
+        240,
+        102
+      ]
+    },
+    "validation": {
+      "geometry_valid": true,
+      "step_valid": true,
+      "glb_valid": true,
+      "expected_components_present": true,
+      "units": "mm",
+      "animatable_components_separated": [
+        "crankshaft",
+        "connecting_rod",
+        "piston"
+      ],
+      "dimensions_checked": true,
+      "visual_review": "pending_preview"
+    },
+    "frame0": {
+      "crank_angle_degrees": 0,
+      "crank_pin_mm": [
+        0,
+        40,
+        60
+      ],
+      "piston_pin_mm": [
+        0,
+        180,
+        60
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "title": "Anatomia do conjunto pistão-biela",
+      "duration_frames": 120,
+      "visual_strategy": "anatomy_isometric",
+      "assets": [
+        "asset_piston_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_002",
+      "title": "Cinemática do mecanismo biela-manivela",
+      "duration_frames": 120,
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_piston_rig"
+      ]
+    }
+  ]
+}

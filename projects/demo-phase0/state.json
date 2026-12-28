@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo_phase0",
+  "current_state": "COMPLETED",
+  "tasks": {
+    "generate_anatomy_svg": {
+      "task_id": "demo_phase0:generate_anatomy_svg",
+      "task_name": "generate_anatomy_svg",
+      "project_id": "demo_phase0",
+      "idempotency_key": "demo_phase0:generate_anatomy_svg:88863b6abd87e3a3",
+      "input_hash": "88863b6abd87e3a391695889f397e6317bd1def6f36710501a10f1c9dc00cc2a",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T13:29:34.300Z",
+      "finished_at": "2026-12-28T13:29:35.604Z",
+      "outputs": [
+        {
+          "path": "projects/demo-phase0/artifacts/svg/piston_rig.svg",
+          "sha256": "fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
+          "size": 98219
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/svg/piston_rig.preview.png",
+          "sha256": "79c61f6c530955e84c0daebcb57658d2c36f8e615034f7bdda246d4547fec957",
+          "size": 107958
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/metadata/asset_piston_svg.json",
+          "sha256": "8cdbd93c530f86ff9019d586e1cdc1905c545aecd4e41770a4fdffa08673ea95",
+          "size": 1318
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T13:29:34.300Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:29:35.604Z"
+        }
+      ]
+    },
+    "build_cad_model": {
+      "task_id": "demo_phase0:build_cad_model",
+      "task_name": "build_cad_model",
+      "project_id": "demo_phase0",
+      "idempotency_key": "demo_phase0:build_cad_model:b85a213d2e9ff701",
+      "input_hash": "b85a213d2e9ff7016a155ec8a53edfd8e914209e5516094935e397adf987e3df",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T13:29:35.605Z",
+      "finished_at": "2026-12-28T13:29:39.455Z",
+      "outputs": [
+        {
+          "path": "projects/demo-phase0/artifacts/cad/piston_rig.step",
+          "sha256": "b4b4f61f1d33744261d680be08ebf7947ea49cc4a638c04934b9bd8bfe3afcfb",
+          "size": 360250
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/cad/piston_rig.glb",
+          "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+          "size": 574420
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/cad/report.json",
+          "sha256": "70bf5f3aa21142d35abd13eba8b0bf98dd7e6cf8f474a3e066751bf540139e04",
+          "size": 3906
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/metadata/asset_piston_rig.json",
+          "sha256": "5718d8da92435846841de4504c90304c46f36087c5bd7ff4bf641fd83b945bdc",
+          "size": 1519
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/metadata/provenance_cad.json",
+          "sha256": "f1bd453b2a6e7c830430df8009440c05b45f3ece25d5bee6c8e6408dbb838467",
+          "size": 1184
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T13:29:35.605Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:29:39.455Z"
+        }
+      ]
+    },
+    "generate_audio": {
+      "task_id": "demo_phase0:generate_audio",
+      "task_name": "generate_audio",
+      "project_id": "demo_phase0",
+      "idempotency_key": "demo_phase0:generate_audio:afd47e2b802d97a7",
+      "input_hash": "afd47e2b802d97a75ac18e7cf51eed20acd7e96e241c46beec3a066bca703af4",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T13:35:59.568Z",
+      "finished_at": "2026-12-28T13:35:59.604Z",
+      "outputs": [
+        {
+          "path": "projects/demo-phase0/artifacts/audio/bed.wav",
+          "sha256": "c6c90b00269a857c223814479e541a17d995004b2ce604fdac7aaab177f830c8",
+          "size": 1536078
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/metadata/asset_audio.json",
+          "sha256": "12ee153ea99e4c23cb317a5b9fcbc2c78749a69515c0c941cfe1c3ebd2d98d04",
+          "size": 591
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T13:29:39.456Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:29:39.496Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T13:35:59.568Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:35:59.604Z"
+        }
+      ]
+    },
+    "prepare_scene_assets": {
+      "task_id": "demo_phase0:prepare_scene_assets",
+      "task_name": "prepare_scene_assets",
+      "project_id": "demo_phase0",
+      "idempotency_key": "demo_phase0:prepare_scene_assets:ba1778d420913b44",
+      "input_hash": "ba1778d420913b44fad42a48be41a82f7586ca9c04a7fc3fe820d27f4b06d8d3",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T13:35:59.613Z",
+      "finished_at": "2026-12-28T13:35:59.643Z",
+      "outputs": [
+        {
+          "path": "apps/remotion/public/assets/svg/piston_rig.svg",
+          "sha256": "fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
+          "size": 98219
+        },
+        {
+          "path": "apps/remotion/public/assets/cad/piston_rig.glb",
+          "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+          "size": 574420
+        },
+        {
+          "path": "apps/remotion/public/assets/audio/bed.wav",
+          "sha256": "c6c90b00269a857c223814479e541a17d995004b2ce604fdac7aaab177f830c8",
+          "size": 1536078
+        },
+        {
+          "path": "apps/remotion/src/generated/project.json",
+          "sha256": "41c6973e63fc6cb93c501e0a83dc00ea7afe2e4a7e7d8e4c8e5f9a56b9c34fb1",
+          "size": 2446
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T13:29:39.505Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:29:39.530Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T13:35:59.613Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:35:59.643Z"
+        }
+      ]
+    },
+    "render_scene_previews": {
+      "task_id": "demo_phase0:render_scene_previews",
+      "task_name": "render_scene_previews",
+      "project_id": "demo_phase0",
+      "idempotency_key": "demo_phase0:render_scene_previews:842e7e5a28db459c",
+      "input_hash": "842e7e5a28db459c11d61efee62857a8a5cb5806c9375a240b7e8a365dea5bd4",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T13:35:59.653Z",
+      "finished_at": "2026-12-28T13:36:23.349Z",
+      "outputs": [
+        {
+          "path": "projects/demo-phase0/artifacts/previews/scene_001.png",
+          "sha256": "7b19f1e3525479b936a1e0434faf1a3020a032d0d024603f7fabd8b7eb4304c0",
+          "size": 567611
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/previews/scene_002.png",
+          "sha256": "a825f96b09678c1433d55f2b8502628e780cf6db8ccb832436ef67dd6135b26c",
+          "size": 919333
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T13:29:39.541Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:29:59.798Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T13:35:59.653Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:36:23.349Z"
+        }
+      ]
+    },
+    "render_video": {
+      "task_id": "demo_phase0:render_video",
+      "task_name": "render_video",
+      "project_id": "demo_phase0",
+      "idempotency_key": "demo_phase0:render_video:dd15008790234fbf",
+      "input_hash": "dd15008790234fbf9da7bf11dbfa44b94633ed083de306035cb574b8ba82deae",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T13:36:23.369Z",
+      "finished_at": "2026-12-28T13:41:17.871Z",
+      "outputs": [
+        {
+          "path": "projects/demo-phase0/artifacts/renders/phase0_raw.mp4",
+          "sha256": "e0cc95938aa2cd88f71cafe8a17c491a79516243aac819cfad0709e974128315",
+          "size": 2732189
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
+          "sha256": "9c055d62caa19c9772159ce6c56f278eb614cbda6e2860362de996227baca910",
+          "size": 2631199
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/metadata/render.json",
+          "sha256": "9207190da45a61a9eb38d1fa53cf9c4e38e6351749112f8b512a7cd4bc4f509a",
+          "size": 1152
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T13:29:59.817Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:35:21.263Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T13:36:23.369Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:41:17.871Z"
+        }
+      ]
+    },
+    "run_quality_checks": {
+      "task_id": "demo_phase0:run_quality_checks",
+      "task_name": "run_quality_checks",
+      "project_id": "demo_phase0",
+      "idempotency_key": "demo_phase0:run_quality_checks:dbcef1fb657959ef",
+      "input_hash": "dbcef1fb657959ef20de5778f55e4ad70ed7b28bf51a520d14dcb1e1ec69b263",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T13:41:17.886Z",
+      "finished_at": "2026-12-28T13:41:19.411Z",
+      "outputs": [
+        {
+          "path": "projects/demo-phase0/artifacts/delivery/quality-report.json",
+          "sha256": "ed798bded59426ea1dc69b2c8d0e30301d6034d9c499c7369b23546b5262271c",
+          "size": 7177
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T13:35:21.282Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:35:22.924Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T13:41:17.886Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:41:19.411Z"
+        }
+      ]
+    },
+    "package_delivery": {
+      "task_id": "demo_phase0:package_delivery",
+      "task_name": "package_delivery",
+      "project_id": "demo_phase0",
+      "idempotency_key": "demo_phase0:package_delivery:82beab97cf76b6ec",
+      "input_hash": "82beab97cf76b6ecf42149b6835743536bec11a0a0b993a5688d499661081dff",
+      "status": "completed",
+      "attempts": 4,
+      "started_at": "2026-12-28T13:41:36.268Z",
+      "finished_at": "2026-12-28T13:41:36.299Z",
+      "outputs": [
+        {
+          "path": "projects/demo-phase0/artifacts/delivery/package-manifest.json",
+          "sha256": "557507979e6e63e00b8498c65a69971757eafc953bb9fa9bfbb2b7608831ec4d",
+          "size": 8339
+        },
+        {
+          "path": "projects/demo-phase0/artifacts/delivery/report.md",
+          "sha256": "4899cc973f1777f3addaa9c4b4cc880aca67a66a4adbce8b8337b6b2d73defbf",
+          "size": 3441
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T13:35:22.937Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:35:22.990Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T13:41:19.422Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:41:19.451Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T13:41:26.490Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:41:26.521Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T13:41:36.268Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T13:41:36.299Z"
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "CREATED",
+      "at": "2026-12-28T13:29:34.300Z",
+      "reason": "start task generate_anatomy_svg"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T13:29:39.541Z",
+      "reason": "start task render_scene_previews"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T13:29:59.817Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T13:35:21.281Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T13:35:22.937Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T13:35:22.991Z",
+      "reason": "phase0 delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T13:35:59.567Z",
+      "reason": "start task generate_audio"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T13:35:59.653Z",
+      "reason": "start task render_scene_previews"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T13:36:23.368Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T13:41:17.886Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T13:41:19.421Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T13:41:19.452Z",
+      "reason": "phase0 delivery packaged"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T13:41:26.489Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T13:41:26.522Z",
+      "reason": "phase0 delivery packaged"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T13:41:36.267Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T13:41:36.299Z",
+      "reason": "phase0 delivery packaged"
+    }
+  ]
+}

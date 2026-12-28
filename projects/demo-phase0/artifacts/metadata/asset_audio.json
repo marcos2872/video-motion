@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_audio_bed",
+  "asset_type": "audio",
+  "source_method": "generated",
+  "source_project": "demo_phase0",
+  "source_files": [],
+  "render_files": [
+    "artifacts/audio/bed.wav"
+  ],
+  "units": "s",
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "audio_generated": true,
+    "duration_seconds": 8,
+    "provider": "ffmpeg-sine-synthesis"
+  },
+  "hash": "sha256:c6c90b00269a857c223814479e541a17d995004b2ce604fdac7aaab177f830c8"
+}

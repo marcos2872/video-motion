@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo_phase0",
+  "profile": "draft",
+  "passed": true,
+  "score": 100,
+  "pass_threshold": 80,
+  "critical_failures": [],
+  "failures": [],
+  "breakdown": {
+    "factual": {
+      "score": 30,
+      "max": 30,
+      "reason": "Fixture da Fase 0 não contém afirmações factuais externas; nenhum claim crítico sem suporte."
+    },
+    "clarity": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "svg_structure_valid",
+          "ok": true
+        },
+        {
+          "id": "svg_preview_exists",
+          "ok": true
+        }
+      ]
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "svg_preview_not_blank",
+          "ok": true
+        },
+        {
+          "id": "scene_previews_exist",
+          "ok": true
+        },
+        {
+          "id": "video_frames_not_blank",
+          "ok": true
+        }
+      ]
+    },
+    "audio": {
+      "score": 10,
+      "max": 10,
+      "checks": [
+        {
+          "id": "audio_not_silent",
+          "ok": true
+        }
+      ]
+    },
+    "assets": {
+      "score": 15,
+      "max": 15,
+      "checks": [
+        {
+          "id": "cad_geometry_valid",
+          "ok": true
+        },
+        {
+          "id": "cad_step_valid",
+          "ok": true
+        },
+        {
+          "id": "cad_glb_valid",
+          "ok": true
+        },
+        {
+          "id": "asset_licenses_known",
+          "ok": true
+        },
+        {
+          "id": "asset_hashes_match",
+          "ok": true
+        }
+      ]
+    },
+    "format": {
+      "score": 5,
+      "max": 5,
+      "checks": [
+        {
+          "id": "video_exists",
+          "ok": true
+        },
+        {
+          "id": "video_decodes",
+          "ok": true
+        },
+        {
+          "id": "video_format_matches_spec",
+          "ok": true
+        },
+        {
+          "id": "video_duration_in_tolerance",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "svg_xml_well_formed",
+      "ok": true,
+      "detail": "python ElementTree parse",
+      "weight_group": null,
+      "critical": true
+    },
+    {
+      "id": "svg_structure_valid",
+      "ok": true,
+      "detail": "viewBox 0 0 1000 1000",
+      "weight_group": null,
+      "critical": true
+    },
+    {
+      "id": "svg_preview_exists",
+      "ok": true,
+      "detail": "107958 bytes",
+      "weight_group": null,
+      "critical": true
+    },
+    {
+      "id": "svg_preview_not_blank",
+      "ok": true,
+      "detail": "{\"yavg\":21.4618,\"ymax\":221}",
+      "weight_group": "visual",
+      "critical": false
+    },
+    {
+      "id": "cad_report_valid",
+      "ok": true,
+      "detail": "cad_piston_rig_v1",
+      "weight_group": null,
+      "critical": true
+    },
+    {
+      "id": "cad_geometry_valid",
+      "ok": true,
+      "detail": "{\"geometry_valid\":true,\"step_valid\":true,\"glb_valid\":true,\"expected_components_present\":true,\"units\":\"mm\",\"animatable_components_separated\":[\"crankshaft\",\"connecting_rod\",\"piston\"],\"dimensions_checked\":true,\"visual_review\":\"pending_preview\"}",
+      "weight_group": "assets",
+      "critical": true
+    },
+    {
+      "id": "cad_step_valid",
+      "ok": true,
+      "detail": "360250 bytes",
+      "weight_group": "assets",
+      "critical": true
+    },
+    {
+      "id": "cad_glb_valid",
+      "ok": true,
+      "detail": "574420 bytes",
+      "weight_group": "assets",
+      "critical": true
+    },
+    {
+      "id": "asset_licenses_known",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_piston_svg\",\"licenseOk\":true,\"hashOk\":true},{\"asset_id\":\"asset_piston_rig\",\"licenseOk\":true,\"hashOk\":true}]",
+      "weight_group": "assets",
+      "critical": true
+    },
+    {
+      "id": "asset_hashes_match",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_piston_svg\",\"licenseOk\":true,\"hashOk\":true},{\"asset_id\":\"asset_piston_rig\",\"licenseOk\":true,\"hashOk\":true}]",
+      "weight_group": "assets",
+      "critical": false
+    },
+    {
+      "id": "scene_previews_exist",
+      "ok": true,
+      "detail": "567611,919333",
+      "weight_group": "visual",
+      "critical": false
+    },
+    {
+      "id": "video_exists",
+      "ok": true,
+      "detail": "/home/marcos/Projetos/video-motion/projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
+      "weight_group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_decodes",
+      "ok": true,
+      "detail": "ffmpeg decode ok",
+      "weight_group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_format_matches_spec",
+      "ok": true,
+      "detail": "video=h264 1080x1920 @30 audio=aac",
+      "weight_group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_in_tolerance",
+      "ok": true,
+      "detail": "duration=8s target=8s",
+      "weight_group": "format",
+      "critical": false
+    },
+    {
+      "id": "video_frames_not_blank",
+      "ok": true,
+      "detail": "[{\"t\":2,\"yavg\":21.8856,\"ymax\":255,\"bytes\":626856},{\"t\":6,\"yavg\":29.8532,\"ymax\":255,\"bytes\":537341}]",
+      "weight_group": "visual",
+      "critical": false
+    },
+    {
+      "id": "audio_not_silent",
+      "ok": true,
+      "detail": "mean_volume=-33.8 dB",
+      "weight_group": "audio",
+      "critical": true
+    }
+  ],
+  "explainability": "Score é calculado por critérios determinísticos; falhas críticas reprovam independentemente do score.",
+  "video": {
+    "duration": 8,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "audio": {
+      "codec": "aac",
+      "present": true
+    }
+  },
+  "audio_mean_volume_db": -33.8,
+  "video_frames": [
+    {
+      "t": 2,
+      "yavg": 21.8856,
+      "ymax": 255,
+      "bytes": 626856
+    },
+    {
+      "t": 6,
+      "yavg": 29.8532,
+      "ymax": 255,
+      "bytes": 537341
+    }
+  ],
+  "svg": {
+    "path": "/home/marcos/Projetos/video-motion/projects/demo-phase0/artifacts/svg/piston_rig.svg",
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "checks": {
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true
+      },
+      "viewBox": [
+        0,
+        0,
+        1000,
+        1000
+      ]
+    },
+    "preview": {
+      "yavg": 21.4618,
+      "ymax": 221
+    }
+  },
+  "cad": {
+    "cad_id": "cad_piston_rig_v1",
+    "validation": {
+      "geometry_valid": true,
+      "step_valid": true,
+      "glb_valid": true,
+      "expected_components_present": true,
+      "units": "mm",
+      "animatable_components_separated": [
+        "crankshaft",
+        "connecting_rod",
+        "piston"
+      ],
+      "dimensions_checked": true,
+      "visual_review": "pending_preview"
+    },
+    "assembly": {
+      "volume_mm3": 1454067.07,
+      "area_mm2": 306174.33,
+      "bbox_mm": {
+        "min": [
+          -120,
+          -60,
+          0
+        ],
+        "max": [
+          120,
+          240,
+          102
+        ]
+      }
+    }
+  },
+  "evaluated_at": "2026-12-28T13:41:19.411Z"
+}

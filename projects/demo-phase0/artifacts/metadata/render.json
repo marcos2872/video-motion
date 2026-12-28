@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "composition": "Phase0Test",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_frames": 240,
+  "duration_seconds": 8,
+  "renderer": "Remotion",
+  "remotion_version": "4.0.552",
+  "three_version": "0.188.0",
+  "chromium": "/usr/bin/google-chrome",
+  "gl": "swangle",
+  "codec": "h264",
+  "audio_codec": "aac",
+  "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
+  "raw": {
+    "path": "projects/demo-phase0/artifacts/renders/phase0_raw.mp4",
+    "sha256": "e0cc95938aa2cd88f71cafe8a17c491a79516243aac819cfad0709e974128315"
+  },
+  "final": {
+    "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
+    "sha256": "9c055d62caa19c9772159ce6c56f278eb614cbda6e2860362de996227baca910"
+  },
+  "previews": [
+    {
+      "path": "projects/demo-phase0/artifacts/previews/scene_001.png",
+      "sha256": "7b19f1e3525479b936a1e0434faf1a3020a032d0d024603f7fabd8b7eb4304c0"
+    },
+    {
+      "path": "projects/demo-phase0/artifacts/previews/scene_002.png",
+      "sha256": "a825f96b09678c1433d55f2b8502628e780cf6db8ccb832436ef67dd6135b26c"
+    }
+  ],
+  "created_at": "2026-12-28T13:41:17.849Z"
+}

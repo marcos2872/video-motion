@@ -1,0 +1,11 @@
+{
+  "name": "video-motion-factory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fábrica automatizada de vídeos educativos 2D/3D — entrega executável da Fase 0",
+  "scripts": {
+    "phase0": "node orchestrator/run-phase0.mjs",
+    "test": "node --test tests/unit/*.test.mjs"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo_phase0",
+  "topic": "Como funciona um pistão e virabrequim",
+  "language": "pt-BR",
+  "audience": "público geral",
+  "tone": "educativo e direto",
+  "visual_style": "technical_educational",
+  "target_duration_seconds": 8,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "autonomy": "automatic",
+  "budget": {
+    "currency": "BRL",
+    "max_total": null
+  },
+  "quality_profile": "draft",
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Anatomia do conjunto pistão-biela",
+      "duration_frames": 120,
+      "learning_objective": "Reconhecer bloco, pistão, biela e virabrequim",
+      "visual_strategy": "anatomy_isometric",
+      "assets": ["asset_piston_svg"],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": []
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "Cinemática do mecanismo biela-manivela",
+      "duration_frames": 120,
+      "learning_objective": "Observar o pistão alternar enquanto o virabrequim gira",
+      "visual_strategy": "cad_3d",
+      "assets": ["asset_piston_rig"],
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "piston-cycle-v1",
+        "duration_frames": 120,
+        "fps": 30,
+        "components": {
+          "crankshaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 720
+          },
+          "piston": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          },
+          "connecting_rod": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [0.48, 0.34, 0.22],
+          "end": [0.42, 0.30, 0.12]
+        }
+      },
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": []
+    }
+  ]
+}

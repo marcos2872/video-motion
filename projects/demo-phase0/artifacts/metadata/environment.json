@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "platform": "linux",
+  "versions": {
+    "node": "v22.24.0",
+    "npm": "10.9.9",
+    "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+    "chrome": "Google Chrome 159.0.8154.112",
+    "podman": "podman version 6.2.1",
+    "remotion": "4.0.552",
+    "three": "0.188.0",
+    "build123d": "0.15.0",
+    "python_cad_worker": "3.12 (python:3.12-slim)"
+  },
+  "containers": {
+    "cad_worker_image": "video-motion/cad-worker:phase0",
+    "cad_worker_image_id": "060cc0e65ff4c0236f757e8ca455b10af5f2b38ddb889de489365df4a99615eb"
+  },
+  "anatomy_skill": {
+    "path": "skills/anatomy",
+    "license": "MIT",
+    "source": "https://github.com/wheresryan22/anatomy",
+    "kit_hash": "191412b65d6d96008eec511b028deeeabe57a39d2a32a45884852634cb8dbd2d",
+    "skill_md_hash": "3423ada45a05033bb6e320dfc3b3ac832569969a5afb059bbfc9096c5cf0c71b"
+  },
+  "limitations": [
+    "Fase 0: projeto fixture com 2 cenas e 8 s; pipeline editorial completo (pesquisa, roteiro, fact-check, narração TTS) fica para as fases seguintes.",
+    "Áudio da Fase 0 é uma trilha sintética determinística gerada por FFmpeg, não narração TTS.",
+    "Pi Durable não está integrado nesta entrega; o estado durável é um checkpoint JSON com idempotência e retry.",
+    "Render linear local (Chromium via Remotion + FFmpeg); sem filas distribuídas nem Dashboard."
+  ]
+}
