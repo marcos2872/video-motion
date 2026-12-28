@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { canTransition, ProjectState } from "../../orchestrator/lib/state.mjs";
+import { canTransition, ProjectState } from "../../src/core/state.mjs";
 
 test("state transitions are validated against the allowed graph", () => {
   assert.equal(canTransition("CREATED", "ASSET_PRODUCTION"), true);

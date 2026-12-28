@@ -1,13 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { routeAsset } from "../../orchestrator/lib/asset_router.mjs";
+import { routeAsset } from "../../src/domains/assets/asset_router.mjs";
 import {
   buildOfflineScript,
   factCheckScript,
   generateScript,
   planStoryboard,
   researchTopic,
-} from "../../orchestrator/lib/editorial.mjs";
+} from "../../src/domains/editorial/editorial.mjs";
 
 const project = {
   project_id: "proj_test",

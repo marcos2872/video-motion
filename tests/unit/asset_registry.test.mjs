@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { AssetRegistry } from "../../orchestrator/lib/asset_registry.mjs";
+import { AssetRegistry } from "../../src/domains/assets/asset_registry.mjs";
 
 function setup() {
   const root = mkdtempSync(join(tmpdir(), "vmf-registry-"));

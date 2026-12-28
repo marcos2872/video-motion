@@ -1,11 +1,12 @@
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { defaultCadSpec, normalizeVisualMode, validateProjectSpec } from "../packages/contracts/index.mjs";
-import { loadDotEnv } from "./lib/env.mjs";
-import { exportVideoMarkdown } from "./lib/markdown.mjs";
+import { defaultCadSpec, normalizeVisualMode, validateProjectSpec } from "../../core/contracts.mjs";
+import { loadDotEnv } from "../../core/env.mjs";
+import { normalizeVisualStyle, resolveVisualStyle } from "../styles/index.mjs";
+import { exportVideoMarkdown } from "./markdown.mjs";
 
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 
 function slugify(text) {
   return String(text)
@@ -37,6 +38,9 @@ export function normalizeProjectInput(raw = {}, projectId = null) {
   const language = raw.language || "pt-BR";
   const visualMode = normalizeVisualMode(raw.visual_mode ?? raw.visualMode);
   if (!visualMode) throw new Error("visual_mode inválido (use mixed, 2d, 2d_animated, 2d_anatomy ou 3d)");
+  const requestedStyle = raw.visual_style ?? raw.style ?? "auto";
+  if (!normalizeVisualStyle(requestedStyle)) throw new Error("visual_style inválido (use auto, tech_dark, warm_editorial, neon_grid, flat_editorial ou mechanical_cutaway)");
+  const visualStyle = resolveVisualStyle({ requested: requestedStyle, topic, visualMode });
   const id = projectId || raw.project_id || newProjectId(topic);
   if (!/^[a-zA-Z0-9][a-zA-Z0-9_-]{1,63}$/.test(id)) throw new Error("project_id inválido");
   const video = {
@@ -53,7 +57,7 @@ export function normalizeProjectInput(raw = {}, projectId = null) {
     language,
     audience: raw.audience || "público geral",
     tone: raw.tone || "educativo e direto",
-    visual_style: raw.visual_style || "technical_educational",
+    visual_style: visualStyle,
     visual_mode: visualMode,
     target_duration_seconds: targetDuration,
     video,
@@ -71,6 +75,7 @@ export function normalizeProjectInput(raw = {}, projectId = null) {
     topic,
     language,
     visual_mode: visualMode,
+    visual_style: visualStyle,
     fps,
     resolution,
     target_duration_seconds: targetDuration,
@@ -122,6 +127,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         resolution: get("resolution") || undefined,
         fps: get("fps") ? Number(get("fps")) : undefined,
         visual_mode: get("visual-mode") || get("mode") || undefined,
+        visual_style: get("style") || get("visual-style") || undefined,
         budget_limit: get("budget") ? Number(get("budget")) : undefined,
       },
     });

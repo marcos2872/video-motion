@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildDiagramSvg, isBrushlessTopic } from "../../workers/svg/template_svg.mjs";
-import { validateSvg } from "../../workers/anatomy/svg-sanitize.mjs";
+import { buildDiagramSvg, isBrushlessTopic } from "../../src/domains/assets/svg/template.mjs";
+import { validateSvg } from "../../src/domains/assets/svg/sanitize.mjs";
 
 test("diagrama de motor brushless é específico do tema e SVG válido", () => {
   assert.equal(isBrushlessTopic("Como funciona um motor brushless"), true);

@@ -1,0 +1,54 @@
+{
+  "name": "neon_grid",
+  "label": "Neon Grid",
+  "description": "Dark simulation grid with neon yellow/orange/pink highlights, kinetic typography and step counters.",
+  "colors": {
+    "page": "#070B14",
+    "bg": "#070B14",
+    "card": "#0D1422",
+    "line": "#1E2A44",
+    "ink": "#F8FAFC",
+    "hi": "#F8FAFC",
+    "mid": "#94A3B8",
+    "dim": "#64748B",
+    "lo": "#475569",
+    "accent": "#FACC15",
+    "face": "#FACC15",
+    "accentSoft": "rgba(250,204,21,.16)",
+    "accent2": "#FB923C",
+    "accent3": "#F472B6",
+    "gradientFrom": "#0C1730",
+    "gradientTo": "#050912",
+    "captionBg": "rgba(7,11,20,.9)",
+    "captionBorder": "#1E2A44",
+    "paper": "#0F172A",
+    "top": "#1E293B",
+    "shade0": "#111827",
+    "shade1": "#162033",
+    "shade2": "#1B2740",
+    "shade3": "#22314F",
+    "litTop": "#FDE68A",
+    "litShade": "#B45309",
+    "faint": "#334155",
+    "lit": "#FEF3C7",
+    "halo": "#000000",
+    "dot": "#F8FAFC"
+  },
+  "fonts": {
+    "display": "Arial Black, Impact, ui-sans-serif, sans-serif",
+    "body": "ui-sans-serif, system-ui, -apple-system, sans-serif",
+    "mono": "ui-monospace, Menlo, monospace"
+  },
+  "typography": {
+    "titleWeight": 800,
+    "titleTracking": -1.2,
+    "captionWeight": 700,
+    "backgroundStyle": "grid",
+    "eyebrowTransform": "uppercase"
+  },
+  "motion": {
+    "introDamping": 180,
+    "transitionFrames": 6,
+    "staggerFrames": 3
+  }
+}

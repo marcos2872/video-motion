@@ -166,6 +166,28 @@ export function renderStoryboardMd(storyboard = {}, project = {}) {
   return lines.join("\n");
 }
 
+
+export function renderBeatsMd(sheet = {}, project = {}) {
+  const style = sheet.style || project.visual_style || "tech_dark";
+  const beats = sheet.beats || [];
+  const lines = [
+    `# Direção de cenas (beats) — ${project.topic || sheet.project_id || "vídeo"}`,
+    "",
+    `- Estilo visual: ${style}`,
+    `- Beats: ${beats.length}`,
+    `- Duração estimada: ${sheet.estimated_total_seconds ?? "n/d"}s (alvo ${sheet.target_duration_seconds ?? project.target_duration_seconds ?? "n/d"}s)`,
+    "",
+    "| Beat | Cena | Papel | Narração | Texto em tela | Movimento | Câmera | SFX | Duração |",
+    "|---|---|---|---|---|---|---|---|---|",
+  ];
+  for (const b of beats) {
+    const clean = (value) => String(value || "").replace(/\|/g, "\\|").replace(/\n/g, " ");
+    lines.push(`| ${b.beat_id} | ${b.scene_id} | ${b.role} | ${clean(b.narration).slice(0, 220)} | ${clean(b.on_screen_text)} | ${b.motion_action} | ${b.camera} | ${b.sfx} | ${b.duration_seconds}s |`);
+  }
+  lines.push("");
+  return lines.join("\n");
+}
+
 export function renderQualityMd(report = {}) {
   const lines = [
     "# Quality gate",
@@ -223,6 +245,7 @@ export function renderReadmeMd(projectDir) {
     `- **ID:** ${project.project_id || basename(projectDir)}`,
     `- **Status:** ${status}`,
     `- **Modo visual:** ${project.visual_mode || "mixed"}`,
+    `- **Estilo visual:** ${project.visual_style || "tech_dark"}`,
     `- **Duração alvo:** ${project.target_duration_seconds ?? "n/d"}s${timeline ? ` · **Duração final:** ${timeline.total_seconds}s (${timeline.total_frames} frames)` : ""}`,
     `- **Formato:** ${project.video?.width || "n/d"}×${project.video?.height || "n/d"} · ${project.video?.fps || "n/d"} fps`,
     `- **Idioma:** ${project.language || "pt-BR"}`,
@@ -234,6 +257,7 @@ export function renderReadmeMd(projectDir) {
     "- Pesquisa: [research.md](research.md)" + (research?.sources ? ` (${research.sources.length} fontes)` : ""),
     "- Roteiro: [script.md](script.md)",
     "- Fact-check: [fact-check.md](fact-check.md)",
+    "- Direção de cenas: [beats.md](beats.md)",
     "- Storyboard: [storyboard.md](storyboard.md)",
     quality ? `- Quality gate: [quality.md](quality.md) — score ${quality.score}/100 (${quality.passed ? "APROVADO" : "REPROVADO"})` : "- Quality gate: ainda não executado",
     "- Áudio: [audio/](audio/) (narração, música, mix e legendas SRT/VTT)",
@@ -275,6 +299,8 @@ export function exportVideoMarkdown(projectDir) {
   if (script) write("script.md", renderScriptMd(script, project));
   const factCheck = meta("fact-check.json");
   if (factCheck) write("fact-check.md", renderFactCheckMd(factCheck));
+  const beats = meta("beats.json");
+  if (beats) write("beats.md", renderBeatsMd(beats, project));
   const storyboard = meta("storyboard.json");
   if (storyboard) write("storyboard.md", renderStoryboardMd(storyboard, project));
   const quality = meta("quality-report.json");
@@ -309,6 +335,7 @@ export function videoSummary(rootDir, id) {
     topic: project.topic || id,
     status: manifest?.status || state.current_state || "CREATED",
     visual_mode: project.visual_mode || "mixed",
+    visual_style: project.visual_style || "tech_dark",
     target_duration_seconds: project.target_duration_seconds ?? null,
     duration_seconds: manifest?.video?.duration_seconds ?? timeline?.total_seconds ?? null,
     width: project.video?.width ?? null,

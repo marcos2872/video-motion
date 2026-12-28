@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { parseWav, synthesizeWithBoson } from "../../workers/tts/boson_tts.mjs";
+import { parseWav, synthesizeWithBoson } from "../../src/domains/audio/boson_tts.mjs";
 
 function makeWav(durationSeconds = 0.5, sampleRate = 24000, channels = 1, bits = 16) {
   const samples = Math.round(durationSeconds * sampleRate);
@@ -111,7 +111,7 @@ test("transient 5xx is retried and secret is redacted from errors", async () => 
 });
 
 test("default config uses native pt-BR masculine reference and pitch_low instead of foreign-accent preset", async () => {
-  const { getBosonConfig, buildPayload, plainTextChars } = await import("../../workers/tts/boson_tts.mjs");
+  const { getBosonConfig, buildPayload, plainTextChars } = await import("../../src/domains/audio/boson_tts.mjs");
   const cfg = getBosonConfig({ BOSON_AI_URL: "https://api.boson.ai/v1/audio/speech", BOSON_AI_KEY: "bai-test" });
   assert.equal(cfg.voice, null);
   assert.equal(cfg.persona, "masculina");
@@ -136,7 +136,7 @@ test("runTts não cai em fallback quando Boson não está configurado e preserva
   const { existsSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } = await import("node:fs");
   const { tmpdir } = await import("node:os");
   const { join } = await import("node:path");
-  const { runTts } = await import("../../workers/audio/audio_pipeline.mjs");
+  const { runTts } = await import("../../src/domains/audio/pipeline.mjs");
   const dir = mkdtempSync(join(tmpdir(), "vmf-tts-noBoson-"));
   const sentencesDir = join(dir, "audio/sentences");
   mkdirSync(sentencesDir, { recursive: true });

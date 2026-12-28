@@ -14,7 +14,7 @@ Imediatamente após o roteiro e antes de storyboard/produção.
 `artifacts/editorial/fact-check.json` com status `supported`, `partially_supported`, `unsupported`, `disputed`, confiança, fontes e `blocked`.
 
 ## Ferramentas permitidas
-Verificação determinística por sobreposição normalizada claim↔fonte (`orchestrator/lib/editorial.mjs`).
+Verificação determinística por sobreposição normalizada claim↔fonte (`src/domains/editorial/editorial.mjs`).
 
 ## Processo recomendado
 1. Normalizar acentos/caixa; 2. checar substring ou sobreposição de tokens; 3. classificar (≥85% supported, ≥50% partially_supported, senão unsupported); 4. bloquear claim crítica `unsupported`/`disputed`; 5. permitir aprovação humana registrada em `approvals.json`.

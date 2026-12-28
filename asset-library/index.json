@@ -192,6 +192,135 @@
       "quarantine_reason": null,
       "created_at": "2026-12-28T21:43:32.581Z",
       "updated_at": "2026-12-28T21:43:32.581Z"
+    },
+    "asset_piston_svg_v2": {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_svg_v2",
+      "lineage": "asset_piston_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Como funciona um motor a combust\u00e3o",
+      "tags": [
+        "svg",
+        "anatomy",
+        "piston",
+        "mechanism"
+      ],
+      "units": "px",
+      "scale": "1px = 1 unidade isom\u00e9trica",
+      "software": "anatomy-skill",
+      "software_version": "kit-1.0",
+      "parameters": {
+        "topic": "Como funciona um motor a combust\u00e3o",
+        "generator_hash": "18bfa215870cc7a82f7c6801e29291eccbb840d2e310cc1e9d384e7a45d73dab",
+        "theme_hash": "46c4e976dd46dba733ef95622bdb0ade4faa811b84e5da0f67d810dffc3e071d"
+      },
+      "parameters_hash": "15ae37842891fd22e62afcc1d333eb726fde597165b4a1cbe0e615fd9540cdde",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "source/piston_rig.svg"
+      ],
+      "render_files": [
+        "exports/piston_rig.svg",
+        "exports/piston_rig.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://github.com/wheresryan22/anatomy",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 107958,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T22:40:35.541Z",
+      "updated_at": "2026-12-28T22:40:35.541Z"
+    },
+    "asset_piston_rig_v5": {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_rig_v5",
+      "lineage": "asset_piston_rig",
+      "version": "1",
+      "asset_type": "cad_3d",
+      "subject": "Como funciona um motor a combust\u00e3o",
+      "tags": [
+        "cad",
+        "3d",
+        "piston",
+        "mechanism"
+      ],
+      "units": "mm",
+      "scale": "1:1",
+      "software": "build123d",
+      "software_version": "0.15.0",
+      "parameters": {
+        "cad_spec_hash": "89314c34192c0b4e73f9dfb060c1174241b3338328cc5034cc360543d96507e9",
+        "worker_script_hash": "619b26220e2b890d0a4647c5ccadf4367704666ae6527804ec94d29d5d79da6e",
+        "runner_hash": "f43fbdd37c4606e84558924aa8ff31dd67500d2beefa0c616ecfd0b4086f9181",
+        "requirements_hash": "5e4638950c98ad7856423b8d496a54f3d90057833f133340fca5ccde8bdf8bba"
+      },
+      "parameters_hash": "8aff9ef1e502d517545ffd19ac0ab72b166dfd7321d7efa2d3de98ed7acd08b2",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "source/piston_rig.step",
+        "source/report.json"
+      ],
+      "render_files": [
+        "exports/piston_rig.glb"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://build123d.readthedocs.io/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "geometry_valid": true,
+        "step_valid": true,
+        "glb_valid": true,
+        "expected_components_present": true,
+        "units": "mm",
+        "animatable_components_separated": [
+          "crankshaft",
+          "connecting_rod",
+          "piston"
+        ],
+        "dimensions_checked": true,
+        "visual_review": "pending_preview"
+      },
+      "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T22:40:41.603Z",
+      "updated_at": "2026-12-28T22:40:41.603Z"
     }
   }
 }

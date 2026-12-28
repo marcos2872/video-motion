@@ -2,7 +2,7 @@
 name: video-writer
 description: Gera o roteiro grounded em research.md, garante duração alvo preenchida e revisa clareza/estrutura didática.
 tools: read, write, edit, bash, grep, find, ls
-skills: scripting, storyboard, video-library
+skills: scripting, storyboard, video-library, style-direction
 system-prompt: append
 auto-exit: true
 ---

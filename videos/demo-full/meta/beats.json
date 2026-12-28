@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo-full",
+  "topic": "Como funciona um motor a combustão",
+  "language": "pt-BR",
+  "style": "tech_dark",
+  "target_duration_seconds": 45,
+  "estimated_total_seconds": 43.73,
+  "beats": [
+    {
+      "beat_id": "beat_001",
+      "scene_id": "scene_001",
+      "section_id": "sec_001",
+      "section_role": "hook",
+      "role": "hook",
+      "narration": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "on_screen_text": "Como funciona um motor a combustão",
+      "labels": [
+        "Combustão",
+        "Entender",
+        "Funciona"
+      ],
+      "emphasis_words": [
+        "combustão",
+        "entender"
+      ],
+      "visual_kind": "kinetic_title",
+      "motion_action": "snap_reveal",
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 5.12,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_002",
+      "scene_id": "scene_002",
+      "section_id": "sec_002",
+      "section_role": "explanation",
+      "role": "rule",
+      "narration": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "on_screen_text": "Os fundamentos",
+      "labels": [
+        "Energia",
+        "Proveniente",
+        "Transforma"
+      ],
+      "emphasis_words": [
+        "energia",
+        "proveniente"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "highlight_rule",
+      "camera": "pan_right",
+      "sfx": "click",
+      "transition": "dissolve",
+      "duration_seconds": 9.3,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_003",
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Motores de combustão interna também são popularmente chamados motores de explosão.",
+      "on_screen_text": "Na prática",
+      "labels": [
+        "Motores",
+        "Popularmente",
+        "Combustão"
+      ],
+      "emphasis_words": [
+        "motores",
+        "popularmente"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "dissolve",
+      "duration_seconds": 5.12,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_004",
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+      "on_screen_text": "Motor · Explosão",
+      "labels": [
+        "Motor",
+        "Explosão",
+        "Interna"
+      ],
+      "emphasis_words": [
+        "motor",
+        "explosão"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 13.95,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_005",
+      "scene_id": "scene_004",
+      "section_id": "sec_004",
+      "section_role": "conclusion",
+      "role": "payoff",
+      "narration": "Agora você já pode explicar o princípio por trás do tema.",
+      "on_screen_text": "Pontos principais",
+      "labels": [
+        "Princípio",
+        "Explicar",
+        "Agora"
+      ],
+      "emphasis_words": [
+        "princípio",
+        "explicar"
+      ],
+      "visual_kind": "summary_card",
+      "motion_action": "assemble_summary",
+      "camera": "hold",
+      "sfx": "hit",
+      "transition": "dissolve",
+      "duration_seconds": 5.12,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_006",
+      "scene_id": "scene_004",
+      "section_id": "sec_004",
+      "section_role": "conclusion",
+      "role": "mechanism",
+      "narration": "Revise os pontos principais e note como cada etapa se conecta.",
+      "on_screen_text": "Principais · Conecta",
+      "labels": [
+        "Principais",
+        "Conecta",
+        "Revise"
+      ],
+      "emphasis_words": [
+        "principais",
+        "conecta"
+      ],
+      "visual_kind": "summary_card",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 5.12,
+      "hold_frames": 15
+    }
+  ]
+}

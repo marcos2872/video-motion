@@ -1,0 +1,52 @@
+{
+  "name": "mechanical_cutaway",
+  "label": "Mechanical Cutaway",
+  "description": "Dark steel technical cutaway with high-contrast amber callouts and monospace labels.",
+  "colors": {
+    "page": "#0B0F17",
+    "bg": "#0B0F17",
+    "card": "#161B22",
+    "line": "#30363D",
+    "ink": "#F0F6FC",
+    "hi": "#F0F6FC",
+    "mid": "#8B949E",
+    "dim": "#6E7681",
+    "lo": "#484F58",
+    "accent": "#F59E0B",
+    "face": "#F59E0B",
+    "accentSoft": "rgba(245,158,11,.14)",
+    "gradientFrom": "#18212D",
+    "gradientTo": "#080B10",
+    "captionBg": "rgba(13,17,23,.92)",
+    "captionBorder": "#30363D",
+    "paper": "#121820",
+    "top": "#243041",
+    "shade0": "#0A0F15",
+    "shade1": "#101720",
+    "shade2": "#151E2A",
+    "shade3": "#1B2736",
+    "litTop": "#FCD34D",
+    "litShade": "#B45309",
+    "faint": "#30363D",
+    "lit": "#FEF3C7",
+    "halo": "#000000",
+    "dot": "#F0F6FC"
+  },
+  "fonts": {
+    "display": "Arial Narrow, Arial, ui-sans-serif, sans-serif",
+    "body": "ui-sans-serif, system-ui, -apple-system, sans-serif",
+    "mono": "ui-monospace, Menlo, monospace"
+  },
+  "typography": {
+    "titleWeight": 800,
+    "titleTracking": -0.8,
+    "captionWeight": 600,
+    "backgroundStyle": "grid",
+    "eyebrowTransform": "uppercase"
+  },
+  "motion": {
+    "introDamping": 190,
+    "transitionFrames": 6,
+    "staggerFrames": 3
+  }
+}

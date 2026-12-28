@@ -1,0 +1,53 @@
+{
+  "name": "flat_editorial",
+  "label": "Flat Editorial",
+  "description": "Warm illustrated-documentary palette: sky blue, cream, ochre and teal for friendly explainers.",
+  "colors": {
+    "page": "#F3EDE3",
+    "bg": "#F3EDE3",
+    "card": "#FFFDF8",
+    "line": "#CDBFAE",
+    "ink": "#1B2430",
+    "hi": "#1B2430",
+    "mid": "#4D5B69",
+    "dim": "#7A8794",
+    "lo": "#A3AEB9",
+    "accent": "#0F766E",
+    "face": "#0F766E",
+    "accentSoft": "rgba(15,118,110,.14)",
+    "accent2": "#D97706",
+    "gradientFrom": "#E9F1F5",
+    "gradientTo": "#F5E9DA",
+    "captionBg": "rgba(255,253,248,.94)",
+    "captionBorder": "#CDBFAE",
+    "paper": "#F0E6D8",
+    "top": "#DCCBB7",
+    "shade0": "#EBE0CF",
+    "shade1": "#E1D3BF",
+    "shade2": "#D6C5AE",
+    "shade3": "#CBB89E",
+    "litTop": "#F2C48A",
+    "litShade": "#A46A24",
+    "faint": "#C2B3A0",
+    "lit": "#FCE8CF",
+    "halo": "#FFFFFF",
+    "dot": "#1B2430"
+  },
+  "fonts": {
+    "display": "Trebuchet MS, ui-sans-serif, sans-serif",
+    "body": "ui-sans-serif, system-ui, -apple-system, sans-serif",
+    "mono": "ui-monospace, Menlo, monospace"
+  },
+  "typography": {
+    "titleWeight": 700,
+    "titleTracking": -1.0,
+    "captionWeight": 650,
+    "backgroundStyle": "mesh",
+    "eyebrowTransform": "uppercase"
+  },
+  "motion": {
+    "introDamping": 190,
+    "transitionFrames": 10,
+    "staggerFrames": 5
+  }
+}

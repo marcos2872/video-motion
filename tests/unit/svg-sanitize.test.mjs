@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { sanitizeSvg, validateSvg } from "../../workers/anatomy/svg-sanitize.mjs";
+import { sanitizeSvg, validateSvg } from "../../src/domains/assets/svg/sanitize.mjs";
 
 const good = `<?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M0 0 L10 10"/></svg>`;
 

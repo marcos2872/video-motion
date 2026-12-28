@@ -13,7 +13,7 @@
   "sample_rate": 24000,
   "total_chars": 574,
   "total_sentences": 6,
-  "total_duration_seconds": 42.481,
+  "total_duration_seconds": 41.004,
   "estimated_cost": 0.008036,
   "sections": [
     {
@@ -23,12 +23,12 @@
           "index": 0,
           "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
           "file": "sec_001_s01.wav",
-          "duration_seconds": 5.0901,
-          "frames": 122162,
+          "duration_seconds": 5.0747,
+          "frames": 121793,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 244402
+          "bytes": 243664
         }
       ]
     },
@@ -39,12 +39,12 @@
           "index": 0,
           "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
           "file": "sec_002_s01.wav",
-          "duration_seconds": 9.4893,
-          "frames": 227744,
+          "duration_seconds": 8.8313,
+          "frames": 211951,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 455566
+          "bytes": 423980
         }
       ]
     },
@@ -55,23 +55,23 @@
           "index": 0,
           "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
           "file": "sec_003_s01.wav",
-          "duration_seconds": 6.079,
-          "frames": 145897,
+          "duration_seconds": 5.8009,
+          "frames": 139221,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 291872
+          "bytes": 278520
         },
         {
           "index": 1,
           "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
           "file": "sec_003_s02.wav",
-          "duration_seconds": 11.9726,
-          "frames": 287342,
+          "duration_seconds": 11.6082,
+          "frames": 278597,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 574762
+          "bytes": 557272
         }
       ]
     },
@@ -82,23 +82,23 @@
           "index": 0,
           "text": "Agora você já pode explicar o princípio por trás do tema.",
           "file": "sec_004_s01.wav",
-          "duration_seconds": 4.5642,
-          "frames": 109541,
+          "duration_seconds": 4.176,
+          "frames": 100224,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 219160
+          "bytes": 200526
         },
         {
           "index": 1,
           "text": "Revise os pontos principais e note como cada etapa se conecta.",
           "file": "sec_004_s02.wav",
-          "duration_seconds": 5.2856,
-          "frames": 126854,
+          "duration_seconds": 5.5133,
+          "frames": 132318,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 253786
+          "bytes": 264714
         }
       ]
     }
@@ -106,7 +106,7 @@
   "usage": {
     "requests": 6,
     "input_chars": 574,
-    "audio_bytes": 2039548
+    "audio_bytes": 1968676
   },
   "fallback_reason": null
 }

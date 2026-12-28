@@ -1,0 +1,52 @@
+{
+  "name": "warm_editorial",
+  "label": "Warm Editorial",
+  "description": "Cream/peach editorial typography with orange accent, inspired by high-end motion design reels.",
+  "colors": {
+    "page": "#FAF7F2",
+    "bg": "#FAF7F2",
+    "card": "#FFF9F2",
+    "line": "#D9C8B6",
+    "ink": "#1F1E1B",
+    "hi": "#1F1E1B",
+    "mid": "#5A4F45",
+    "dim": "#837365",
+    "lo": "#A89788",
+    "accent": "#D97757",
+    "face": "#D97757",
+    "accentSoft": "rgba(217,119,87,.14)",
+    "gradientFrom": "#FFF3E6",
+    "gradientTo": "#F4DED0",
+    "captionBg": "rgba(255,249,242,.94)",
+    "captionBorder": "#D9C8B6",
+    "paper": "#F1E8DC",
+    "top": "#E8D7C5",
+    "shade0": "#EFE2D3",
+    "shade1": "#E7D5C2",
+    "shade2": "#DDC7B1",
+    "shade3": "#D4BAA2",
+    "litTop": "#F5B28F",
+    "litShade": "#B85C3F",
+    "faint": "#C8B8A8",
+    "lit": "#FBE3D3",
+    "halo": "#FFFFFF",
+    "dot": "#1F1E1B"
+  },
+  "fonts": {
+    "display": "Georgia, 'Times New Roman', serif",
+    "body": "ui-sans-serif, system-ui, -apple-system, sans-serif",
+    "mono": "ui-monospace, Menlo, monospace"
+  },
+  "typography": {
+    "titleWeight": 700,
+    "titleTracking": -2.2,
+    "captionWeight": 500,
+    "backgroundStyle": "mesh",
+    "eyebrowTransform": "uppercase"
+  },
+  "motion": {
+    "introDamping": 200,
+    "transitionFrames": 10,
+    "staggerFrames": 5
+  }
+}

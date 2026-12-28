@@ -30,3 +30,9 @@ Não refazer timestamps ao alterar narração, não aplicar ducking, usar provid
 
 ## Limitações
 Alinhamento é por sentença (não word-level); provider Boson depende de créditos/rede; não trocar de voz ou cair em fallback silenciosamente.
+
+
+## SFX, legendas e loudness
+- `src/domains/audio/sfx.mjs` gera kit determinístico (whoosh/click/pop/hit/riser/tick) e mixa cues nos inícios de cena (`audio/sfx/mix.wav`).
+- `alignTimeline` adiciona `words` por legenda para o destaque palavra-a-palavra no Remotion.
+- Mix final em `-14 LUFS` (loudnorm two-pass via FFmpeg), true peak ≤ -1.5 dBTP.

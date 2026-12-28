@@ -9,23 +9,28 @@
     "license": "generated",
     "commercial_use_allowed": true
   },
+  "sfx": {
+    "cues": 8,
+    "mix": "videos/demo-full/audio/sfx/mix.wav",
+    "kit": "generated"
+  },
   "narration_wav": "videos/demo-full/audio/narration.wav",
   "music_wav": "videos/demo-full/audio/music.wav",
   "mix_wav": "videos/demo-full/audio/mix.wav",
   "stats": {
-    "duration_seconds": 46.83,
-    "mean_volume_db": -18.2,
+    "duration_seconds": 45.4,
+    "mean_volume_db": -16.9,
     "max_volume_db": -1.5,
-    "peak_level_db": -1.500943,
+    "peak_level_db": -1.499683,
     "flat_factor": 0
   },
   "narration_stats": {
-    "duration_seconds": 46.87,
-    "mean_volume_db": -28.9,
-    "max_volume_db": -8.3,
-    "peak_level_db": -8.25046,
+    "duration_seconds": 45.4,
+    "mean_volume_db": -28.8,
+    "max_volume_db": -10.6,
+    "peak_level_db": -10.584051,
     "flat_factor": 0
   },
-  "target_seconds": 46.8667,
-  "createdAt": "2026-12-28T21:43:51.912Z"
+  "target_seconds": 45.4,
+  "createdAt": "2026-12-28T22:40:58.711Z"
 }

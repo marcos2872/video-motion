@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { chmodSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { findWebAccessBinary } from "../../orchestrator/lib/web_research.mjs";
+import { findWebAccessBinary } from "../../src/domains/editorial/web_research.mjs";
 
 test("findWebAccessBinary encontra o binário no PI_CODING_AGENT_DIR configurado", () => {
   const agentDir = mkdtempSync(join(tmpdir(), "vmf-pi-agent-"));

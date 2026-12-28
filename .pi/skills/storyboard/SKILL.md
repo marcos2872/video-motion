@@ -14,7 +14,7 @@ Após fact-check, antes da produção de assets.
 `artifacts/editorial/storyboard.json` (cenas com objetivo, estratégia, overlays, motion, assets, decisão do router) e `project.json` atualizado.
 
 ## Ferramentas permitidas
-`orchestrator/lib/asset_router.mjs` (pesos configuráveis; constraints: geometria dimensional ⇒ CAD/híbrido, fluxo ⇒ SVG/motion, componentes ⇒ Anatomy, tipografia ⇒ motion graphics).
+`src/domains/assets/asset_router.mjs` e `src/domains/editorial/beats.mjs` (pesos configuráveis; constraints: geometria dimensional ⇒ CAD/híbrido, fluxo ⇒ SVG/motion, componentes ⇒ Anatomy, tipografia ⇒ motion graphics).
 
 ## Processo recomendado
 1. Mapear cada seção a uma cena; 2. derivar requisitos didáticos; 3. aplicar restrição obrigatória; 4. pontuar `0.30 clarity + 0.25 technical_fit + 0.15 reusability + 0.15 render_cost + 0.15 production_time`; 5. registrar decisão explicável para o relatório.

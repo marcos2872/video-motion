@@ -1,0 +1,35 @@
+export type Overlay = { type: string; text?: string; items?: string[] };
+export type CaptionWord = { text: string; start_seconds: number; end_seconds: number };
+export type Caption = { text: string; start_seconds: number; end_seconds: number; words?: CaptionWord[] };
+export type Scene = {
+  scene_id: string;
+  title: string;
+  section_id?: string;
+  start_frame: number;
+  duration_frames: number;
+  visual_strategy: string;
+  asset_plan?: { kind?: string; design?: string; generator?: string };
+  overlays?: Overlay[];
+  motion?: Record<string, unknown>;
+  motion_2d?: boolean;
+  svgAsset?: string;
+  svgMarkup?: string;
+  cadAsset?: string;
+  narration_text?: string;
+  beat_ids?: string[];
+};
+export type ProjectFile = {
+  project_id: string;
+  topic: string;
+  visual_mode?: string;
+  visual_style?: string;
+  styleTokens?: Record<string, unknown>;
+  width: number;
+  height: number;
+  fps: number;
+  total_frames: number;
+  total_seconds: number;
+  audio: string;
+  scenes: Scene[];
+  captions: Caption[];
+};

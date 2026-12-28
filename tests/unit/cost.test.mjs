@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { BudgetExceededError, CostManager, Metrics } from "../../orchestrator/lib/runner.mjs";
+import { BudgetExceededError, CostManager, Metrics } from "../../src/core/runner.mjs";
 
 test("CostManager tracks categories/currencies and enforces budget limit", () => {
   const dir = mkdtempSync(join(tmpdir(), "vmf-cost-"));

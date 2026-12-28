@@ -2,6 +2,10 @@
 
 Fábrica de vídeos educativos 2D/3D que roda como **harness local do Pi** neste repositório, sem dashboard, API ou banco de dados. Você conversa com o Pi, ele orquestra subagentes/skills/plugins locais do projeto e salva tudo organizado em `videos/<id>/`.
 
+## Estilos visuais
+
+`--style` (`auto`, `tech_dark`, `warm_editorial`, `neon_grid`, `flat_editorial`, `mechanical_cutaway`) escolhe tokens em `templates/styles/*.json`; `auto` resolve por tema/modo. Cada vídeo gera `beats.md`/`meta/beats.json` com direção de cena (movimento, câmera, SFX, ênfase) e legendas com palavras sincronizadas.
+
 ## Uso rápido
 
 ```bash
@@ -22,19 +26,36 @@ O que o `./pi` faz:
 - coloca um shim `.pi/bin/pi` no `PATH` para que subprocessos/subagentes filhos também usem só as skills do projeto;
 - mantém prompts/agentes/extensões locais de `.pi/` (`/video`, `/videos`, plugin `video-factory`).
 
+## Arquitetura em módulos
+
+```text
+scripts/video.mjs → src/cli/video.mjs
+                      └─ src/pipeline/run.mjs
+                           ├─ src/core/           contratos, env, hash, runner, estado, llm
+                           ├─ src/domains/
+                           │    projects/         criação, README/markdown, biblioteca
+                           │    editorial/        pesquisa, roteiro, fact-check, beats, storyboard
+                           │    styles/           presets e resolução de estilo visual
+                           │    assets/           router, registry, svg/, cad/
+                           │    audio/            Boson TTS, timeline/legendas, SFX, mix
+                           │    quality/          quality gate determinístico
+                           ├─ templates/styles/   tokens de 5 estilos visuais
+                           └─ apps/remotion/src/  composição modular (scenes/, components/, theme/, motion/)
+```
+
 ## Harness local (`.pi/`)
 
 | Caminho | Papel |
 |---|---|
 | `.pi/APPEND_SYSTEM.md` | Prompt do **agente principal orquestrador** (fluxo, regras de grounded research, animação, saída em `videos/`) |
 | `.pi/agents/video-*.md` | Perfis de subagente (usados pelo plugin global de subagentes): `video-researcher`, `video-writer`, `video-fact-checker`, `video-visual`, `video-audio`, `video-qa` |
-| `.pi/skills/` | Skills locais: `video-factory`, `video-library` (RAG local), `direction`, `research`, `scripting`, `fact-check`, `storyboard`, `animation`, `audio`, `quality`, `anatomy`, `build123d`, `threejs`, `remotion` |
+| `.pi/skills/` | Skills locais: `video-factory`, `video-library` (RAG local), `direction`, `style-direction`, `research`, `scripting`, `fact-check`, `storyboard`, `animation`, `audio`, `quality`, `anatomy`, `build123d`, `threejs`, `remotion` |
 | `.pi/extensions/video-factory/index.js` | Plugin Pi local: `video_create`, `video_stage`, `video_cad` (build123d nativo), `video_tts` (Boson obrigatório), `video_search`, `video_list`, `video_status`; subagentes/web vêm dos plugins globais do Pi |
 | `.pi/prompts/` | Templates slash: `/video`, `/videos` |
 | `.pi/settings.json` | Settings do projeto (sessões em `.pi/sessions/`) |
 
 Fluxo de orquestração (definido no prompt principal + skill `video-factory`):
-1. Entende o pedido/opções (duração alvo, modo visual `mixed|2d|2d_animated|2d_anatomy|3d`, fps, resolução, fontes).
+1. Entende o pedido/opções (duração alvo, modo visual `mixed|2d|2d_animated|2d_anatomy|3d`, estilo visual `auto|tech_dark|warm_editorial|neon_grid|flat_editorial|mechanical_cutaway`, fps, resolução, fontes).
 2. Consulta a biblioteca local (`video_search`), que faz busca lexical nos markdowns/fontes de `videos/` — RAG simples em arquivos, sem banco.
 3. Cria `videos/<slug>/` com `video_create`.
 4. Delega via `subagent`:
@@ -75,7 +96,7 @@ videos/<id>/
 O plugin chama `scripts/video.mjs`; você também pode usar no terminal:
 
 ```bash
-node scripts/video.mjs create --topic "Como funciona um motor brushless" --duration 120 --mode 3d --fps 30 --resolution 1080x1920
+node scripts/video.mjs create --topic "Como funciona um motor brushless" --duration 120 --mode 3d --style auto --fps 30 --resolution 1080x1920
 node scripts/video.mjs stage <video_id> research
 node scripts/video.mjs stage <video_id> script
 node scripts/video.mjs stage <video_id> fact-check

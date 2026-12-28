@@ -41,6 +41,14 @@
         {
           "id": "captions_cover_narration",
           "ok": true
+        },
+        {
+          "id": "captions_word_synced",
+          "ok": true
+        },
+        {
+          "id": "beats_planned",
+          "ok": true
         }
       ]
     },
@@ -67,6 +75,10 @@
         {
           "id": "scenes_animated",
           "ok": true
+        },
+        {
+          "id": "visual_style_valid",
+          "ok": true
         }
       ]
     },
@@ -84,6 +96,10 @@
         },
         {
           "id": "audio_sync",
+          "ok": true
+        },
+        {
+          "id": "audio_sfx_cues",
           "ok": true
         }
       ]
@@ -173,7 +189,7 @@
     {
       "id": "subtitles_valid",
       "ok": true,
-      "detail": "6 legendas SRT/VTT sincronizadas dentro de 46.8667s",
+      "detail": "6 legendas SRT/VTT sincronizadas dentro de 45.4s",
       "group": "clarity",
       "critical": true
     },
@@ -181,6 +197,20 @@
       "id": "captions_cover_narration",
       "ok": true,
       "detail": "6/6 sentenças",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "captions_word_synced",
+      "ok": true,
+      "detail": "6/6 legendas com palavras",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "beats_planned",
+      "ok": true,
+      "detail": "6 beats para 4 seções",
       "group": "clarity",
       "critical": false
     },
@@ -201,63 +231,70 @@
     {
       "id": "asset_licenses_known",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"licenseOk\":true},{\"asset_id\":\"asset_piston_svg_v4\",\"licenseOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig_v5\",\"licenseOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"licenseOk\":true}]",
       "group": "assets",
       "critical": true
     },
     {
       "id": "asset_hashes_match",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"hashOk\":true},{\"asset_id\":\"asset_piston_svg_v4\",\"hashOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig_v5\",\"hashOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"hashOk\":true}]",
       "group": "assets",
       "critical": false
     },
     {
       "id": "registry_approved",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"registryOk\":true},{\"asset_id\":\"asset_piston_svg_v4\",\"registryOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig_v5\",\"registryOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"registryOk\":true}]",
       "group": "assets",
       "critical": true
     },
     {
       "id": "audio_not_silent",
       "ok": true,
-      "detail": "{\"mix\":{\"duration_seconds\":46.83,\"mean_volume_db\":-18.2,\"max_volume_db\":-1.5,\"peak_level_db\":-1.500943,\"flat_factor\":0},\"narration\":{\"duration_seconds\":46.87,\"mean_volume_db\":-28.9,\"max_volume_db\":-8.3,\"peak_level_db\":-8.25046,\"flat_factor\":0}}",
+      "detail": "{\"mix\":{\"duration_seconds\":45.4,\"mean_volume_db\":-16.9,\"max_volume_db\":-1.5,\"peak_level_db\":-1.499683,\"flat_factor\":0},\"narration\":{\"duration_seconds\":45.4,\"mean_volume_db\":-28.8,\"max_volume_db\":-10.6,\"peak_level_db\":-10.584051,\"flat_factor\":0}}",
       "group": "audio",
       "critical": true
     },
     {
       "id": "audio_no_clipping",
       "ok": true,
-      "detail": "{\"peak\":-1.500943,\"max\":-1.5,\"flat\":0}",
+      "detail": "{\"peak\":-1.499683,\"max\":-1.5,\"flat\":0}",
       "group": "audio",
       "critical": true
     },
     {
       "id": "audio_sync",
       "ok": true,
-      "detail": "mix=46.83s timeline=46.8667s",
+      "detail": "mix=45.4s timeline=45.4s",
       "group": "audio",
       "critical": true
     },
     {
+      "id": "audio_sfx_cues",
+      "ok": true,
+      "detail": "{\"cues\":8,\"mix\":\"videos/demo-full/audio/sfx/mix.wav\",\"kit\":\"generated\"}",
+      "group": "audio",
+      "critical": false
+    },
+    {
       "id": "previews_exist",
       "ok": true,
-      "detail": "1132704,667275,969633,934613",
+      "detail": "1094319,672732,987043,882564",
       "group": "visual",
       "critical": true
     },
     {
       "id": "previews_not_blank",
       "ok": true,
-      "detail": "[{\"yavg\":28.908,\"ymax\":237},{\"yavg\":21.4573,\"ymax\":237},{\"yavg\":30.8287,\"ymax\":237},{\"yavg\":24.595,\"ymax\":237}]",
+      "detail": "[{\"yavg\":29.8046,\"ymax\":237},{\"yavg\":21.7812,\"ymax\":237},{\"yavg\":31.6574,\"ymax\":237},{\"yavg\":23.4938,\"ymax\":237}]",
       "group": "visual",
       "critical": false
     },
     {
       "id": "safe_area_clear",
       "ok": true,
-      "detail": "[{\"top\":{\"yavg\":15.1614,\"ymax\":17},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.0498,\"ymax\":23},\"right\":{\"yavg\":18.0494,\"ymax\":23}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0274,\"ymax\":21},\"right\":{\"yavg\":17.0283,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":16.4538,\"ymax\":19},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.6427,\"ymax\":24},\"right\":{\"yavg\":18.6415,\"ymax\":24}}]",
+      "detail": "[{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0274,\"ymax\":21},\"right\":{\"yavg\":17.0283,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}}]",
       "group": "visual",
       "critical": false
     },
@@ -265,6 +302,13 @@
       "id": "scenes_animated",
       "ok": true,
       "detail": "[{\"scene_id\":\"scene_001\",\"ok\":true,\"detail\":\"motion graphics\"},{\"scene_id\":\"scene_002\",\"ok\":true,\"detail\":\"piston_rig.svg animado\"},{\"scene_id\":\"scene_003\",\"ok\":true,\"detail\":\"piston-cycle-v1 (crankshaft,piston,connecting_rod)\"},{\"scene_id\":\"scene_004\",\"ok\":true,\"detail\":\"motion graphics\"}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "visual_style_valid",
+      "ok": true,
+      "detail": "estilo=tech_dark",
       "group": "visual",
       "critical": false
     },
@@ -292,28 +336,28 @@
     {
       "id": "video_duration_matches_timeline",
       "ok": true,
-      "detail": "video=46.87s timeline=46.8667s",
+      "detail": "video=45.42s timeline=45.4s",
       "group": "format",
       "critical": true
     },
     {
       "id": "video_duration_in_target_tolerance",
       "ok": true,
-      "detail": "video=46.87s target=45s tol=±11.3s",
+      "detail": "video=45.42s target=45s tol=±11.3s",
       "group": "format",
       "critical": false
     },
     {
       "id": "video_frames_not_blank",
       "ok": true,
-      "detail": "frames=47 minYMax=255 avgY=26.5",
+      "detail": "frames=45 minYMax=255 avgY=26.9",
       "group": "visual",
       "critical": true
     },
     {
       "id": "video_no_brightness_flashes",
       "ok": true,
-      "detail": "maxDeltaY=9.6",
+      "detail": "maxDeltaY=10.0",
       "group": "visual",
       "critical": false
     }
@@ -374,7 +418,7 @@
       "critical": true,
       "sources": [
         {
-          "source_id": "src_005",
+          "source_id": "src_004",
           "title": "funcionamento motor combustao interna",
           "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
           "author_or_org": "mundoeducacao.uol.com.br",
@@ -427,7 +471,7 @@
       "title": "funcionamento motor combustao",
       "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
       "author_or_org": "brasilescola.uol.com.br",
-      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7t0hmnjzb2gq\". Use getsearchcontent({ responseId: \"my7t0hmnjzb2gq\", urlIndex: 0, offse",
+      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7v1x27prxf45\". Use getsearchcontent({ responseId: \"my7v1x27prxf45\", urlIndex: 0, offse",
       "license": {
         "type": "reference",
         "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
@@ -439,13 +483,13 @@
     {
       "source_id": "src_004",
       "accessed_at": "2026-12-28",
-      "title": "motores4t etapas",
-      "url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
-      "author_or_org": "www.if.ufrgs.br",
-      "excerpt": "<table width=\"760\" height=\"86\"><tbody><tr><td height=\"39\" width=\"124\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/topicos.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/topicos3.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"124\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/indice.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/indice1.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/ajuda.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/ajuda1.jpg\" height=\"33\" width=\"100\"></a></p></td></tr><tr><td height=\"39\" width=\"748\" colspan=\"6\"><font>\\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/maquinastermicas.htm\">M�quinas T�rmicas</a> \\ Combust�o interna \\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/motores4t.htm\">Motores 4 Tempos</a> \\ Etapas de Funcionamento</font></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"><p align=\"center\"><b>4 TEMPOS: ETAPAS DE FUNCIONAMENTO</b></p></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"></td></tr></tbody></table> | Figura 1 4 Etapas de Funcionamento de um motor tipo Otto. Fonte: Wikipedia. Acesso Jun/09. | A o lado temos uma anima��o dos 4 ciclos de um motor quatro tempos em funcionamento. | | --- | --- | A s m�quinas � combust�o interna do tipo Otto e Diesel, inventadas no final do s�culo XIX, s�o compostas de no m�nimo um cilindro, contendo um �mbolo m�vel (pist�o) e diversas pe�as m�veis. A figura 2 � uma representa��o esquem�tica e simplificada das partes principais de uma m�quina Otto. Figura 2 Descri��o dos componentes internos de um motor. A seguir est� descrito detalhadamente o funcionamento de um motor tipo Otto para cada ciclo de funcionamento. Esse ciclo descreve como funcionam os motores mais comumente usados com os combust�veis de gasolina e �l",
+      "title": "funcionamento motor combustao interna",
+      "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+      "author_or_org": "mundoeducacao.uol.com.br",
+      "excerpt": "O combustível mais utilizado atualmente no mundo inteiro é a gasolina. O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos. Não pare agora... Tem mais depois da publicidade ;) Os termos “combustão” e “explosão” são usados no nome desse motor porque o seu princípio de funcionamento baseia-se no aproveitamento da energia liberada na reação de combustão de uma mistura de ar e combustível que ocorre dentro do cilindro do veículo. Esse motor também é chamado de “motor de quatro tempos” porque seu funcionamento ocorre em quatro estágios ou tempos diferentes. Conhecer como esses estágios do funcionamento do motor de combustão interna ocorrem ajuda-nos a compreender por que é importante usar gasolinas de qualidade com alto índice de octanagem. Antes, porém, veja quais são os nomes das principais partes do motor: .jpg \"Motor de combustão interna\") Partes de um motor de combustão interna Agora veja como funciona o motor de um carro e o que ocorre em cada tempo: 1º tempo: Admissão — No início, o pistão está em cima, isto é, no chamado ponto morto superior. Nesse primeiro estágio, a válvula de admissão abre e o pistão desce, sendo puxado pelo eixo virabrequim. Uma mistura de ar e vapor de gasolina entra pela válvula para ser “aspirada” para dentro da câmara de combustão, que está a baixa pressão. O pistão chega ao ponto morto inferior, e a válvula de admissão fecha, completando o primeiro tempo do motor. Não pare agora... Tem mais depois da publicidade ;) 2º tempo: Compressão — O pistão sobe e comprime a mistura de ar e vapor de gasolina. O tempo de compressão fecha quando o pistão sobe totalmente. 3º tempo: Explosão ou combustão — Para dar início à combustão da mistura combustível que está comprimida, solta-se uma descarga elétrica entre dois pontos da vela de ignição. Essa faísca da vela detona a mistura e empurra o pistão para baixo, fazendo com que e",
       "license": {
         "type": "reference",
-        "source_url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+        "source_url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
         "commercial_use_allowed": false,
         "attribution_required": true
       },
@@ -454,13 +498,13 @@
     {
       "source_id": "src_005",
       "accessed_at": "2026-12-28",
-      "title": "funcionamento motor combustao interna",
-      "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
-      "author_or_org": "mundoeducacao.uol.com.br",
-      "excerpt": "O combustível mais utilizado atualmente no mundo inteiro é a gasolina. O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos. Não pare agora... Tem mais depois da publicidade ;) Os termos “combustão” e “explosão” são usados no nome desse motor porque o seu princípio de funcionamento baseia-se no aproveitamento da energia liberada na reação de combustão de uma mistura de ar e combustível que ocorre dentro do cilindro do veículo. Esse motor também é chamado de “motor de quatro tempos” porque seu funcionamento ocorre em quatro estágios ou tempos diferentes. Conhecer como esses estágios do funcionamento do motor de combustão interna ocorrem ajuda-nos a compreender por que é importante usar gasolinas de qualidade com alto índice de octanagem. Antes, porém, veja quais são os nomes das principais partes do motor: .jpg \"Motor de combustão interna\") Partes de um motor de combustão interna Agora veja como funciona o motor de um carro e o que ocorre em cada tempo: 1º tempo: Admissão — No início, o pistão está em cima, isto é, no chamado ponto morto superior. Nesse primeiro estágio, a válvula de admissão abre e o pistão desce, sendo puxado pelo eixo virabrequim. Uma mistura de ar e vapor de gasolina entra pela válvula para ser “aspirada” para dentro da câmara de combustão, que está a baixa pressão. O pistão chega ao ponto morto inferior, e a válvula de admissão fecha, completando o primeiro tempo do motor. Não pare agora... Tem mais depois da publicidade ;) 2º tempo: Compressão — O pistão sobe e comprime a mistura de ar e vapor de gasolina. O tempo de compressão fecha quando o pistão sobe totalmente. 3º tempo: Explosão ou combustão — Para dar início à combustão da mistura combustível que está comprimida, solta-se uma descarga elétrica entre dois pontos da vela de ignição. Essa faísca da vela detona a mistura e empurra o pistão para baixo, fazendo com que e",
+      "title": "motores4t etapas",
+      "url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+      "author_or_org": "www.if.ufrgs.br",
+      "excerpt": "<table width=\"760\" height=\"86\"><tbody><tr><td height=\"39\" width=\"124\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/topicos.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/topicos3.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"124\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/indice.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/indice1.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/ajuda.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/ajuda1.jpg\" height=\"33\" width=\"100\"></a></p></td></tr><tr><td height=\"39\" width=\"748\" colspan=\"6\"><font>\\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/maquinastermicas.htm\">M�quinas T�rmicas</a> \\ Combust�o interna \\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/motores4t.htm\">Motores 4 Tempos</a> \\ Etapas de Funcionamento</font></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"><p align=\"center\"><b>4 TEMPOS: ETAPAS DE FUNCIONAMENTO</b></p></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"></td></tr></tbody></table> | Figura 1 4 Etapas de Funcionamento de um motor tipo Otto. Fonte: Wikipedia. Acesso Jun/09. | A o lado temos uma anima��o dos 4 ciclos de um motor quatro tempos em funcionamento. | | --- | --- | A s m�quinas � combust�o interna do tipo Otto e Diesel, inventadas no final do s�culo XIX, s�o compostas de no m�nimo um cilindro, contendo um �mbolo m�vel (pist�o) e diversas pe�as m�veis. A figura 2 � uma representa��o esquem�tica e simplificada das partes principais de uma m�quina Otto. Figura 2 Descri��o dos componentes internos de um motor. A seguir est� descrito detalhadamente o funcionamento de um motor tipo Otto para cada ciclo de funcionamento. Esse ciclo descreve como funcionam os motores mais comumente usados com os combust�veis de gasolina e �l",
       "license": {
         "type": "reference",
-        "source_url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+        "source_url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
         "commercial_use_allowed": false,
         "attribution_required": true
       },
@@ -484,7 +528,7 @@
   ],
   "assets": [
     {
-      "asset_id": "asset_piston_rig",
+      "asset_id": "asset_piston_rig_v5",
       "asset_type": "cad_3d",
       "licenseOk": true,
       "hashOk": true,
@@ -498,7 +542,7 @@
       "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9"
     },
     {
-      "asset_id": "asset_piston_svg_v4",
+      "asset_id": "asset_piston_svg_v2",
       "asset_type": "svg",
       "licenseOk": true,
       "hashOk": true,
@@ -519,22 +563,22 @@
   },
   "audio": {
     "mix": {
-      "duration_seconds": 46.83,
-      "mean_volume_db": -18.2,
+      "duration_seconds": 45.4,
+      "mean_volume_db": -16.9,
       "max_volume_db": -1.5,
-      "peak_level_db": -1.500943,
+      "peak_level_db": -1.499683,
       "flat_factor": 0
     },
     "narration": {
-      "duration_seconds": 46.87,
-      "mean_volume_db": -28.9,
-      "max_volume_db": -8.3,
-      "peak_level_db": -8.25046,
+      "duration_seconds": 45.4,
+      "mean_volume_db": -28.8,
+      "max_volume_db": -10.6,
+      "peak_level_db": -10.584051,
       "flat_factor": 0
     }
   },
   "video": {
-    "duration": 46.87,
+    "duration": 45.42,
     "video": {
       "codec": "h264",
       "width": 1080,
@@ -548,53 +592,51 @@
   },
   "video_frames": {
     "yavg": [
-      28.6277,
-      28.6609,
-      28.7858,
-      28.8155,
-      28.8545,
-      28.977,
-      19.6738,
-      21.4038,
-      21.4109,
-      21.4321,
-      21.4332,
-      21.4136,
-      21.4082,
-      21.4118,
-      21.424,
-      21.4375,
-      19.6577,
-      29.2616,
-      29.2664,
-      29.1842,
-      29.1111,
-      29.1706,
-      29.2805,
-      30.6435,
-      30.7372,
-      30.7375,
-      30.7262,
-      30.7244,
-      30.6224,
-      30.4894,
-      30.3898,
-      30.4396,
-      30.5488,
-      30.6745,
-      30.7337,
-      28.3256,
-      24.4332,
-      24.4517,
-      24.4514,
-      24.4514,
-      24.4514,
-      24.4968,
-      24.4982,
-      24.4982,
-      24.4982,
-      24.4982,
-      23.7328
+      29.4308,
+      29.4769,
+      29.6339,
+      29.6752,
+      29.862,
+      29.9076,
+      19.9055,
+      21.7223,
+      21.7487,
+      21.7611,
+      21.7436,
+      21.7359,
+      21.7253,
+      21.7392,
+      21.7589,
+      19.907,
+      29.9281,
+      30.0425,
+      29.9512,
+      29.863,
+      29.8867,
+      30.0144,
+      31.465,
+      31.5442,
+      31.5814,
+      31.5468,
+      31.5482,
+      31.4511,
+      31.2994,
+      31.2271,
+      31.2797,
+      31.4167,
+      31.5301,
+      31.5785,
+      29.0162,
+      23.2978,
+      23.2913,
+      23.2893,
+      23.2988,
+      23.3624,
+      23.3612,
+      23.3646,
+      23.3751,
+      23.3725,
+      23.3688
     ],
     "ymax": [
       255,
@@ -641,11 +683,9 @@
       255,
       255,
       255,
-      255,
-      255,
       255
     ],
-    "count": 47
+    "count": 45
   },
   "previews": {
     "paths": [
@@ -657,20 +697,20 @@
     "borders": [
       {
         "top": {
-          "yavg": 15.1614,
-          "ymax": 17
+          "yavg": 15.0053,
+          "ymax": 16
         },
         "bottom": {
           "yavg": 15,
           "ymax": 15
         },
         "left": {
-          "yavg": 18.0498,
-          "ymax": 23
+          "yavg": 17.4073,
+          "ymax": 22
         },
         "right": {
-          "yavg": 18.0494,
-          "ymax": 23
+          "yavg": 17.4071,
+          "ymax": 22
         }
       },
       {
@@ -711,27 +751,27 @@
       },
       {
         "top": {
-          "yavg": 16.4538,
-          "ymax": 19
+          "yavg": 15.0053,
+          "ymax": 16
         },
         "bottom": {
           "yavg": 15,
           "ymax": 15
         },
         "left": {
-          "yavg": 18.6427,
-          "ymax": 24
+          "yavg": 17.4073,
+          "ymax": 22
         },
         "right": {
-          "yavg": 18.6415,
-          "ymax": 24
+          "yavg": 17.4071,
+          "ymax": 22
         }
       }
     ]
   },
   "timeline": {
-    "total_frames": 1406,
-    "total_seconds": 46.8667
+    "total_frames": 1362,
+    "total_seconds": 45.4
   },
-  "evaluated_at": "2026-12-28T21:47:15.134Z"
+  "evaluated_at": "2026-12-28T22:51:22.300Z"
 }

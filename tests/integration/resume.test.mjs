@@ -3,9 +3,9 @@ import assert from "node:assert/strict";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { hashInput } from "../../orchestrator/lib/hash.mjs";
-import { CancelledError, createLogger, Metrics, runTask } from "../../orchestrator/lib/runner.mjs";
-import { ProjectState } from "../../orchestrator/lib/state.mjs";
+import { hashInput } from "../../src/core/hash.mjs";
+import { CancelledError, createLogger, Metrics, runTask } from "../../src/core/runner.mjs";
+import { ProjectState } from "../../src/core/state.mjs";
 
 function setup() {
   const root = mkdtempSync(join(tmpdir(), "vmf-resume-"));

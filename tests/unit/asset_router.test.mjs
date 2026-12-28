@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { fallbackStrategy, routeAsset, weightedScore } from "../../orchestrator/lib/asset_router.mjs";
+import { fallbackStrategy, routeAsset, weightedScore } from "../../src/domains/assets/asset_router.mjs";
 
 test("hard geometry constraint forces CAD/hybrid and cannot be overridden by weights", () => {
   const res = routeAsset({ requirements: { requires_dimensional_geometry: true, requires_motion: true } });

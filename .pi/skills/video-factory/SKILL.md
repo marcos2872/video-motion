@@ -15,8 +15,10 @@ description: Orquestra a fábrica local de vídeos em Pi — criação em videos
 
 ## CLI equivalente
 ```bash
-node scripts/video.mjs create --topic "Tema" --duration 60 --mode mixed --fps 30 --resolution 1080x1920
+node scripts/video.mjs create --topic "Tema" --duration 60 --mode mixed --style auto --fps 30 --resolution 1080x1920
 node scripts/video.mjs stage <id> research
+node scripts/video.mjs stage <id> beats
+node scripts/video.mjs stage <id> storyboard
 node scripts/video.mjs list
 node scripts/video.mjs search "consulta"
 ```

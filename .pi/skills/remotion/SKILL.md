@@ -18,7 +18,7 @@ render MP4.
 
 ## Saídas esperadas
 
-- Composição registrada em `src/Root.tsx` com duração = soma dos frames das cenas.
+- Composição registrada em `src/Root.tsx` (que delega para `src/full/FullProject.tsx`) com duração = soma dos frames das cenas.
 - MP4 bruto e MP4 final remuxado pelo FFmpeg.
 
 ## Ferramentas permitidas
@@ -29,9 +29,9 @@ render MP4.
 
 ## Processo recomendado
 
-1. `prepare_scene_assets` copia assets e `project.json` para o app.
-2. Renderizar stills de preview por cena e revisar.
-3. Renderizar `src/index.tsx` composição `Phase0Test` em H.264/AAC.
+1. `prepare_remotion_assets` copia assets, `styleTokens`, beats/legendas e `project.json` para `apps/remotion/src/generated/active-project.json`.
+2. Renderizar stills de preview por cena e revisar (`render_scene_previews`).
+3. Renderizar `src/index.tsx` composição `VideoProject` em H.264/AAC.
 4. Remux com FFmpeg (`+faststart`, AAC 192k).
 5. Rodar quality gate antes de empacotar.
 
@@ -59,8 +59,24 @@ render MP4.
 
 ## Exemplo
 
-`apps/remotion/src/Main.tsx`, `src/Root.tsx`, `src/scenes/*.tsx`.
+`apps/remotion/src/full/FullProject.tsx`, `src/scenes/*.tsx`, `src/components/*.tsx`, `src/theme/theme.ts`.
 
 ## Limitações
 
 Sem `calculateMetadata` dinâmico; a composição demo lê o ProjectSpec gerado em build time.
+
+
+## Regras de motion design (benchmark editorial/tech)
+Inspirado no skill MIT `haidrrrry/claude-remotion-skill`, adaptado ao harness:
+1. Nunca use interpolação linear pura em entrada/saída; prefira `spring()` ou easing com clamp.
+2. Entradas animam 2–3 propriedades juntas (opacidade + translate + escala); fade sozinho é proibido.
+3. Faça stagger (3–6 frames) em listas, palavras, cards e elementos; nada entra junto.
+4. Exits existem e são mais rápidos que entradas.
+5. Cada cena tem camadas: fundo (gradiente/grid do estilo) → assets → gráficos/tipo → legenda → vinheta/grão leve.
+6. Toda imagem estática ganha movimento (Ken Burns/parallax); SVG anima o funcionamento; 3D tem câmera/mecanismo.
+7. Elementos que ficam >2s respiram com micro-movimento senoidal.
+8. Todo tempo vem de `fps`/frames; nada de relógio real ou aleatoriedade não determinística.
+9. Cores/fontes vêm de `theme`/`styleTokens` (preset em `templates/styles/*.json`); não hardcode hex em componentes.
+10. Renderize stills, inspecione visualmente (sem corte/overflow/texto fora da safe area) e corrija antes de entregar.
+11. Legendas usam palavras sincronizadas (`caption.words` gerado em `alignTimeline`) e destaque da palavra atual.
+12. SFX sintéticos (`src/domains/audio/sfx.mjs`) entram nos cortes/hits e são mixados com ducking/loudnorm -14 LUFS.

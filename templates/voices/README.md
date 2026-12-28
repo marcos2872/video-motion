@@ -1,7 +1,7 @@
 # Referências de voz (Boson Higgs TTS)
 
 `pt-br-masculina.mp3` — clipe de referência falado em português brasileiro nativo (masculino),
-com transcrição literal usada em `ref_text` por `workers/tts/boson_tts.mjs`.
+com transcrição literal usada em `ref_text` por `src/domains/audio/boson_tts.mjs`.
 
 Origem: copiado de `video-maker/mcp/boson-audio/references/pt-br-masculina.mp3`, já usado como
 persona padrão (`masculina`) naquele projeto para evitar o sotaque estrangeiro dos presets

@@ -11,6 +11,7 @@
     "three": "0.188.0",
     "build123d": "0.15.0 (venv local .venv)",
     "harness": ".pi local harness + launcher ./pi (global plugins, project skills)",
+    "visual_style": "tech_dark",
     "tts_provider": "boson-higgs-tts",
     "boson_model": "higgs-tts-3.1",
     "boson_voice": "persona:masculina (pt-BR nativo)",

@@ -11,7 +11,7 @@
     "create": "node scripts/video.mjs create",
     "test": "node --test tests/unit/*.test.mjs",
     "test:integration": "node --test --test-concurrency=1 tests/integration/*.test.mjs",
-    "test:golden": "node scripts/check-golden.mjs",
+    "test:golden": "node tests/check-golden.mjs",
     "test:all": "npm test && npm run test:integration && npm run test:golden"
   },
   "dependencies": {}

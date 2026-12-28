@@ -30,6 +30,7 @@ export function videoStatus(rootDir, id) {
     research_md: existsSync(join(dir, "research.md")),
     script_md: existsSync(join(dir, "script.md")),
     fact_check_md: existsSync(join(dir, "fact-check.md")),
+    beats_md: existsSync(join(dir, "beats.md")),
     storyboard_md: existsSync(join(dir, "storyboard.md")),
     audio_mix: existsSync(join(dir, "audio/mix.wav")),
     captions_srt: existsSync(join(dir, "audio/captions.srt")),
@@ -41,7 +42,7 @@ export function videoStatus(rootDir, id) {
 }
 
 function filesForVideo(dir) {
-  const files = ["README.md", "research.md", "script.md", "fact-check.md", "storyboard.md", "quality.md", "project.json"];
+  const files = ["README.md", "research.md", "script.md", "fact-check.md", "beats.md", "storyboard.md", "quality.md", "project.json"];
   const sourcesDir = join(dir, "sources");
   if (existsSync(sourcesDir)) {
     for (const f of readdirSync(sourcesDir).filter((x) => x.endsWith(".txt") || x.endsWith(".md")).sort()) files.push(join("sources", f));

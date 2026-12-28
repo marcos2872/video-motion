@@ -4,7 +4,7 @@ import { spawnSync } from "node:child_process";
 import { cpSync, existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { buildCadModel } from "../../workers/cad-build123d/run_cad.mjs";
+import { buildCadModel } from "../../src/domains/assets/cad/runner.mjs";
 
 const ROOT = join(import.meta.dirname, "../..");
 const VENV_PYTHON = join(ROOT, ".venv/bin/python");

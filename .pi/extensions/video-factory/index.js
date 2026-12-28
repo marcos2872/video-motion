@@ -64,6 +64,7 @@ export default function videoFactoryExtension(pi) {
       topic: Type.String({ description: "Tema do vídeo educativo" }),
       target_duration_seconds: Type.Optional(Type.Number({ description: "Duração alvo em segundos (padrão 60)" })),
       visual_mode: Type.Optional(Type.String({ description: "mixed | 2d | 2d_animated | 2d_anatomy | 3d" })),
+      visual_style: Type.Optional(Type.String({ description: "auto | tech_dark | warm_editorial | neon_grid | flat_editorial | mechanical_cutaway" })),
       fps: Type.Optional(Type.Number({ description: "FPS (padrão 30)" })),
       resolution: Type.Optional(Type.String({ description: "Resolução WxH (padrão 1080x1920)" })),
       audience: Type.Optional(Type.String({ description: "Público-alvo" })),
@@ -74,6 +75,7 @@ export default function videoFactoryExtension(pi) {
       const args = ["create", "--topic", params.topic, "--json"];
       if (params.target_duration_seconds !== undefined) args.push("--duration", String(params.target_duration_seconds));
       if (params.visual_mode) args.push("--mode", params.visual_mode);
+      if (params.visual_style) args.push("--style", params.visual_style);
       if (params.fps !== undefined) args.push("--fps", String(params.fps));
       if (params.resolution) args.push("--resolution", params.resolution);
       if (params.audience) args.push("--audience", params.audience);
@@ -81,7 +83,7 @@ export default function videoFactoryExtension(pi) {
       for (const url of params.sources || []) args.push("--source", url);
       try {
         const data = JSON.parse(await runVideoCli(args));
-        return ok(`Vídeo criado: ${data.video_id}\nPasta: ${data.dir}\nAlvo: ${data.target_duration_seconds}s · modo ${data.visual_mode} · ${data.fps}fps ${data.resolution}\nPróximo passo: delegar pesquisa ao subagente video-researcher ou executar video_stage(${data.video_id}, "research").`, data);
+        return ok(`Vídeo criado: ${data.video_id}\nPasta: ${data.dir}\nAlvo: ${data.target_duration_seconds}s · modo ${data.visual_mode} · estilo ${data.visual_style} · ${data.fps}fps ${data.resolution}\nPróximo passo: delegar pesquisa ao subagente video-researcher ou executar video_stage(${data.video_id}, "research").`, data);
       } catch (error) {
         return fail(error.message);
       }
@@ -94,7 +96,7 @@ export default function videoFactoryExtension(pi) {
     description: "Executa o pipeline determinístico de um vídeo até um estágio: research, script, fact-check, storyboard, assets, audio, previews, render, quality, package ou all.",
     parameters: Type.Object({
       video_id: Type.String({ description: "ID da pasta em videos/" }),
-      stage: Type.String({ description: "research | script | fact-check | storyboard | assets | audio | previews | render | quality | package | all" }),
+      stage: Type.String({ description: "research | script | fact-check | beats | storyboard | assets | audio | previews | render | quality | package | all" }),
     }),
     async execute(_id, params, signal, onUpdate) {
       try {

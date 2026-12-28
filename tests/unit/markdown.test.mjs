@@ -3,9 +3,9 @@ import assert from "node:assert/strict";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { createProject } from "../../orchestrator/create_project.mjs";
-import { exportVideoMarkdown, listVideoDirs, updateLibraryIndex, videoSummary } from "../../orchestrator/lib/markdown.mjs";
-import { listVideos, searchVideos } from "../../orchestrator/lib/video_library.mjs";
+import { createProject } from "../../src/domains/projects/create_project.mjs";
+import { exportVideoMarkdown, listVideoDirs, updateLibraryIndex, videoSummary } from "../../src/domains/projects/markdown.mjs";
+import { listVideos, searchVideos } from "../../src/domains/projects/video_library.mjs";
 
 test("projeto é criado em videos/<id>/ com README e metadados, e a biblioteca local é pesquisável", () => {
   const root = mkdtempSync(join(tmpdir(), "vmf-videos-"));

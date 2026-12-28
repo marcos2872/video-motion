@@ -1,0 +1,52 @@
+{
+  "name": "tech_dark",
+  "description": "Dark slate technical explainer with amber highlight.",
+  "colors": {
+    "page": "#0B0F17",
+    "card": "#111722",
+    "paper": "#121A26",
+    "face": "#FFB454",
+    "top": "#243247",
+    "shade0": "#090E16",
+    "shade1": "#0D141E",
+    "shade2": "#111A28",
+    "shade3": "#162233",
+    "litTop": "#FFD08A",
+    "litShade": "#C97B22",
+    "hi": "#F2EDE3",
+    "mid": "#9BA9BC",
+    "lo": "#5A6A7E",
+    "faint": "#344254",
+    "lit": "#FFE0B0",
+    "halo": "#000000",
+    "dot": "#F2EDE3",
+    "line": "#263247",
+    "dim": "#5A6A7E",
+    "bg": "#0B0F17",
+    "ink": "#F2EDE3",
+    "accent": "#FFB454",
+    "accentSoft": "rgba(255,180,84,.14)",
+    "gradientFrom": "#162033",
+    "gradientTo": "#0B0F17",
+    "captionBg": "rgba(11,15,23,.9)",
+    "captionBorder": "#263247"
+  },
+  "label": "Dark Technical",
+  "fonts": {
+    "display": "ui-sans-serif, system-ui, -apple-system, sans-serif",
+    "body": "ui-sans-serif, system-ui, -apple-system, sans-serif",
+    "mono": "ui-monospace, Menlo, monospace"
+  },
+  "typography": {
+    "titleWeight": 750,
+    "titleTracking": -1.5,
+    "captionWeight": 550,
+    "backgroundStyle": "radial",
+    "eyebrowTransform": "uppercase"
+  },
+  "motion": {
+    "introDamping": 200,
+    "transitionFrames": 8,
+    "staggerFrames": 4
+  }
+}

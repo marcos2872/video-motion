@@ -26,7 +26,7 @@
   "exports": {
     "step": {
       "path": "piston_rig.step",
-      "sha256": "578fbc89a7903dd3032f897137d48ebd1f094c179d94f3b762876397f61003cf"
+      "sha256": "ab696825059c9fe650b549099b465eefe10908a94fd6c1ba19e63f6b6d35a6ab"
     },
     "glb": {
       "path": "piston_rig.glb",

@@ -14,7 +14,7 @@ asset-library/
       validation.json
 ```
 
-Implementação: `orchestrator/lib/asset_registry.mjs`.
+Implementação: `src/domains/assets/asset_registry.mjs`.
 
 ## Metadados obrigatórios
 

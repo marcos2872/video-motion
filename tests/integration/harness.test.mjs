@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { listVideos } from "../../orchestrator/lib/video_library.mjs";
+import { listVideos } from "../../src/domains/projects/video_library.mjs";
 
 const ROOT = join(import.meta.dirname, "../..");
 
@@ -22,7 +22,7 @@ test("harness local .pi contém orquestrador, subagentes, skills, prompts, MCP e
     assert.match(text, /^---\n[\s\S]*name:\s*\S+/);
     assert.match(text, /description:/);
   }
-  for (const skill of ["video-factory", "video-library", "animation", "research", "scripting", "fact-check", "audio", "quality", "remotion", "threejs", "build123d"]) {
+  for (const skill of ["video-factory", "video-library", "style-direction", "animation", "research", "scripting", "fact-check", "audio", "quality", "remotion", "threejs", "build123d"]) {
     assert.ok(existsSync(join(ROOT, ".pi/skills", skill, "SKILL.md")), `skill ausente: ${skill}`);
   }
   assert.ok(existsSync(join(ROOT, ".pi/prompts/video.md")));
@@ -30,6 +30,15 @@ test("harness local .pi contém orquestrador, subagentes, skills, prompts, MCP e
   execFileSync("node", ["--check", join(ROOT, ".pi/extensions/video-factory/index.js")]);
   assert.ok(!existsSync(join(ROOT, "apps/api")), "camada de API removida");
   assert.ok(!existsSync(join(ROOT, "apps/dashboard")), "dashboard removido");
+  assert.ok(!existsSync(join(ROOT, "orchestrator")), "orchestrator legado removido");
+  assert.ok(!existsSync(join(ROOT, "workers")), "workers legado removido");
+  assert.ok(!existsSync(join(ROOT, "packages")), "packages legado removido");
+  for (const dir of ["src/core", "src/domains/projects", "src/domains/editorial", "src/domains/styles", "src/domains/assets", "src/domains/audio", "src/domains/quality", "src/pipeline", "src/cli"]) {
+    assert.ok(existsSync(join(ROOT, dir)), `módulo ausente: ${dir}`);
+  }
+  for (const style of ["tech_dark", "warm_editorial", "neon_grid", "flat_editorial", "mechanical_cutaway"]) {
+    assert.ok(existsSync(join(ROOT, "templates/styles", `${style}.json`)), `estilo ausente: ${style}`);
+  }
 });
 
 test("launcher ./pi mantém plugins globais e restringe skills ao projeto; CLI de vídeos lista a biblioteca", () => {

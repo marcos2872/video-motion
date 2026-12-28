@@ -1,6 +1,6 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { basename, join, relative } from "node:path";
-import { hashInput, sha256File } from "./hash.mjs";
+import { hashInput, sha256File } from "../../core/hash.mjs";
 
 function atomicWrite(file, data) {
   mkdirSync(join(file, ".."), { recursive: true });

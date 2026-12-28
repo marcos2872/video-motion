@@ -25,8 +25,8 @@ comparação dimensional em 3D — normalmente `visual_strategy: cad_3d` ou `hyb
 
 ## Ferramentas permitidas
 
-- Execução nativa de `workers/cad-build123d/build_model.py` via venv local `.venv` (criado/instalado automaticamente por `workers/cad-build123d/run_cad.mjs` com `requirements.txt`: `build123d==0.15.0`). Sem Docker/Podman.
-- `workers/cad-build123d/build_model.py` e biblioteca `build123d==0.15.0`.
+- Execução nativa de `src/domains/assets/cad/build_model.py` via venv local `.venv` (criado/instalado automaticamente por `src/domains/assets/cad/runner.mjs` com `requirements.txt`: `build123d==0.15.0`). Sem Docker/Podman.
+- `src/domains/assets/cad/build_model.py` e biblioteca `build123d==0.15.0`.
 - Sem shell irrestrito para o agente e sem rede no worker.
 
 ## Processo recomendado
@@ -54,7 +54,7 @@ comparação dimensional em 3D — normalmente `visual_strategy: cad_3d` ou `hyb
 
 ## Exemplo
 
-`workers/cad-build123d/build_model.py` + `videos/demo-full/cad-spec.json`.
+`src/domains/assets/cad/build_model.py` + `videos/demo-full/cad-spec.json`.
 
 ## Limitações
 

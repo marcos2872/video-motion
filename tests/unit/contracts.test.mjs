@@ -8,7 +8,7 @@ import {
   validateCadSpec,
   validateMotionSpec,
   validateProjectSpec,
-} from "../../packages/contracts/index.mjs";
+} from "../../src/core/contracts.mjs";
 
 const ROOT = join(import.meta.dirname, "../..");
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
