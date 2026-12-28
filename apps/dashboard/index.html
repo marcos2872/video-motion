@@ -424,7 +424,9 @@ $('#dialog-close').addEventListener('click', () => { const dlg = $('#video-dialo
 
 $('#create-form').addEventListener('submit', async (event) => {
   event.preventDefault();
-  const form = new FormData(event.currentTarget);
+  const formEl = event.currentTarget;
+  const form = new FormData(formEl);
+  const autorun = form.get('autorun') === 'on';
   const payload = {
     topic: form.get('topic'),
     target_duration_seconds: Number(form.get('target_duration_seconds')),
@@ -440,10 +442,10 @@ $('#create-form').addEventListener('submit', async (event) => {
   try {
     const created = await api('/projects', { method: 'POST', body: payload });
     toast('Projeto criado: ' + created.project_id);
-    event.currentTarget.reset();
+    formEl.reset();
     state.selected = created.project_id;
     await loadProjects();
-    if (form.get('autorun')) {
+    if (autorun) {
       await api('/projects/' + encodeURIComponent(created.project_id) + '/run', { method: 'POST' });
       toast('Produção iniciada');
       await selectProject(created.project_id, false);
