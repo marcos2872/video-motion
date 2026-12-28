@@ -15,7 +15,7 @@
         "constraint": "components_preferred"
       },
       "reuse_available": true,
-      "reusable_asset_id": "asset_piston_svg"
+      "reusable_asset_id": "asset_piston_svg_v2"
     },
     {
       "scene_id": "scene_003",

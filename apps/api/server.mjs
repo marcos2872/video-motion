@@ -1,5 +1,5 @@
 import { spawn } from "node:child_process";
-import { createReadStream, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { createReadStream, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { basename, dirname, extname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -28,6 +28,42 @@ function json(res, status, data) {
 
 function readJsonIf(file) {
   try { return JSON.parse(readFileSync(file, "utf8")); } catch { return null; }
+}
+
+function projectWasExecuted(dir) {
+  if (existsSync(join(dir, "artifacts"))) return true;
+  const state = readJsonIf(join(dir, "state.json"));
+  return Object.keys(state?.tasks || {}).length > 0;
+}
+
+function deleteProjectData(id, dir) {
+  const removedAssets = [];
+  const publicAssetsDir = join(ROOT_DIR, "apps/remotion/public/assets", id);
+  if (existsSync(publicAssetsDir)) rmSync(publicAssetsDir, { recursive: true, force: true });
+  const indexPath = join(ROOT_DIR, "asset-library/index.json");
+  if (existsSync(indexPath)) {
+    const parsed = readJsonIf(indexPath);
+    if (parsed && parsed.assets) {
+      let changed = false;
+      for (const [assetId, meta] of Object.entries(parsed.assets)) {
+        if (meta.source_project !== id) continue;
+        const otherUsers = (meta.reused_by_projects || []).filter((projectId) => projectId && projectId !== id);
+        if (otherUsers.length) continue;
+        const assetDir = join(ROOT_DIR, "asset-library", assetId);
+        if (existsSync(assetDir)) rmSync(assetDir, { recursive: true, force: true });
+        delete parsed.assets[assetId];
+        removedAssets.push(assetId);
+        changed = true;
+      }
+      if (changed) {
+        const tmp = `${indexPath}.tmp`;
+        writeFileSync(tmp, JSON.stringify(parsed, null, 2) + "\n");
+        renameSync(tmp, indexPath);
+      }
+    }
+  }
+  rmSync(dir, { recursive: true, force: true });
+  return { removed_assets: removedAssets };
 }
 
 function safeProjectId(id) {
@@ -74,6 +110,7 @@ function summarizeProject(dir, id) {
   return {
     id,
     project,
+    executed: projectWasExecuted(dir),
     state: state
       ? {
           current_state: state.current_state,
@@ -175,7 +212,7 @@ export function createApiServer() {
         const root = projectsRoot();
         const projects = existsSync(root)
           ? readdirSync(root).filter((name) => existsSync(join(root, name, "project.json"))).map((id) => summarizeProject(join(root, id), id)).map((p) => ({
-              id: p.id, topic: p.project?.topic, status: p.state?.current_state || "CREATED",
+              id: p.id, topic: p.project?.topic, status: p.state?.current_state || "CREATED", executed: p.executed,
               progress: p.state ? Object.values(p.state.tasks).filter((t) => t.status === "completed").length : 0,
               total_tasks: p.state ? Object.keys(p.state.tasks).length : 0,
               quality: p.quality ? { score: p.quality.score, passed: p.quality.passed } : null,
@@ -225,6 +262,15 @@ export function createApiServer() {
         const action = parts[2] || "";
 
         if (req.method === "GET" && !action) return json(res, 200, summarizeProject(dir, id));
+        if (req.method === "DELETE" && !action) {
+          const activeChild = running.has(id) && running.get(id).exitCode === null;
+          const state = readJsonIf(join(dir, "state.json"));
+          const activeState = state && !["CREATED", "COMPLETED", "CANCELLED", "FAILED", "BLOCKED"].includes(state.current_state);
+          if (activeChild || activeState) return json(res, 409, { error: "Projeto em execução. Cancele antes de excluir." });
+          const result = deleteProjectData(id, dir);
+          if (running.has(id)) running.delete(id);
+          return json(res, 200, { deleted: true, project_id: id, removed_assets: result.removed_assets });
+        }
         if (req.method === "GET" && action === "events") {
           const limit = Math.min(Number(url.searchParams.get("limit") || 200), 1000);
           const events = readEvents(dir, limit);

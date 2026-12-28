@@ -3,7 +3,7 @@
   "project_id": "demo_phase0",
   "topic": "Como funciona um pistão e virabrequim",
   "status": "COMPLETED",
-  "generated_at": "2026-12-28T15:10:31.954Z",
+  "generated_at": "2026-12-28T15:47:25.670Z",
   "video": {
     "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
     "width": 1080,
@@ -17,8 +17,8 @@
     {
       "id": "video",
       "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
-      "sha256": "e5f3f86f44d927d2ad7b414bcd706e06dffb9941c2404646ae4b023dd9bdfe4d",
-      "size": 2167246
+      "sha256": "d9d5dec3f715e06aa3f89f517f5ac1dbcb41cf5712279256c1e4d524f7598367",
+      "size": 2164624
     },
     {
       "id": "svg",
@@ -65,7 +65,7 @@
     {
       "id": "quality_report",
       "path": "projects/demo-phase0/artifacts/delivery/quality-report.json",
-      "sha256": "2aee6baf587c4e50cad08fec8cb6f25e0a2ca2159ea1c983e8f672bc2add2519",
+      "sha256": "82a8e1546e1d7dc7ab189ab478c13363f2354f6d915a3f762f21d0af2dac6fb8",
       "size": 7177
     }
   ],

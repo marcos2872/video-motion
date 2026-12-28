@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createApiServer } from "../../apps/api/server.mjs";
 
@@ -12,9 +12,13 @@ test("API and dashboard endpoints work end-to-end", async (t) => {
   const { port } = server.address();
   const base = `http://127.0.0.1:${port}`;
   const id = `test-api-${process.pid}`;
+  const execId = `test-api-exec-${process.pid}`;
   t.after(async () => {
     await new Promise((resolve) => server.close(resolve));
-    rmSync(join(ROOT, "projects", id), { recursive: true, force: true });
+    for (const pid of [id, execId]) {
+      rmSync(join(ROOT, "projects", pid), { recursive: true, force: true });
+      rmSync(join(ROOT, "apps/remotion/public/assets", pid), { recursive: true, force: true });
+    }
   });
 
   const health = await fetch(`${base}/health`).then((r) => r.json());
@@ -61,6 +65,33 @@ test("API and dashboard endpoints work end-to-end", async (t) => {
   assert.ok(existsSync(join(ROOT, "projects", id, "CANCEL")));
   const afterCancel = await fetch(`${base}/projects/${id}`).then((r) => r.json());
   assert.equal(afterCancel.state.current_state, "CANCELLED");
+  assert.equal(afterCancel.executed, false);
+
+  // projeto não executado: exclui direto
+  const del = await fetch(`${base}/projects/${id}`, { method: "DELETE" }).then((r) => r.json());
+  assert.equal(del.deleted, true);
+  assert.ok(!existsSync(join(ROOT, "projects", id)));
+  assert.equal((await fetch(`${base}/projects/${id}`)).status, 404);
+
+  // projeto executado: sinaliza executed e remove artefatos/assets públicos
+  const createdExec = await fetch(`${base}/projects`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ project_id: execId, topic: "Teste executado", target_duration_seconds: 20 }),
+  });
+  assert.equal(createdExec.status, 201);
+  mkdirSync(join(ROOT, "projects", execId, "artifacts/delivery"), { recursive: true });
+  writeFileSync(join(ROOT, "projects", execId, "artifacts/delivery/video.mp4"), "fake");
+  mkdirSync(join(ROOT, "apps/remotion/public/assets", execId), { recursive: true });
+  writeFileSync(join(ROOT, "apps/remotion/public/assets", execId, "asset.txt"), "fake");
+  const execDetail = await fetch(`${base}/projects/${execId}`).then((r) => r.json());
+  assert.equal(execDetail.executed, true);
+  const execList = await fetch(`${base}/projects`).then((r) => r.json());
+  assert.equal(execList.projects.find((p) => p.id === execId).executed, true);
+  const delExec = await fetch(`${base}/projects/${execId}`, { method: "DELETE" }).then((r) => r.json());
+  assert.equal(delExec.deleted, true);
+  assert.ok(!existsSync(join(ROOT, "projects", execId)));
+  assert.ok(!existsSync(join(ROOT, "apps/remotion/public/assets", execId)));
 
   // demo-full read-only endpoints
   const full = await fetch(`${base}/projects/demo-full`).then((r) => r.json());

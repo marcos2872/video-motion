@@ -87,7 +87,7 @@ Reexecutar um projeto concluído reaproveita todas as tarefas em cache (`task_sk
 ## Estrutura
 
 ```text
-apps/api/                API HTTP (projetos, run/cancel/approve/retry, eventos, assets, previews, deliverables)
+apps/api/                API HTTP (projetos, run/cancel/delete/approve/retry, eventos, assets, previews, deliverables)
 apps/dashboard/          dashboard web (criar projeto, timeline, fontes, fact-check, cenas, previews, quality, custos)
 apps/remotion/           composições Phase0Test e VideoProject (dinâmica)
 orchestrator/            create_project, run-project (14 tarefas), run-phase0, libs (state/runner/router/registry/editorial/llm/cost/pi-durable)

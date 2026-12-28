@@ -51,6 +51,8 @@ test("register stores files and metadata and reuses approved assets by params ha
     const changed = registry.register(baseAsset(project, { parameters: { foo: 2 } }));
     assert.equal(changed.reused, false);
     assert.equal(changed.asset.asset_id, "asset_demo_svg_v2");
+    const differentSubject = registry.register(baseAsset(project, { subject: "outro assunto", source_project: "p3" }));
+    assert.equal(differentSubject.reused, false);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

@@ -30,7 +30,7 @@ npm run test:all
 3. Gera roteiro (LLM se configurado; senão template determinístico sobre as frases das fontes).
 4. Fact-check por sobreposição com fontes; claims críticas sem suporte bloqueiam (`WAITING_APPROVAL` ou erro).
 5. Storyboard + Asset Router; planejamento de assets consulta o registry.
-6. Produção de assets: gera ou reutiliza SVG Anatomy/template e CAD (container offline `video-motion/cad-worker:phase0`); registra em `asset-library/`.
+6. Produção de assets: gera ou reutiliza SVG Anatomy/template (diagramas específicos por tema; motor brushless tem arte própria) e CAD (container offline `video-motion/cad-worker:phase0`); reuso exige mesmo assunto (`subject`) e parâmetros; registra em `asset-library/`.
 7. TTS: Boson AI Higgs TTS via `BOSON_AI_URL`/`BOSON_AI_KEY` (retry 5xx/timeout), voz masculina pt-BR nativa por clipe de referência + `pitch_low` + `tempo 1.22`; fallback espeak-ng em `video-motion/tts-worker:phase1` (`--network none`).
 8. Alinha timelines por duração real das sentenças, gera SRT/VTT e `active-project.json`.
 9. Monta narração alinhada + trilha sintética com sidechain ducking/loudnorm.

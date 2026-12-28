@@ -3,7 +3,7 @@
   "project_id": "demo-full",
   "topic": "Como funciona um motor a combustão",
   "status": "COMPLETED",
-  "generated_at": "2026-12-28T15:08:07.224Z",
+  "generated_at": "2026-12-28T15:51:16.993Z",
   "video": {
     "path": "projects/demo-full/artifacts/delivery/video.mp4",
     "width": 1080,
@@ -18,8 +18,8 @@
     {
       "id": "video",
       "path": "projects/demo-full/artifacts/delivery/video.mp4",
-      "sha256": "5e2dd52bbdf78c1879f22081045fc03e8e99231478eb44b5507a0f0e7adf287b",
-      "size": 6012145
+      "sha256": "109cd14ec2b97db9aaeb18c720d8ea8ffc1993de9c49e6e332e621cb0136d402",
+      "size": 6007608
     },
     {
       "id": "audio_mix",
@@ -48,14 +48,14 @@
     {
       "id": "quality_report",
       "path": "projects/demo-full/artifacts/delivery/quality-report.json",
-      "sha256": "875308e2ceea65093b184434d6edd3f71957c661cc71d16fc01eb310b549f6bc",
-      "size": 18548
+      "sha256": "8818a66d5cab88fed07f1458960591f1a8163c38aeabf6505e716bbb84f693af",
+      "size": 18553
     },
     {
       "id": "research_brief",
       "path": "projects/demo-full/artifacts/research/brief.json",
-      "sha256": "96fda658c8b07fab61d55f22e5f185ae0189adc6ad05df05f871f9fbef38e591",
-      "size": 3504
+      "sha256": "cc22bf7bebc31176e3bf2929f1e7e599554285e5a303159cf877a924264de102",
+      "size": 3508
     },
     {
       "id": "script",
@@ -284,7 +284,7 @@
       "title": "Pistão",
       "url": "https://pt.wikipedia.org/wiki/Pist%C3%A3o",
       "author_or_org": "Wikipédia",
-      "excerpt": "O pistão ou êmbolo ou piston(pt-AO) de um motor é uma peça cilíndrica normalmente feita de alumínio ou liga de alumínio, que se move no interior do cilindro dos motores de explosão.",
+      "excerpt": "O pistão ou êmbolo ou piston(pt-AO) de um motor é uma peça cilíndrica normalmente feita de alumínio ou liga de alumínio, que se move no interior do cilindro dos motores de explosão.\n\n",
       "license": {
         "type": "CC BY-SA 4.0",
         "source_url": "https://pt.wikipedia.org/wiki/Pist%C3%A3o",
@@ -571,51 +571,51 @@
     "schema_version": "1.0",
     "tasks": {
       "research_project": {
-        "runs": 2,
+        "runs": 3,
         "failures": 0,
-        "total_ms": 2383,
-        "last_ms": 1248,
+        "total_ms": 3022,
+        "last_ms": 639,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "draft_script": {
-        "runs": 2,
+        "runs": 3,
         "failures": 0,
-        "total_ms": 38,
-        "last_ms": 26,
+        "total_ms": 52,
+        "last_ms": 14,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "fact_check_script": {
-        "runs": 2,
-        "failures": 0,
-        "total_ms": 12,
-        "last_ms": 9,
-        "last_status": "skipped",
-        "last_attempt": 1
-      },
-      "create_storyboard": {
         "runs": 3,
         "failures": 0,
-        "total_ms": 24,
-        "last_ms": 11,
-        "last_status": "skipped",
-        "last_attempt": 1
-      },
-      "plan_scene_assets": {
-        "runs": 3,
-        "failures": 0,
-        "total_ms": 5,
+        "total_ms": 15,
         "last_ms": 3,
         "last_status": "skipped",
         "last_attempt": 1
       },
-      "produce_scene_assets": {
+      "create_storyboard": {
         "runs": 4,
         "failures": 0,
-        "total_ms": 7082,
-        "last_ms": 4,
+        "total_ms": 27,
+        "last_ms": 3,
         "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "plan_scene_assets": {
+        "runs": 4,
+        "failures": 0,
+        "total_ms": 19,
+        "last_ms": 14,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "produce_scene_assets": {
+        "runs": 6,
+        "failures": 0,
+        "total_ms": 7094,
+        "last_ms": 8,
+        "last_status": "completed",
         "last_attempt": 1
       },
       "tts_narration": {
@@ -623,15 +623,15 @@
         "failures": 0,
         "total_ms": 37897,
         "last_ms": 10423,
-        "last_status": "completed",
+        "last_status": "skipped",
         "last_attempt": 1
       },
       "align_timeline": {
-        "runs": 5,
+        "runs": 6,
         "failures": 0,
-        "total_ms": 20,
-        "last_ms": 4,
-        "last_status": "completed",
+        "total_ms": 26,
+        "last_ms": 6,
+        "last_status": "skipped",
         "last_attempt": 1
       },
       "assemble_audio": {
@@ -639,59 +639,59 @@
         "failures": 0,
         "total_ms": 28348,
         "last_ms": 7305,
-        "last_status": "completed",
+        "last_status": "skipped",
         "last_attempt": 1
       },
       "prepare_remotion_assets": {
-        "runs": 4,
+        "runs": 6,
         "failures": 0,
-        "total_ms": 104,
-        "last_ms": 26,
+        "total_ms": 124,
+        "last_ms": 17,
         "last_status": "completed",
         "last_attempt": 1
       },
       "render_scene_previews": {
-        "runs": 4,
+        "runs": 5,
         "failures": 0,
-        "total_ms": 152112,
-        "last_ms": 36546,
+        "total_ms": 190543,
+        "last_ms": 38431,
         "last_status": "completed",
         "last_attempt": 1
       },
       "render_video": {
-        "runs": 5,
+        "runs": 6,
         "failures": 0,
-        "total_ms": 693157,
-        "last_ms": 175313,
+        "total_ms": 870059,
+        "last_ms": 176902,
         "last_status": "completed",
         "last_attempt": 1
       },
       "run_quality_checks": {
-        "runs": 4,
+        "runs": 5,
         "failures": 0,
-        "total_ms": 57368,
-        "last_ms": 15345,
+        "total_ms": 71329,
+        "last_ms": 13961,
         "last_status": "completed",
         "last_attempt": 1
       },
       "package_delivery": {
-        "runs": 5,
+        "runs": 6,
         "failures": 0,
-        "total_ms": 619,
-        "last_ms": 244,
+        "total_ms": 770,
+        "last_ms": 151,
         "last_status": "started",
         "last_attempt": 1
       }
     },
     "retries": 0,
-    "task_runs": 51,
+    "task_runs": 65,
     "task_failures": 0,
-    "task_skips": 172,
-    "cache_hits": 172,
+    "task_skips": 256,
+    "cache_hits": 256,
     "cache_misses": 0,
-    "updated_at": "2026-12-28T15:08:07.222Z",
-    "render_ms": 175257,
-    "render_ms_per_frame": 118.98
+    "updated_at": "2026-12-28T15:51:16.989Z",
+    "render_ms": 176842,
+    "render_ms_per_frame": 120.06
   },
   "environment": {
     "schema_version": "1.0",

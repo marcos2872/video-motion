@@ -315,7 +315,11 @@ async function main() {
   const remotionAppDir = join(ROOT, "apps/remotion");
   const remotionSourceHash = () => ({
     src: hashDirectory(join(remotionAppDir, "src")).hash,
-    public_assets: hashDirectory(join(remotionAppDir, "public/assets")).hash,
+    public_assets: hashInput({
+      svg: sha256File(join(remotionAppDir, "public/assets/svg/piston_rig.svg")),
+      glb: sha256File(join(remotionAppDir, "public/assets/cad/piston_rig.glb")),
+      audio: sha256File(join(remotionAppDir, "public/assets/audio/bed.wav")),
+    }),
     package_json: sha256File(join(remotionAppDir, "package.json")),
     lock: sha256File(join(remotionAppDir, "package-lock.json")),
     config: sha256File(join(remotionAppDir, "remotion.config.ts")),

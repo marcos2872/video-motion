@@ -148,3 +148,24 @@ test("generateScript falls back offline when LLM fails, and uses LLM when it suc
   assert.equal(res.script.sections.length, 3);
   assert.ok(res.cost > 0);
 });
+
+test("tema brushless gera diagramas próprios e não reutiliza o rig de pistão", () => {
+  const brushProject = { ...project, topic: "Como funciona um motor brushless" };
+  const brushResearch = {
+    ...researchFixture,
+    topic: brushProject.topic,
+    sources: [{
+      ...researchFixture.sources[0],
+      title: "Motor brushless",
+      excerpt: "Um motor brushless é um motor elétrico de ímãs permanentes que usa comutação eletrônica para girar o rotor. O estator contém bobinas trifásicas fixas, enquanto o rotor com ímãs permanentes gira sem escovas.",
+    }],
+  };
+  const script = buildOfflineScript({ project: brushProject, research: brushResearch });
+  const storyboard = planStoryboard({ project: brushProject, script, research: brushResearch, router: { routeAsset } });
+  assert.equal(storyboard.mechanism, false);
+  const serialized = JSON.stringify(storyboard.scenes);
+  assert.ok(!/piston_rig|piston-cycle|asset_piston/.test(serialized));
+  const diagrams = storyboard.scenes.filter((s) => s.asset_plan?.kind === "svg_template");
+  assert.ok(diagrams.length >= 1);
+  assert.ok(diagrams.every((s) => s.visual_strategy === "svg_diagram"));
+});

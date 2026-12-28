@@ -427,3 +427,117 @@
 {"ts":"2026-12-28T15:10:52.127Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
 {"ts":"2026-12-28T15:10:52.170Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"f4f68f4830f75b2ccb484bd3f8d3365dbb5c7b0f16eb5c1e5a94ef4ddd88fc50"}
 {"ts":"2026-12-28T15:10:52.237Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-full/artifacts/delivery/video.mp4"}
+{"ts":"2026-12-28T15:36:44.504Z","level":"INFO","event":"run_started","message":"Full pipeline for projects/demo-full","topic":"Como funciona um motor a combustão","provider":"boson"}
+{"ts":"2026-12-28T15:36:44.765Z","level":"INFO","event":"pi_durable_opened","message":"checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite"}
+{"ts":"2026-12-28T15:36:45.010Z","level":"INFO","event":"task_started","message":"research_project attempt 3","task":"research_project","idempotency_key":"demo-full:research_project:7fb75fe96d648cf9"}
+{"ts":"2026-12-28T15:36:45.649Z","level":"INFO","event":"research_complete","message":"2 fontes obtidas"}
+{"ts":"2026-12-28T15:36:45.654Z","level":"INFO","event":"task_completed","message":"research_project","task":"research_project","outputs":3,"duration_ms":639}
+{"ts":"2026-12-28T15:36:45.704Z","level":"INFO","event":"task_started","message":"draft_script attempt 3","task":"draft_script","idempotency_key":"demo-full:draft_script:eedeed59c1acff98"}
+{"ts":"2026-12-28T15:36:45.724Z","level":"INFO","event":"task_completed","message":"draft_script","task":"draft_script","outputs":1,"duration_ms":14}
+{"ts":"2026-12-28T15:36:45.752Z","level":"INFO","event":"task_started","message":"fact_check_script attempt 3","task":"fact_check_script","idempotency_key":"demo-full:fact_check_script:53f8028e10fb7482"}
+{"ts":"2026-12-28T15:36:45.758Z","level":"INFO","event":"task_completed","message":"fact_check_script","task":"fact_check_script","outputs":1,"duration_ms":3}
+{"ts":"2026-12-28T15:36:45.781Z","level":"INFO","event":"task_started","message":"create_storyboard attempt 4","task":"create_storyboard","idempotency_key":"demo-full:create_storyboard:b202e53741f91630"}
+{"ts":"2026-12-28T15:36:45.785Z","level":"INFO","event":"storyboard_complete","message":"4 cenas roteadas"}
+{"ts":"2026-12-28T15:36:45.786Z","level":"INFO","event":"task_completed","message":"create_storyboard","task":"create_storyboard","outputs":1,"duration_ms":3}
+{"ts":"2026-12-28T15:36:45.805Z","level":"INFO","event":"task_started","message":"plan_scene_assets attempt 4","task":"plan_scene_assets","idempotency_key":"demo-full:plan_scene_assets:8c37d2c5e9b9ac72"}
+{"ts":"2026-12-28T15:36:45.822Z","level":"INFO","event":"task_completed","message":"plan_scene_assets","task":"plan_scene_assets","outputs":1,"duration_ms":14}
+{"ts":"2026-12-28T15:36:45.834Z","level":"INFO","event":"task_started","message":"produce_scene_assets attempt 5","task":"produce_scene_assets","idempotency_key":"demo-full:produce_scene_assets:3b3deac0eebba76c"}
+{"ts":"2026-12-28T15:36:45.836Z","level":"INFO","event":"asset_reused","message":"asset_piston_svg reutilizado do registry (asset_piston_svg_v2)"}
+{"ts":"2026-12-28T15:36:45.839Z","level":"INFO","event":"asset_reused","message":"asset_piston_rig reutilizado (asset_piston_rig)"}
+{"ts":"2026-12-28T15:36:45.850Z","level":"INFO","event":"task_completed","message":"produce_scene_assets","task":"produce_scene_assets","outputs":8,"duration_ms":4}
+{"ts":"2026-12-28T15:36:45.869Z","level":"INFO","event":"task_skipped","message":"tts_narration cache hit","task":"tts_narration","input_hash":"c224cdf64cad27d0c169664442390afbdc580cf913b62744d89768ba46960fbd"}
+{"ts":"2026-12-28T15:36:45.888Z","level":"INFO","event":"task_started","message":"align_timeline attempt 6","task":"align_timeline","idempotency_key":"demo-full:align_timeline:e7bdfc5609afc88e"}
+{"ts":"2026-12-28T15:36:45.895Z","level":"INFO","event":"timeline_aligned","message":"4 cenas · 1473 frames · 49.1s · 6 legendas"}
+{"ts":"2026-12-28T15:36:45.897Z","level":"INFO","event":"task_completed","message":"align_timeline","task":"align_timeline","outputs":5,"duration_ms":6}
+{"ts":"2026-12-28T15:36:46.070Z","level":"INFO","event":"task_skipped","message":"assemble_audio cache hit","task":"assemble_audio","input_hash":"b1634cd905234d2876fa31abf6a6203c8b47f3563580fe887539f8cf42c54b90"}
+{"ts":"2026-12-28T15:36:46.195Z","level":"INFO","event":"task_started","message":"prepare_remotion_assets attempt 5","task":"prepare_remotion_assets","idempotency_key":"demo-full:prepare_remotion_assets:0459f2d08be9b726"}
+{"ts":"2026-12-28T15:36:46.199Z","level":"INFO","event":"remotion_assets_ready","message":"4 arquivos preparados para demo-full"}
+{"ts":"2026-12-28T15:36:46.264Z","level":"INFO","event":"task_completed","message":"prepare_remotion_assets","task":"prepare_remotion_assets","outputs":4,"duration_ms":3}
+{"ts":"2026-12-28T15:36:46.282Z","level":"INFO","event":"task_skipped","message":"render_scene_previews cache hit","task":"render_scene_previews","input_hash":"c2802448715af5608ca83c0211af5daec29e171122b2e8106a40c033aa545518"}
+{"ts":"2026-12-28T15:36:46.386Z","level":"INFO","event":"task_skipped","message":"render_video cache hit","task":"render_video","input_hash":"165c21220ec7cf3b1d8be6f742fa5f392dae2da8d1910c2bae95662929748495"}
+{"ts":"2026-12-28T15:36:46.452Z","level":"INFO","event":"task_skipped","message":"run_quality_checks cache hit","task":"run_quality_checks","input_hash":"50d7f3cc86871f4d1ffe741b09fb303a56066f0efb8ca43c2a6e886868a693df"}
+{"ts":"2026-12-28T15:36:46.458Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:36:46.483Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"f4f68f4830f75b2ccb484bd3f8d3365dbb5c7b0f16eb5c1e5a94ef4ddd88fc50"}
+{"ts":"2026-12-28T15:36:46.581Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-full/artifacts/delivery/video.mp4"}
+{"ts":"2026-12-28T15:37:01.370Z","level":"INFO","event":"run_started","message":"Full pipeline for projects/demo-full","topic":"Como funciona um motor a combustão","provider":"boson"}
+{"ts":"2026-12-28T15:37:01.604Z","level":"INFO","event":"pi_durable_opened","message":"checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite"}
+{"ts":"2026-12-28T15:37:01.837Z","level":"INFO","event":"task_skipped","message":"research_project cache hit","task":"research_project","input_hash":"7fb75fe96d648cf963dd842ea68c7a672bf80c0996a679d0b4439a0274059c66"}
+{"ts":"2026-12-28T15:37:01.852Z","level":"INFO","event":"task_skipped","message":"draft_script cache hit","task":"draft_script","input_hash":"eedeed59c1acff98569db276e47450ee7b55c44a5060053921366cb0945883b7"}
+{"ts":"2026-12-28T15:37:01.861Z","level":"INFO","event":"task_skipped","message":"fact_check_script cache hit","task":"fact_check_script","input_hash":"53f8028e10fb7482b44a0782380886ab60bd1ed83d3f4f967192850c81e0ea2c"}
+{"ts":"2026-12-28T15:37:01.870Z","level":"INFO","event":"task_skipped","message":"create_storyboard cache hit","task":"create_storyboard","input_hash":"b202e53741f91630d4f5442a7c2b09094268237a246de8c815059a6d45fe49b4"}
+{"ts":"2026-12-28T15:37:01.881Z","level":"INFO","event":"task_skipped","message":"plan_scene_assets cache hit","task":"plan_scene_assets","input_hash":"8c37d2c5e9b9ac720b462faf6c5aa404b79d9af1b0da89b1cfddcf8caca27179"}
+{"ts":"2026-12-28T15:37:01.898Z","level":"INFO","event":"task_skipped","message":"produce_scene_assets cache hit","task":"produce_scene_assets","input_hash":"3b3deac0eebba76cb944a383762c5a5d9856d35d7bebddbd1d027b59a2e00cf6"}
+{"ts":"2026-12-28T15:37:01.915Z","level":"INFO","event":"task_skipped","message":"tts_narration cache hit","task":"tts_narration","input_hash":"c224cdf64cad27d0c169664442390afbdc580cf913b62744d89768ba46960fbd"}
+{"ts":"2026-12-28T15:37:01.926Z","level":"INFO","event":"task_skipped","message":"align_timeline cache hit","task":"align_timeline","input_hash":"e7bdfc5609afc88ecb68cc441b83a771a61ef451c7d02d65bd8588f5f594919f"}
+{"ts":"2026-12-28T15:37:02.139Z","level":"INFO","event":"task_skipped","message":"assemble_audio cache hit","task":"assemble_audio","input_hash":"b1634cd905234d2876fa31abf6a6203c8b47f3563580fe887539f8cf42c54b90"}
+{"ts":"2026-12-28T15:37:02.254Z","level":"INFO","event":"task_skipped","message":"prepare_remotion_assets cache hit","task":"prepare_remotion_assets","input_hash":"0459f2d08be9b726b1bb0eb20605d952fcf2bb7d44d37a8e9bfba1c7820d8900"}
+{"ts":"2026-12-28T15:37:02.274Z","level":"INFO","event":"task_skipped","message":"render_scene_previews cache hit","task":"render_scene_previews","input_hash":"c2802448715af5608ca83c0211af5daec29e171122b2e8106a40c033aa545518"}
+{"ts":"2026-12-28T15:37:02.336Z","level":"INFO","event":"task_skipped","message":"render_video cache hit","task":"render_video","input_hash":"165c21220ec7cf3b1d8be6f742fa5f392dae2da8d1910c2bae95662929748495"}
+{"ts":"2026-12-28T15:37:02.384Z","level":"INFO","event":"task_skipped","message":"run_quality_checks cache hit","task":"run_quality_checks","input_hash":"50d7f3cc86871f4d1ffe741b09fb303a56066f0efb8ca43c2a6e886868a693df"}
+{"ts":"2026-12-28T15:37:02.388Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:37:02.408Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"f4f68f4830f75b2ccb484bd3f8d3365dbb5c7b0f16eb5c1e5a94ef4ddd88fc50"}
+{"ts":"2026-12-28T15:37:02.439Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-full/artifacts/delivery/video.mp4"}
+{"ts":"2026-12-28T15:37:30.521Z","level":"INFO","event":"run_started","message":"Full pipeline for projects/demo-full","topic":"Como funciona um motor a combustão","provider":"boson"}
+{"ts":"2026-12-28T15:37:30.759Z","level":"INFO","event":"pi_durable_opened","message":"checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite"}
+{"ts":"2026-12-28T15:37:31.010Z","level":"INFO","event":"task_skipped","message":"research_project cache hit","task":"research_project","input_hash":"7fb75fe96d648cf963dd842ea68c7a672bf80c0996a679d0b4439a0274059c66"}
+{"ts":"2026-12-28T15:37:31.025Z","level":"INFO","event":"task_skipped","message":"draft_script cache hit","task":"draft_script","input_hash":"eedeed59c1acff98569db276e47450ee7b55c44a5060053921366cb0945883b7"}
+{"ts":"2026-12-28T15:37:31.035Z","level":"INFO","event":"task_skipped","message":"fact_check_script cache hit","task":"fact_check_script","input_hash":"53f8028e10fb7482b44a0782380886ab60bd1ed83d3f4f967192850c81e0ea2c"}
+{"ts":"2026-12-28T15:37:31.042Z","level":"INFO","event":"task_skipped","message":"create_storyboard cache hit","task":"create_storyboard","input_hash":"b202e53741f91630d4f5442a7c2b09094268237a246de8c815059a6d45fe49b4"}
+{"ts":"2026-12-28T15:37:31.053Z","level":"INFO","event":"task_skipped","message":"plan_scene_assets cache hit","task":"plan_scene_assets","input_hash":"8c37d2c5e9b9ac720b462faf6c5aa404b79d9af1b0da89b1cfddcf8caca27179"}
+{"ts":"2026-12-28T15:37:31.073Z","level":"INFO","event":"task_skipped","message":"produce_scene_assets cache hit","task":"produce_scene_assets","input_hash":"3b3deac0eebba76cb944a383762c5a5d9856d35d7bebddbd1d027b59a2e00cf6"}
+{"ts":"2026-12-28T15:37:31.088Z","level":"INFO","event":"task_skipped","message":"tts_narration cache hit","task":"tts_narration","input_hash":"c224cdf64cad27d0c169664442390afbdc580cf913b62744d89768ba46960fbd"}
+{"ts":"2026-12-28T15:37:31.101Z","level":"INFO","event":"task_skipped","message":"align_timeline cache hit","task":"align_timeline","input_hash":"e7bdfc5609afc88ecb68cc441b83a771a61ef451c7d02d65bd8588f5f594919f"}
+{"ts":"2026-12-28T15:37:31.218Z","level":"INFO","event":"task_skipped","message":"assemble_audio cache hit","task":"assemble_audio","input_hash":"b1634cd905234d2876fa31abf6a6203c8b47f3563580fe887539f8cf42c54b90"}
+{"ts":"2026-12-28T15:37:31.341Z","level":"INFO","event":"task_skipped","message":"prepare_remotion_assets cache hit","task":"prepare_remotion_assets","input_hash":"0459f2d08be9b726b1bb0eb20605d952fcf2bb7d44d37a8e9bfba1c7820d8900"}
+{"ts":"2026-12-28T15:37:31.366Z","level":"INFO","event":"task_skipped","message":"render_scene_previews cache hit","task":"render_scene_previews","input_hash":"c2802448715af5608ca83c0211af5daec29e171122b2e8106a40c033aa545518"}
+{"ts":"2026-12-28T15:37:31.434Z","level":"INFO","event":"task_skipped","message":"render_video cache hit","task":"render_video","input_hash":"165c21220ec7cf3b1d8be6f742fa5f392dae2da8d1910c2bae95662929748495"}
+{"ts":"2026-12-28T15:37:31.481Z","level":"INFO","event":"task_skipped","message":"run_quality_checks cache hit","task":"run_quality_checks","input_hash":"50d7f3cc86871f4d1ffe741b09fb303a56066f0efb8ca43c2a6e886868a693df"}
+{"ts":"2026-12-28T15:37:31.487Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:37:31.517Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"f4f68f4830f75b2ccb484bd3f8d3365dbb5c7b0f16eb5c1e5a94ef4ddd88fc50"}
+{"ts":"2026-12-28T15:37:31.552Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-full/artifacts/delivery/video.mp4"}
+{"ts":"2026-12-28T15:47:25.812Z","level":"INFO","event":"run_started","message":"Full pipeline for projects/demo-full","topic":"Como funciona um motor a combustão","provider":"boson"}
+{"ts":"2026-12-28T15:47:26.095Z","level":"INFO","event":"pi_durable_opened","message":"checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite"}
+{"ts":"2026-12-28T15:47:26.540Z","level":"INFO","event":"task_skipped","message":"research_project cache hit","task":"research_project","input_hash":"7fb75fe96d648cf963dd842ea68c7a672bf80c0996a679d0b4439a0274059c66"}
+{"ts":"2026-12-28T15:47:26.578Z","level":"INFO","event":"task_skipped","message":"draft_script cache hit","task":"draft_script","input_hash":"eedeed59c1acff98569db276e47450ee7b55c44a5060053921366cb0945883b7"}
+{"ts":"2026-12-28T15:47:26.593Z","level":"INFO","event":"task_skipped","message":"fact_check_script cache hit","task":"fact_check_script","input_hash":"53f8028e10fb7482b44a0782380886ab60bd1ed83d3f4f967192850c81e0ea2c"}
+{"ts":"2026-12-28T15:47:26.604Z","level":"INFO","event":"task_skipped","message":"create_storyboard cache hit","task":"create_storyboard","input_hash":"b202e53741f91630d4f5442a7c2b09094268237a246de8c815059a6d45fe49b4"}
+{"ts":"2026-12-28T15:47:26.643Z","level":"INFO","event":"task_skipped","message":"plan_scene_assets cache hit","task":"plan_scene_assets","input_hash":"8c37d2c5e9b9ac720b462faf6c5aa404b79d9af1b0da89b1cfddcf8caca27179"}
+{"ts":"2026-12-28T15:47:26.691Z","level":"INFO","event":"task_started","message":"produce_scene_assets attempt 6","task":"produce_scene_assets","idempotency_key":"demo-full:produce_scene_assets:7e4d4923950c99e1"}
+{"ts":"2026-12-28T15:47:26.696Z","level":"INFO","event":"asset_reused","message":"asset_piston_svg reutilizado do registry (asset_piston_svg_v2)"}
+{"ts":"2026-12-28T15:47:26.700Z","level":"INFO","event":"asset_reused","message":"asset_piston_rig reutilizado (asset_piston_rig)"}
+{"ts":"2026-12-28T15:47:26.719Z","level":"INFO","event":"task_completed","message":"produce_scene_assets","task":"produce_scene_assets","outputs":8,"duration_ms":8}
+{"ts":"2026-12-28T15:47:26.772Z","level":"INFO","event":"task_skipped","message":"tts_narration cache hit","task":"tts_narration","input_hash":"c224cdf64cad27d0c169664442390afbdc580cf913b62744d89768ba46960fbd"}
+{"ts":"2026-12-28T15:47:26.789Z","level":"INFO","event":"task_skipped","message":"align_timeline cache hit","task":"align_timeline","input_hash":"e7bdfc5609afc88ecb68cc441b83a771a61ef451c7d02d65bd8588f5f594919f"}
+{"ts":"2026-12-28T15:47:27.017Z","level":"INFO","event":"task_skipped","message":"assemble_audio cache hit","task":"assemble_audio","input_hash":"b1634cd905234d2876fa31abf6a6203c8b47f3563580fe887539f8cf42c54b90"}
+{"ts":"2026-12-28T15:47:27.196Z","level":"INFO","event":"task_started","message":"prepare_remotion_assets attempt 6","task":"prepare_remotion_assets","idempotency_key":"demo-full:prepare_remotion_assets:0459f2d08be9b726"}
+{"ts":"2026-12-28T15:47:27.213Z","level":"INFO","event":"remotion_assets_ready","message":"4 arquivos preparados para demo-full"}
+{"ts":"2026-12-28T15:47:27.367Z","level":"INFO","event":"task_completed","message":"prepare_remotion_assets","task":"prepare_remotion_assets","outputs":4,"duration_ms":17}
+{"ts":"2026-12-28T15:47:27.471Z","level":"INFO","event":"task_started","message":"render_scene_previews attempt 5","task":"render_scene_previews","idempotency_key":"demo-full:render_scene_previews:c012ed65a285965c"}
+{"ts":"2026-12-28T15:48:05.923Z","level":"INFO","event":"task_completed","message":"render_scene_previews","task":"render_scene_previews","outputs":4,"duration_ms":38431}
+{"ts":"2026-12-28T15:48:05.949Z","level":"INFO","event":"task_started","message":"render_video attempt 6","task":"render_video","idempotency_key":"demo-full:render_video:324ebae66393c21f"}
+{"ts":"2026-12-28T15:51:02.851Z","level":"INFO","event":"video_rendered","message":"1473 frames em 176.8s"}
+{"ts":"2026-12-28T15:51:02.924Z","level":"INFO","event":"task_completed","message":"render_video","task":"render_video","outputs":3,"duration_ms":176902}
+{"ts":"2026-12-28T15:51:02.992Z","level":"INFO","event":"task_started","message":"run_quality_checks attempt 5","task":"run_quality_checks","idempotency_key":"demo-full:run_quality_checks:d28d0ded67ba14ba"}
+{"ts":"2026-12-28T15:51:16.955Z","level":"INFO","event":"task_completed","message":"run_quality_checks","task":"run_quality_checks","outputs":1,"duration_ms":13961}
+{"ts":"2026-12-28T15:51:16.960Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:51:16.989Z","level":"INFO","event":"task_started","message":"package_delivery attempt 6","task":"package_delivery","idempotency_key":"demo-full:package_delivery:3e76fe64ab287d32"}
+{"ts":"2026-12-28T15:51:17.131Z","level":"INFO","event":"task_completed","message":"package_delivery","task":"package_delivery","outputs":2,"duration_ms":140}
+{"ts":"2026-12-28T15:51:17.164Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-full/artifacts/delivery/video.mp4"}
+{"ts":"2026-12-28T15:51:32.203Z","level":"INFO","event":"run_started","message":"Full pipeline for projects/demo-full","topic":"Como funciona um motor a combustão","provider":"boson"}
+{"ts":"2026-12-28T15:51:32.550Z","level":"INFO","event":"pi_durable_opened","message":"checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite"}
+{"ts":"2026-12-28T15:51:32.823Z","level":"INFO","event":"task_skipped","message":"research_project cache hit","task":"research_project","input_hash":"7fb75fe96d648cf963dd842ea68c7a672bf80c0996a679d0b4439a0274059c66"}
+{"ts":"2026-12-28T15:51:32.832Z","level":"INFO","event":"task_skipped","message":"draft_script cache hit","task":"draft_script","input_hash":"eedeed59c1acff98569db276e47450ee7b55c44a5060053921366cb0945883b7"}
+{"ts":"2026-12-28T15:51:32.845Z","level":"INFO","event":"task_skipped","message":"fact_check_script cache hit","task":"fact_check_script","input_hash":"53f8028e10fb7482b44a0782380886ab60bd1ed83d3f4f967192850c81e0ea2c"}
+{"ts":"2026-12-28T15:51:32.858Z","level":"INFO","event":"task_skipped","message":"create_storyboard cache hit","task":"create_storyboard","input_hash":"b202e53741f91630d4f5442a7c2b09094268237a246de8c815059a6d45fe49b4"}
+{"ts":"2026-12-28T15:51:32.869Z","level":"INFO","event":"task_skipped","message":"plan_scene_assets cache hit","task":"plan_scene_assets","input_hash":"8c37d2c5e9b9ac720b462faf6c5aa404b79d9af1b0da89b1cfddcf8caca27179"}
+{"ts":"2026-12-28T15:51:32.888Z","level":"INFO","event":"task_skipped","message":"produce_scene_assets cache hit","task":"produce_scene_assets","input_hash":"7e4d4923950c99e1881003f8e49a6628a77f667d20c31b221451dd71fb58925b"}
+{"ts":"2026-12-28T15:51:32.904Z","level":"INFO","event":"task_skipped","message":"tts_narration cache hit","task":"tts_narration","input_hash":"c224cdf64cad27d0c169664442390afbdc580cf913b62744d89768ba46960fbd"}
+{"ts":"2026-12-28T15:51:32.911Z","level":"INFO","event":"task_skipped","message":"align_timeline cache hit","task":"align_timeline","input_hash":"e7bdfc5609afc88ecb68cc441b83a771a61ef451c7d02d65bd8588f5f594919f"}
+{"ts":"2026-12-28T15:51:33.027Z","level":"INFO","event":"task_skipped","message":"assemble_audio cache hit","task":"assemble_audio","input_hash":"b1634cd905234d2876fa31abf6a6203c8b47f3563580fe887539f8cf42c54b90"}
+{"ts":"2026-12-28T15:51:33.135Z","level":"INFO","event":"task_skipped","message":"prepare_remotion_assets cache hit","task":"prepare_remotion_assets","input_hash":"0459f2d08be9b726b1bb0eb20605d952fcf2bb7d44d37a8e9bfba1c7820d8900"}
+{"ts":"2026-12-28T15:51:33.199Z","level":"INFO","event":"task_skipped","message":"render_scene_previews cache hit","task":"render_scene_previews","input_hash":"c012ed65a285965c69eef3f1d120acd8b8121a3fd1becb8015640b8d3f5551fe"}
+{"ts":"2026-12-28T15:51:33.278Z","level":"INFO","event":"task_skipped","message":"render_video cache hit","task":"render_video","input_hash":"324ebae66393c21fcdc4086625a4ca25077cb38244ce8abc9fda30ea50606a60"}
+{"ts":"2026-12-28T15:51:33.325Z","level":"INFO","event":"task_skipped","message":"run_quality_checks cache hit","task":"run_quality_checks","input_hash":"d28d0ded67ba14ba95d2edb38d83d932c61bb6629beca4be971671e413dffce5"}
+{"ts":"2026-12-28T15:51:33.333Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:51:33.360Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"3e76fe64ab287d32587182fde95932bd89fe0b0022af37bad52ef81c9d2398ec"}
+{"ts":"2026-12-28T15:51:33.402Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-full/artifacts/delivery/video.mp4"}

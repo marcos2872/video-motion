@@ -213,7 +213,7 @@
     {
       "id": "video_frames_not_blank",
       "ok": true,
-      "detail": "[{\"t\":2,\"yavg\":21.8881,\"ymax\":255,\"bytes\":625312},{\"t\":6,\"yavg\":29.8445,\"ymax\":255,\"bytes\":535989}]",
+      "detail": "[{\"t\":2,\"yavg\":21.8881,\"ymax\":255,\"bytes\":625312},{\"t\":6,\"yavg\":29.8416,\"ymax\":255,\"bytes\":534445}]",
       "weight_group": "visual",
       "critical": false
     },
@@ -249,9 +249,9 @@
     },
     {
       "t": 6,
-      "yavg": 29.8445,
+      "yavg": 29.8416,
       "ymax": 255,
-      "bytes": 535989
+      "bytes": 534445
     }
   ],
   "svg": {
@@ -311,5 +311,5 @@
       }
     }
   },
-  "evaluated_at": "2026-12-28T15:10:31.941Z"
+  "evaluated_at": "2026-12-28T15:47:25.658Z"
 }

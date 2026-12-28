@@ -16,7 +16,7 @@ run-project.mjs  (checkpoint JSON + espelho Pi Durable SQLite)
    +-- fact_check_script       claims supported/partially/unsupported; crítico sem suporte bloqueia/aguarda aprovação
    +-- create_storyboard       seções → cenas + Asset Router (score + restrições obrigatórias)
    +-- plan_scene_assets       plano por cena + consulta de reuso no Asset Registry
-   +-- produce_scene_assets    Anatomy/SVG template/build123d + registry (reuso/quarentena/hash)
+   +-- produce_scene_assets    Anatomy/SVG template/build123d + registry (reuso por assunto+parâmetros/quarentena/hash)
    +-- tts_narration           Boson AI Higgs TTS (principal) ou espeak-ng (fallback offline)
    +-- align_timeline          durações reais por sentença → frames/cenas/legendas SRT/VTT
    +-- assemble_audio          narração alinhada + trilha sintética + ducking + loudness → mix.wav

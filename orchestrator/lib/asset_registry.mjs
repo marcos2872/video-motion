@@ -64,13 +64,14 @@ export class AssetRegistry {
     return this.index.assets[assetId] || null;
   }
 
-  findReusable({ lineage, asset_type, parametersHash, tags = [], excludeStatus = ["QUARANTINED", "PENDING"] }) {
+  findReusable({ lineage, asset_type, parametersHash, subject, tags = [], excludeStatus = ["QUARANTINED", "PENDING"] }) {
     const candidates = Object.values(this.index.assets).filter((meta) => {
       if (meta.status !== "APPROVED") return false;
       if (excludeStatus.includes(meta.status)) return false;
       if (asset_type && meta.asset_type !== asset_type) return false;
       if (lineage && meta.lineage !== lineage) return false;
       if (parametersHash && meta.parameters_hash !== parametersHash) return false;
+      if (subject && meta.subject !== subject) return false;
       if (tags.length && !tags.every((tag) => (meta.tags || []).includes(tag))) return false;
       return true;
     });
@@ -112,7 +113,7 @@ export class AssetRegistry {
     extra_metadata = {},
   }) {
     const parametersHash = hashInput({ asset_type, software, software_version, parameters });
-    const existing = this.findReusable({ lineage: lineage || asset_id, asset_type, parametersHash });
+    const existing = this.findReusable({ lineage: lineage || asset_id, asset_type, parametersHash, subject });
     if (existing) {
       const projectList = new Set(existing.reused_by_projects || []);
       if (source_project) projectList.add(source_project);

@@ -38,7 +38,7 @@ Fontes técnicas: Anatomy (https://github.com/wheresryan22/anatomy, MIT), build1
 - PASS `video_decodes` — ffmpeg decode ok
 - PASS `video_format_matches_spec` — video=h264 1080x1920 @30 audio=aac
 - PASS `video_duration_in_tolerance` — duration=8s target=8s
-- PASS `video_frames_not_blank` — [{"t":2,"yavg":21.8881,"ymax":255,"bytes":625312},{"t":6,"yavg":29.8445,"ymax":255,"bytes":535989}]
+- PASS `video_frames_not_blank` — [{"t":2,"yavg":21.8881,"ymax":255,"bytes":625312},{"t":6,"yavg":29.8416,"ymax":255,"bytes":534445}]
 - PASS `audio_not_silent` — mean_volume=-33.8 dB
 
 ## Versões

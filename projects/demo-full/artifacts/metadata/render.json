@@ -15,15 +15,15 @@
   "codec": "h264",
   "audio_codec": "aac",
   "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
-  "render_ms": 175257,
-  "ms_per_frame": 118.98,
+  "render_ms": 176842,
+  "ms_per_frame": 120.06,
   "raw": {
     "path": "projects/demo-full/artifacts/renders/project_raw.mp4",
-    "sha256": "9c33ba64a3f74498fcf353a214858da1f8b6544efc72e3dab44ed10b4ede2b25"
+    "sha256": "42b624cb75ba9f39abf4b67acfcab704b37f85050fb017d2e017ff4fe1d17bcc"
   },
   "final": {
     "path": "projects/demo-full/artifacts/delivery/video.mp4",
-    "sha256": "5e2dd52bbdf78c1879f22081045fc03e8e99231478eb44b5507a0f0e7adf287b"
+    "sha256": "109cd14ec2b97db9aaeb18c720d8ea8ffc1993de9c49e6e332e621cb0136d402"
   },
   "previews": [
     {
@@ -43,5 +43,5 @@
       "sha256": "865b52224ac2de50d29e454887e22c2cd63c4eee5ddf9ea71529d78da6279ba8"
     }
   ],
-  "createdAt": "2026-12-28T15:07:51.707Z"
+  "createdAt": "2026-12-28T15:51:02.851Z"
 }

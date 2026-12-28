@@ -28,7 +28,105 @@ function wrap(text, maxChars) {
 
 // Generic technical diagram template used when the Asset Router chooses svg_diagram
 // for a topic without a bespoke Anatomy figure.
-export function buildDiagramSvg({ title, subtitle = "", bullets = [], eyebrow = "DIAGRAMA TÉCNICO", sceneNumber = "01" }) {
+export function isBrushlessTopic(topic = "") {
+  return /brushless|sem escovas|motor el[eé]trico|motor de [ií]m[aã]s/i.test(String(topic));
+}
+
+function buildBrushlessSvg({ title, subtitle = "", bullets = [], sceneNumber = "01", variant = "motor" }) {
+  const W = 1000;
+  const H = 1000;
+  const parts = [];
+  const cx = 500;
+  const cy = 560;
+  parts.push(`<rect width="${W}" height="${H}" fill="${theme.page}"/>`);
+  for (let x = 60; x <= 940; x += 80) parts.push(`<path d="M${x} 150 V900" stroke="${theme.line}" stroke-width="1" opacity="0.35"/>`);
+  for (let y = 170; y <= 890; y += 80) parts.push(`<path d="M60 ${y} H940" stroke="${theme.line}" stroke-width="1" opacity="0.35"/>`);
+  parts.push(`<rect x="44" y="44" width="912" height="912" rx="34" fill="${theme.card}" stroke="${theme.line}" stroke-width="2"/>`);
+  parts.push(`<text x="88" y="112" font-family="ui-monospace, Menlo, monospace" font-size="24" letter-spacing="3" fill="${theme.face}">MOTOR BRUSHLESS · ${escapeXml(sceneNumber)}</text>`);
+  const titleLines = wrap(title, 26);
+  titleLines.slice(0, 2).forEach((line, i) => parts.push(`<text x="88" y="${176 + i * 56}" font-family="Georgia, serif" font-size="48" font-weight="700" fill="${theme.hi}">${escapeXml(line)}</text>`));
+  const subY = titleLines.length > 1 ? 282 : 226;
+  if (subtitle) parts.push(`<text x="88" y="${subY}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" fill="${theme.mid}">${escapeXml(subtitle)}</text>`);
+
+  // Stator with 12 teeth / 3-phase coils and an 8-pole permanent-magnet rotor.
+  const R_STATOR = 248;
+  const R_TEETH = 190;
+  const R_ROTOR = 152;
+  const R_MAGNET = 112;
+  parts.push(`<circle cx="${cx}" cy="${cy}" r="${R_STATOR + 24}" fill="none" stroke="${theme.line}" stroke-width="2" stroke-dasharray="8 12"/>`);
+  parts.push(`<circle cx="${cx}" cy="${cy}" r="${R_STATOR}" fill="${theme.paper}" stroke="${theme.face}" stroke-width="4"/>`);
+  for (let i = 0; i < 12; i += 1) {
+    const a = (i * 30 - 90) * Math.PI / 180;
+    const x1 = cx + Math.cos(a) * R_STATOR;
+    const y1 = cy + Math.sin(a) * R_STATOR;
+    const x2 = cx + Math.cos(a) * R_TEETH;
+    const y2 = cy + Math.sin(a) * R_TEETH;
+    parts.push(`<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} L${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${theme.mid}" stroke-width="10" stroke-linecap="round"/>`);
+    const coilColor = i % 3 === 0 ? theme.face : i % 3 === 1 ? "#7fb2ff" : "#9be0a8";
+    const cxp = cx + Math.cos(a) * (R_STATOR - 26);
+    const cyp = cy + Math.sin(a) * (R_STATOR - 26);
+    parts.push(`<rect x="${(cxp - 18).toFixed(1)}" y="${(cyp - 12).toFixed(1)}" width="36" height="24" rx="8" fill="${coilColor}" opacity="0.88" transform="rotate(${i * 30} ${cxp.toFixed(1)} ${cyp.toFixed(1)})"/>`);
+  }
+  parts.push(`<circle cx="${cx}" cy="${cy}" r="${R_ROTOR}" fill="${theme.card2 || "#0e141e"}" stroke="${theme.mid}" stroke-width="3"/>`);
+  for (let i = 0; i < 8; i += 1) {
+    const a = (i * 45 + 22.5 - 90) * Math.PI / 180;
+    const x = cx + Math.cos(a) * R_MAGNET;
+    const y = cy + Math.sin(a) * R_MAGNET;
+    const ns = i % 2 === 0 ? "N" : "S";
+    const fill = ns === "N" ? theme.face : "#7fb2ff";
+    parts.push(`<rect x="${(x - 22).toFixed(1)}" y="${(y - 15).toFixed(1)}" width="44" height="30" rx="9" fill="${fill}" transform="rotate(${i * 45 + 22.5} ${x.toFixed(1)} ${y.toFixed(1)})"/>`);
+    parts.push(`<text x="${x.toFixed(1)}" y="${(y + 7).toFixed(1)}" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="${theme.page}" transform="rotate(${i * 45 + 22.5} ${x.toFixed(1)} ${y.toFixed(1)})">${ns}</text>`);
+  }
+  parts.push(`<circle cx="${cx}" cy="${cy}" r="46" fill="${theme.paper}" stroke="${theme.face}" stroke-width="4"/>`);
+  parts.push(`<circle cx="${cx}" cy="${cy}" r="20" fill="${theme.face}"/>`);
+  parts.push(`<path d="M${cx - 44} ${cy - 84} A96 96 0 0 1 ${cx + 44} ${cy - 84}" fill="none" stroke="${theme.face}" stroke-width="5" stroke-linecap="round"/>`);
+  parts.push(`<path d="M${cx + 44} ${cy - 84} L${cx + 31} ${cy - 91} M${cx + 44} ${cy - 84} L${cx + 30} ${cy - 73}" fill="none" stroke="${theme.face}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`);
+
+  // Callouts on left/right; variant drive adds the electronic commutation loop.
+  const callout = (x, y, text, anchor = "start") => {
+    parts.push(`<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="ui-monospace, Menlo, monospace" font-size="21" fill="${theme.mid}">${escapeXml(text)}</text>`);
+  };
+  parts.push(`<path d="M236 420 H120" stroke="${theme.face}" stroke-width="2"/><circle cx="236" cy="420" r="4" fill="${theme.face}"/>`);
+  callout(114, 412, "ESTATOR");
+  callout(114, 438, "BOBINAS 3φ");
+  parts.push(`<path d="M764 420 H880" stroke="#7fb2ff" stroke-width="2"/><circle cx="764" cy="420" r="4" fill="#7fb2ff"/>`);
+  callout(886, 412, "ROTOR");
+  callout(886, 438, "ÍMÃS N/S");
+  parts.push(`<path d="M264 690 H132" stroke="${theme.mid}" stroke-width="2"/><circle cx="264" cy="690" r="4" fill="${theme.mid}"/>`);
+  callout(126, 682, "ENTREFERRO");
+  callout(126, 708, "SEM ESCOVAS");
+  parts.push(`<path d="M736 690 H868" stroke="${theme.mid}" stroke-width="2"/><circle cx="736" cy="690" r="4" fill="${theme.mid}"/>`);
+  callout(874, 682, "EIXO");
+  callout(874, 708, "ROTAÇÃO");
+
+  if (variant === "drive") {
+    parts.push(`<rect x="88" y="772" width="150" height="74" rx="16" fill="${theme.paper}" stroke="${theme.face}" stroke-width="2"/>`);
+    parts.push(`<text x="163" y="803" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="${theme.face}">DRIVER / ESC</text>`);
+    parts.push(`<text x="163" y="827" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" fill="${theme.mid}">6 MOSFETs</text>`);
+    parts.push(`<path d="M238 808 C310 808 330 760 400 730" fill="none" stroke="${theme.face}" stroke-width="3" stroke-dasharray="10 8"/>`);
+    parts.push(`<path d="M390 724 L402 729 L392 738" fill="none" stroke="${theme.face}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`);
+    parts.push(`<text x="272" y="862" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="${theme.mid}">3 FASES A-B-C</text>`);
+    parts.push(`<rect x="792" y="772" width="144" height="74" rx="16" fill="${theme.paper}" stroke="#7fb2ff" stroke-width="2"/>`);
+    parts.push(`<text x="864" y="803" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#7fb2ff">HALL / FGO</text>`);
+    parts.push(`<text x="864" y="827" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" fill="${theme.mid}">posição</text>`);
+    parts.push(`<path d="M788 808 C720 808 690 770 625 735" fill="none" stroke="#7fb2ff" stroke-width="3" stroke-dasharray="10 8"/>`);
+    parts.push(`<path d="M632 742 L620 735 L632 728" fill="none" stroke="#7fb2ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`);
+    parts.push(`<path d="M264 808 C320 890 690 890 792 808" fill="none" stroke="${theme.mid}" stroke-width="2" stroke-dasharray="6 8"/>`);
+  }
+
+  const keyItems = bullets.length ? bullets.slice(0, 3) : ["Estator fixo", "Rotor com ímãs", "Comutação eletrônica"];
+  parts.push(`<rect x="88" y="906" width="824" height="28" rx="8" fill="none"/>`);
+  keyItems.forEach((item, i) => {
+    const x = 120 + i * 282;
+    parts.push(`<circle cx="${x}" cy="908" r="5" fill="${theme.face}"/>`);
+    parts.push(`<text x="${x + 14}" y="915" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" fill="${theme.mid}">${escapeXml(String(item).slice(0, 30))}</text>`);
+  });
+  parts.push(`<text x="88" y="958" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="${theme.lo}">VIDEO MOTION FACTORY · DIAGRAMA BRUSHLESS</text>`);
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${escapeXml(title)}">\n${parts.join("\n")}\n</svg>\n`;
+}
+
+export function buildDiagramSvg({ topic = "", title, subtitle = "", bullets = [], eyebrow = "DIAGRAMA TÉCNICO", sceneNumber = "01", variant = "motor" }) {
+  if (isBrushlessTopic(topic)) return buildBrushlessSvg({ title, subtitle, bullets, sceneNumber, variant });
   const W = 1000;
   const H = 1000;
   const parts = [];

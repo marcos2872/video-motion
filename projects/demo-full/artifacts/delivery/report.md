@@ -11,7 +11,7 @@
 - [Motor de combustão interna](https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna) — Wikipédia · acessado em 2026-12-28 · licença: CC BY-SA 4.0
   > Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compr…
 - [Pistão](https://pt.wikipedia.org/wiki/Pist%C3%A3o) — Wikipédia · acessado em 2026-12-28 · licença: CC BY-SA 4.0
-  > O pistão ou êmbolo ou piston(pt-AO) de um motor é uma peça cilíndrica normalmente feita de alumínio ou liga de alumínio, que se move no interior do cilindro dos motores de explosão.…
+  > O pistão ou êmbolo ou piston(pt-AO) de um motor é uma peça cilíndrica normalmente feita de alumínio ou liga de alumínio, que se move no interior do cilindro dos motores de explosão.  …
 
 ## Fact-check
 
@@ -158,11 +158,11 @@ Agora você já pode explicar o princípio por trás do tema. Revise os pontos p
     ]
   },
   "metrics": {
-    "task_runs": 51,
+    "task_runs": 65,
     "retries": 0,
-    "cache_hits": 172,
-    "render_ms": 175257,
-    "render_ms_per_frame": 118.98
+    "cache_hits": 256,
+    "render_ms": 176842,
+    "render_ms_per_frame": 120.06
   }
 }
 ```

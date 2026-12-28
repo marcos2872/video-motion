@@ -148,6 +148,14 @@
   </main>
 </div>
 <dialog id="video-dialog"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><b id="dialog-title">Vídeo</b><button class="btn" id="dialog-close">Fechar</button></div><video id="dialog-video" controls></video></dialog>
+<dialog id="delete-dialog" style="max-width:560px;width:92vw">
+  <h3 style="margin:0 0 10px;font-family:var(--serif);font-size:24px">Excluir projeto?</h3>
+  <p id="delete-dialog-text" style="margin:0;color:var(--mid);font-size:14px;line-height:1.55"></p>
+  <div class="actions" style="justify-content:flex-end;margin-top:22px">
+    <button class="btn" id="delete-cancel">Cancelar</button>
+    <button class="btn danger" id="delete-confirm">Excluir permanentemente</button>
+  </div>
+</dialog>
 <div id="toast" class="toast"></div>
 <script>
 const state = { projects: [], selected: null, detail: null, timer: null, token: localStorage.getItem('vmf_token') || '' };
@@ -341,6 +349,7 @@ function renderDetail(d) {
           <button class="btn primary" id="btn-run" ${running ? 'disabled' : ''}>${running || ['RESEARCHING','SCRIPTING','FACT_CHECKING','STORYBOARDING','ASSET_PLANNING','ASSET_PRODUCTION','SCENE_RENDERING','EDITING','QUALITY_CHECK','PACKAGING'].includes(status) ? 'Em execução…' : 'Executar'}</button>
           <button class="btn" id="btn-retry">Reexecutar / Retry</button>
           <button class="btn danger" id="btn-cancel">Cancelar</button>
+          <button class="btn danger" id="btn-delete">Excluir projeto</button>
           ${status === 'WAITING_APPROVAL' ? '<button class="btn primary" id="btn-approve">Aprovar fact-check</button>' : ''}
           ${video ? `<button class="btn primary" id="btn-watch">Ver vídeo</button>` : ''}
         </div>
@@ -410,6 +419,7 @@ function bindDetailActions(d, video) {
     try { await api('/projects/' + encodeURIComponent(id) + '/approve', { method: 'POST', body: { step: 'fact_check', note: 'aprovado no dashboard' } }); toast('Fact-check aprovado'); await selectProject(id, false); }
     catch (error) { toast('Erro: ' + error.message); }
   });
+  bind('#btn-delete', () => requestDelete(d));
   bind('#btn-watch', () => {
     const dialog = $('#video-dialog');
     $('#dialog-title').textContent = 'Vídeo final — ' + (d.project?.topic || id);
@@ -421,6 +431,38 @@ function bindDetailActions(d, video) {
 }
 
 $('#dialog-close').addEventListener('click', () => { const dlg = $('#video-dialog'); $('#dialog-video').pause(); dlg.close(); });
+
+let pendingDeleteId = null;
+async function performDelete(id) {
+  clearTimeout(state.timer);
+  try {
+    await api('/projects/' + encodeURIComponent(id), { method: 'DELETE' });
+    toast('Projeto excluído');
+    if (state.selected === id) {
+      state.selected = null;
+      state.detail = null;
+      history.replaceState(null, '', location.pathname);
+    }
+    await loadProjects();
+    if (!state.selected) $('#detail').innerHTML = '<div class="panel"><div class="empty">Selecione ou crie um projeto.</div></div>';
+  } catch (error) {
+    toast('Erro ao excluir: ' + error.message);
+  }
+}
+function requestDelete(d) {
+  const executed = Boolean(d.executed || d.manifest?.video || (d.deliverables || []).some((x) => x.file === 'video.mp4'));
+  if (!executed) { performDelete(d.id); return; }
+  pendingDeleteId = d.id;
+  $('#delete-dialog-text').innerHTML = 'O projeto <b style="color:var(--ink)">' + esc(d.project?.topic || d.id) + '</b> já foi executado. O vídeo, os assets e todos os arquivos gerados serão apagados permanentemente.<br><br><b style="color:var(--bad)">Essa ação não pode ser desfeita.</b>';
+  $('#delete-dialog').showModal();
+}
+$('#delete-cancel').addEventListener('click', () => { pendingDeleteId = null; $('#delete-dialog').close(); });
+$('#delete-confirm').addEventListener('click', async () => {
+  const id = pendingDeleteId;
+  pendingDeleteId = null;
+  $('#delete-dialog').close();
+  if (id) await performDelete(id);
+});
 
 $('#create-form').addEventListener('submit', async (event) => {
   event.preventDefault();

@@ -304,7 +304,7 @@ async function main() {
           .filter((s) => s.asset_plan && ["anatomy", "cad", "svg_template"].includes(s.asset_plan.kind))
           .map((scene) => {
             const lineage = scene.asset_plan.kind === "anatomy" ? "asset_piston_svg" : scene.asset_plan.kind === "cad" ? "asset_piston_rig" : `asset_${scene.scene_id}_svg`;
-            const reusable = registry.findReusable({ lineage, asset_type: scene.asset_plan.kind === "cad" ? "cad_3d" : "svg" });
+            const reusable = registry.findReusable({ lineage, asset_type: scene.asset_plan.kind === "cad" ? "cad_3d" : "svg", subject: project.topic });
             return {
               scene_id: scene.scene_id,
               asset_id: scene.asset_plan.asset_id,
@@ -416,6 +416,7 @@ async function main() {
           const bullets = (scene.overlays || []).find((o) => o.type === "bullets")?.items || [];
           const titleOverlay = (scene.overlays || []).find((o) => o.type === "title")?.text || scene.title;
           const params = {
+            topic: project.topic,
             scene_id: scene.scene_id,
             title: titleOverlay,
             subtitle: scene.title,
@@ -446,7 +447,7 @@ async function main() {
               lineage,
               version: "1",
               asset_type: "svg",
-              subject: scene.title,
+              subject: project.topic,
               tags: ["svg", "diagram", scene.scene_id],
               units: "px",
               scale: "1:1",
@@ -809,6 +810,12 @@ async function main() {
   });
 
   const activeProject = JSON.parse(readFileSync(activeProjectPath, "utf8"));
+  const activeConfigHash = hashInput({
+    active: activeProject,
+    files: [activeProject.audio, ...activeProject.scenes.flatMap((s) => [s.svgAsset, s.cadAsset])]
+      .filter(Boolean)
+      .map((assetPath) => [assetPath, sha256File(join(publicRoot, assetPath))]),
+  });
   const previews = activeProject.scenes.map((s) => join(PROJECT_DIR, "artifacts/previews", `${s.scene_id}.png`));
   const rawVideo = join(PROJECT_DIR, "artifacts/renders/project_raw.mp4");
   const finalVideo = join(PROJECT_DIR, "artifacts/delivery/video.mp4");
@@ -820,7 +827,7 @@ async function main() {
     projectDir: PROJECT_DIR,
     maxAttempts: 1,
     inputs: {
-      active_project: sha256File(activeProjectPath),
+      active_config: activeConfigHash,
       remotion: remotionSourceHash(),
       previews: activeProject.scenes.map((s) => ({ scene_id: s.scene_id, frame: Math.round(s.start_frame + s.duration_frames * 0.55) })),
     },
@@ -848,7 +855,7 @@ async function main() {
     projectDir: PROJECT_DIR,
     maxAttempts: 1,
     inputs: {
-      active_project: sha256File(activeProjectPath),
+      active_config: activeConfigHash,
       previews: previews.map((p) => sha256File(p)),
       remotion: remotionSourceHash(),
       render_args: ["VideoProject", "1080x1920", "h264", "aac", "crf=20", "concurrency=4", "gl=angle", "jpeg=80"],

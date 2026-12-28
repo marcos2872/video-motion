@@ -29,8 +29,8 @@ Implementação: `orchestrator/lib/asset_registry.mjs`.
   (`type` definido, `commercial_use_allowed` booleano, não `unknown`) e a validação passa.
 - Validação falha com licença conhecida → `PENDING` (não reutilizável).
 - Licença desconhecida/ausente → `QUARANTINED` (não reutilizável; quality gate reprova).
-- `findReusable(lineage, asset_type, parameters_hash)` retorna apenas assets `APPROVED` com o mesmo
-  hash de parâmetros/software/versão; o `produce_scene_assets` copia os arquivos do registry em vez
+- `findReusable(lineage, asset_type, parameters_hash, subject)` retorna apenas assets `APPROVED` com o mesmo
+  assunto e hash de parâmetros/software/versão; o `produce_scene_assets` copia os arquivos do registry em vez
   de regenerar quando encontra reuso.
 - Mudança de parâmetro, tema, skill, biblioteca ou exportador muda `parameters_hash` e gera nova
   versão (`asset_*_v2`), preservando a anterior.

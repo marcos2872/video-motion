@@ -453,3 +453,117 @@
 [2026-12-28T15:10:52.127Z] INFO quality_gate: score=100 passed=true
 [2026-12-28T15:10:52.170Z] INFO task_skipped: package_delivery cache hit
 [2026-12-28T15:10:52.237Z] INFO run_completed: delivery ready at projects/demo-full/artifacts/delivery/video.mp4
+[2026-12-28T15:36:44.504Z] INFO run_started: Full pipeline for projects/demo-full
+[2026-12-28T15:36:44.765Z] INFO pi_durable_opened: checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite
+[2026-12-28T15:36:45.010Z] INFO task_started: research_project attempt 3
+[2026-12-28T15:36:45.649Z] INFO research_complete: 2 fontes obtidas
+[2026-12-28T15:36:45.654Z] INFO task_completed: research_project
+[2026-12-28T15:36:45.704Z] INFO task_started: draft_script attempt 3
+[2026-12-28T15:36:45.724Z] INFO task_completed: draft_script
+[2026-12-28T15:36:45.752Z] INFO task_started: fact_check_script attempt 3
+[2026-12-28T15:36:45.758Z] INFO task_completed: fact_check_script
+[2026-12-28T15:36:45.781Z] INFO task_started: create_storyboard attempt 4
+[2026-12-28T15:36:45.785Z] INFO storyboard_complete: 4 cenas roteadas
+[2026-12-28T15:36:45.786Z] INFO task_completed: create_storyboard
+[2026-12-28T15:36:45.805Z] INFO task_started: plan_scene_assets attempt 4
+[2026-12-28T15:36:45.822Z] INFO task_completed: plan_scene_assets
+[2026-12-28T15:36:45.834Z] INFO task_started: produce_scene_assets attempt 5
+[2026-12-28T15:36:45.836Z] INFO asset_reused: asset_piston_svg reutilizado do registry (asset_piston_svg_v2)
+[2026-12-28T15:36:45.839Z] INFO asset_reused: asset_piston_rig reutilizado (asset_piston_rig)
+[2026-12-28T15:36:45.850Z] INFO task_completed: produce_scene_assets
+[2026-12-28T15:36:45.869Z] INFO task_skipped: tts_narration cache hit
+[2026-12-28T15:36:45.888Z] INFO task_started: align_timeline attempt 6
+[2026-12-28T15:36:45.895Z] INFO timeline_aligned: 4 cenas · 1473 frames · 49.1s · 6 legendas
+[2026-12-28T15:36:45.897Z] INFO task_completed: align_timeline
+[2026-12-28T15:36:46.070Z] INFO task_skipped: assemble_audio cache hit
+[2026-12-28T15:36:46.195Z] INFO task_started: prepare_remotion_assets attempt 5
+[2026-12-28T15:36:46.199Z] INFO remotion_assets_ready: 4 arquivos preparados para demo-full
+[2026-12-28T15:36:46.264Z] INFO task_completed: prepare_remotion_assets
+[2026-12-28T15:36:46.282Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T15:36:46.386Z] INFO task_skipped: render_video cache hit
+[2026-12-28T15:36:46.452Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T15:36:46.458Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T15:36:46.483Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T15:36:46.581Z] INFO run_completed: delivery ready at projects/demo-full/artifacts/delivery/video.mp4
+[2026-12-28T15:37:01.370Z] INFO run_started: Full pipeline for projects/demo-full
+[2026-12-28T15:37:01.604Z] INFO pi_durable_opened: checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite
+[2026-12-28T15:37:01.837Z] INFO task_skipped: research_project cache hit
+[2026-12-28T15:37:01.852Z] INFO task_skipped: draft_script cache hit
+[2026-12-28T15:37:01.861Z] INFO task_skipped: fact_check_script cache hit
+[2026-12-28T15:37:01.870Z] INFO task_skipped: create_storyboard cache hit
+[2026-12-28T15:37:01.881Z] INFO task_skipped: plan_scene_assets cache hit
+[2026-12-28T15:37:01.898Z] INFO task_skipped: produce_scene_assets cache hit
+[2026-12-28T15:37:01.915Z] INFO task_skipped: tts_narration cache hit
+[2026-12-28T15:37:01.926Z] INFO task_skipped: align_timeline cache hit
+[2026-12-28T15:37:02.139Z] INFO task_skipped: assemble_audio cache hit
+[2026-12-28T15:37:02.254Z] INFO task_skipped: prepare_remotion_assets cache hit
+[2026-12-28T15:37:02.274Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T15:37:02.336Z] INFO task_skipped: render_video cache hit
+[2026-12-28T15:37:02.384Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T15:37:02.388Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T15:37:02.408Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T15:37:02.439Z] INFO run_completed: delivery ready at projects/demo-full/artifacts/delivery/video.mp4
+[2026-12-28T15:37:30.521Z] INFO run_started: Full pipeline for projects/demo-full
+[2026-12-28T15:37:30.759Z] INFO pi_durable_opened: checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite
+[2026-12-28T15:37:31.010Z] INFO task_skipped: research_project cache hit
+[2026-12-28T15:37:31.025Z] INFO task_skipped: draft_script cache hit
+[2026-12-28T15:37:31.035Z] INFO task_skipped: fact_check_script cache hit
+[2026-12-28T15:37:31.042Z] INFO task_skipped: create_storyboard cache hit
+[2026-12-28T15:37:31.053Z] INFO task_skipped: plan_scene_assets cache hit
+[2026-12-28T15:37:31.073Z] INFO task_skipped: produce_scene_assets cache hit
+[2026-12-28T15:37:31.088Z] INFO task_skipped: tts_narration cache hit
+[2026-12-28T15:37:31.101Z] INFO task_skipped: align_timeline cache hit
+[2026-12-28T15:37:31.218Z] INFO task_skipped: assemble_audio cache hit
+[2026-12-28T15:37:31.341Z] INFO task_skipped: prepare_remotion_assets cache hit
+[2026-12-28T15:37:31.366Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T15:37:31.434Z] INFO task_skipped: render_video cache hit
+[2026-12-28T15:37:31.481Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T15:37:31.487Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T15:37:31.517Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T15:37:31.552Z] INFO run_completed: delivery ready at projects/demo-full/artifacts/delivery/video.mp4
+[2026-12-28T15:47:25.812Z] INFO run_started: Full pipeline for projects/demo-full
+[2026-12-28T15:47:26.095Z] INFO pi_durable_opened: checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite
+[2026-12-28T15:47:26.540Z] INFO task_skipped: research_project cache hit
+[2026-12-28T15:47:26.578Z] INFO task_skipped: draft_script cache hit
+[2026-12-28T15:47:26.593Z] INFO task_skipped: fact_check_script cache hit
+[2026-12-28T15:47:26.604Z] INFO task_skipped: create_storyboard cache hit
+[2026-12-28T15:47:26.643Z] INFO task_skipped: plan_scene_assets cache hit
+[2026-12-28T15:47:26.691Z] INFO task_started: produce_scene_assets attempt 6
+[2026-12-28T15:47:26.696Z] INFO asset_reused: asset_piston_svg reutilizado do registry (asset_piston_svg_v2)
+[2026-12-28T15:47:26.700Z] INFO asset_reused: asset_piston_rig reutilizado (asset_piston_rig)
+[2026-12-28T15:47:26.719Z] INFO task_completed: produce_scene_assets
+[2026-12-28T15:47:26.772Z] INFO task_skipped: tts_narration cache hit
+[2026-12-28T15:47:26.789Z] INFO task_skipped: align_timeline cache hit
+[2026-12-28T15:47:27.017Z] INFO task_skipped: assemble_audio cache hit
+[2026-12-28T15:47:27.196Z] INFO task_started: prepare_remotion_assets attempt 6
+[2026-12-28T15:47:27.213Z] INFO remotion_assets_ready: 4 arquivos preparados para demo-full
+[2026-12-28T15:47:27.367Z] INFO task_completed: prepare_remotion_assets
+[2026-12-28T15:47:27.471Z] INFO task_started: render_scene_previews attempt 5
+[2026-12-28T15:48:05.923Z] INFO task_completed: render_scene_previews
+[2026-12-28T15:48:05.949Z] INFO task_started: render_video attempt 6
+[2026-12-28T15:51:02.851Z] INFO video_rendered: 1473 frames em 176.8s
+[2026-12-28T15:51:02.924Z] INFO task_completed: render_video
+[2026-12-28T15:51:02.992Z] INFO task_started: run_quality_checks attempt 5
+[2026-12-28T15:51:16.955Z] INFO task_completed: run_quality_checks
+[2026-12-28T15:51:16.960Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T15:51:16.989Z] INFO task_started: package_delivery attempt 6
+[2026-12-28T15:51:17.131Z] INFO task_completed: package_delivery
+[2026-12-28T15:51:17.164Z] INFO run_completed: delivery ready at projects/demo-full/artifacts/delivery/video.mp4
+[2026-12-28T15:51:32.203Z] INFO run_started: Full pipeline for projects/demo-full
+[2026-12-28T15:51:32.550Z] INFO pi_durable_opened: checkpoint Pi Durable em projects/demo-full/pi-durable.sqlite
+[2026-12-28T15:51:32.823Z] INFO task_skipped: research_project cache hit
+[2026-12-28T15:51:32.832Z] INFO task_skipped: draft_script cache hit
+[2026-12-28T15:51:32.845Z] INFO task_skipped: fact_check_script cache hit
+[2026-12-28T15:51:32.858Z] INFO task_skipped: create_storyboard cache hit
+[2026-12-28T15:51:32.869Z] INFO task_skipped: plan_scene_assets cache hit
+[2026-12-28T15:51:32.888Z] INFO task_skipped: produce_scene_assets cache hit
+[2026-12-28T15:51:32.904Z] INFO task_skipped: tts_narration cache hit
+[2026-12-28T15:51:32.911Z] INFO task_skipped: align_timeline cache hit
+[2026-12-28T15:51:33.027Z] INFO task_skipped: assemble_audio cache hit
+[2026-12-28T15:51:33.135Z] INFO task_skipped: prepare_remotion_assets cache hit
+[2026-12-28T15:51:33.199Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T15:51:33.278Z] INFO task_skipped: render_video cache hit
+[2026-12-28T15:51:33.325Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T15:51:33.333Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T15:51:33.360Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T15:51:33.402Z] INFO run_completed: delivery ready at projects/demo-full/artifacts/delivery/video.mp4

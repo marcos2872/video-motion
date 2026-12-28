@@ -209,3 +209,63 @@
 {"ts":"2026-12-28T15:10:50.812Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
 {"ts":"2026-12-28T15:10:50.821Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"ba2b4f00a48de22980c97a9c455787df1d5ea5038a9f0a6255b15f7cdf261a22"}
 {"ts":"2026-12-28T15:10:50.822Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4"}
+{"ts":"2026-12-28T15:35:44.474Z","level":"INFO","event":"run_started","message":"Phase 0 pipeline for projects/demo-phase0"}
+{"ts":"2026-12-28T15:35:44.806Z","level":"INFO","event":"task_skipped","message":"generate_anatomy_svg cache hit","task":"generate_anatomy_svg","input_hash":"fe3ff8b63732c2a5411e4aabca91c6f2d72a815676b302361dd56496b993c894"}
+{"ts":"2026-12-28T15:35:44.811Z","level":"INFO","event":"task_skipped","message":"build_cad_model cache hit","task":"build_cad_model","input_hash":"b85a213d2e9ff7016a155ec8a53edfd8e914209e5516094935e397adf987e3df"}
+{"ts":"2026-12-28T15:35:44.817Z","level":"INFO","event":"task_skipped","message":"generate_audio cache hit","task":"generate_audio","input_hash":"afd47e2b802d97a75ac18e7cf51eed20acd7e96e241c46beec3a066bca703af4"}
+{"ts":"2026-12-28T15:35:44.833Z","level":"INFO","event":"task_skipped","message":"prepare_scene_assets cache hit","task":"prepare_scene_assets","input_hash":"ba1778d420913b44fad42a48be41a82f7586ca9c04a7fc3fe820d27f4b06d8d3"}
+{"ts":"2026-12-28T15:35:44.950Z","level":"INFO","event":"task_started","message":"render_scene_previews attempt 5","task":"render_scene_previews","idempotency_key":"demo_phase0:render_scene_previews:dbbe88ac1c0e68e9"}
+{"ts":"2026-12-28T15:36:02.855Z","level":"INFO","event":"task_completed","message":"render_scene_previews","task":"render_scene_previews","outputs":2}
+{"ts":"2026-12-28T15:36:02.995Z","level":"INFO","event":"task_started","message":"render_video attempt 8","task":"render_video","idempotency_key":"demo_phase0:render_video:ae7642db8d5710f6"}
+{"ts":"2026-12-28T15:36:42.768Z","level":"INFO","event":"task_completed","message":"render_video","task":"render_video","outputs":3}
+{"ts":"2026-12-28T15:36:42.782Z","level":"INFO","event":"task_started","message":"run_quality_checks attempt 6","task":"run_quality_checks","idempotency_key":"demo_phase0:run_quality_checks:e791ab2bcd1f7a87"}
+{"ts":"2026-12-28T15:36:58.648Z","level":"INFO","event":"run_started","message":"Phase 0 pipeline for projects/demo-phase0"}
+{"ts":"2026-12-28T15:36:58.961Z","level":"INFO","event":"task_skipped","message":"generate_anatomy_svg cache hit","task":"generate_anatomy_svg","input_hash":"fe3ff8b63732c2a5411e4aabca91c6f2d72a815676b302361dd56496b993c894"}
+{"ts":"2026-12-28T15:36:58.965Z","level":"INFO","event":"task_skipped","message":"build_cad_model cache hit","task":"build_cad_model","input_hash":"b85a213d2e9ff7016a155ec8a53edfd8e914209e5516094935e397adf987e3df"}
+{"ts":"2026-12-28T15:36:58.971Z","level":"INFO","event":"task_skipped","message":"generate_audio cache hit","task":"generate_audio","input_hash":"afd47e2b802d97a75ac18e7cf51eed20acd7e96e241c46beec3a066bca703af4"}
+{"ts":"2026-12-28T15:36:58.992Z","level":"INFO","event":"task_skipped","message":"prepare_scene_assets cache hit","task":"prepare_scene_assets","input_hash":"ba1778d420913b44fad42a48be41a82f7586ca9c04a7fc3fe820d27f4b06d8d3"}
+{"ts":"2026-12-28T15:36:59.120Z","level":"INFO","event":"task_skipped","message":"render_scene_previews cache hit","task":"render_scene_previews","input_hash":"dbbe88ac1c0e68e9316dc20b89520503cd1ba45117263265e4b0a1e1c0f367d6"}
+{"ts":"2026-12-28T15:36:59.289Z","level":"INFO","event":"task_skipped","message":"render_video cache hit","task":"render_video","input_hash":"ae7642db8d5710f6fbb505723f412fa87e7e5c1d79347a27f52c383e7f19f0d3"}
+{"ts":"2026-12-28T15:36:59.303Z","level":"INFO","event":"task_started","message":"run_quality_checks attempt 7","task":"run_quality_checks","idempotency_key":"demo_phase0:run_quality_checks:e791ab2bcd1f7a87"}
+{"ts":"2026-12-28T15:37:01.229Z","level":"INFO","event":"task_completed","message":"run_quality_checks","task":"run_quality_checks","outputs":1}
+{"ts":"2026-12-28T15:37:01.230Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:37:01.240Z","level":"INFO","event":"task_started","message":"package_delivery attempt 8","task":"package_delivery","idempotency_key":"demo_phase0:package_delivery:7d7e65f8cdb1b6ff"}
+{"ts":"2026-12-28T15:37:01.270Z","level":"INFO","event":"task_completed","message":"package_delivery","task":"package_delivery","outputs":2}
+{"ts":"2026-12-28T15:37:01.271Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4"}
+{"ts":"2026-12-28T15:37:29.773Z","level":"INFO","event":"run_started","message":"Phase 0 pipeline for projects/demo-phase0"}
+{"ts":"2026-12-28T15:37:30.076Z","level":"INFO","event":"task_skipped","message":"generate_anatomy_svg cache hit","task":"generate_anatomy_svg","input_hash":"fe3ff8b63732c2a5411e4aabca91c6f2d72a815676b302361dd56496b993c894"}
+{"ts":"2026-12-28T15:37:30.081Z","level":"INFO","event":"task_skipped","message":"build_cad_model cache hit","task":"build_cad_model","input_hash":"b85a213d2e9ff7016a155ec8a53edfd8e914209e5516094935e397adf987e3df"}
+{"ts":"2026-12-28T15:37:30.088Z","level":"INFO","event":"task_skipped","message":"generate_audio cache hit","task":"generate_audio","input_hash":"afd47e2b802d97a75ac18e7cf51eed20acd7e96e241c46beec3a066bca703af4"}
+{"ts":"2026-12-28T15:37:30.104Z","level":"INFO","event":"task_skipped","message":"prepare_scene_assets cache hit","task":"prepare_scene_assets","input_hash":"ba1778d420913b44fad42a48be41a82f7586ca9c04a7fc3fe820d27f4b06d8d3"}
+{"ts":"2026-12-28T15:37:30.226Z","level":"INFO","event":"task_skipped","message":"render_scene_previews cache hit","task":"render_scene_previews","input_hash":"dbbe88ac1c0e68e9316dc20b89520503cd1ba45117263265e4b0a1e1c0f367d6"}
+{"ts":"2026-12-28T15:37:30.400Z","level":"INFO","event":"task_skipped","message":"render_video cache hit","task":"render_video","input_hash":"ae7642db8d5710f6fbb505723f412fa87e7e5c1d79347a27f52c383e7f19f0d3"}
+{"ts":"2026-12-28T15:37:30.413Z","level":"INFO","event":"task_skipped","message":"run_quality_checks cache hit","task":"run_quality_checks","input_hash":"e791ab2bcd1f7a87a7bf4a2a95b086e050ed7f4a3aea7e673df7aa2ddf6b0c80"}
+{"ts":"2026-12-28T15:37:30.414Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:37:30.423Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"7d7e65f8cdb1b6ff4ba09eaa6b5e265ade87331eb7a730e01f02f6157e2cbc17"}
+{"ts":"2026-12-28T15:37:30.423Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4"}
+{"ts":"2026-12-28T15:46:25.093Z","level":"INFO","event":"run_started","message":"Phase 0 pipeline for projects/demo-phase0"}
+{"ts":"2026-12-28T15:46:25.410Z","level":"INFO","event":"task_skipped","message":"generate_anatomy_svg cache hit","task":"generate_anatomy_svg","input_hash":"fe3ff8b63732c2a5411e4aabca91c6f2d72a815676b302361dd56496b993c894"}
+{"ts":"2026-12-28T15:46:25.416Z","level":"INFO","event":"task_skipped","message":"build_cad_model cache hit","task":"build_cad_model","input_hash":"b85a213d2e9ff7016a155ec8a53edfd8e914209e5516094935e397adf987e3df"}
+{"ts":"2026-12-28T15:46:25.422Z","level":"INFO","event":"task_skipped","message":"generate_audio cache hit","task":"generate_audio","input_hash":"afd47e2b802d97a75ac18e7cf51eed20acd7e96e241c46beec3a066bca703af4"}
+{"ts":"2026-12-28T15:46:25.440Z","level":"INFO","event":"task_skipped","message":"prepare_scene_assets cache hit","task":"prepare_scene_assets","input_hash":"ba1778d420913b44fad42a48be41a82f7586ca9c04a7fc3fe820d27f4b06d8d3"}
+{"ts":"2026-12-28T15:46:25.454Z","level":"INFO","event":"task_started","message":"render_scene_previews attempt 6","task":"render_scene_previews","idempotency_key":"demo_phase0:render_scene_previews:40166340783a458c"}
+{"ts":"2026-12-28T15:46:43.400Z","level":"INFO","event":"task_completed","message":"render_scene_previews","task":"render_scene_previews","outputs":2}
+{"ts":"2026-12-28T15:46:43.418Z","level":"INFO","event":"task_started","message":"render_video attempt 9","task":"render_video","idempotency_key":"demo_phase0:render_video:d927ed4336761698"}
+{"ts":"2026-12-28T15:47:23.771Z","level":"INFO","event":"task_completed","message":"render_video","task":"render_video","outputs":3}
+{"ts":"2026-12-28T15:47:23.792Z","level":"INFO","event":"task_started","message":"run_quality_checks attempt 8","task":"run_quality_checks","idempotency_key":"demo_phase0:run_quality_checks:84f4662aa4bcf9de"}
+{"ts":"2026-12-28T15:47:25.659Z","level":"INFO","event":"task_completed","message":"run_quality_checks","task":"run_quality_checks","outputs":1}
+{"ts":"2026-12-28T15:47:25.660Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:47:25.669Z","level":"INFO","event":"task_started","message":"package_delivery attempt 9","task":"package_delivery","idempotency_key":"demo_phase0:package_delivery:af4a82a35b5c8141"}
+{"ts":"2026-12-28T15:47:25.699Z","level":"INFO","event":"task_completed","message":"package_delivery","task":"package_delivery","outputs":2}
+{"ts":"2026-12-28T15:47:25.700Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4"}
+{"ts":"2026-12-28T15:51:31.641Z","level":"INFO","event":"run_started","message":"Phase 0 pipeline for projects/demo-phase0"}
+{"ts":"2026-12-28T15:51:31.990Z","level":"INFO","event":"task_skipped","message":"generate_anatomy_svg cache hit","task":"generate_anatomy_svg","input_hash":"fe3ff8b63732c2a5411e4aabca91c6f2d72a815676b302361dd56496b993c894"}
+{"ts":"2026-12-28T15:51:31.993Z","level":"INFO","event":"task_skipped","message":"build_cad_model cache hit","task":"build_cad_model","input_hash":"b85a213d2e9ff7016a155ec8a53edfd8e914209e5516094935e397adf987e3df"}
+{"ts":"2026-12-28T15:51:32.000Z","level":"INFO","event":"task_skipped","message":"generate_audio cache hit","task":"generate_audio","input_hash":"afd47e2b802d97a75ac18e7cf51eed20acd7e96e241c46beec3a066bca703af4"}
+{"ts":"2026-12-28T15:51:32.018Z","level":"INFO","event":"task_skipped","message":"prepare_scene_assets cache hit","task":"prepare_scene_assets","input_hash":"ba1778d420913b44fad42a48be41a82f7586ca9c04a7fc3fe820d27f4b06d8d3"}
+{"ts":"2026-12-28T15:51:32.034Z","level":"INFO","event":"task_skipped","message":"render_scene_previews cache hit","task":"render_scene_previews","input_hash":"40166340783a458c0acea49204fffe99a0c0eaf7a924bc62622e0587ea4b095e"}
+{"ts":"2026-12-28T15:51:32.067Z","level":"INFO","event":"task_skipped","message":"render_video cache hit","task":"render_video","input_hash":"d927ed4336761698475de34ac2babe94fc34d914c80a7446d55eb4b4ac609342"}
+{"ts":"2026-12-28T15:51:32.082Z","level":"INFO","event":"task_skipped","message":"run_quality_checks cache hit","task":"run_quality_checks","input_hash":"84f4662aa4bcf9dee3e40bafe3d96f7d9472c667a7db97ca57da35a57dfe8fcd"}
+{"ts":"2026-12-28T15:51:32.084Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T15:51:32.096Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"af4a82a35b5c814193d1998952c0ba21c543247d61d1b2cc24f5a70749c3aa26"}
+{"ts":"2026-12-28T15:51:32.097Z","level":"INFO","event":"run_completed","message":"delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4"}

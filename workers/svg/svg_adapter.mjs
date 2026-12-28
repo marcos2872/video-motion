@@ -40,11 +40,13 @@ export function generateDiagramAsset({ rootDir, projectDir, scene, sceneIndex = 
   const bullets = (scene.overlays || []).find((o) => o.type === "bullets")?.items || [];
   const titleOverlay = (scene.overlays || []).find((o) => o.type === "title")?.text || scene.title;
   const raw = buildDiagramSvg({
+    topic: project.topic,
     title: titleOverlay,
     subtitle: scene.title,
     bullets,
     eyebrow: "DIAGRAMA TÉCNICO",
     sceneNumber: String(sceneIndex + 1).padStart(2, "0"),
+    variant: sceneIndex <= 1 ? "motor" : "drive",
   });
   const sanitized = sanitizeSvg(raw);
   writeFileSync(svgPath, sanitized);

@@ -542,7 +542,7 @@ export function factCheckScript({ script, research }) {
   };
 }
 
-const MECHANISM_RE = /motor|pist[aã]o|virabrequim|biela|engrenagem|mecanismo|eixo|bomba|v[aá]lvula|cilindro|combust/i;
+const MECHANISM_RE = /pist[aã]o|virabrequim|biela|combust[aã]o|motor a combust|motor de combust|cilindro|v[aá]lvula/i;
 
 export function isMechanismTopic(project, research) {
   const text = `${project.topic} ${(research?.sources || []).map((s) => s.excerpt).join(" ")}`;
