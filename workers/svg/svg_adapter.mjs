@@ -32,9 +32,9 @@ function renderPreview(svgPath, previewPath) {
 
 export function generateDiagramAsset({ rootDir, projectDir, scene, sceneIndex = 0, project }) {
   const fileName = `${scene.scene_id}_diagram.svg`;
-  const svgPath = join(projectDir, "artifacts/svg", fileName);
-  const previewPath = join(projectDir, "artifacts/svg", `${scene.scene_id}_diagram.preview.png`);
-  const metadataPath = join(projectDir, "artifacts/metadata", `asset_${scene.scene_id}_svg.json`);
+  const svgPath = join(projectDir, "assets/svg", fileName);
+  const previewPath = join(projectDir, "assets/svg", `${scene.scene_id}_diagram.preview.png`);
+  const metadataPath = join(projectDir, "meta", `asset_${scene.scene_id}_svg.json`);
   mkdirSync(dirname(svgPath), { recursive: true });
   mkdirSync(dirname(metadataPath), { recursive: true });
   const bullets = (scene.overlays || []).find((o) => o.type === "bullets")?.items || [];

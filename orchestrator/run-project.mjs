@@ -14,17 +14,23 @@ import { loadDotEnv } from "./lib/env.mjs";
 import { hashDirectory, hashInput, sha256File } from "./lib/hash.mjs";
 import { getLlmConfig } from "./lib/llm.mjs";
 import { getBosonConfig } from "../workers/tts/boson_tts.mjs";
-import { PiDurableMirror } from "./lib/pi_durable_store.mjs";
+import { exportVideoMarkdown } from "./lib/markdown.mjs";
 import { ApprovalRequiredError, CancelledError, CostManager, createLogger, Metrics, runTask } from "./lib/runner.mjs";
 import { ProjectState } from "./lib/state.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const argIndex = process.argv.indexOf("--project");
-const PROJECT_REL = argIndex >= 0 ? process.argv[argIndex + 1] : null;
+const argIndex = process.argv.indexOf("--video") >= 0 ? process.argv.indexOf("--video") : process.argv.indexOf("--project");
+let PROJECT_REL = argIndex >= 0 ? process.argv[argIndex + 1] : null;
+if (PROJECT_REL && !existsSync(resolve(ROOT, PROJECT_REL, "project.json")) && existsSync(resolve(ROOT, "videos", PROJECT_REL, "project.json"))) {
+  PROJECT_REL = `videos/${PROJECT_REL}`;
+}
 if (!PROJECT_REL) {
-  console.error("usage: run-project.mjs --project projects/<id>");
+  console.error("usage: run-project.mjs --video videos/<id> [--until <task>]");
   process.exit(2);
 }
+const untilIndex = process.argv.indexOf("--until");
+const UNTIL = untilIndex >= 0 ? process.argv[untilIndex + 1] : null;
+const STAGE_STOP = new Error("__STAGE_STOP__");
 const PROJECT_DIR = resolve(ROOT, PROJECT_REL);
 const CAD_IMAGE = "video-motion/cad-worker:phase0";
 const CHROME = process.env.CHROME_BIN || "/usr/bin/google-chrome";
@@ -69,36 +75,35 @@ function collectEnvironment(projectDir) {
       three: pkg("three"),
       build123d: "0.15.0",
       python_cad_worker: "3.12 (python:3.12-slim)",
-      pi_durable: "1.12.0",
-      durable_backend: "Pi Durable (SQLite mirror) + JSON checkpoint",
+      harness: ".pi local harness + launcher ./pi (isolated agent dir)",
       tts_provider: process.env.BOSON_AI_KEY || process.env.BOSON_API_KEY ? "boson-higgs-tts" : "espeak-ng-container",
       boson_model: process.env.BOSON_TTS_MODEL || "higgs-tts-3.1",
       boson_voice: process.env.BOSON_TTS_VOICE || (process.env.BOSON_TTS_REF_AUDIO ? "custom-reference" : "persona:masculina (pt-BR nativo)"),
       boson_prosody: process.env.BOSON_TTS_PROSODY ?? "pitch_low",
     },
     anatomy_skill: {
-      path: "skills/anatomy",
+      path: ".pi/skills/anatomy",
       license: "MIT",
       source: "https://github.com/wheresryan22/anatomy",
-      kit_hash: hashDirectory(join(ROOT, "skills/anatomy/kit")).hash,
+      kit_hash: hashDirectory(join(ROOT, ".pi/skills/anatomy/kit")).hash,
     },
     limitations: [
       "Narração usa Boson AI Higgs TTS (ou espeak-ng como fallback offline); faixas de música são sintéticas determinísticas.",
       "Pesquisa usa agente web via pi-web-access MCP (Exa/degoog/DuckDuckGo conforme disponível) + múltiplas páginas da Wikipédia + busca de candidatos 3D no Sketchfab; allowlist permanece para fontes configuradas; pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
       "Pesquisa/fact-check por LLM é opcional; o verificador padrão é determinístico por sobreposição com as fontes.",
-      "Render local (Chromium/Remotion + FFmpeg); filas distribuídas e render em cluster ficam fora do MVP local.",
+      "Render local (Chromium/Remotion + FFmpeg); sem banco de dados nem dashboard; saída organizada em videos/<id>/.",
+      "Subagentes/skills/plugins ficam no harness local .pi/ e são carregados pelo Pi via ./pi ou pi --approve.",
     ],
   };
 }
 
 const logger = createLogger(PROJECT_DIR);
-const state = new ProjectState(join(PROJECT_DIR, "state.json"), ROOT);
+const state = new ProjectState(join(PROJECT_DIR, "meta/state.json"), ROOT);
 const metrics = new Metrics(PROJECT_DIR);
 let costManager = null;
-let mirror = null;
 
 function readStateApproval(key) {
-  const file = join(PROJECT_DIR, "approvals.json");
+  const file = join(PROJECT_DIR, "meta/approvals.json");
   if (!existsSync(file)) return false;
   try { return Boolean(JSON.parse(readFileSync(file, "utf8"))[key]); } catch { return false; }
 }
@@ -135,24 +140,14 @@ async function main() {
   costManager = new CostManager({ projectDir: PROJECT_DIR, budget: project.budget || {}, log: logger });
   logger.info("run_started", `Full pipeline for ${PROJECT_REL}`, { topic: project.topic, provider: process.env.BOSON_AI_KEY ? "boson" : "espeak" });
 
-  mirror = new PiDurableMirror({ projectDir: PROJECT_DIR, projectId: project.project_id });
-  let mirrorReady = false;
-  try {
-    await mirror.open();
-    await mirror.sync(state.state, { event: "run_started" });
-    mirrorReady = true;
-    logger.info("pi_durable_opened", `checkpoint Pi Durable em ${relative(ROOT, mirror.file)}`);
-  } catch (error) {
-    logger.warn("pi_durable_unavailable", `Mirror Pi Durable indisponível: ${error.message}`);
-  }
-  const onProgress = async (event, taskName) => {
-    if (!mirrorReady) return;
-    try { await mirror.sync(state.state, { event, task: taskName }); }
-    catch (error) { logger.warn("pi_durable_sync_failed", `${event} ${taskName}: ${error.message}`); }
+  const executeTask = async (opts) => {
+    const result = await runTask(state, logger, metrics, opts);
+    try { exportVideoMarkdown(PROJECT_DIR); } catch (error) { logger.warn("markdown_export_failed", String(error.message || error)); }
+    if (UNTIL && opts.name === UNTIL && UNTIL !== "package_delivery") throw STAGE_STOP;
+    return result;
   };
-  const executeTask = (opts) => runTask(state, logger, metrics, { ...opts, onProgress });
 
-  const envPath = join(PROJECT_DIR, "artifacts/metadata/environment.json");
+  const envPath = join(PROJECT_DIR, "meta/environment.json");
   writeJson(envPath, collectEnvironment(PROJECT_DIR));
 
   const editorialHash = () => ({
@@ -163,8 +158,8 @@ async function main() {
   });
 
   // 1. Research ---------------------------------------------------------
-  const researchPath = join(PROJECT_DIR, "artifacts/research/brief.json");
-  const snapshotDir = join(PROJECT_DIR, "artifacts/research/sources");
+  const researchPath = join(PROJECT_DIR, "meta/research.json");
+  const snapshotDir = join(PROJECT_DIR, "sources");
   await executeTask({
     name: "research_project",
     targetState: "RESEARCHING",
@@ -195,7 +190,7 @@ async function main() {
   const research = JSON.parse(readFileSync(researchPath, "utf8"));
 
   // 2. Script -----------------------------------------------------------
-  const scriptPath = join(PROJECT_DIR, "artifacts/editorial/script.json");
+  const scriptPath = join(PROJECT_DIR, "meta/script.json");
   const llmConfig = getLlmConfig(process.env);
   await executeTask({
     name: "draft_script",
@@ -225,7 +220,7 @@ async function main() {
   const script = JSON.parse(readFileSync(scriptPath, "utf8"));
 
   // 3. Fact check -------------------------------------------------------
-  const factPath = join(PROJECT_DIR, "artifacts/editorial/fact-check.json");
+  const factPath = join(PROJECT_DIR, "meta/fact-check.json");
   let factTaskOutcome = null;
   try {
     await executeTask({
@@ -258,7 +253,7 @@ async function main() {
   void factTaskOutcome;
 
   // 4. Storyboard + routing --------------------------------------------
-  const storyboardPath = join(PROJECT_DIR, "artifacts/editorial/storyboard.json");
+  const storyboardPath = join(PROJECT_DIR, "meta/storyboard.json");
   await executeTask({
     name: "create_storyboard",
     targetState: "STORYBOARDING",
@@ -298,7 +293,7 @@ async function main() {
   }
 
   // 5. Asset planning ---------------------------------------------------
-  const assetPlanPath = join(PROJECT_DIR, "artifacts/editorial/asset-plan.json");
+  const assetPlanPath = join(PROJECT_DIR, "meta/asset-plan.json");
   await executeTask({
     name: "plan_scene_assets",
     targetState: "ASSET_PLANNING",
@@ -341,7 +336,7 @@ async function main() {
   });
 
   // 6. Asset production (registry + generation/reuse) -------------------
-  const assetMetaDir = join(PROJECT_DIR, "artifacts/metadata");
+  const assetMetaDir = join(PROJECT_DIR, "meta");
   await executeTask({
     name: "produce_scene_assets",
     targetState: "ASSET_PRODUCTION",
@@ -370,8 +365,8 @@ async function main() {
         if (!plan || !["anatomy", "cad", "svg_template", "procedural_3d"].includes(plan.kind)) continue;
 
         if (plan.kind === "anatomy") {
-          const svgPath = join(PROJECT_DIR, "artifacts/svg/piston_rig.svg");
-          const previewPath = join(PROJECT_DIR, "artifacts/svg/piston_rig.preview.png");
+          const svgPath = join(PROJECT_DIR, "assets/svg/piston_rig.svg");
+          const previewPath = join(PROJECT_DIR, "assets/svg/piston_rig.preview.png");
           const metaPath = join(assetMetaDir, "asset_piston_svg.json");
           const params = {
             topic: project.topic,
@@ -387,8 +382,8 @@ async function main() {
             ]);
             const localMeta = {
               ...registry.publicMetadata(existing.asset_id),
-              source_files: ["artifacts/svg/piston_rig.svg"],
-              render_files: ["artifacts/svg/piston_rig.svg", "artifacts/svg/piston_rig.preview.png"],
+              source_files: ["assets/svg/piston_rig.svg"],
+              render_files: ["assets/svg/piston_rig.svg", "assets/svg/piston_rig.preview.png"],
             };
             writeAssetLocalMeta(localMeta, metaPath);
             outputs.push(relRoot(svgPath), relRoot(previewPath), relRoot(metaPath));
@@ -427,8 +422,8 @@ async function main() {
 
         if (plan.kind === "svg_template") {
           const fileName = `${scene.scene_id}_diagram.svg`;
-          const svgPath = join(PROJECT_DIR, "artifacts/svg", fileName);
-          const previewPath = join(PROJECT_DIR, "artifacts/svg", `${scene.scene_id}_diagram.preview.png`);
+          const svgPath = join(PROJECT_DIR, "assets/svg", fileName);
+          const previewPath = join(PROJECT_DIR, "assets/svg", `${scene.scene_id}_diagram.preview.png`);
           const metaPath = join(assetMetaDir, `asset_${scene.scene_id}_svg.json`);
           const bullets = (scene.overlays || []).find((o) => o.type === "bullets")?.items || [];
           const titleOverlay = (scene.overlays || []).find((o) => o.type === "title")?.text || scene.title;
@@ -450,8 +445,8 @@ async function main() {
             ]);
             const localMeta = {
               ...registry.publicMetadata(existing.asset_id),
-              source_files: [`artifacts/svg/${fileName}`],
-              render_files: [`artifacts/svg/${fileName}`, `artifacts/svg/${scene.scene_id}_diagram.preview.png`],
+              source_files: [`assets/svg/${fileName}`],
+              render_files: [`assets/svg/${fileName}`, `assets/svg/${scene.scene_id}_diagram.preview.png`],
             };
             writeAssetLocalMeta(localMeta, metaPath);
             outputs.push(relRoot(svgPath), relRoot(previewPath), relRoot(metaPath));
@@ -488,7 +483,7 @@ async function main() {
 
         if (plan.kind === "procedural_3d") {
           const fileName = `${scene.scene_id}_3d.json`;
-          const specPath = join(PROJECT_DIR, "artifacts/procedural", fileName);
+          const specPath = join(PROJECT_DIR, "assets/procedural", fileName);
           const metaPath = join(assetMetaDir, `asset_${scene.scene_id}_p3d.json`);
           const lineage = `asset_${scene.scene_id}_p3d`;
           const params = {
@@ -564,7 +559,7 @@ async function main() {
           const cadSpec = JSON.parse(readFileSync(join(PROJECT_DIR, "cad-spec.json"), "utf8"));
           const errors = validateCadSpec(cadSpec);
           if (errors.length) throw new Error(errors.join("; "));
-          const cadDir = join(PROJECT_DIR, "artifacts/cad");
+          const cadDir = join(PROJECT_DIR, "assets/cad");
           const stepPath = join(cadDir, "piston_rig.step");
           const glbPath = join(cadDir, "piston_rig.glb");
           const reportPath = join(cadDir, "report.json");
@@ -587,8 +582,8 @@ async function main() {
             ]);
             const localMeta = {
               ...registry.publicMetadata(existing.asset_id),
-              source_files: ["artifacts/cad/piston_rig.step", "artifacts/cad/report.json"],
-              render_files: ["artifacts/cad/piston_rig.glb"],
+              source_files: ["assets/cad/piston_rig.step", "assets/cad/report.json"],
+              render_files: ["assets/cad/piston_rig.glb"],
             };
             writeAssetLocalMeta(localMeta, metaPath);
             const localReport = JSON.parse(readFileSync(reportPath, "utf8"));
@@ -613,8 +608,8 @@ async function main() {
               asset_type: "cad_3d",
               source_method: "generated",
               source_project: project.project_id,
-              source_files: ["artifacts/cad/piston_rig.step"],
-              render_files: ["artifacts/cad/piston_rig.glb"],
+              source_files: ["assets/cad/piston_rig.step"],
+              render_files: ["assets/cad/piston_rig.glb"],
               units: "mm",
               tags: cadTags,
               subject: project.topic,
@@ -669,9 +664,9 @@ async function main() {
   });
 
   // 7. TTS narration ----------------------------------------------------
-  const narDir = join(PROJECT_DIR, "artifacts/narration");
+  const narDir = join(PROJECT_DIR, "audio");
   const timingsPath = join(narDir, "sentences/timings.json");
-  const narrationMetaPath = join(PROJECT_DIR, "artifacts/metadata/narration.json");
+  const narrationMetaPath = join(PROJECT_DIR, "meta/narration.json");
   const bosonSafeConfig = (() => {
     try {
       const cfg = getBosonConfig(process.env);
@@ -748,7 +743,7 @@ async function main() {
   });
 
   // 8. Timeline alignment + subtitles ----------------------------------
-  const timelinePath = join(PROJECT_DIR, "artifacts/editorial/timeline.json");
+  const timelinePath = join(PROJECT_DIR, "meta/timeline.json");
   const timings = JSON.parse(readFileSync(timingsPath, "utf8"));
   await executeTask({
     name: "align_timeline",
@@ -787,7 +782,7 @@ async function main() {
 
   // 9. Audio assembly ---------------------------------------------------
   const timeline = JSON.parse(readFileSync(timelinePath, "utf8"));
-  const audioMetaPath = join(PROJECT_DIR, "artifacts/metadata/audio_mix.json");
+  const audioMetaPath = join(PROJECT_DIR, "meta/audio_mix.json");
   await executeTask({
     name: "assemble_audio",
     targetState: "SCENE_RENDERING",
@@ -835,7 +830,7 @@ async function main() {
     inputs: {
       project: sha256File(join(PROJECT_DIR, "project.json")),
       timeline: sha256File(timelinePath),
-      captions: sha256File(join(PROJECT_DIR, "artifacts/subtitles/captions.json")),
+      captions: sha256File(join(PROJECT_DIR, "audio/captions.json")),
       mix: sha256File(join(narDir, "mix.wav")),
       remotion: remotionSourceHash(),
     },
@@ -852,7 +847,7 @@ async function main() {
         const sp = { ...scene };
         const plan = scene.asset_plan || {};
         if (plan.kind === "anatomy") {
-          const src = join(PROJECT_DIR, "artifacts/svg/piston_rig.svg");
+          const src = join(PROJECT_DIR, "assets/svg/piston_rig.svg");
           const dest = join(pubBase, "svg/piston_rig.svg");
           copyFileSync(src, dest);
           sp.svgAsset = `assets/${pid}/svg/piston_rig.svg`;
@@ -860,7 +855,7 @@ async function main() {
           outputs.push(relRoot(dest));
         } else if (plan.kind === "svg_template") {
           const name = `${scene.scene_id}_diagram.svg`;
-          const src = join(PROJECT_DIR, "artifacts/svg", name);
+          const src = join(PROJECT_DIR, "assets/svg", name);
           const dest = join(pubBase, "svg", name);
           copyFileSync(src, dest);
           sp.svgAsset = `assets/${pid}/svg/${name}`;
@@ -868,7 +863,7 @@ async function main() {
           outputs.push(relRoot(dest));
         } else if (plan.kind === "cad") {
           const dest = join(pubBase, "cad/piston_rig.glb");
-          copyFileSync(join(PROJECT_DIR, "artifacts/cad/piston_rig.glb"), dest);
+          copyFileSync(join(PROJECT_DIR, "assets/cad/piston_rig.glb"), dest);
           sp.cadAsset = `assets/${pid}/cad/piston_rig.glb`;
           outputs.push(relRoot(dest));
         }
@@ -877,7 +872,7 @@ async function main() {
       const mixDest = join(pubBase, "audio/mix.wav");
       copyFileSync(join(narDir, "mix.wav"), mixDest);
       outputs.push(relRoot(mixDest));
-      const captions = JSON.parse(readFileSync(join(PROJECT_DIR, "artifacts/subtitles/captions.json"), "utf8")).captions;
+      const captions = JSON.parse(readFileSync(join(PROJECT_DIR, "audio/captions.json"), "utf8")).captions;
       const activeProject = {
         project_id: pid,
         topic: project.topic,
@@ -910,9 +905,9 @@ async function main() {
       .filter(Boolean)
       .map((assetPath) => [assetPath, sha256File(join(publicRoot, assetPath))]),
   });
-  const previews = activeProject.scenes.map((s) => join(PROJECT_DIR, "artifacts/previews", `${s.scene_id}.png`));
-  const rawVideo = join(PROJECT_DIR, "artifacts/renders/project_raw.mp4");
-  const finalVideo = join(PROJECT_DIR, "artifacts/delivery/video.mp4");
+  const previews = activeProject.scenes.map((s) => join(PROJECT_DIR, "frames", `${s.scene_id}.png`));
+  const rawVideo = join(PROJECT_DIR, "renders/project_raw.mp4");
+  const finalVideo = join(PROJECT_DIR, "video.mp4");
 
   // 11. Scene previews --------------------------------------------------
   await executeTask({
@@ -927,7 +922,7 @@ async function main() {
     },
     fn: async () => {
       const remotionBin = join(remotionAppDir, "node_modules/.bin/remotion");
-      mkdirSync(join(PROJECT_DIR, "artifacts/previews"), { recursive: true });
+      mkdirSync(join(PROJECT_DIR, "frames"), { recursive: true });
       for (const [index, scene] of activeProject.scenes.entries()) {
         const frame = Math.round(scene.start_frame + scene.duration_frames * 0.55);
         rmSync(previews[index], { force: true });
@@ -942,7 +937,7 @@ async function main() {
   });
 
   // 12. Video render ----------------------------------------------------
-  const renderMetaPath = join(PROJECT_DIR, "artifacts/metadata/render.json");
+  const renderMetaPath = join(PROJECT_DIR, "meta/render.json");
   await executeTask({
     name: "render_video",
     targetState: "EDITING",
@@ -1023,7 +1018,7 @@ async function main() {
       return [relRoot(path)];
     },
   });
-  const qualityReport = JSON.parse(readFileSync(join(PROJECT_DIR, "artifacts/delivery/quality-report.json"), "utf8"));
+  const qualityReport = JSON.parse(readFileSync(join(PROJECT_DIR, "meta/quality-report.json"), "utf8"));
   logger.info("quality_gate", `score=${qualityReport.score} passed=${qualityReport.passed}`, { score: qualityReport.score, passed: qualityReport.passed, critical_failures: qualityReport.critical_failures });
   if (!qualityReport.passed) {
     state.setState("BLOCKED", "quality gate failed");
@@ -1040,15 +1035,12 @@ async function main() {
     inputs: {
       package_version: "3",
       final: sha256File(finalVideo),
-      quality: sha256File(join(PROJECT_DIR, "artifacts/delivery/quality-report.json")),
+      quality: sha256File(join(PROJECT_DIR, "meta/quality-report.json")),
       project: sha256File(join(PROJECT_DIR, "project.json")),
       timeline: sha256File(timelinePath),
     },
     fn: async () => {
-      const manifestPath = join(PROJECT_DIR, "artifacts/delivery/package-manifest.json");
-      const reportMdPath = join(PROJECT_DIR, "artifacts/delivery/report.md");
-      copyFileSync(join(PROJECT_DIR, "artifacts/subtitles/captions.srt"), join(PROJECT_DIR, "artifacts/delivery/captions.srt"));
-      copyFileSync(join(PROJECT_DIR, "artifacts/subtitles/captions.vtt"), join(PROJECT_DIR, "artifacts/delivery/captions.vtt"));
+      const manifestPath = join(PROJECT_DIR, "meta/manifest.json");
       const currentProject = JSON.parse(readFileSync(join(PROJECT_DIR, "project.json"), "utf8"));
       const factCheck = JSON.parse(readFileSync(factPath, "utf8"));
       const research = JSON.parse(readFileSync(researchPath, "utf8"));
@@ -1061,16 +1053,21 @@ async function main() {
         ["video", finalVideo],
         ["audio_mix", join(narDir, "mix.wav")],
         ["narration", join(narDir, "narration.wav")],
-        ["subtitles_srt", join(PROJECT_DIR, "artifacts/delivery/captions.srt")],
-        ["subtitles_vtt", join(PROJECT_DIR, "artifacts/delivery/captions.vtt")],
-        ["quality_report", join(PROJECT_DIR, "artifacts/delivery/quality-report.json")],
+        ["subtitles_srt", join(PROJECT_DIR, "audio/captions.srt")],
+        ["subtitles_vtt", join(PROJECT_DIR, "audio/captions.vtt")],
+        ["quality_report", join(PROJECT_DIR, "meta/quality-report.json")],
+        ["quality_md", join(PROJECT_DIR, "quality.md")],
         ["research_brief", researchPath],
+        ["research_md", join(PROJECT_DIR, "research.md")],
         ["script", scriptPath],
+        ["script_md", join(PROJECT_DIR, "script.md")],
         ["fact_check", factPath],
+        ["fact_check_md", join(PROJECT_DIR, "fact-check.md")],
         ["storyboard", storyboardPath],
+        ["storyboard_md", join(PROJECT_DIR, "storyboard.md")],
         ...previews.map((p, i) => [`preview_${i + 1}`, p]),
-        ...(existsSync(join(PROJECT_DIR, "artifacts/cad/piston_rig.step")) ? [["cad_step", join(PROJECT_DIR, "artifacts/cad/piston_rig.step")], ["cad_glb", join(PROJECT_DIR, "artifacts/cad/piston_rig.glb")], ["cad_report", join(PROJECT_DIR, "artifacts/cad/report.json")]] : []),
-        ...(existsSync(join(PROJECT_DIR, "artifacts/svg/piston_rig.svg")) ? [["svg_piston_rig", join(PROJECT_DIR, "artifacts/svg/piston_rig.svg")], ["svg_piston_preview", join(PROJECT_DIR, "artifacts/svg/piston_rig.preview.png")]] : []),
+        ...(existsSync(join(PROJECT_DIR, "assets/cad/piston_rig.step")) ? [["cad_step", join(PROJECT_DIR, "assets/cad/piston_rig.step")], ["cad_glb", join(PROJECT_DIR, "assets/cad/piston_rig.glb")], ["cad_report", join(PROJECT_DIR, "assets/cad/report.json")]] : []),
+        ...(existsSync(join(PROJECT_DIR, "assets/svg/piston_rig.svg")) ? [["svg_piston_rig", join(PROJECT_DIR, "assets/svg/piston_rig.svg")], ["svg_piston_preview", join(PROJECT_DIR, "assets/svg/piston_rig.preview.png")]] : []),
       ].filter(([, p]) => existsSync(p));
       const manifest = {
         schema_version: "1.0",
@@ -1095,43 +1092,20 @@ async function main() {
         fact_check: factCheck.summary,
         narration,
         audio: audioMeta,
-        subtitles: { srt: "artifacts/subtitles/captions.srt", vtt: "artifacts/subtitles/captions.vtt", count: timeline.captions.length },
+        subtitles: { srt: "audio/captions.srt", vtt: "audio/captions.vtt", count: timeline.captions.length },
         scenes: currentProject.scenes.map((s) => ({
           scene_id: s.scene_id, title: s.title, duration_frames: s.duration_frames,
           visual_strategy: s.visual_strategy, router_decision: s.router_decision, assets: s.assets,
         })),
-        quality: { score: qualityReport.score, passed: qualityReport.passed, failures: qualityReport.failures, report: relRoot(join(PROJECT_DIR, "artifacts/delivery/quality-report.json")) },
+        quality: { score: qualityReport.score, passed: qualityReport.passed, failures: qualityReport.failures, report: relRoot(join(PROJECT_DIR, "meta/quality-report.json")) },
         costs: costManager.summary(),
         metrics: metrics.data,
         environment: env,
         timeline: { total_frames: timeline.total_frames, total_seconds: timeline.total_seconds, scene_timings: timeline.scene_timings },
       };
       writeJson(manifestPath, manifest);
-      const md = `# Relatório de entrega — ${project.project_id}\n\n` +
-        `**Tema:** ${project.topic}\n\n` +
-        `**Status:** COMPLETED — ${currentProject.video.width}×${currentProject.video.height}, ${currentProject.video.fps} fps, ${timeline.total_seconds}s (${timeline.total_frames} frames)\n\n` +
-        `**Quality gate:** ${qualityReport.passed ? "APROVADO" : "REPROVADO"} — score ${qualityReport.score}/100\n\n` +
-        `## Fontes\n\n` +
-        research.sources.map((s) => `- [${s.title}](${s.url}) — ${s.author_or_org || "fonte"} · acessado em ${s.accessed_at} · licença: ${s.license?.type || "n/d"}\n  > ${String(s.excerpt).slice(0, 220).replace(/\n/g, " ")}…`).join("\n") + `\n\n` +
-        `## Fact-check\n\n` +
-        `- ${factCheck.summary.total} afirmações: ${factCheck.summary.supported} apoiadas, ${factCheck.summary.partially_supported} parcialmente apoiadas, ${factCheck.summary.unsupported} sem suporte, ${factCheck.summary.disputed} disputadas\n` +
-        `- Bloqueante: ${factCheck.blocked ? "sim" : "não"}\n\n` +
-        `## Roteiro e cenas\n\n` +
-        script.sections.map((s, i) => `### ${i + 1}. ${s.title} (${s.role})\n\n${s.narration}\n`).join("\n") + `\n` +
-        `| Cena | Estratégia | Roteador (score) | Duração |\n|---|---|---|---|\n` +
-        currentProject.scenes.map((s) => `| ${s.scene_id} — ${s.title} | ${s.visual_strategy} | ${s.router_decision?.score} | ${s.duration_frames} frames |`).join("\n") + `\n\n` +
-        `## Assets e licenças\n\n| Asset | Tipo | Licença | Comercial | Atribuição | Hash |\n|---|---|---|---|---|---|\n` +
-        assets.map((a) => `| ${a.asset_id} | ${a.asset_type} | ${a.license?.type} | ${a.license?.commercial_use_allowed} | ${a.license?.attribution_required} | ${String(a.hash).slice(0, 23)}… |`).join("\n") + `\n\n` +
-        `## Narração e legendas\n\n` +
-        `- Provider: ${narration.provider} · engine ${narration.engine} · voz ${narration.voice} · ${narration.total_sentences} frases · ${narration.total_duration_seconds}s\n` +
-        `- Legendas: ${timeline.captions.length} sentenças em SRT/VTT sincronizadas\n` +
-        `- Mix: ducking=${audioMeta.ducking}, mean=${audioMeta.stats.mean_volume_db} dB, peak=${audioMeta.stats.peak_level_db} dB\n\n` +
-        `## Quality gate\n\n` +
-        qualityReport.checks.map((c) => `- ${c.ok ? "PASS" : "FAIL"} \`${c.id}\` — ${c.detail}`).join("\n") + `\n\n` +
-        `## Custos e métricas\n\n\`\`\`json\n${JSON.stringify({ costs: manifest.costs, metrics: { task_runs: metrics.data.task_runs, retries: metrics.data.retries, cache_hits: metrics.data.cache_hits, render_ms: metrics.data.render_ms, render_ms_per_frame: metrics.data.render_ms_per_frame } }, null, 2)}\n\`\`\`\n\n` +
-        `## Limitações\n\n${env.limitations.map((l) => `- ${l}`).join("\n")}\n`;
-      writeFileSync(reportMdPath, md);
-      return [relRoot(manifestPath), relRoot(reportMdPath)];
+      exportVideoMarkdown(PROJECT_DIR);
+      return [relRoot(manifestPath), relRoot(join(PROJECT_DIR, "README.md")), relRoot(join(PROJECT_DIR, "quality.md"))];
     },
   });
 
@@ -1141,14 +1115,16 @@ async function main() {
   state.setState("COMPLETED", "project delivery packaged");
   costManager.write();
   metrics.save();
-  if (mirrorReady) {
-    try { await mirror.sync(state.state, { event: "run_completed" }); } catch { /* best effort */ }
-    await mirror.close();
-  }
+  exportVideoMarkdown(PROJECT_DIR);
   logger.info("run_completed", `delivery ready at ${relRoot(finalVideo)}`);
 }
 
 main().catch(async (error) => {
+  if (error === STAGE_STOP) {
+    try { costManager?.write(); metrics.save(); exportVideoMarkdown(PROJECT_DIR); } catch { /* ignore */ }
+    logger.info("stage_completed", `parou em ${UNTIL}`);
+    return;
+  }
   logger.error("run_failed", String(error.stack || error));
   try {
     if (!(error instanceof CancelledError) && !(error instanceof ApprovalRequiredError)) {
@@ -1159,6 +1135,5 @@ main().catch(async (error) => {
     }
   } catch { /* ignore */ }
   try { costManager?.write(); metrics.save(); } catch { /* ignore */ }
-  try { if (mirror) await mirror.close(); } catch { /* ignore */ }
   process.exitCode = 1;
 });

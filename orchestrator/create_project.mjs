@@ -3,6 +3,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defaultCadSpec, normalizeVisualMode, validateProjectSpec } from "../packages/contracts/index.mjs";
 import { loadDotEnv } from "./lib/env.mjs";
+import { exportVideoMarkdown } from "./lib/markdown.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -84,9 +85,9 @@ export function normalizeProjectInput(raw = {}, projectId = null) {
 export function createProject({ rootDir = ROOT, projectId = null, input = {}, env = process.env, overwrite = false } = {}) {
   loadDotEnv(rootDir);
   const { project, input: normalizedInput } = normalizeProjectInput(input, projectId);
-  const projectDir = join(rootDir, "projects", project.project_id);
+  const projectDir = join(rootDir, "videos", project.project_id);
   if (existsSync(join(projectDir, "project.json")) && !overwrite) {
-    throw new Error(`Projeto já existe: ${project.project_id}`);
+    throw new Error(`Vídeo já existe: ${project.project_id}`);
   }
   const errors = validateProjectSpec(project);
   if (errors.length) throw new Error(`ProjectSpec inválido: ${errors.join("; ")}`);
@@ -97,6 +98,7 @@ export function createProject({ rootDir = ROOT, projectId = null, input = {}, en
   if (!existsSync(cadSpecPath) || overwrite) {
     writeFileSync(cadSpecPath, JSON.stringify(defaultCadSpec(project.project_id, project.topic), null, 2) + "\n");
   }
+  exportVideoMarkdown(projectDir);
   return { project, input: normalizedInput, projectDir };
 }
 
@@ -119,7 +121,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         autonomy: get("autonomy") || undefined,
         resolution: get("resolution") || undefined,
         fps: get("fps") ? Number(get("fps")) : undefined,
-        visual_mode: get("visual-mode") || undefined,
+        visual_mode: get("visual-mode") || get("mode") || undefined,
         budget_limit: get("budget") ? Number(get("budget")) : undefined,
       },
     });

@@ -2,3 +2,5 @@
 node_modules/
 *.tmp
 .DS_Store
+.pi/pi-isolated/
+.pi/sessions/

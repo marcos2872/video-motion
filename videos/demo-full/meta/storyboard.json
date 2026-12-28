@@ -1,0 +1,336 @@
+{
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "narration_segment_id": "voice_001",
+      "narration_text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "narration_sentences": [
+        "Vamos entender como funciona um motor a combustão em etapas simples."
+      ],
+      "duration_frames": 169,
+      "learning_objective": "Apresentar o tema: Como funciona um motor a combustão",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "hook"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Como funciona um motor a combustão"
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "O princípio",
+      "narration_segment_id": "voice_002",
+      "narration_text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "narration_sentences": [
+        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica."
+      ],
+      "duration_frames": 298,
+      "learning_objective": "Explicar: Os fundamentos",
+      "visual_strategy": "anatomy_isometric",
+      "assets": [
+        "asset_piston_svg"
+      ],
+      "asset_plan": {
+        "kind": "anatomy",
+        "generator": "piston_rig",
+        "asset_id": "asset_piston_svg"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Os fundamentos"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Energia",
+            "Proveniente",
+            "Transforma"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor de combustão interna · Pistão"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "anatomy_isometric",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "Como as partes trabalham",
+      "narration_segment_id": "voice_003",
+      "narration_text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+      "narration_sentences": [
+        "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
+        "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor)."
+      ],
+      "duration_frames": 584,
+      "learning_objective": "Explicar: Na prática",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_piston_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "piston_rig",
+        "asset_id": "asset_piston_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "piston-cycle-v1",
+        "duration_frames": 584,
+        "fps": 30,
+        "components": {
+          "crankshaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 720
+          },
+          "piston": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          },
+          "connecting_rod": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.4,
+            0.55
+          ],
+          "end": [
+            0.5,
+            0.38,
+            0.65
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Na prática"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Combustão",
+            "Externa",
+            "Motor"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor de combustão interna · Pistão"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_002",
+        "claim_003"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "Resumo",
+      "narration_segment_id": "voice_004",
+      "narration_text": "Agora você já pode explicar o princípio por trás do tema. Revise os pontos principais e note como cada etapa se conecta.",
+      "narration_sentences": [
+        "Agora você já pode explicar o princípio por trás do tema.",
+        "Revise os pontos principais e note como cada etapa se conecta."
+      ],
+      "duration_frames": 326,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "outro"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Pontos principais"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Combustão",
+            "Motor",
+            "Energia"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "scene_id": "scene_001",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_002",
+      "strategy": "anatomy_isometric",
+      "score": 0.838,
+      "constraint": "components_preferred",
+      "candidates": [
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.838
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8115
+        },
+        {
+          "strategy": "cad_3d",
+          "score": 0.739
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (components_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_003",
+      "strategy": "cad_3d",
+      "score": 0.751,
+      "constraint": "mandatory_geometry",
+      "candidates": [
+        {
+          "strategy": "cad_3d",
+          "score": 0.751
+        },
+        {
+          "strategy": "hybrid_svg_3d",
+          "score": 0.724
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (mandatory_geometry); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_004",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    }
+  ],
+  "mechanism": true,
+  "visual_kind": "piston",
+  "visual_mode": "mixed"
+}

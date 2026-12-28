@@ -97,14 +97,14 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
     return ok;
   };
 
-  const timeline = JSON.parse(readFileSync(join(projectDir, "artifacts/editorial/timeline.json"), "utf8"));
+  const timeline = JSON.parse(readFileSync(join(projectDir, "meta/timeline.json"), "utf8"));
   const totalSeconds = timeline.total_seconds;
 
   // --- factual / sources ----------------------------------------------
-  const factCheckPath = join(projectDir, "artifacts/editorial/fact-check.json");
+  const factCheckPath = join(projectDir, "meta/fact-check.json");
   const factCheck = existsSync(factCheckPath) ? JSON.parse(readFileSync(factCheckPath, "utf8")) : null;
-  const research = JSON.parse(readFileSync(join(projectDir, "artifacts/research/brief.json"), "utf8"));
-  const script = JSON.parse(readFileSync(join(projectDir, "artifacts/editorial/script.json"), "utf8"));
+  const research = JSON.parse(readFileSync(join(projectDir, "meta/research.json"), "utf8"));
+  const script = JSON.parse(readFileSync(join(projectDir, "meta/script.json"), "utf8"));
   let factApproved = false;
   try {
     const approvals = existsSync(join(projectDir, "approvals.json")) ? JSON.parse(readFileSync(join(projectDir, "approvals.json"), "utf8")) : {};
@@ -117,8 +117,8 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
   add("script_sections_valid", script.sections.length >= 2 && script.sections.every((s) => s.narration && s.narration.length > 10), `${script.sections.length} seções de roteiro`, { group: "clarity" });
 
   // --- subtitles ------------------------------------------------------
-  const srtPath = join(projectDir, "artifacts/subtitles/captions.srt");
-  const vttPath = join(projectDir, "artifacts/subtitles/captions.vtt");
+  const srtPath = join(projectDir, "audio/captions.srt");
+  const vttPath = join(projectDir, "audio/captions.vtt");
   const srtEntries = existsSync(srtPath) ? parseSrt(readFileSync(srtPath, "utf8")) : [];
   const vttExists = existsSync(vttPath) && readFileSync(vttPath, "utf8").startsWith("WEBVTT");
   const captionsOk =
@@ -127,13 +127,13 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
     srtEntries.every((e) => e.start !== null && e.end > e.start && e.end <= totalSeconds + 0.05) &&
     srtEntries.every((e, i) => i === 0 || e.start >= srtEntries[i - 1].end - 0.02);
   add("subtitles_valid", captionsOk, `${srtEntries.length} legendas SRT/VTT sincronizadas dentro de ${totalSeconds}s`, { critical: true, group: "clarity" });
-  const captionsJson = JSON.parse(readFileSync(join(projectDir, "artifacts/subtitles/captions.json"), "utf8"));
+  const captionsJson = JSON.parse(readFileSync(join(projectDir, "audio/captions.json"), "utf8"));
   add("captions_cover_narration", captionsJson.captions.length === timeline.captions.length, `${captionsJson.captions.length}/${timeline.captions.length} sentenças`, { group: "clarity" });
 
   // --- SVG assets -----------------------------------------------------
   const plannedAssets = (project.scenes || []).flatMap((s) => (s.asset_plan && s.asset_plan.kind ? [s.asset_plan.kind] : []));
   const requiresSvg = plannedAssets.some((kind) => ["anatomy", "svg_template"].includes(kind));
-  const svgDir = join(projectDir, "artifacts/svg");
+  const svgDir = join(projectDir, "assets/svg");
   const svgFiles = existsSync(svgDir) ? readdirSync(svgDir).filter((f) => f.endsWith(".svg")).sort() : [];
   const svgResults = [];
   let allSvgValid = svgFiles.length > 0 || !requiresSvg;
@@ -158,15 +158,15 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
   const requiresCad = plannedAssets.includes("cad");
   let cadOk = true;
   let cadDetail = "n/a (nenhuma cena CAD)";
-  const cadReportPath = join(projectDir, "artifacts/cad/report.json");
+  const cadReportPath = join(projectDir, "assets/cad/report.json");
   if (requiresCad) {
     if (!existsSync(cadReportPath)) {
       cadOk = false;
       cadDetail = "report.json ausente";
     } else {
       const report = JSON.parse(readFileSync(cadReportPath, "utf8"));
-      const stepOk = existsSync(join(projectDir, "artifacts/cad/piston_rig.step")) && readFileSync(join(projectDir, "artifacts/cad/piston_rig.step"), "utf8").includes("ISO-10303-21");
-      const glbPath = join(projectDir, "artifacts/cad/piston_rig.glb");
+      const stepOk = existsSync(join(projectDir, "assets/cad/piston_rig.step")) && readFileSync(join(projectDir, "assets/cad/piston_rig.step"), "utf8").includes("ISO-10303-21");
+      const glbPath = join(projectDir, "assets/cad/piston_rig.glb");
       let glbOk = false;
       if (existsSync(glbPath)) {
         const buf = readFileSync(glbPath);
@@ -181,7 +181,7 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
   add("cad_assets_valid", cadOk, cadDetail, { critical: requiresCad, group: "assets" });
 
   // --- asset metadata, licenses, hashes, registry ---------------------
-  const metadataDir = join(projectDir, "artifacts/metadata");
+  const metadataDir = join(projectDir, "meta");
   const assetMetaFiles = existsSync(metadataDir) ? readdirSync(metadataDir).filter((f) => /^asset_.*\.json$/.test(f)).sort() : [];
   const registryPath = join(rootDir, "asset-library/index.json");
   const registry = existsSync(registryPath) ? JSON.parse(readFileSync(registryPath, "utf8")) : { assets: {} };
@@ -210,8 +210,8 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
   add("registry_approved", registryOk, JSON.stringify(assetDetails.map(({ asset_id, registryOk }) => ({ asset_id, registryOk }))), { critical: true, group: "assets" });
 
   // --- audio ----------------------------------------------------------
-  const mixPath = join(projectDir, "artifacts/narration/mix.wav");
-  const narrationPath = join(projectDir, "artifacts/narration/narration.wav");
+  const mixPath = join(projectDir, "audio/mix.wav");
+  const narrationPath = join(projectDir, "audio/narration.wav");
   const mixStats = existsSync(mixPath) ? audioStats(mixPath) : null;
   const narrationStats = existsSync(narrationPath) ? audioStats(narrationPath) : null;
   const audioNotSilent = Boolean(mixStats && narrationStats && mixStats.mean_volume_db > -40 && narrationStats.mean_volume_db > -45);
@@ -240,7 +240,7 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
     let detail = "motion graphics";
     if (plan.kind === "svg_template" || plan.kind === "anatomy") {
       const file = plan.kind === "anatomy" ? "piston_rig.svg" : `${scene.scene_id}_diagram.svg`;
-      const svgPath = join(projectDir, "artifacts/svg", file);
+      const svgPath = join(projectDir, "assets/svg", file);
       ok = existsSync(svgPath) && readFileSync(svgPath, "utf8").includes('data-anim="');
       detail = ok ? `${file} animado` : `${file} sem data-anim`;
     } else if (plan.kind === "cad" || plan.kind === "procedural_3d" || scene.visual_strategy === "procedural_webgl") {
@@ -333,7 +333,7 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
     claims: factCheck?.claims || [],
     sources: research.sources,
     assets: assetDetails,
-    subtitles: { count: srtEntries.length, srt: "artifacts/subtitles/captions.srt", vtt: "artifacts/subtitles/captions.vtt" },
+    subtitles: { count: srtEntries.length, srt: "audio/captions.srt", vtt: "audio/captions.vtt" },
     audio: { mix: mixStats, narration: narrationStats },
     video: videoInfo,
     video_frames: framesStats,
@@ -341,7 +341,7 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
     timeline: { total_frames: timeline.total_frames, total_seconds: totalSeconds },
     evaluated_at: new Date().toISOString(),
   };
-  const out = join(projectDir, "artifacts/delivery/quality-report.json");
+  const out = join(projectDir, "meta/quality-report.json");
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, JSON.stringify(report, null, 2) + "\n");
   return { report, path: out };

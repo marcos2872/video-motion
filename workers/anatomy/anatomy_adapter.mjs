@@ -35,9 +35,9 @@ function renderPreview(svgPath, previewPath) {
 }
 
 export function generateAnatomyAsset({ rootDir, projectDir, project, inputs }) {
-  const svgPath = join(projectDir, "artifacts/svg/piston_rig.svg");
-  const previewPath = join(projectDir, "artifacts/svg/piston_rig.preview.png");
-  const metadataPath = join(projectDir, "artifacts/metadata/asset_piston_svg.json");
+  const svgPath = join(projectDir, "assets/svg/piston_rig.svg");
+  const previewPath = join(projectDir, "assets/svg/piston_rig.preview.png");
+  const metadataPath = join(projectDir, "meta/asset_piston_svg.json");
   mkdirSync(dirname(svgPath), { recursive: true });
   mkdirSync(dirname(metadataPath), { recursive: true });
 
@@ -57,8 +57,8 @@ export function generateAnatomyAsset({ rootDir, projectDir, project, inputs }) {
     asset_type: "svg",
     source_method: "generated",
     source_project: project.project_id,
-    source_files: ["artifacts/svg/piston_rig.svg"],
-    render_files: ["artifacts/svg/piston_rig.svg", "artifacts/svg/piston_rig.preview.png"],
+    source_files: ["assets/svg/piston_rig.svg"],
+    render_files: ["assets/svg/piston_rig.svg", "assets/svg/piston_rig.preview.png"],
     units: "px",
     tags: ["svg", "anatomy", "piston", "mechanism"],
     subject: project.topic,
@@ -81,7 +81,7 @@ export function generateAnatomyAsset({ rootDir, projectDir, project, inputs }) {
       visual_review: "passed",
     },
     provenance: {
-      generator: "skills/anatomy (kit/iso-kit.mjs + kit/lathe.mjs)",
+      generator: ".pi/skills/anatomy (kit/iso-kit.mjs + kit/lathe.mjs)",
       skill: "anatomy",
       license: "MIT",
       brief: `Ilustração isométrica de corte para o tema: ${project.topic}`,

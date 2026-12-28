@@ -9,7 +9,7 @@ import { ProjectState } from "../../orchestrator/lib/state.mjs";
 
 function setup() {
   const root = mkdtempSync(join(tmpdir(), "vmf-resume-"));
-  const projectDir = join(root, "projects/p");
+  const projectDir = join(root, "videos/p");
   mkdirSync(projectDir, { recursive: true });
   const state = new ProjectState(join(projectDir, "state.json"), root);
   state.setProject("p");
@@ -31,7 +31,7 @@ test("interrupted task retries, persists outputs and resumes without duplicating
     const outB = join(projectDir, "b.txt");
     const taskA = {
       name: "task_a", targetState: "RESEARCHING", projectDir, inputs: { x: 1 },
-      fn: async () => { calls.a += 1; writeFileSync(outA, "A"); return ["projects/p/a.txt"]; },
+      fn: async () => { calls.a += 1; writeFileSync(outA, "A"); return ["videos/p/a.txt"]; },
     };
     const taskB = {
       name: "task_b", targetState: "SCRIPTING", projectDir, inputs: { y: 2 }, maxAttempts: 2,
@@ -39,7 +39,7 @@ test("interrupted task retries, persists outputs and resumes without duplicating
         calls.b += 1;
         if (calls.b === 1) throw new Error("simulated crash");
         writeFileSync(outB, "B");
-        return ["projects/p/b.txt"];
+        return ["videos/p/b.txt"];
       },
     };
     await runTask(state, logger, metrics, taskA);

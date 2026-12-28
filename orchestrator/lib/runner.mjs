@@ -45,7 +45,7 @@ export function readEvents(projectDir, limit = 500) {
 
 export class CostManager {
   constructor({ projectDir, budget = {}, log = () => {} }) {
-    this.file = join(projectDir, "artifacts/metadata/costs.json");
+    this.file = join(projectDir, "meta/costs.json");
     this.budget = budget || {};
     this.log = log;
     this.entries = [];
@@ -134,7 +134,7 @@ export class CostManager {
 export class Metrics {
   constructor(projectDir) {
     this.projectDir = projectDir;
-    this.file = join(projectDir, "artifacts/metadata/metrics.json");
+    this.file = join(projectDir, "meta/metrics.json");
     this.data = {
       schema_version: "1.0",
       tasks: {},

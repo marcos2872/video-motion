@@ -3,12 +3,12 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import * as k from "../../skills/anatomy/kit/iso-kit.mjs";
-import * as G from "../../skills/anatomy/kit/lathe.mjs";
+import * as k from "../../.pi/skills/anatomy/kit/iso-kit.mjs";
+import * as G from "../../.pi/skills/anatomy/kit/lathe.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const outArg = process.argv[2];
-const outPath = outArg ? resolve(outArg) : join(HERE, "../../projects/demo-phase0/artifacts/svg/piston_rig.svg");
+const outPath = outArg ? resolve(outArg) : join(HERE, "../../videos/out.svg");
 const theme = JSON.parse(readFileSync(join(HERE, "../../templates/visual-themes/phase0.json"), "utf8")).colors;
 
 const WIDTH = 1000;

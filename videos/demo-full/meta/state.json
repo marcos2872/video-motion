@@ -1,0 +1,2341 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo-full",
+  "current_state": "COMPLETED",
+  "tasks": {
+    "research_project": {
+      "task_id": "demo-full:research_project",
+      "task_name": "research_project",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:research_project:f17fae528767ac23",
+      "input_hash": "f17fae528767ac23e56dae4a184280843113aca17a309ec78fb006cff91b9628",
+      "status": "completed",
+      "attempts": 6,
+      "started_at": "2026-12-28T18:15:12.834Z",
+      "finished_at": "2026-12-28T18:15:19.184Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/meta/research.json",
+          "sha256": "9b8813ba30dbfc623fbe25cc8a62b545fe502812675f3b3f04969e01eed347f8",
+          "size": 12821
+        },
+        {
+          "path": "videos/demo-full/sources/src_001.txt",
+          "sha256": "8abbb28427c6c3ccb6c72f45faef7d9a8bb9a293c1368697d75ff7942789caab",
+          "size": 2164
+        },
+        {
+          "path": "videos/demo-full/sources/src_002.txt",
+          "sha256": "cb93824bc2cd09a4fa1de414ed0f7b1b022a012d68dec0805b1ed6dec1128012",
+          "size": 243
+        },
+        {
+          "path": "videos/demo-full/sources/src_003.txt",
+          "sha256": "a90ff213abedff98064b58c26867016b74962d8c6e67cf27064e759fc79235bf",
+          "size": 2129
+        },
+        {
+          "path": "videos/demo-full/sources/src_004.txt",
+          "sha256": "ebb9df5f8cae31d40b598b79b780133edb300fd1c6bd2d7621d2e11ae2c7166c",
+          "size": 2188
+        },
+        {
+          "path": "videos/demo-full/sources/src_005.txt",
+          "sha256": "b5615f1424bd7c0acdd1b0dfe55052841254cb7cdb6d1fab5125fad0b34baf9f",
+          "size": 2155
+        },
+        {
+          "path": "videos/demo-full/sources/src_006.txt",
+          "sha256": "543f3f0119cf8b83f494e66a2cc593dd418b282de3f54ab1947a71a53a79b3b8",
+          "size": 511
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:08:51.188Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:08:52.326Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:34:28.447Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:29.700Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T15:36:45.009Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:36:45.651Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T16:33:28.785Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:33:58.425Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T17:39:42.835Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:39:53.863Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T18:15:12.834Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:19.184Z"
+        }
+      ],
+      "duration_ms": 6344,
+      "cost": 0
+    },
+    "draft_script": {
+      "task_id": "demo-full:draft_script",
+      "task_name": "draft_script",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:draft_script:3ea1b2603219bcc8",
+      "input_hash": "3ea1b2603219bcc87c70ed4b29a8f62abf03a50ace430dcd58bfc7093efaa5ca",
+      "status": "completed",
+      "attempts": 6,
+      "started_at": "2026-12-28T18:15:19.218Z",
+      "finished_at": "2026-12-28T18:15:19.227Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/meta/script.json",
+          "sha256": "2b69d6fa4ad3508429a7f858bee0384f442169118d09ed16362e1dcc70528688",
+          "size": 4877
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:08:52.331Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:08:52.347Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:34:29.714Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:29.749Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T15:36:45.702Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:36:45.721Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T16:33:58.468Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:33:58.484Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T17:39:53.898Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:39:53.908Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T18:15:19.218Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:19.227Z"
+        }
+      ],
+      "duration_ms": 7,
+      "cost": 0
+    },
+    "fact_check_script": {
+      "task_id": "demo-full:fact_check_script",
+      "task_name": "fact_check_script",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:fact_check_script:cc1eb2dd54e6002b",
+      "input_hash": "cc1eb2dd54e6002b80c1f71a0e323f4fd34f2d1580e93389e55491b5f12f3720",
+      "status": "completed",
+      "attempts": 6,
+      "started_at": "2026-12-28T18:15:19.239Z",
+      "finished_at": "2026-12-28T18:15:19.241Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/meta/fact-check.json",
+          "sha256": "35e988bc4c36476584c8581fe0fc81298ad0a4714c6a2c17cf18cfff915d6178",
+          "size": 2831
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:08:52.352Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:08:52.359Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:34:29.764Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:29.779Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T15:36:45.751Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:36:45.756Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T16:33:58.516Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:33:58.531Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T17:39:53.928Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:39:53.932Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T18:15:19.239Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:19.241Z"
+        }
+      ],
+      "duration_ms": 1,
+      "cost": 0
+    },
+    "create_storyboard": {
+      "task_id": "demo-full:create_storyboard",
+      "task_name": "create_storyboard",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:create_storyboard:0714e4953b7fbdfd",
+      "input_hash": "0714e4953b7fbdfd910c3e4fe381288761eeaf7709be50fde0530e231e20df60",
+      "status": "completed",
+      "attempts": 7,
+      "started_at": "2026-12-28T18:15:19.259Z",
+      "finished_at": "2026-12-28T18:15:19.264Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/meta/storyboard.json",
+          "sha256": "49df038182eb216e021d9ed549cb15248897f3e2b858aae8f4dbc606929db99a",
+          "size": 9421
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:08:52.364Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:08:52.375Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:30:47.050Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:30:47.056Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:34:29.788Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:29.803Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:36:45.780Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:36:45.786Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T16:33:58.561Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:33:58.569Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T17:39:53.945Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:39:53.949Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T18:15:19.259Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:19.264Z"
+        }
+      ],
+      "duration_ms": 4,
+      "cost": 0
+    },
+    "plan_scene_assets": {
+      "task_id": "demo-full:plan_scene_assets",
+      "task_name": "plan_scene_assets",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:plan_scene_assets:742a8f10d7ee323d",
+      "input_hash": "742a8f10d7ee323ddc22fb2f45050db7f9670b22ae1234a096a0661fca0a0a2f",
+      "status": "completed",
+      "attempts": 7,
+      "started_at": "2026-12-28T18:15:19.276Z",
+      "finished_at": "2026-12-28T18:15:19.302Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/meta/asset-plan.json",
+          "sha256": "0de1d9110f0d61ef2e437b8ba374ef2e6aaff9f69a6d5033b66fc5c0a4465ee6",
+          "size": 3139
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:09:07.739Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:09:07.741Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:30:47.059Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:30:47.061Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:34:29.817Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:29.826Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:36:45.804Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:36:45.820Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T16:33:58.587Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:33:58.603Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T17:39:53.966Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:39:53.989Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T18:15:19.276Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:19.302Z"
+        }
+      ],
+      "duration_ms": 22,
+      "cost": 0
+    },
+    "produce_scene_assets": {
+      "task_id": "demo-full:produce_scene_assets",
+      "task_name": "produce_scene_assets",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:produce_scene_assets:b3a0c75f825f496f",
+      "input_hash": "b3a0c75f825f496fc6d15b891b4b673b0ab55a0fc8e9799fb027bd8f257e37c0",
+      "status": "completed",
+      "attempts": 14,
+      "started_at": "2026-12-28T18:15:19.315Z",
+      "finished_at": "2026-12-28T18:15:19.378Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/assets/svg/piston_rig.svg",
+          "sha256": "8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+          "size": 98291
+        },
+        {
+          "path": "videos/demo-full/assets/svg/piston_rig.preview.png",
+          "sha256": "79c61f6c530955e84c0daebcb57658d2c36f8e615034f7bdda246d4547fec957",
+          "size": 107958
+        },
+        {
+          "path": "videos/demo-full/meta/asset_piston_svg.json",
+          "sha256": "8620ac61fd6c48307c837c4022cb706caf5f7cb341c217fcf56b1884292ad19c",
+          "size": 1824
+        },
+        {
+          "path": "videos/demo-full/assets/cad/piston_rig.step",
+          "sha256": "86a5d88212313ee56cf2ed90a1c0badf7044d269837cd74bdb51ea4f5c593bde",
+          "size": 360250
+        },
+        {
+          "path": "videos/demo-full/assets/cad/piston_rig.glb",
+          "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+          "size": 574420
+        },
+        {
+          "path": "videos/demo-full/assets/cad/report.json",
+          "sha256": "842cd5bb23b3a7061b1788af3a104cd0be46609256e2442fbf3e46f377c9fc36",
+          "size": 3916
+        },
+        {
+          "path": "videos/demo-full/meta/asset_piston_rig.json",
+          "sha256": "5bfaf3e0d6ba595e24ed22d6dc7a5be9a7ebaf0f54e2ebcfc7e1e74b6de3b7f6",
+          "size": 1808
+        },
+        {
+          "path": "videos/demo-full/meta/provenance_cad.json",
+          "sha256": "e443c3220a22ec3fc714c99af568e929e2e37cf3b2c2cb5b3dbb2ab314ed5796",
+          "size": 1166
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:09:20.094Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:09:25.777Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:30:47.064Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:30:47.080Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:34:29.830Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:31.245Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T14:40:39.272Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:40:39.288Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:36:45.834Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:36:45.849Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T15:47:26.690Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:47:26.716Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T16:33:58.615Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:34:04.452Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T16:39:50.602Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:39:50.644Z"
+        },
+        {
+          "event": "started",
+          "attempt": 9,
+          "at": "2026-12-28T17:39:54.001Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:39:55.461Z"
+        },
+        {
+          "event": "started",
+          "attempt": 10,
+          "at": "2026-12-28T17:44:58.655Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:44:58.678Z"
+        },
+        {
+          "event": "started",
+          "attempt": 11,
+          "at": "2026-12-28T17:46:03.997Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:46:04.014Z"
+        },
+        {
+          "event": "started",
+          "attempt": 12,
+          "at": "2026-12-28T18:09:10.489Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:09:12.436Z"
+        },
+        {
+          "event": "started",
+          "attempt": 13,
+          "at": "2026-12-28T18:12:26.562Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:12:26.579Z"
+        },
+        {
+          "event": "started",
+          "attempt": 14,
+          "at": "2026-12-28T18:15:19.315Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:19.378Z"
+        }
+      ],
+      "duration_ms": 4,
+      "cost": 0
+    },
+    "tts_narration": {
+      "task_id": "demo-full:tts_narration",
+      "task_name": "tts_narration",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:tts_narration:4f4b1c5cc060c4de",
+      "input_hash": "4f4b1c5cc060c4dea65d72984aee63a23a62a19149d76b996cdaff173a1ab76c",
+      "status": "completed",
+      "attempts": 7,
+      "started_at": "2026-12-28T18:15:19.389Z",
+      "finished_at": "2026-12-28T18:15:30.839Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/audio/sentences/timings.json",
+          "sha256": "4b7e66648a3385b6b7ea0ae360eb7b243f8dc1fb1991824dc30711ee63f2180a",
+          "size": 3143
+        },
+        {
+          "path": "videos/demo-full/meta/narration.json",
+          "sha256": "d1c9d2d1e04964cd8acfbda9efe99845ffa4fc19ea1c322555050f4b84203ed1",
+          "size": 683
+        },
+        {
+          "path": "videos/demo-full/audio/sentences/sec_001_s01.wav",
+          "sha256": "4fe932f5b7d304e6aa57c436f23a73ee844e59d83bbaddf9995ff159f7fbb7b9",
+          "size": 242568
+        },
+        {
+          "path": "videos/demo-full/audio/sentences/sec_002_s01.wav",
+          "sha256": "dba9b405163bb4842c34c8107843377c359f38484583a7d51b662d61bd54afe1",
+          "size": 445746
+        },
+        {
+          "path": "videos/demo-full/audio/sentences/sec_003_s01.wav",
+          "sha256": "72a96c7fef55941b112699546567d6ca54b49de3a6dd0a068c98791711d869b7",
+          "size": 348166
+        },
+        {
+          "path": "videos/demo-full/audio/sentences/sec_003_s02.wav",
+          "sha256": "14282f7ca6ce4d37196a1e2bf924e32bd88c1b9e9250780424b0ad9bea434348",
+          "size": 527922
+        },
+        {
+          "path": "videos/demo-full/audio/sentences/sec_004_s01.wav",
+          "sha256": "5a245fc7cb75a48b424877c660eeacf4e866553007a43caf1673fa9f830a5e1b",
+          "size": 209514
+        },
+        {
+          "path": "videos/demo-full/audio/sentences/sec_004_s02.wav",
+          "sha256": "12684dab10eb6775a64dd8fc9b3a6016272eee1a712e0b2537be6f4b98cc2bed",
+          "size": 244774
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:09:25.780Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:09:32.119Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:34:31.246Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:37.948Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:57:48.696Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:03.212Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:04:01.714Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:12.149Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T16:34:04.475Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:34:15.190Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T17:39:55.491Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:40:08.036Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T18:15:19.389Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:30.839Z"
+        }
+      ],
+      "duration_ms": 11440,
+      "cost": 0
+    },
+    "align_timeline": {
+      "task_id": "demo-full:align_timeline",
+      "task_name": "align_timeline",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:align_timeline:c89ee7067c09284d",
+      "input_hash": "c89ee7067c09284d83407c284ca0b4704268f5862eeed29503db4ca931e1727c",
+      "status": "completed",
+      "attempts": 10,
+      "started_at": "2026-12-28T18:15:30.859Z",
+      "finished_at": "2026-12-28T18:15:30.865Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/project.json",
+          "sha256": "ed98e9777f13fd89ccc35fddbf65cc0fe240eec54f845e1ca7a7bbb567d4687f",
+          "size": 14769
+        },
+        {
+          "path": "videos/demo-full/meta/timeline.json",
+          "sha256": "78d9038692e0458a5643b09598bd312b827d6a39f0a1e2525d09aa2730015d2e",
+          "size": 4444
+        },
+        {
+          "path": "videos/demo-full/audio/captions.srt",
+          "sha256": "e7c70b18185a210da9d2360f48269e3c3c81b92fe58d2e5ff21fbf2aae34e875",
+          "size": 783
+        },
+        {
+          "path": "videos/demo-full/audio/captions.vtt",
+          "sha256": "903393c1c53c7c499b046aa2181dedb46f2bf91010f8d6a7da661e86a20c23cb",
+          "size": 791
+        },
+        {
+          "path": "videos/demo-full/audio/captions.json",
+          "sha256": "dd3b82ba5d029be5436d917311952d72a04aed3e74cbe3a321bb11e77970a599",
+          "size": 1519
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:09:32.121Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:09:32.130Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:30:47.091Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:30:47.095Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:34:37.951Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:37.955Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T14:58:03.242Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:03.249Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:04:12.166Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:12.172Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T15:36:45.887Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:36:45.896Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T16:34:15.231Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:34:15.238Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T17:40:08.048Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:40:08.053Z"
+        },
+        {
+          "event": "started",
+          "attempt": 9,
+          "at": "2026-12-28T18:09:12.534Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:09:12.538Z"
+        },
+        {
+          "event": "started",
+          "attempt": 10,
+          "at": "2026-12-28T18:15:30.859Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:30.865Z"
+        }
+      ],
+      "duration_ms": 5,
+      "cost": 0
+    },
+    "assemble_audio": {
+      "task_id": "demo-full:assemble_audio",
+      "task_name": "assemble_audio",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:assemble_audio:4e61df2bbcefcd29",
+      "input_hash": "4e61df2bbcefcd29a7f6d62cf39e8a656624b6c847f59450847b0ba0f39ccfd9",
+      "status": "completed",
+      "attempts": 8,
+      "started_at": "2026-12-28T18:15:30.876Z",
+      "finished_at": "2026-12-28T18:15:37.055Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/audio/narration.wav",
+          "sha256": "201f9cf67d8a2c97e7ebfcd9a40e363cc7eded5b04a3512254cc08ee456a9062",
+          "size": 8915270
+        },
+        {
+          "path": "videos/demo-full/audio/music.wav",
+          "sha256": "0c4ae9e12ead581af9eed693cfcc9a1481fc6b8aaedb7a6849f6da56c57203e0",
+          "size": 8915270
+        },
+        {
+          "path": "videos/demo-full/audio/mix.wav",
+          "sha256": "d78e59f926ee3020e545858a690b3b62977809d475bd73ea26a9dc9e907cc8fe",
+          "size": 8902462
+        },
+        {
+          "path": "videos/demo-full/meta/audio_mix.json",
+          "sha256": "bebe05517a200538cd84265b71d3f53e2c90e9b330b68cd72be5a9a90f3c7f29",
+          "size": 804
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:09:32.132Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:09:38.571Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:34:37.957Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:44.071Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:58:03.264Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:12.149Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:04:12.185Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:19.618Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T16:34:15.261Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:34:24.233Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T17:40:08.063Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:40:15.089Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T18:09:12.547Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:09:18.772Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T18:15:30.876Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:37.055Z"
+        }
+      ],
+      "duration_ms": 6063,
+      "cost": 0
+    },
+    "prepare_remotion_assets": {
+      "task_id": "demo-full:prepare_remotion_assets",
+      "task_name": "prepare_remotion_assets",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:prepare_remotion_assets:c1e6717be69faf99",
+      "input_hash": "c1e6717be69faf9977e4ee041a9f9f383802c2cf00be98c2522cefdaf2d21304",
+      "status": "completed",
+      "attempts": 11,
+      "started_at": "2026-12-28T18:23:42.521Z",
+      "finished_at": "2026-12-28T18:23:42.603Z",
+      "outputs": [
+        {
+          "path": "apps/remotion/public/assets/demo-full/svg/piston_rig.svg",
+          "sha256": "8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+          "size": 98291
+        },
+        {
+          "path": "apps/remotion/public/assets/demo-full/cad/piston_rig.glb",
+          "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+          "size": 574420
+        },
+        {
+          "path": "apps/remotion/public/assets/demo-full/audio/mix.wav",
+          "sha256": "d78e59f926ee3020e545858a690b3b62977809d475bd73ea26a9dc9e907cc8fe",
+          "size": 8902462
+        },
+        {
+          "path": "apps/remotion/src/generated/active-project.json",
+          "sha256": "0bf1a6afd8761ee46c6feaad742b21487c931941075a261f95f94dd9fea65c2b",
+          "size": 111068
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:09:38.607Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:09:38.717Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:34:44.110Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:34:44.173Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:58:12.203Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:12.320Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:04:19.670Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:19.780Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:36:46.193Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:36:46.263Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T15:47:27.193Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:47:27.366Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T16:34:24.293Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:34:24.405Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T17:40:15.141Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:40:15.240Z"
+        },
+        {
+          "event": "started",
+          "attempt": 9,
+          "at": "2026-12-28T18:09:18.852Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:09:18.947Z"
+        },
+        {
+          "event": "started",
+          "attempt": 10,
+          "at": "2026-12-28T18:15:37.102Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:15:37.197Z"
+        },
+        {
+          "event": "started",
+          "attempt": 11,
+          "at": "2026-12-28T18:23:42.521Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:23:42.603Z"
+        }
+      ],
+      "duration_ms": 6,
+      "cost": 0
+    },
+    "render_scene_previews": {
+      "task_id": "demo-full:render_scene_previews",
+      "task_name": "render_scene_previews",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:render_scene_previews:b0449faf4af43d59",
+      "input_hash": "b0449faf4af43d59ee12f3a0e3143f9ef04d07a45ad67e171783c5ba1ca53b74",
+      "status": "completed",
+      "attempts": 9,
+      "started_at": "2026-12-28T18:23:42.680Z",
+      "finished_at": "2026-12-28T18:24:17.992Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/frames/scene_001.png",
+          "sha256": "9a19cfd01c25c17e4f4bb4e9ad106faded8310f540e5e09686bb4a1a0b0614dd",
+          "size": 1131346
+        },
+        {
+          "path": "videos/demo-full/frames/scene_002.png",
+          "sha256": "693985119ed5e003bacaa920f98bfc05e5a7512b0b673c6ee1b9e03154ffd954",
+          "size": 615150
+        },
+        {
+          "path": "videos/demo-full/frames/scene_003.png",
+          "sha256": "7639ca766a1809747730a5f007ea2287ef440e94f6f9494c301567fba26f2dc0",
+          "size": 970726
+        },
+        {
+          "path": "videos/demo-full/frames/scene_004.png",
+          "sha256": "c40cab14bfe10c4db2c58e01e06fb1f14a0e910edeac758e68ca486fd29362b2",
+          "size": 933876
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:09:38.721Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:10:22.759Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:34:44.178Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:35:19.631Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:58:12.336Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:48.469Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:04:19.799Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:56.365Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:47:27.470Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:48:05.922Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T16:34:24.510Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:35:07.536Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T17:40:15.320Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:40:49.283Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T18:15:37.301Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:16:11.641Z"
+        },
+        {
+          "event": "started",
+          "attempt": 9,
+          "at": "2026-12-28T18:23:42.680Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:24:17.992Z"
+        }
+      ],
+      "duration_ms": 35292,
+      "cost": 0
+    },
+    "render_video": {
+      "task_id": "demo-full:render_video",
+      "task_name": "render_video",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:render_video:3420b7a754e98c78",
+      "input_hash": "3420b7a754e98c7858cebd6111d13e7793ab140911d1c5d6de88f4c20568e651",
+      "status": "completed",
+      "attempts": 12,
+      "started_at": "2026-12-28T18:26:54.820Z",
+      "finished_at": "2026-12-28T18:29:31.762Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/renders/project_raw.mp4",
+          "sha256": "324fc41036d4c77ae27f87a2b814bdc5e4e2dbdeb48b74b21e87f2d31717d058",
+          "size": 5991030
+        },
+        {
+          "path": "videos/demo-full/video.mp4",
+          "sha256": "8863123f748ef8803e979ab157790ebed8c45e61141f35a2d5e41f00352f446f",
+          "size": 5992043
+        },
+        {
+          "path": "videos/demo-full/meta/render.json",
+          "sha256": "a7d216b98d679f3ba7f2aad04963e30ac86253902708d1c88fc7bfa58df6efe7",
+          "size": 1464
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:10:22.778Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:30:47.297Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:33:27.644Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:35:19.648Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:37:56.251Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T14:58:48.495Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:02:09.567Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:04:56.393Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:07:51.756Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T15:48:05.949Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:51:02.922Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T16:35:07.567Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:38:17.277Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T17:40:49.309Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:43:28.134Z"
+        },
+        {
+          "event": "started",
+          "attempt": 9,
+          "at": "2026-12-28T18:09:19.107Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:11:59.149Z"
+        },
+        {
+          "event": "started",
+          "attempt": 10,
+          "at": "2026-12-28T18:16:11.667Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:18:49.389Z"
+        },
+        {
+          "event": "started",
+          "attempt": 11,
+          "at": "2026-12-28T18:24:18.025Z"
+        },
+        {
+          "event": "started",
+          "attempt": 12,
+          "at": "2026-12-28T18:26:54.820Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:29:31.762Z"
+        }
+      ],
+      "duration_ms": 156891,
+      "cost": 0
+    },
+    "run_quality_checks": {
+      "task_id": "demo-full:run_quality_checks",
+      "task_name": "run_quality_checks",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:run_quality_checks:9cc2f4cf46f605b4",
+      "input_hash": "9cc2f4cf46f605b40e9ec0fe0637bf63e5634be3e173364a2559dee0d395829a",
+      "status": "completed",
+      "attempts": 10,
+      "started_at": "2026-12-28T18:29:31.818Z",
+      "finished_at": "2026-12-28T18:29:44.350Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/meta/quality-report.json",
+          "sha256": "f86a1ed7f63f71fb453d2de285c26877efe75c52aad7f4b7c3b203ca259a6129",
+          "size": 27916
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:33:27.680Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:33:40.564Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:37:56.292Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:38:09.093Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T15:02:09.646Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:02:25.989Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:07:51.841Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:08:07.187Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:51:02.991Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:51:16.954Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T16:38:17.358Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:38:32.783Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T17:43:28.210Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:43:40.944Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T18:11:59.195Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:12:11.717Z"
+        },
+        {
+          "event": "started",
+          "attempt": 9,
+          "at": "2026-12-28T18:18:49.477Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:19:03.846Z"
+        },
+        {
+          "event": "started",
+          "attempt": 10,
+          "at": "2026-12-28T18:29:31.818Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:29:44.350Z"
+        }
+      ],
+      "duration_ms": 12531,
+      "cost": 0
+    },
+    "package_delivery": {
+      "task_id": "demo-full:package_delivery",
+      "task_name": "package_delivery",
+      "project_id": "demo-full",
+      "idempotency_key": "demo-full:package_delivery:fc133f0e66f55d99",
+      "input_hash": "fc133f0e66f55d99ce221ff4666de2c3dc1cdce6afcdbdd3f2e18206d980c2de",
+      "status": "completed",
+      "attempts": 12,
+      "started_at": "2026-12-28T18:29:44.381Z",
+      "finished_at": "2026-12-28T18:29:44.516Z",
+      "outputs": [
+        {
+          "path": "videos/demo-full/meta/manifest.json",
+          "sha256": "be65e40c9072e7a0094d933ff0a4f1d9f45c9513e329fd198b3b8c106a6098dc",
+          "size": 35907
+        },
+        {
+          "path": "videos/demo-full/README.md",
+          "sha256": "5b31d455c0f0397a033def92116b1de9f22bfcdd6f41bd4103285ddbb2524546",
+          "size": 2135
+        },
+        {
+          "path": "videos/demo-full/quality.md",
+          "sha256": "fdfbb5886af6d2bb46726eaadc068fd6539c2d85d3228bb90ce7ca1bcb414627",
+          "size": 3472
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T14:33:40.586Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:33:40.704Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T14:38:09.116Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:38:09.251Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:40:39.590Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:40:39.716Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T14:47:58.918Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:47:59.167Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:08:07.221Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:08:07.374Z"
+        },
+        {
+          "event": "started",
+          "attempt": 6,
+          "at": "2026-12-28T15:51:16.989Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:51:17.130Z"
+        },
+        {
+          "event": "started",
+          "attempt": 7,
+          "at": "2026-12-28T16:38:32.815Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T16:38:32.997Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T17:43:40.978Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:43:41.117Z"
+        },
+        {
+          "event": "started",
+          "attempt": 9,
+          "at": "2026-12-28T18:12:11.746Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:12:11.886Z"
+        },
+        {
+          "event": "started",
+          "attempt": 10,
+          "at": "2026-12-28T18:12:27.238Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:12:27.380Z"
+        },
+        {
+          "event": "started",
+          "attempt": 11,
+          "at": "2026-12-28T18:19:03.878Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:19:04.017Z"
+        },
+        {
+          "event": "started",
+          "attempt": 12,
+          "at": "2026-12-28T18:29:44.381Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:29:44.516Z"
+        }
+      ],
+      "duration_ms": 134,
+      "cost": 0
+    }
+  },
+  "history": [
+    {
+      "state": "RESEARCHING",
+      "from": "CREATED",
+      "at": "2026-12-28T14:08:51.187Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-28T14:08:52.330Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-28T14:08:52.351Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-28T14:08:52.363Z",
+      "reason": "start task create_storyboard"
+    },
+    {
+      "state": "FAILED",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T14:08:52.380Z",
+      "reason": "unhandled pipeline error"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "FAILED",
+      "at": "2026-12-28T14:09:07.738Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "FAILED",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T14:09:07.743Z",
+      "reason": "unhandled pipeline error"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "FAILED",
+      "at": "2026-12-28T14:09:20.093Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T14:09:32.121Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T14:10:22.777Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "FAILED",
+      "from": "EDITING",
+      "at": "2026-12-28T14:30:23.121Z",
+      "reason": "unhandled pipeline error"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FAILED",
+      "at": "2026-12-28T14:30:47.049Z",
+      "reason": "start task create_storyboard"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T14:30:47.059Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T14:30:47.063Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T14:30:47.090Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T14:30:47.297Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T14:33:27.680Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T14:33:40.585Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "FAILED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T14:33:40.706Z",
+      "reason": "unhandled pipeline error"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "FAILED",
+      "at": "2026-12-28T14:33:57.795Z",
+      "reason": "reconcile packaged delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T14:33:57.795Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "RESEARCHING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T14:34:28.447Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-28T14:34:29.711Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-28T14:34:29.760Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-28T14:34:29.786Z",
+      "reason": "start task create_storyboard"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T14:34:29.815Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T14:34:29.829Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T14:34:37.950Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T14:35:19.647Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T14:37:56.289Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T14:38:09.116Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T14:38:09.252Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T14:40:39.271Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T14:40:39.589Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T14:40:39.717Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T14:47:58.909Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T14:47:59.179Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T14:57:48.692Z",
+      "reason": "start task tts_narration"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T14:58:03.232Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T14:58:48.490Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T15:02:09.641Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "BLOCKED",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T15:02:25.994Z",
+      "reason": "quality gate failed"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "BLOCKED",
+      "at": "2026-12-28T15:04:01.709Z",
+      "reason": "start task tts_narration"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T15:04:12.158Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T15:04:56.387Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T15:07:51.816Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T15:08:07.216Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T15:08:07.382Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "RESEARCHING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T15:36:44.999Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-28T15:36:45.679Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-28T15:36:45.739Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-28T15:36:45.772Z",
+      "reason": "start task create_storyboard"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T15:36:45.797Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T15:36:45.828Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T15:36:45.878Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T15:36:46.486Z",
+      "reason": "reconcile packaged delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T15:36:46.487Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T15:47:26.676Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T15:47:27.171Z",
+      "reason": "start task prepare_remotion_assets"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T15:48:05.942Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T15:51:02.983Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T15:51:16.981Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T15:51:17.136Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "RESEARCHING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T16:33:28.753Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-28T16:33:58.447Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-28T16:33:58.499Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-28T16:33:58.545Z",
+      "reason": "start task create_storyboard"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T16:33:58.579Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T16:33:58.610Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T16:34:15.212Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T16:35:07.561Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T16:38:17.338Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T16:38:32.810Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T16:38:33.003Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T16:39:50.585Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T16:39:51.504Z",
+      "reason": "reconcile packaged delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T16:39:51.507Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "RESEARCHING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T17:39:42.825Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-28T17:39:53.888Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-28T17:39:53.917Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-28T17:39:53.939Z",
+      "reason": "start task create_storyboard"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T17:39:53.960Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T17:39:53.996Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T17:40:08.043Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T17:40:49.304Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T17:43:28.202Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T17:43:40.972Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T17:43:41.122Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T17:44:58.645Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T17:44:59.172Z",
+      "reason": "reconcile packaged delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T17:44:59.173Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T17:46:03.988Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T17:46:04.423Z",
+      "reason": "reconcile packaged delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T17:46:04.424Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T18:09:10.488Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T18:09:12.533Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T18:09:19.105Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T18:11:59.194Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T18:12:11.746Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "PACKAGING",
+      "at": "2026-12-28T18:12:26.561Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T18:12:27.237Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T18:12:37.749Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "RESEARCHING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T18:15:12.833Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-28T18:15:19.216Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-28T18:15:19.238Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-28T18:15:19.258Z",
+      "reason": "start task create_storyboard"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T18:15:19.275Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T18:15:19.314Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T18:15:30.858Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T18:16:11.666Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T18:18:49.476Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T18:19:03.877Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T18:19:04.026Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "COMPLETED",
+      "at": "2026-12-28T18:23:42.520Z",
+      "reason": "start task prepare_remotion_assets"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T18:24:18.024Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T18:29:31.817Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T18:29:44.380Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T18:29:44.525Z",
+      "reason": "project delivery packaged"
+    }
+  ]
+}

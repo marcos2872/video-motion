@@ -7,9 +7,9 @@ import { AssetRegistry } from "../../orchestrator/lib/asset_registry.mjs";
 
 function setup() {
   const root = mkdtempSync(join(tmpdir(), "vmf-registry-"));
-  const project = join(root, "projects/p1");
-  mkdirSync(join(project, "artifacts"), { recursive: true });
-  writeFileSync(join(project, "artifacts/a.svg"), "<svg viewBox=\"0 0 10 10\"><path d=\"M0 0\"/></svg>");
+  const project = join(root, "videos/p1");
+  mkdirSync(join(project, "assets"), { recursive: true });
+  writeFileSync(join(project, "assets/a.svg"), "<svg viewBox=\"0 0 10 10\"><path d=\"M0 0\"/></svg>");
   const registry = new AssetRegistry({ rootDir: root });
   return { root, project, registry };
 }
@@ -26,8 +26,8 @@ const baseAsset = (project, overrides = {}) => ({
   software_version: "1",
   parameters: { foo: 1 },
   projectDir: project,
-  source_files: ["artifacts/a.svg"],
-  render_files: ["artifacts/a.svg"],
+  source_files: ["assets/a.svg"],
+  render_files: ["assets/a.svg"],
   license: { type: "generated", commercial_use_allowed: true, attribution_required: false },
   validation: { svg_valid: true, xml_well_formed: true },
   provenance: { generator: "test" },

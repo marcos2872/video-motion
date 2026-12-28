@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "provider": "boson-higgs-tts",
+  "engine": "higgs-tts-3.1",
+  "voice": "persona:masculina",
+  "voice_label": "Masculina (pt-BR nativo)",
+  "persona": "masculina",
+  "reference_source": "persona:masculina",
+  "prosody": "pitch_low",
+  "tempo": 1.22,
+  "language": "por",
+  "speed_wpm": null,
+  "sample_rate": 24000,
+  "total_chars": 556,
+  "total_sentences": 6,
+  "total_duration_seconds": 42.046,
+  "estimated_cost": 0.007784,
+  "sections": [
+    {
+      "section_id": "sec_001",
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+          "file": "sec_001_s01.wav",
+          "duration_seconds": 5.0519,
+          "frames": 121245,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "bytes": 242568
+        }
+      ]
+    },
+    {
+      "section_id": "sec_002",
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+          "file": "sec_002_s01.wav",
+          "duration_seconds": 9.2848,
+          "frames": 222834,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "bytes": 445746
+        }
+      ]
+    },
+    {
+      "section_id": "sec_003",
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
+          "file": "sec_003_s01.wav",
+          "duration_seconds": 7.2518,
+          "frames": 174044,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "bytes": 348166
+        },
+        {
+          "index": 1,
+          "text": "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+          "file": "sec_003_s02.wav",
+          "duration_seconds": 10.9968,
+          "frames": 263922,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "bytes": 527922
+        }
+      ]
+    },
+    {
+      "section_id": "sec_004",
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Agora você já pode explicar o princípio por trás do tema.",
+          "file": "sec_004_s01.wav",
+          "duration_seconds": 4.3632,
+          "frames": 104718,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "bytes": 209514
+        },
+        {
+          "index": 1,
+          "text": "Revise os pontos principais e note como cada etapa se conecta.",
+          "file": "sec_004_s02.wav",
+          "duration_seconds": 5.0978,
+          "frames": 122348,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "bytes": 244774
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "requests": 6,
+    "input_chars": 556,
+    "audio_bytes": 2018690
+  },
+  "fallback_reason": null
+}

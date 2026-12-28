@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+# Launcher do Pi isolado do harness local deste projeto.
+# Carrega somente: .pi/ (agentes, subagentes, skills, prompts, extensão, MCP)
+# + credenciais/catálogo de modelos do agente global, sem packages/skills/agentes/MCPs globais.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ISO="${VIDEO_PI_AGENT_DIR:-$ROOT/.pi/pi-isolated}"
+GLOBAL="${PI_GLOBAL_AGENT_DIR:-$HOME/.pi/agent}"
+PI_BIN="${PI_BIN:-pi}"
+
+mkdir -p "$ISO" "$ROOT/.pi/sessions"
+chmod 700 "$ISO" || true
+
+for f in models-store.json models.json; do
+  if [ -f "$GLOBAL/$f" ]; then cp -f "$GLOBAL/$f" "$ISO/$f"; fi
+done
+if [ -f "$GLOBAL/auth.json" ]; then
+  cp -f "$GLOBAL/auth.json" "$ISO/auth.json"
+  chmod 600 "$ISO/auth.json" || true
+fi
+
+node - "$GLOBAL/settings.json" "$ISO/settings.json" "$ISO/trust.json" "$ROOT" <<'JS'
+const fs = require("node:fs");
+const [src, dst] = process.argv.slice(2);
+const keys = ["defaultProvider", "defaultModel", "defaultThinkingLevel", "enabledModels"];
+const out = {};
+try {
+  const s = JSON.parse(fs.readFileSync(src, "utf8"));
+  for (const k of keys) if (s[k] !== undefined) out[k] = s[k];
+} catch { /* sem settings global */ }
+if (process.env.PI_PROVIDER) out.defaultProvider = process.env.PI_PROVIDER;
+if (process.env.PI_MODEL) out.defaultModel = process.env.PI_MODEL;
+if (process.env.PI_THINKING) out.defaultThinkingLevel = process.env.PI_THINKING;
+out.defaultProjectTrust = "always";
+fs.writeFileSync(dst, JSON.stringify(out, null, 2) + "\n");
+const trustPath = process.argv[4];
+let trust = {};
+try { trust = JSON.parse(fs.readFileSync(trustPath, "utf8")); } catch { trust = {}; }
+trust[process.argv[5]] = true;
+fs.writeFileSync(trustPath, JSON.stringify(trust, null, 2) + "\n");
+JS
+
+export PI_CODING_AGENT_DIR="$ISO"
+export VIDEO_PI_AGENT_DIR="$ISO"
+export AI_AGENT=pi
+export PI_CODING_AGENT=true
+
+# Subcomandos que não aceitam flags globais (ex.: mcp list) usam o agent-dir via env/trust.json.
+if [ "${1:-}" = "mcp" ]; then
+  shift
+  exec "$PI_BIN" mcp "$@"
+fi
+
+# --no-skills desliga descoberta global (~/.agents/skills); --skill carrega só as skills do projeto.
+exec "$PI_BIN" --agent-dir "$ISO" --approve --no-skills --skill "$ROOT/.pi/skills" "$@"

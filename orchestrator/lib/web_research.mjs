@@ -1,13 +1,17 @@
 import { spawn } from "node:child_process";
 import { existsSync } from "node:fs";
 import { homedir } from "node:os";
-import { join } from "node:path";
+import { join, dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
 export function findWebAccessBinary(env = process.env) {
   const candidates = [
     env.PI_WEB_ACCESS_MCP,
+    join(ROOT, "node_modules/.bin/pi-web-access-mcp"),
+    join(ROOT, "node_modules/pi-web-access/dist/mcp-cli.js"),
     join(homedir(), ".pi/agent/npm/node_modules/.bin/pi-web-access-mcp"),
-    "/home/marcos/.pi/agent/npm/node_modules/.bin/pi-web-access-mcp",
   ].filter(Boolean);
   return candidates.find((candidate) => existsSync(candidate)) || null;
 }

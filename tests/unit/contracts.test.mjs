@@ -23,11 +23,11 @@ test("all declared JSON schemas are valid JSON with $schema and title", () => {
 });
 
 test("demo project, CADSpec and MotionSpec satisfy contracts", () => {
-  const project = readJson("projects/demo-phase0/project.json");
-  const cadSpec = readJson("projects/demo-phase0/cad-spec.json");
+  const project = readJson("videos/demo-full/project.json");
+  const cadSpec = readJson("videos/demo-full/cad-spec.json");
   assert.deepEqual(validateProjectSpec(project), []);
   assert.deepEqual(validateCadSpec(cadSpec), []);
-  const motionScene = project.scenes.find((s) => s.motion);
+  const motionScene = project.scenes.find((s) => s.motion && Object.keys(s.motion).length);
   assert.deepEqual(validateMotionSpec(motionScene.motion), []);
 });
 

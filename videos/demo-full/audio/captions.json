@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "language": "pt-BR",
+  "total_seconds": 46.4333,
+  "captions": [
+    {
+      "index": 0,
+      "scene_id": "scene_001",
+      "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "start_seconds": 0.45,
+      "end_seconds": 5.5019
+    },
+    {
+      "index": 1,
+      "scene_id": "scene_002",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "start_seconds": 6.5167,
+      "end_seconds": 15.8015
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_003",
+      "text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
+      "start_seconds": 16.8167,
+      "end_seconds": 24.0685
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_003",
+      "text": "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+      "start_seconds": 24.2285,
+      "end_seconds": 35.2253
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_004",
+      "text": "Agora você já pode explicar o princípio por trás do tema.",
+      "start_seconds": 36.25,
+      "end_seconds": 40.6132
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_004",
+      "text": "Revise os pontos principais e note como cada etapa se conecta.",
+      "start_seconds": 40.7732,
+      "end_seconds": 45.871
+    }
+  ]
+}

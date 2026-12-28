@@ -1,0 +1,5 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "enableSkillCommands": true,
+  "sessionDir": ".pi/sessions"
+}

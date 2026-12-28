@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo-full",
+  "assets": [
+    {
+      "scene_id": "scene_002",
+      "asset_id": "asset_piston_svg",
+      "kind": "anatomy",
+      "generator": "piston_rig",
+      "lineage": "asset_piston_svg",
+      "strategy": "anatomy_isometric",
+      "router_decision": {
+        "strategy": "anatomy_isometric",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_piston_svg_v4"
+    },
+    {
+      "scene_id": "scene_003",
+      "asset_id": "asset_piston_rig",
+      "kind": "cad",
+      "generator": "piston_rig",
+      "lineage": "asset_piston_rig",
+      "strategy": "cad_3d",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_piston_rig_v3"
+    }
+  ],
+  "decisions": [
+    {
+      "scene_id": "scene_001",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_002",
+      "strategy": "anatomy_isometric",
+      "score": 0.838,
+      "constraint": "components_preferred",
+      "candidates": [
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.838
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8115
+        },
+        {
+          "strategy": "cad_3d",
+          "score": 0.739
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (components_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_003",
+      "strategy": "cad_3d",
+      "score": 0.751,
+      "constraint": "mandatory_geometry",
+      "candidates": [
+        {
+          "strategy": "cad_3d",
+          "score": 0.751
+        },
+        {
+          "strategy": "hybrid_svg_3d",
+          "score": 0.724
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (mandatory_geometry); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_004",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    }
+  ]
+}

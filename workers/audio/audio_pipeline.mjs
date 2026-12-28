@@ -19,7 +19,7 @@ function run(bin, args, opts = {}) {
 export async function runTts({ rootDir, projectDir, script, voice = undefined, speed = 150, provider = undefined, logger = { info: () => {}, warn: () => {} } }) {
   loadDotEnv(rootDir);
   const chosen = provider || process.env.TTS_PROVIDER || "auto";
-  const narDir = join(projectDir, "artifacts/narration");
+  const narDir = join(projectDir, "audio");
   const sentencesDir = join(narDir, "sentences");
   mkdirSync(narDir, { recursive: true });
   rmSync(sentencesDir, { recursive: true, force: true });
@@ -67,8 +67,8 @@ export async function runTts({ rootDir, projectDir, script, voice = undefined, s
     "run", "--rm", "--network", "none",
     "-v", `${projectDir}:/work:Z`,
     TTS_IMAGE,
-    "/work/artifacts/narration/tts-job.json",
-    "/work/artifacts/narration/sentences",
+    "/work/audio/tts-job.json",
+    "/work/audio/sentences",
   ], { cwd: rootDir });
   const timings = JSON.parse(readFileSync(join(sentencesDir, "timings.json"), "utf8"));
   timings.fallback_reason = fallbackReason;
@@ -195,7 +195,7 @@ function vttTime(seconds) {
 }
 
 export function writeSubtitles({ projectDir, captions, totalSeconds }) {
-  const dir = join(projectDir, "artifacts/subtitles");
+  const dir = join(projectDir, "audio");
   mkdirSync(dir, { recursive: true });
   const srtBlocks = captions.map((c, i) => `${i + 1}\n${srtTime(c.start_seconds)} --> ${srtTime(c.end_seconds)}\n${wrapText(c.text).join("\n")}\n`);
   const vttBlocks = captions.map((c, i) => `${i + 1}\n${vttTime(c.start_seconds)} --> ${vttTime(c.end_seconds)}\n${wrapText(c.text).join("\n")}\n`);
@@ -209,7 +209,7 @@ export function writeSubtitles({ projectDir, captions, totalSeconds }) {
 }
 
 export function assembleAudio({ projectDir, sentenceTimeline, totalSeconds }) {
-  const narDir = join(projectDir, "artifacts/narration");
+  const narDir = join(projectDir, "audio");
   mkdirSync(narDir, { recursive: true });
   const narrationPath = join(narDir, "narration.wav");
   const musicPath = join(narDir, "music.wav");

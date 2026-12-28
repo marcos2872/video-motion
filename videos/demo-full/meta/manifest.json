@@ -1,0 +1,903 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo-full",
+  "topic": "Como funciona um motor a combustão",
+  "status": "COMPLETED",
+  "generated_at": "2026-12-28T18:29:44.383Z",
+  "video": {
+    "path": "videos/demo-full/video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 46.4333,
+    "duration_frames": 1393,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "deliverables": [
+    {
+      "id": "video",
+      "path": "videos/demo-full/video.mp4",
+      "sha256": "8863123f748ef8803e979ab157790ebed8c45e61141f35a2d5e41f00352f446f",
+      "size": 5992043
+    },
+    {
+      "id": "audio_mix",
+      "path": "videos/demo-full/audio/mix.wav",
+      "sha256": "d78e59f926ee3020e545858a690b3b62977809d475bd73ea26a9dc9e907cc8fe",
+      "size": 8902462
+    },
+    {
+      "id": "narration",
+      "path": "videos/demo-full/audio/narration.wav",
+      "sha256": "201f9cf67d8a2c97e7ebfcd9a40e363cc7eded5b04a3512254cc08ee456a9062",
+      "size": 8915270
+    },
+    {
+      "id": "subtitles_srt",
+      "path": "videos/demo-full/audio/captions.srt",
+      "sha256": "e7c70b18185a210da9d2360f48269e3c3c81b92fe58d2e5ff21fbf2aae34e875",
+      "size": 783
+    },
+    {
+      "id": "subtitles_vtt",
+      "path": "videos/demo-full/audio/captions.vtt",
+      "sha256": "903393c1c53c7c499b046aa2181dedb46f2bf91010f8d6a7da661e86a20c23cb",
+      "size": 791
+    },
+    {
+      "id": "quality_report",
+      "path": "videos/demo-full/meta/quality-report.json",
+      "sha256": "f86a1ed7f63f71fb453d2de285c26877efe75c52aad7f4b7c3b203ca259a6129",
+      "size": 27916
+    },
+    {
+      "id": "quality_md",
+      "path": "videos/demo-full/quality.md",
+      "sha256": "fdfbb5886af6d2bb46726eaadc068fd6539c2d85d3228bb90ce7ca1bcb414627",
+      "size": 3472
+    },
+    {
+      "id": "research_brief",
+      "path": "videos/demo-full/meta/research.json",
+      "sha256": "9b8813ba30dbfc623fbe25cc8a62b545fe502812675f3b3f04969e01eed347f8",
+      "size": 12821
+    },
+    {
+      "id": "research_md",
+      "path": "videos/demo-full/research.md",
+      "sha256": "92a58aebd4a0136a3e842fc99ebaacb040448f798b77aca2f4d4e51ab7c6e3eb",
+      "size": 12405
+    },
+    {
+      "id": "script",
+      "path": "videos/demo-full/meta/script.json",
+      "sha256": "2b69d6fa4ad3508429a7f858bee0384f442169118d09ed16362e1dcc70528688",
+      "size": 4877
+    },
+    {
+      "id": "script_md",
+      "path": "videos/demo-full/script.md",
+      "sha256": "97665bca2090e37b53fb30404146be246cfa8920811daa79adc00d6eea855681",
+      "size": 2034
+    },
+    {
+      "id": "fact_check",
+      "path": "videos/demo-full/meta/fact-check.json",
+      "sha256": "35e988bc4c36476584c8581fe0fc81298ad0a4714c6a2c17cf18cfff915d6178",
+      "size": 2831
+    },
+    {
+      "id": "fact_check_md",
+      "path": "videos/demo-full/fact-check.md",
+      "sha256": "b11424c5944493b8679bee27822f6d5696958a125cc631ac518519d4e3ec1434",
+      "size": 893
+    },
+    {
+      "id": "storyboard",
+      "path": "videos/demo-full/meta/storyboard.json",
+      "sha256": "49df038182eb216e021d9ed549cb15248897f3e2b858aae8f4dbc606929db99a",
+      "size": 9421
+    },
+    {
+      "id": "storyboard_md",
+      "path": "videos/demo-full/storyboard.md",
+      "sha256": "f06528f6aeb7c7e5b697a11552bad128a0ae25814fd4a7a69ec7b20011cc4efc",
+      "size": 3061
+    },
+    {
+      "id": "preview_1",
+      "path": "videos/demo-full/frames/scene_001.png",
+      "sha256": "9a19cfd01c25c17e4f4bb4e9ad106faded8310f540e5e09686bb4a1a0b0614dd",
+      "size": 1131346
+    },
+    {
+      "id": "preview_2",
+      "path": "videos/demo-full/frames/scene_002.png",
+      "sha256": "693985119ed5e003bacaa920f98bfc05e5a7512b0b673c6ee1b9e03154ffd954",
+      "size": 615150
+    },
+    {
+      "id": "preview_3",
+      "path": "videos/demo-full/frames/scene_003.png",
+      "sha256": "7639ca766a1809747730a5f007ea2287ef440e94f6f9494c301567fba26f2dc0",
+      "size": 970726
+    },
+    {
+      "id": "preview_4",
+      "path": "videos/demo-full/frames/scene_004.png",
+      "sha256": "c40cab14bfe10c4db2c58e01e06fb1f14a0e910edeac758e68ca486fd29362b2",
+      "size": 933876
+    },
+    {
+      "id": "cad_step",
+      "path": "videos/demo-full/assets/cad/piston_rig.step",
+      "sha256": "86a5d88212313ee56cf2ed90a1c0badf7044d269837cd74bdb51ea4f5c593bde",
+      "size": 360250
+    },
+    {
+      "id": "cad_glb",
+      "path": "videos/demo-full/assets/cad/piston_rig.glb",
+      "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "size": 574420
+    },
+    {
+      "id": "cad_report",
+      "path": "videos/demo-full/assets/cad/report.json",
+      "sha256": "842cd5bb23b3a7061b1788af3a104cd0be46609256e2442fbf3e46f377c9fc36",
+      "size": 3916
+    },
+    {
+      "id": "svg_piston_rig",
+      "path": "videos/demo-full/assets/svg/piston_rig.svg",
+      "sha256": "8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+      "size": 98291
+    },
+    {
+      "id": "svg_piston_preview",
+      "path": "videos/demo-full/assets/svg/piston_rig.preview.png",
+      "sha256": "79c61f6c530955e84c0daebcb57658d2c36f8e615034f7bdda246d4547fec957",
+      "size": 107958
+    }
+  ],
+  "assets": [
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_rig_v2",
+      "lineage": "asset_piston_rig",
+      "version": "1",
+      "asset_type": "cad_3d",
+      "subject": "Como funciona um motor a combustão",
+      "tags": [
+        "cad",
+        "3d",
+        "piston",
+        "mechanism"
+      ],
+      "units": "mm",
+      "scale": "1:1",
+      "software": "build123d",
+      "software_version": "0.15.0",
+      "parameters": {
+        "cad_spec_hash": "89314c34192c0b4e73f9dfb060c1174241b3338328cc5034cc360543d96507e9",
+        "worker_script_hash": "b5050dc794ce363ed5394f16e7cb4ecd258d98b58daa3a46fb6a2e1b821f95e0",
+        "dockerfile_hash": "ce6dfca6f04d75011bcef8187582b10433f9c1ab0a01f7b3ab695e64b8be4c7e"
+      },
+      "parameters_hash": "6997899cc8feed7fb0342b49c503f7eabf17f4fc56fa9a033658a2a4e3c625c2",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/cad/piston_rig.step",
+        "assets/cad/report.json"
+      ],
+      "render_files": [
+        "assets/cad/piston_rig.glb"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://build123d.readthedocs.io/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "geometry_valid": true,
+        "step_valid": true,
+        "glb_valid": true,
+        "expected_components_present": true,
+        "units": "mm",
+        "animatable_components_separated": [
+          "crankshaft",
+          "connecting_rod",
+          "piston"
+        ],
+        "dimensions_checked": true,
+        "visual_review": "pending_preview"
+      },
+      "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T16:34:04.432Z",
+      "updated_at": "2026-12-28T16:34:04.432Z",
+      "library_path": "asset-library/asset_piston_rig_v2"
+    },
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_svg_v4",
+      "lineage": "asset_piston_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Como funciona um motor a combustão",
+      "tags": [
+        "svg",
+        "anatomy",
+        "piston",
+        "mechanism"
+      ],
+      "units": "px",
+      "scale": "1px = 1 unidade isométrica",
+      "software": "anatomy-skill",
+      "software_version": "kit-1.0",
+      "parameters": {
+        "topic": "Como funciona um motor a combustão",
+        "generator_hash": "a859077150c66f604adfbaaab45bb65db6519ce314fd6b9ba7f1715396ef2ccc",
+        "theme_hash": "6a32a44e338a0769513444868a7f9b6a32950d22d8366c51217844d5d899693a"
+      },
+      "parameters_hash": "0ebdc57e61f8f4333c70e8655e74a3b7da68bf398fb3d345a16f21102af8eec6",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/svg/piston_rig.svg"
+      ],
+      "render_files": [
+        "assets/svg/piston_rig.svg",
+        "assets/svg/piston_rig.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://github.com/wheresryan22/anatomy",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 107958,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T18:09:12.355Z",
+      "updated_at": "2026-12-28T18:09:12.355Z",
+      "library_path": "asset-library/asset_piston_svg_v4"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-28",
+      "title": "Motor de combustão interna",
+      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases. A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura. No ano de 1860 que surgiu a ideia de construir uma máquina que utilizasse o benzeno como combustível se concretizando apenas em 1866, realizada pelo engenheiro e físico alemão Nicolaus Otto o qual determinou o ciclo teórico sob que trabalha o motor de explosão, conhecido como ciclo Otto.\nSão considerados motores de combustão interna aqueles que utilizam os próprios gases de combustão como fluido de trabalho, ou seja, são estes gases que realizam os processos de compressão, aumento de temperatura (queima), expansão e finalmente exaustão.\nEste tipo de motor distingue-se dos ciclos de combustão externa, nos quais os processos de combustão ocorrem externamente ao motor (motor a vácuo, Stirling, etc.). Neste caso, os gases de combustão transferem calor a um segundo fluído que funciona como fluído de trabalho, como ocorre nos ciclos Rankine. Os motores de combustão externa, teoricamente, seriam mais eficientes.\nMotores de combustão interna também são popularmente chamados motores de explosão. Esta denominação, apesar de frequente, não é tecnicamente correta. De fato, o que ocorre no interior das câmaras de combustão não é uma explosão de gases. O que impulsiona os pistões é o aumento da pressão interna da câmara, decorrente da combustão (queima controlada com frente de chama). O que se pode chamar explosão (queima descontrolada sem frente de chama definida) é uma detonação dos gases, que deve ser evitada nos motores de combustão interna, com o objetivo de proporcionar maior durabilidade dos mesmos e menores taxas de emissão de poluentes atmosféricos p",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-extract"
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-28",
+      "title": "Pistão",
+      "url": "https://pt.wikipedia.org/wiki/Pist%C3%A3o",
+      "author_or_org": "Wikipédia",
+      "excerpt": "O pistão ou êmbolo ou piston(pt-AO) de um motor é uma peça cilíndrica normalmente feita de alumínio ou liga de alumínio, que se move no interior do cilindro dos motores de explosão.\n\n",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Pist%C3%A3o",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-extract"
+    },
+    {
+      "source_id": "src_003",
+      "accessed_at": "2026-12-28",
+      "title": "motores4t etapas",
+      "url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+      "author_or_org": "www.if.ufrgs.br",
+      "excerpt": "<table width=\"760\" height=\"86\"><tbody><tr><td height=\"39\" width=\"124\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/topicos.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/topicos3.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"124\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/indice.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/indice1.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/ajuda.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/ajuda1.jpg\" height=\"33\" width=\"100\"></a></p></td></tr><tr><td height=\"39\" width=\"748\" colspan=\"6\"><font>\\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/maquinastermicas.htm\">M�quinas T�rmicas</a> \\ Combust�o interna \\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/motores4t.htm\">Motores 4 Tempos</a> \\ Etapas de Funcionamento</font></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"><p align=\"center\"><b>4 TEMPOS: ETAPAS DE FUNCIONAMENTO</b></p></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"></td></tr></tbody></table> | Figura 1 4 Etapas de Funcionamento de um motor tipo Otto. Fonte: Wikipedia. Acesso Jun/09. | A o lado temos uma anima��o dos 4 ciclos de um motor quatro tempos em funcionamento. | | --- | --- | A s m�quinas � combust�o interna do tipo Otto e Diesel, inventadas no final do s�culo XIX, s�o compostas de no m�nimo um cilindro, contendo um �mbolo m�vel (pist�o) e diversas pe�as m�veis. A figura 2 � uma representa��o esquem�tica e simplificada das partes principais de uma m�quina Otto. Figura 2 Descri��o dos componentes internos de um motor. A seguir est� descrito detalhadamente o funcionamento de um motor tipo Otto para cada ciclo de funcionamento. Esse ciclo descreve como funcionam os motores mais comumente usados com os combust�veis de gasolina e �l",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_004",
+      "accessed_at": "2026-12-28",
+      "title": "funcionamento motor combustao",
+      "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
+      "author_or_org": "brasilescola.uol.com.br",
+      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7lku83z13rc3\". Use getsearchcontent({ responseId: \"my7lku83z13rc3\", urlIndex: 0, offse",
+      "license": {
+        "type": "reference",
+        "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_005",
+      "accessed_at": "2026-12-28",
+      "title": "Motor de combustão externa",
+      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. Em teoria, motores de combustão externa seriam os motores mais eficientes já inventados.\nNestes, o fluido de trabalho que circula é aquecido fora do motor. O fluido de trabalho pode ser vapor de água (nas máquinas a vapor, usinas termoelétricas e nucleares) ou gases nobres e mesmo o ar (no motor Stirling). De uma forma ou de outra, tais motores funcionam no princípio da máquina térmica, e diferem na maneira de fornecer calor para o fluido de trabalho. O fluido de trabalho pode ser de qualquer composição e o sistema pode ser monofásico (apenas líquido ou apenas gás) ou bifásico (líquido/gás ao memmo tempo). As substâncias são escolhidas é por sua condutividade térmica e baixa agressividade química. Apesar da alta eficiência das turbinas a vapor de mercúrio, seu uso no setor de energia é limitado devido à alta toxicidade deste elemento.\nOs motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor). No campo do transporte, seu uso no século XX diminuiu significativamente: os carros a vapor desapareceram das ruas e as locomotivas a vapor remanescentes são usadas principalmente em ferrovias de países do terceiro mundo.\nTendo sido historicamente os primeiros motores térmicos para transporte e indústria, os motores de combustão externa possibilitaram a revolução industrial. Apareceram em grandes quantidades nas locomotivas e navios a vapor do século XIX mudando completamente o transporte mundial. A produção de carvão mineral para abastecê-los com combustível aumentou o volume de operações de mineração.\nUma vez que dois terços da eletricidade no mundo é gerada em usinas termoelétricas principalmente com a ajuda de turbinas a vapor, e a produção de calor nas usinas nucleares também é realizada com sua ajuda, os motores de combustão externa permanecem os primeiros em termos de capacidade instalada n",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_006",
+      "accessed_at": "2026-12-28",
+      "title": "Motor a diesel",
+      "url": "https://pt.wikipedia.org/wiki/Motor_a_diesel",
+      "author_or_org": "Wikipédia",
+      "excerpt": "O motor diesel (e não motor a diesel) é um dispositivo mecânico de combustão interna, no qual a ignição do combustível é gerada pela elevação da temperatura do ar no cilindro, devido à compressão mecânica; por isso é chamado de motor de ignição por compressão. Isso contrasta com os motores que usam vela de ignição da mistura ar-combustível, como os motores a gasolina, etanol ou gás.\nFoi batizado em homenagem a Rudolf Diesel.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_a_diesel",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Motor de combustão externa",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Motor de combustão externa",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "fact_check": {
+    "total": 3,
+    "supported": 3,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "narration": {
+    "schema_version": "1.0",
+    "provider": "boson-higgs-tts",
+    "engine": "higgs-tts-3.1",
+    "voice": "persona:masculina",
+    "voice_label": "Masculina (pt-BR nativo)",
+    "persona": "masculina",
+    "reference_source": "persona:masculina",
+    "prosody": "pitch_low",
+    "tempo": 1.22,
+    "language": "por",
+    "model": "higgs-tts-3.1",
+    "parameters": {
+      "speed_wpm": null
+    },
+    "fallback_reason": null,
+    "total_chars": 556,
+    "total_sentences": 6,
+    "total_duration_seconds": 42.046,
+    "estimated_cost": 0.007783999999999999,
+    "cost_currency": "USD",
+    "usage": {
+      "requests": 6,
+      "input_chars": 556,
+      "audio_bytes": 2018690
+    },
+    "createdAt": "2026-12-28T18:15:30.829Z"
+  },
+  "audio": {
+    "schema_version": "1.0",
+    "provider": "boson-higgs-tts",
+    "voice": "persona:masculina",
+    "model": "higgs-tts-3.1",
+    "ducking": true,
+    "music": {
+      "source": "generated",
+      "license": "generated",
+      "commercial_use_allowed": true
+    },
+    "narration_wav": "videos/demo-full/audio/narration.wav",
+    "music_wav": "videos/demo-full/audio/music.wav",
+    "mix_wav": "videos/demo-full/audio/mix.wav",
+    "stats": {
+      "duration_seconds": 46.37,
+      "mean_volume_db": -18.2,
+      "max_volume_db": -1.5,
+      "peak_level_db": -1.497793,
+      "flat_factor": 0
+    },
+    "narration_stats": {
+      "duration_seconds": 46.43,
+      "mean_volume_db": -29.2,
+      "max_volume_db": -8.7,
+      "peak_level_db": -8.71932,
+      "flat_factor": 0
+    },
+    "target_seconds": 46.4333,
+    "createdAt": "2026-12-28T18:15:36.941Z"
+  },
+  "subtitles": {
+    "srt": "audio/captions.srt",
+    "vtt": "audio/captions.vtt",
+    "count": 6
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "duration_frames": 182,
+      "visual_strategy": "motion_graphics",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "assets": []
+    },
+    {
+      "scene_id": "scene_002",
+      "title": "O princípio",
+      "duration_frames": 309,
+      "visual_strategy": "anatomy_isometric",
+      "router_decision": {
+        "strategy": "anatomy_isometric",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      },
+      "assets": [
+        "asset_piston_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "title": "Como as partes trabalham",
+      "duration_frames": 583,
+      "visual_strategy": "cad_3d",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "assets": [
+        "asset_piston_rig"
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "title": "Resumo",
+      "duration_frames": 319,
+      "visual_strategy": "motion_graphics",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "assets": []
+    }
+  ],
+  "quality": {
+    "score": 100,
+    "passed": true,
+    "failures": [],
+    "report": "videos/demo-full/meta/quality-report.json"
+  },
+  "costs": {
+    "schema_version": "1.0",
+    "currency": "BRL",
+    "budget_limit": null,
+    "total": 0.05915,
+    "by_currency": {
+      "USD": 0.05915
+    },
+    "by_category": {
+      "tts_narration": 0.05915
+    },
+    "entries": [
+      {
+        "at": "2026-12-28T14:09:32.069Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "louise",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T14:34:37.929Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "louise",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T14:58:03.194Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T15:04:12.137Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T16:34:15.175Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 643,
+        "unit": "chars",
+        "cost": 0.009002,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T17:40:08.026Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 574,
+        "unit": "chars",
+        "cost": 0.008036,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T18:15:30.830Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 556,
+        "unit": "chars",
+        "cost": 0.007783999999999999,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
+      }
+    ]
+  },
+  "metrics": {
+    "schema_version": "1.0",
+    "tasks": {
+      "research_project": {
+        "runs": 6,
+        "failures": 0,
+        "total_ms": 50022,
+        "last_ms": 6344,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "draft_script": {
+        "runs": 6,
+        "failures": 0,
+        "total_ms": 81,
+        "last_ms": 7,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "fact_check_script": {
+        "runs": 6,
+        "failures": 0,
+        "total_ms": 29,
+        "last_ms": 1,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "create_storyboard": {
+        "runs": 7,
+        "failures": 0,
+        "total_ms": 39,
+        "last_ms": 4,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "plan_scene_assets": {
+        "runs": 7,
+        "failures": 0,
+        "total_ms": 76,
+        "last_ms": 22,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "produce_scene_assets": {
+        "runs": 14,
+        "failures": 0,
+        "total_ms": 16256,
+        "last_ms": 4,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "tts_narration": {
+        "runs": 7,
+        "failures": 0,
+        "total_ms": 72570,
+        "last_ms": 11440,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "align_timeline": {
+        "runs": 10,
+        "failures": 0,
+        "total_ms": 40,
+        "last_ms": 5,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "assemble_audio": {
+        "runs": 8,
+        "failures": 0,
+        "total_ms": 56254,
+        "last_ms": 6063,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "prepare_remotion_assets": {
+        "runs": 11,
+        "failures": 0,
+        "total_ms": 196,
+        "last_ms": 6,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "render_scene_previews": {
+        "runs": 9,
+        "failures": 0,
+        "total_ms": 337110,
+        "last_ms": 35292,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "render_video": {
+        "runs": 12,
+        "failures": 0,
+        "total_ms": 1692983,
+        "last_ms": 156891,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "run_quality_checks": {
+        "runs": 10,
+        "failures": 0,
+        "total_ms": 138904,
+        "last_ms": 12531,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "package_delivery": {
+        "runs": 12,
+        "failures": 0,
+        "total_ms": 1644,
+        "last_ms": 137,
+        "last_status": "started",
+        "last_attempt": 1
+      }
+    },
+    "retries": 0,
+    "task_runs": 125,
+    "task_failures": 0,
+    "task_skips": 376,
+    "cache_hits": 376,
+    "cache_misses": 0,
+    "updated_at": "2026-12-28T18:29:44.382Z",
+    "render_ms": 156836,
+    "render_ms_per_frame": 112.59
+  },
+  "environment": {
+    "schema_version": "1.0",
+    "platform": "linux",
+    "versions": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+      "chrome": "Google Chrome 159.0.8154.112",
+      "podman": "podman version 6.2.1",
+      "remotion": "4.0.552",
+      "three": "0.188.0",
+      "build123d": "0.15.0",
+      "python_cad_worker": "3.12 (python:3.12-slim)",
+      "harness": ".pi local harness + launcher ./pi (isolated agent dir)",
+      "tts_provider": "boson-higgs-tts",
+      "boson_model": "higgs-tts-3.1",
+      "boson_voice": "persona:masculina (pt-BR nativo)",
+      "boson_prosody": "pitch_low"
+    },
+    "anatomy_skill": {
+      "path": ".pi/skills/anatomy",
+      "license": "MIT",
+      "source": "https://github.com/wheresryan22/anatomy",
+      "kit_hash": "191412b65d6d96008eec511b028deeeabe57a39d2a32a45884852634cb8dbd2d"
+    },
+    "limitations": [
+      "Narração usa Boson AI Higgs TTS (ou espeak-ng como fallback offline); faixas de música são sintéticas determinísticas.",
+      "Pesquisa usa agente web via pi-web-access MCP (Exa/degoog/DuckDuckGo conforme disponível) + múltiplas páginas da Wikipédia + busca de candidatos 3D no Sketchfab; allowlist permanece para fontes configuradas; pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
+      "Pesquisa/fact-check por LLM é opcional; o verificador padrão é determinístico por sobreposição com as fontes.",
+      "Render local (Chromium/Remotion + FFmpeg); sem banco de dados nem dashboard; saída organizada em videos/<id>/.",
+      "Subagentes/skills/plugins ficam no harness local .pi/ e são carregados pelo Pi via ./pi ou pi --approve."
+    ]
+  },
+  "timeline": {
+    "total_frames": 1393,
+    "total_seconds": 46.4333,
+    "scene_timings": [
+      {
+        "scene_id": "scene_001",
+        "start_frame": 0,
+        "end_frame": 182,
+        "start_seconds": 0,
+        "end_seconds": 6.0667,
+        "duration_frames": 182,
+        "duration_seconds": 6.0667
+      },
+      {
+        "scene_id": "scene_002",
+        "start_frame": 182,
+        "end_frame": 491,
+        "start_seconds": 6.0667,
+        "end_seconds": 16.3667,
+        "duration_frames": 309,
+        "duration_seconds": 10.3
+      },
+      {
+        "scene_id": "scene_003",
+        "start_frame": 491,
+        "end_frame": 1074,
+        "start_seconds": 16.3667,
+        "end_seconds": 35.8,
+        "duration_frames": 583,
+        "duration_seconds": 19.4333
+      },
+      {
+        "scene_id": "scene_004",
+        "start_frame": 1074,
+        "end_frame": 1393,
+        "start_seconds": 35.8,
+        "end_seconds": 46.4333,
+        "duration_frames": 319,
+        "duration_seconds": 10.6333
+      }
+    ]
+  }
+}

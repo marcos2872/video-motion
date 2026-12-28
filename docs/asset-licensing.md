@@ -34,13 +34,13 @@ Implementação: `orchestrator/lib/asset_registry.mjs`.
   de regenerar quando encontra reuso.
 - Mudança de parâmetro, tema, skill, biblioteca ou exportador muda `parameters_hash` e gera nova
   versão (`asset_*_v2`), preservando a anterior.
-- `approve(id)` e `quarantine(id, motivo)` permitem intervenção humana/API.
+- `approve(id)` e `quarantine(id, motivo)` permitem intervenção humana/CLI.
 
 ## Regras de licença
 
 Cada asset contém `license: { type, source_url, commercial_use_allowed, attribution_required }`.
 Fontes de pesquisa registram licença (`CC BY-SA 4.0` para Wikipedia), data de acesso, autor/org e
-trecho snapshotado em `artifacts/research/sources/`. O relatório de entrega lista fontes, assets,
+trecho snapshotado em `sources/`. O relatório de entrega lista fontes, assets,
 licenças e validações.
 
 Assets gerados neste repositório:

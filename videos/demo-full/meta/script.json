@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "script_id": "demo-full_script_v1",
+  "project_id": "demo-full",
+  "language": "pt-BR",
+  "fps": 30,
+  "target_duration_seconds": 45,
+  "estimated_duration_seconds": 45.89,
+  "generated_by": {
+    "provider": "offline_template",
+    "model": null,
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "sec_001",
+      "role": "hook",
+      "title": "Abertura",
+      "narration": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "on_screen_text": "Como funciona um motor a combustão",
+      "bullets": [],
+      "pronunciations": [],
+      "claim_ids": [],
+      "estimated_duration_seconds": 5.64
+    },
+    {
+      "id": "sec_002",
+      "role": "explanation",
+      "title": "O princípio",
+      "narration": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "on_screen_text": "Os fundamentos",
+      "bullets": [
+        "Energia",
+        "Proveniente",
+        "Transforma"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_001"
+      ],
+      "estimated_duration_seconds": 9.92
+    },
+    {
+      "id": "sec_003",
+      "role": "explanation",
+      "title": "Como as partes trabalham",
+      "narration": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+      "on_screen_text": "Na prática",
+      "bullets": [
+        "Combustão",
+        "Externa",
+        "Motor"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_002",
+        "claim_003"
+      ],
+      "estimated_duration_seconds": 19.45
+    },
+    {
+      "id": "sec_004",
+      "role": "conclusion",
+      "title": "Resumo",
+      "narration": "Agora você já pode explicar o princípio por trás do tema. Revise os pontos principais e note como cada etapa se conecta.",
+      "on_screen_text": "Pontos principais",
+      "bullets": [
+        "Combustão",
+        "Motor",
+        "Energia"
+      ],
+      "pronunciations": [],
+      "claim_ids": [],
+      "estimated_duration_seconds": 10.88
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Motor de combustão externa",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Motor de combustão externa",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}
