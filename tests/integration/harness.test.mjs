@@ -47,6 +47,11 @@ test("launcher ./pi mantém plugins globais e restringe skills ao projeto; CLI d
   const version = spawnSync(piPath, ["--version"], { cwd: ROOT, encoding: "utf8", timeout: 30000 });
   assert.equal(version.status, 0, version.stderr);
   assert.match(version.stdout, /1\.\d+\.\d+/);
+  for (const env of [{ PI_BIN: "pi" }, { PATH: `${join(ROOT, ".pi/bin")}:${process.env.PATH}` }]) {
+    const res = spawnSync(piPath, ["--version"], { cwd: ROOT, encoding: "utf8", timeout: 15000, env: { ...process.env, ...env } });
+    assert.equal(res.status, 0, res.error?.message || res.stderr);
+    assert.match(res.stdout, /1\.\d+\.\d+/);
+  }
   const listed = JSON.parse(execFileSync("node", ["scripts/video.mjs", "list", "--json"], { cwd: ROOT, encoding: "utf8" }));
   assert.ok(listed.videos.some((v) => v.id === "demo-full"));
   assert.ok(listVideos(ROOT).length >= 1);

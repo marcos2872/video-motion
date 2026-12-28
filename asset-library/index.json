@@ -129,6 +129,69 @@
       "quarantine_reason": null,
       "created_at": "2026-12-28T18:49:26.785Z",
       "updated_at": "2026-12-28T18:49:26.785Z"
+    },
+    "asset_piston_rig_v2": {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_rig_v2",
+      "lineage": "asset_piston_rig",
+      "version": "1",
+      "asset_type": "cad_3d",
+      "subject": "Como funciona um motor a combust\u00e3o",
+      "tags": [
+        "cad",
+        "3d",
+        "piston",
+        "mechanism"
+      ],
+      "units": "mm",
+      "scale": "1:1",
+      "software": "build123d",
+      "software_version": "0.15.0",
+      "parameters": {
+        "cad_spec_hash": "89314c34192c0b4e73f9dfb060c1174241b3338328cc5034cc360543d96507e9",
+        "worker_script_hash": "619b26220e2b890d0a4647c5ccadf4367704666ae6527804ec94d29d5d79da6e",
+        "runner_hash": "8a9347137d36612e6d19c5ea46f5e69a24941c4b8b85904f06cff644c16c4407",
+        "requirements_hash": "5e4638950c98ad7856423b8d496a54f3d90057833f133340fca5ccde8bdf8bba"
+      },
+      "parameters_hash": "f61a558011231440dcbc3eb967230d46296415eef774d236f444a110c72d1dd7",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "source/piston_rig.step",
+        "source/report.json"
+      ],
+      "render_files": [
+        "exports/piston_rig.glb"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://build123d.readthedocs.io/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "geometry_valid": true,
+        "step_valid": true,
+        "glb_valid": true,
+        "expected_components_present": true,
+        "units": "mm",
+        "animatable_components_separated": [
+          "crankshaft",
+          "connecting_rod",
+          "piston"
+        ],
+        "dimensions_checked": true,
+        "visual_review": "pending_preview"
+      },
+      "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T21:43:32.581Z",
+      "updated_at": "2026-12-28T21:43:32.581Z"
     }
   }
 }

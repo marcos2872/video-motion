@@ -74,7 +74,7 @@ function collectEnvironment(projectDir) {
       remotion: pkg("remotion"),
       three: pkg("three"),
       build123d: "0.15.0 (venv local .venv)",
-      harness: ".pi local harness + launcher ./pi (isolated agent dir)",
+      harness: ".pi local harness + launcher ./pi (global plugins, project skills)",
       tts_provider: "boson-higgs-tts",
       boson_model: process.env.BOSON_TTS_MODEL || "higgs-tts-3.1",
       boson_voice: process.env.BOSON_TTS_VOICE || (process.env.BOSON_TTS_REF_AUDIO ? "custom-reference" : "persona:masculina (pt-BR nativo)"),

@@ -1083,3 +1083,96 @@
 [2026-12-28T18:56:53.669Z] INFO quality_gate: score=100 passed=true
 [2026-12-28T18:56:53.695Z] INFO task_skipped: package_delivery cache hit
 [2026-12-28T18:56:53.712Z] INFO run_completed: delivery ready at videos/demo-full/video.mp4
+[2026-12-28T18:57:44.041Z] INFO run_started: Full pipeline for videos/demo-full
+[2026-12-28T18:57:44.263Z] INFO task_skipped: research_project cache hit
+[2026-12-28T18:57:44.282Z] INFO task_skipped: draft_script cache hit
+[2026-12-28T18:57:44.302Z] INFO task_skipped: fact_check_script cache hit
+[2026-12-28T18:57:44.315Z] INFO task_skipped: create_storyboard cache hit
+[2026-12-28T18:57:44.324Z] INFO task_skipped: plan_scene_assets cache hit
+[2026-12-28T18:57:44.337Z] INFO task_started: produce_scene_assets attempt 18
+[2026-12-28T18:57:44.340Z] INFO asset_reused: asset_piston_svg reutilizado do registry (asset_piston_svg_v4)
+[2026-12-28T18:57:44.342Z] INFO asset_reused: asset_piston_rig reutilizado (asset_piston_rig)
+[2026-12-28T18:57:44.355Z] INFO task_completed: produce_scene_assets
+[2026-12-28T18:57:44.380Z] INFO task_skipped: tts_narration cache hit
+[2026-12-28T18:57:44.395Z] INFO task_skipped: align_timeline cache hit
+[2026-12-28T18:57:44.523Z] INFO task_skipped: assemble_audio cache hit
+[2026-12-28T18:57:44.600Z] INFO task_skipped: prepare_remotion_assets cache hit
+[2026-12-28T18:57:44.668Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T18:57:44.734Z] INFO task_skipped: render_video cache hit
+[2026-12-28T18:57:44.785Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T18:57:44.795Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T18:57:44.817Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T18:57:44.835Z] INFO run_completed: delivery ready at videos/demo-full/video.mp4
+[2026-12-28T21:43:20.251Z] INFO run_started: Full pipeline for videos/demo-full
+[2026-12-28T21:43:20.467Z] INFO task_started: research_project attempt 8
+[2026-12-28T21:43:25.708Z] INFO web_research_sources: 3 documentos web (auto)
+[2026-12-28T21:43:26.943Z] INFO research_complete: 6 fontes obtidas · 0 modelos 3D candidatos
+[2026-12-28T21:43:26.948Z] INFO task_completed: research_project
+[2026-12-28T21:43:26.983Z] INFO task_started: draft_script attempt 8
+[2026-12-28T21:43:26.992Z] INFO task_completed: draft_script
+[2026-12-28T21:43:27.007Z] INFO task_started: fact_check_script attempt 8
+[2026-12-28T21:43:27.010Z] INFO task_completed: fact_check_script
+[2026-12-28T21:43:27.024Z] INFO task_started: create_storyboard attempt 9
+[2026-12-28T21:43:27.028Z] INFO storyboard_complete: 4 cenas roteadas
+[2026-12-28T21:43:27.029Z] INFO task_completed: create_storyboard
+[2026-12-28T21:43:27.046Z] INFO task_started: plan_scene_assets attempt 9
+[2026-12-28T21:43:27.072Z] INFO task_completed: plan_scene_assets
+[2026-12-28T21:43:27.085Z] INFO task_started: produce_scene_assets attempt 19
+[2026-12-28T21:43:27.087Z] INFO asset_reused: asset_piston_svg reutilizado do registry (asset_piston_svg_v4)
+[2026-12-28T21:43:27.088Z] INFO cad_build_native: executando build123d nativo (sem Docker)
+[2026-12-28T21:43:32.582Z] INFO asset_generated: asset_piston_rig gerado e registrado (asset_piston_rig_v2)
+[2026-12-28T21:43:32.589Z] INFO task_completed: produce_scene_assets
+[2026-12-28T21:43:32.604Z] INFO task_started: tts_narration attempt 9
+[2026-12-28T21:43:34.722Z] WARN boson_tts_retry: tentativa 1 falhou (Boson TTS HTTP 500: {
+  "error": {
+    "message": "CUDA out of memory. Tried to ); retry em 500ms
+[2026-12-28T21:43:34.852Z] WARN boson_tts_retry: tentativa 1 falhou (Boson TTS HTTP 500: {
+  "error": {
+    "message": "CUDA out of memory. Tried to ); retry em 500ms
+[2026-12-28T21:43:42.600Z] WARN boson_tts_retry: tentativa 1 falhou (Boson TTS HTTP 500: {
+  "error": {
+    "message": "CUDA out of memory. Tried to ); retry em 500ms
+[2026-12-28T21:43:45.106Z] INFO boson_tts_complete: 6 frases, 574 caracteres, 42.48s de áudio
+[2026-12-28T21:43:45.109Z] INFO tts_complete: boson-higgs-tts · 6 frases · 42.481s
+[2026-12-28T21:43:45.121Z] INFO task_completed: tts_narration
+[2026-12-28T21:43:45.142Z] INFO task_started: align_timeline attempt 12
+[2026-12-28T21:43:45.145Z] INFO timeline_aligned: 4 cenas · 1406 frames · 46.8667s · 6 legendas
+[2026-12-28T21:43:45.147Z] INFO task_completed: align_timeline
+[2026-12-28T21:43:45.165Z] INFO task_started: assemble_audio attempt 10
+[2026-12-28T21:43:51.913Z] INFO audio_assembled: mix=46.83s mean=-18.2dB peak=-1.500943dB
+[2026-12-28T21:43:52.036Z] INFO task_completed: assemble_audio
+[2026-12-28T21:43:52.085Z] INFO task_started: prepare_remotion_assets attempt 13
+[2026-12-28T21:43:52.116Z] INFO remotion_assets_ready: 4 arquivos preparados para demo-full
+[2026-12-28T21:43:52.193Z] INFO task_completed: prepare_remotion_assets
+[2026-12-28T21:43:52.265Z] INFO task_started: render_scene_previews attempt 11
+[2026-12-28T21:44:26.440Z] INFO task_completed: render_scene_previews
+[2026-12-28T21:44:26.477Z] INFO task_started: render_video attempt 15
+[2026-12-28T21:47:02.297Z] INFO video_rendered: 1406 frames em 155.8s
+[2026-12-28T21:47:02.347Z] INFO task_completed: render_video
+[2026-12-28T21:47:02.405Z] INFO task_started: run_quality_checks attempt 12
+[2026-12-28T21:47:15.136Z] INFO task_completed: run_quality_checks
+[2026-12-28T21:47:15.148Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T21:47:15.168Z] INFO task_started: package_delivery attempt 14
+[2026-12-28T21:47:15.315Z] INFO task_completed: package_delivery
+[2026-12-28T21:47:15.345Z] INFO run_completed: delivery ready at videos/demo-full/video.mp4
+[2026-12-28T21:47:31.862Z] INFO run_started: Full pipeline for videos/demo-full
+[2026-12-28T21:47:32.080Z] INFO task_skipped: research_project cache hit
+[2026-12-28T21:47:32.096Z] INFO task_skipped: draft_script cache hit
+[2026-12-28T21:47:32.108Z] INFO task_skipped: fact_check_script cache hit
+[2026-12-28T21:47:32.123Z] INFO task_skipped: create_storyboard cache hit
+[2026-12-28T21:47:32.136Z] INFO task_skipped: plan_scene_assets cache hit
+[2026-12-28T21:47:32.151Z] INFO task_started: produce_scene_assets attempt 20
+[2026-12-28T21:47:32.154Z] INFO asset_reused: asset_piston_svg reutilizado do registry (asset_piston_svg_v4)
+[2026-12-28T21:47:32.155Z] INFO asset_reused: asset_piston_rig reutilizado (asset_piston_rig_v2)
+[2026-12-28T21:47:32.168Z] INFO task_completed: produce_scene_assets
+[2026-12-28T21:47:32.191Z] INFO task_skipped: tts_narration cache hit
+[2026-12-28T21:47:32.211Z] INFO task_skipped: align_timeline cache hit
+[2026-12-28T21:47:32.331Z] INFO task_skipped: assemble_audio cache hit
+[2026-12-28T21:47:32.422Z] INFO task_skipped: prepare_remotion_assets cache hit
+[2026-12-28T21:47:32.523Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T21:47:32.618Z] INFO task_skipped: render_video cache hit
+[2026-12-28T21:47:32.680Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T21:47:32.694Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T21:47:32.727Z] INFO task_started: package_delivery attempt 15
+[2026-12-28T21:47:32.931Z] INFO task_completed: package_delivery
+[2026-12-28T21:47:32.967Z] INFO run_completed: delivery ready at videos/demo-full/video.mp4

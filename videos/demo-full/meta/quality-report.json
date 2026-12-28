@@ -173,7 +173,7 @@
     {
       "id": "subtitles_valid",
       "ok": true,
-      "detail": "6 legendas SRT/VTT sincronizadas dentro de 47.6333s",
+      "detail": "6 legendas SRT/VTT sincronizadas dentro de 46.8667s",
       "group": "clarity",
       "critical": true
     },
@@ -222,42 +222,42 @@
     {
       "id": "audio_not_silent",
       "ok": true,
-      "detail": "{\"mix\":{\"duration_seconds\":47.57,\"mean_volume_db\":-18.4,\"max_volume_db\":-1.5,\"peak_level_db\":-1.499683,\"flat_factor\":0},\"narration\":{\"duration_seconds\":47.63,\"mean_volume_db\":-28.3,\"max_volume_db\":-8.9,\"peak_level_db\":-8.940563,\"flat_factor\":4.436975}}",
+      "detail": "{\"mix\":{\"duration_seconds\":46.83,\"mean_volume_db\":-18.2,\"max_volume_db\":-1.5,\"peak_level_db\":-1.500943,\"flat_factor\":0},\"narration\":{\"duration_seconds\":46.87,\"mean_volume_db\":-28.9,\"max_volume_db\":-8.3,\"peak_level_db\":-8.25046,\"flat_factor\":0}}",
       "group": "audio",
       "critical": true
     },
     {
       "id": "audio_no_clipping",
       "ok": true,
-      "detail": "{\"peak\":-1.499683,\"max\":-1.5,\"flat\":0}",
+      "detail": "{\"peak\":-1.500943,\"max\":-1.5,\"flat\":0}",
       "group": "audio",
       "critical": true
     },
     {
       "id": "audio_sync",
       "ok": true,
-      "detail": "mix=47.57s timeline=47.6333s",
+      "detail": "mix=46.83s timeline=46.8667s",
       "group": "audio",
       "critical": true
     },
     {
       "id": "previews_exist",
       "ok": true,
-      "detail": "1131311,615326,969065,932791",
+      "detail": "1132704,667275,969633,934613",
       "group": "visual",
       "critical": true
     },
     {
       "id": "previews_not_blank",
       "ok": true,
-      "detail": "[{\"yavg\":28.8626,\"ymax\":237},{\"yavg\":22.2146,\"ymax\":237},{\"yavg\":30.8268,\"ymax\":237},{\"yavg\":24.5743,\"ymax\":237}]",
+      "detail": "[{\"yavg\":28.908,\"ymax\":237},{\"yavg\":21.4573,\"ymax\":237},{\"yavg\":30.8287,\"ymax\":237},{\"yavg\":24.595,\"ymax\":237}]",
       "group": "visual",
       "critical": false
     },
     {
       "id": "safe_area_clear",
       "ok": true,
-      "detail": "[{\"top\":{\"yavg\":15.1614,\"ymax\":17},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.0498,\"ymax\":23},\"right\":{\"yavg\":18.0498,\"ymax\":23}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9471,\"ymax\":21},\"right\":{\"yavg\":16.9487,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":16.4538,\"ymax\":19},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.6427,\"ymax\":24},\"right\":{\"yavg\":18.6415,\"ymax\":24}}]",
+      "detail": "[{\"top\":{\"yavg\":15.1614,\"ymax\":17},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.0498,\"ymax\":23},\"right\":{\"yavg\":18.0494,\"ymax\":23}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0274,\"ymax\":21},\"right\":{\"yavg\":17.0283,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":16.4538,\"ymax\":19},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.6427,\"ymax\":24},\"right\":{\"yavg\":18.6415,\"ymax\":24}}]",
       "group": "visual",
       "critical": false
     },
@@ -292,28 +292,28 @@
     {
       "id": "video_duration_matches_timeline",
       "ok": true,
-      "detail": "video=47.64s timeline=47.6333s",
+      "detail": "video=46.87s timeline=46.8667s",
       "group": "format",
       "critical": true
     },
     {
       "id": "video_duration_in_target_tolerance",
       "ok": true,
-      "detail": "video=47.64s target=45s tol=±11.3s",
+      "detail": "video=46.87s target=45s tol=±11.3s",
       "group": "format",
       "critical": false
     },
     {
       "id": "video_frames_not_blank",
       "ok": true,
-      "detail": "frames=48 minYMax=253 avgY=26.9",
+      "detail": "frames=47 minYMax=255 avgY=26.5",
       "group": "visual",
       "critical": true
     },
     {
       "id": "video_no_brightness_flashes",
       "ok": true,
-      "detail": "maxDeltaY=5.9",
+      "detail": "maxDeltaY=9.6",
       "group": "visual",
       "critical": false
     }
@@ -374,7 +374,7 @@
       "critical": true,
       "sources": [
         {
-          "source_id": "src_004",
+          "source_id": "src_005",
           "title": "funcionamento motor combustao interna",
           "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
           "author_or_org": "mundoeducacao.uol.com.br",
@@ -427,17 +427,32 @@
       "title": "funcionamento motor combustao",
       "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
       "author_or_org": "brasilescola.uol.com.br",
-      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7msl27j1ktpv\". Use getsearchcontent({ responseId: \"my7msl27j1ktpv\", urlIndex: 0, offse",
+      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7t0hmnjzb2gq\". Use getsearchcontent({ responseId: \"my7t0hmnjzb2gq\", urlIndex: 0, offse",
       "license": {
         "type": "reference",
         "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
         "commercial_use_allowed": false,
         "attribution_required": true
       },
-      "retrieved_via": "web-search:degoog+fetch"
+      "retrieved_via": "web-search:auto+fetch"
     },
     {
       "source_id": "src_004",
+      "accessed_at": "2026-12-28",
+      "title": "motores4t etapas",
+      "url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+      "author_or_org": "www.if.ufrgs.br",
+      "excerpt": "<table width=\"760\" height=\"86\"><tbody><tr><td height=\"39\" width=\"124\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/topicos.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/topicos3.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"124\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/indice.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/indice1.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/ajuda.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/ajuda1.jpg\" height=\"33\" width=\"100\"></a></p></td></tr><tr><td height=\"39\" width=\"748\" colspan=\"6\"><font>\\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/maquinastermicas.htm\">M�quinas T�rmicas</a> \\ Combust�o interna \\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/motores4t.htm\">Motores 4 Tempos</a> \\ Etapas de Funcionamento</font></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"><p align=\"center\"><b>4 TEMPOS: ETAPAS DE FUNCIONAMENTO</b></p></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"></td></tr></tbody></table> | Figura 1 4 Etapas de Funcionamento de um motor tipo Otto. Fonte: Wikipedia. Acesso Jun/09. | A o lado temos uma anima��o dos 4 ciclos de um motor quatro tempos em funcionamento. | | --- | --- | A s m�quinas � combust�o interna do tipo Otto e Diesel, inventadas no final do s�culo XIX, s�o compostas de no m�nimo um cilindro, contendo um �mbolo m�vel (pist�o) e diversas pe�as m�veis. A figura 2 � uma representa��o esquem�tica e simplificada das partes principais de uma m�quina Otto. Figura 2 Descri��o dos componentes internos de um motor. A seguir est� descrito detalhadamente o funcionamento de um motor tipo Otto para cada ciclo de funcionamento. Esse ciclo descreve como funcionam os motores mais comumente usados com os combust�veis de gasolina e �l",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_005",
       "accessed_at": "2026-12-28",
       "title": "funcionamento motor combustao interna",
       "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
@@ -449,22 +464,7 @@
         "commercial_use_allowed": false,
         "attribution_required": true
       },
-      "retrieved_via": "web-search:degoog+fetch"
-    },
-    {
-      "source_id": "src_005",
-      "accessed_at": "2026-12-28",
-      "title": "Motor de combustão externa",
-      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
-      "author_or_org": "Wikipédia",
-      "excerpt": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. Em teoria, motores de combustão externa seriam os motores mais eficientes já inventados.\nNestes, o fluido de trabalho que circula é aquecido fora do motor. O fluido de trabalho pode ser vapor de água (nas máquinas a vapor, usinas termoelétricas e nucleares) ou gases nobres e mesmo o ar (no motor Stirling). De uma forma ou de outra, tais motores funcionam no princípio da máquina térmica, e diferem na maneira de fornecer calor para o fluido de trabalho. O fluido de trabalho pode ser de qualquer composição e o sistema pode ser monofásico (apenas líquido ou apenas gás) ou bifásico (líquido/gás ao memmo tempo). As substâncias são escolhidas é por sua condutividade térmica e baixa agressividade química. Apesar da alta eficiência das turbinas a vapor de mercúrio, seu uso no setor de energia é limitado devido à alta toxicidade deste elemento.\nOs motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor). No campo do transporte, seu uso no século XX diminuiu significativamente: os carros a vapor desapareceram das ruas e as locomotivas a vapor remanescentes são usadas principalmente em ferrovias de países do terceiro mundo.\nTendo sido historicamente os primeiros motores térmicos para transporte e indústria, os motores de combustão externa possibilitaram a revolução industrial. Apareceram em grandes quantidades nas locomotivas e navios a vapor do século XIX mudando completamente o transporte mundial. A produção de carvão mineral para abastecê-los com combustível aumentou o volume de operações de mineração.\nUma vez que dois terços da eletricidade no mundo é gerada em usinas termoelétricas principalmente com a ajuda de turbinas a vapor, e a produção de calor nas usinas nucleares também é realizada com sua ajuda, os motores de combustão externa permanecem os primeiros em termos de capacidade instalada n",
-      "license": {
-        "type": "CC BY-SA 4.0",
-        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
-        "commercial_use_allowed": true,
-        "attribution_required": true
-      },
-      "retrieved_via": "wikipedia-api-search"
+      "retrieved_via": "web-search:auto+fetch"
     },
     {
       "source_id": "src_006",
@@ -519,22 +519,22 @@
   },
   "audio": {
     "mix": {
-      "duration_seconds": 47.57,
-      "mean_volume_db": -18.4,
+      "duration_seconds": 46.83,
+      "mean_volume_db": -18.2,
       "max_volume_db": -1.5,
-      "peak_level_db": -1.499683,
+      "peak_level_db": -1.500943,
       "flat_factor": 0
     },
     "narration": {
-      "duration_seconds": 47.63,
-      "mean_volume_db": -28.3,
-      "max_volume_db": -8.9,
-      "peak_level_db": -8.940563,
-      "flat_factor": 4.436975
+      "duration_seconds": 46.87,
+      "mean_volume_db": -28.9,
+      "max_volume_db": -8.3,
+      "peak_level_db": -8.25046,
+      "flat_factor": 0
     }
   },
   "video": {
-    "duration": 47.64,
+    "duration": 46.87,
     "video": {
       "codec": "h264",
       "width": 1080,
@@ -548,54 +548,53 @@
   },
   "video_frames": {
     "yavg": [
-      28.5839,
-      28.6136,
-      28.6486,
-      28.7629,
-      28.8019,
-      28.9208,
-      28.0109,
-      22.0916,
-      22.0965,
-      22.1395,
-      22.1757,
-      22.1795,
-      22.183,
-      22.2134,
-      22.2293,
-      22.2924,
-      22.3034,
-      27.9477,
-      29.2778,
-      29.2203,
-      29.1379,
-      29.1209,
-      29.1946,
-      29.3426,
-      30.6679,
-      30.7482,
-      30.7275,
-      30.7191,
-      30.7205,
-      30.5968,
-      30.4506,
-      30.4062,
-      30.4484,
-      30.5794,
-      30.7151,
-      30.7203,
-      28.327,
-      24.4276,
-      24.4318,
-      24.4301,
-      24.4315,
-      24.4301,
-      24.4791,
-      24.4791,
-      24.4791,
-      24.4791,
-      24.4791,
-      23.7121
+      28.6277,
+      28.6609,
+      28.7858,
+      28.8155,
+      28.8545,
+      28.977,
+      19.6738,
+      21.4038,
+      21.4109,
+      21.4321,
+      21.4332,
+      21.4136,
+      21.4082,
+      21.4118,
+      21.424,
+      21.4375,
+      19.6577,
+      29.2616,
+      29.2664,
+      29.1842,
+      29.1111,
+      29.1706,
+      29.2805,
+      30.6435,
+      30.7372,
+      30.7375,
+      30.7262,
+      30.7244,
+      30.6224,
+      30.4894,
+      30.3898,
+      30.4396,
+      30.5488,
+      30.6745,
+      30.7337,
+      28.3256,
+      24.4332,
+      24.4517,
+      24.4514,
+      24.4514,
+      24.4514,
+      24.4968,
+      24.4982,
+      24.4982,
+      24.4982,
+      24.4982,
+      23.7328
     ],
     "ymax": [
       255,
@@ -615,7 +614,6 @@
       255,
       255,
       255,
-      253,
       255,
       255,
       255,
@@ -647,7 +645,7 @@
       255,
       255
     ],
-    "count": 48
+    "count": 47
   },
   "previews": {
     "paths": [
@@ -671,7 +669,7 @@
           "ymax": 23
         },
         "right": {
-          "yavg": 18.0498,
+          "yavg": 18.0494,
           "ymax": 23
         }
       },
@@ -685,11 +683,11 @@
           "ymax": 15
         },
         "left": {
-          "yavg": 16.9471,
+          "yavg": 17.0274,
           "ymax": 21
         },
         "right": {
-          "yavg": 16.9487,
+          "yavg": 17.0283,
           "ymax": 21
         }
       },
@@ -732,8 +730,8 @@
     ]
   },
   "timeline": {
-    "total_frames": 1429,
-    "total_seconds": 47.6333
+    "total_frames": 1406,
+    "total_seconds": 46.8667
   },
-  "evaluated_at": "2026-12-28T18:55:37.459Z"
+  "evaluated_at": "2026-12-28T21:47:15.134Z"
 }

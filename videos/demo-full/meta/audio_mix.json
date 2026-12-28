@@ -13,19 +13,19 @@
   "music_wav": "videos/demo-full/audio/music.wav",
   "mix_wav": "videos/demo-full/audio/mix.wav",
   "stats": {
-    "duration_seconds": 47.57,
-    "mean_volume_db": -18.4,
+    "duration_seconds": 46.83,
+    "mean_volume_db": -18.2,
     "max_volume_db": -1.5,
-    "peak_level_db": -1.499683,
+    "peak_level_db": -1.500943,
     "flat_factor": 0
   },
   "narration_stats": {
-    "duration_seconds": 47.63,
-    "mean_volume_db": -28.3,
-    "max_volume_db": -8.9,
-    "peak_level_db": -8.940563,
-    "flat_factor": 4.436975
+    "duration_seconds": 46.87,
+    "mean_volume_db": -28.9,
+    "max_volume_db": -8.3,
+    "peak_level_db": -8.25046,
+    "flat_factor": 0
   },
-  "target_seconds": 47.6333,
-  "createdAt": "2026-12-28T18:49:44.120Z"
+  "target_seconds": 46.8667,
+  "createdAt": "2026-12-28T21:43:51.912Z"
 }

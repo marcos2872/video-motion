@@ -30,7 +30,7 @@
         "constraint": "mandatory_geometry"
       },
       "reuse_available": true,
-      "reusable_asset_id": "asset_piston_rig_v3"
+      "reusable_asset_id": "asset_piston_rig"
     }
   ],
   "decisions": [

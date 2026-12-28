@@ -1,43 +1,43 @@
 {
   "schema_version": "1.0",
-  "total_frames": 1429,
-  "total_seconds": 47.6333,
+  "total_frames": 1406,
+  "total_seconds": 46.8667,
   "scene_timings": [
     {
       "scene_id": "scene_001",
       "start_frame": 0,
-      "end_frame": 195,
+      "end_frame": 183,
       "start_seconds": 0,
-      "end_seconds": 6.5,
-      "duration_frames": 195,
-      "duration_seconds": 6.5
+      "end_seconds": 6.1,
+      "duration_frames": 183,
+      "duration_seconds": 6.1
     },
     {
       "scene_id": "scene_002",
-      "start_frame": 195,
-      "end_frame": 511,
-      "start_seconds": 6.5,
-      "end_seconds": 17.0333,
-      "duration_frames": 316,
-      "duration_seconds": 10.5333
+      "start_frame": 183,
+      "end_frame": 498,
+      "start_seconds": 6.1,
+      "end_seconds": 16.6,
+      "duration_frames": 315,
+      "duration_seconds": 10.5
     },
     {
       "scene_id": "scene_003",
-      "start_frame": 511,
-      "end_frame": 1102,
-      "start_seconds": 17.0333,
-      "end_seconds": 36.7333,
-      "duration_frames": 591,
-      "duration_seconds": 19.7
+      "start_frame": 498,
+      "end_frame": 1075,
+      "start_seconds": 16.6,
+      "end_seconds": 35.8333,
+      "duration_frames": 577,
+      "duration_seconds": 19.2333
     },
     {
       "scene_id": "scene_004",
-      "start_frame": 1102,
-      "end_frame": 1429,
-      "start_seconds": 36.7333,
-      "end_seconds": 47.6333,
-      "duration_frames": 327,
-      "duration_seconds": 10.9
+      "start_frame": 1075,
+      "end_frame": 1406,
+      "start_seconds": 35.8333,
+      "end_seconds": 46.8667,
+      "duration_frames": 331,
+      "duration_seconds": 11.0333
     }
   ],
   "captions": [
@@ -46,42 +46,42 @@
       "scene_id": "scene_001",
       "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
       "start_seconds": 0.45,
-      "end_seconds": 5.9343
+      "end_seconds": 5.5401
     },
     {
       "index": 1,
       "scene_id": "scene_002",
       "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
-      "start_seconds": 6.95,
-      "end_seconds": 16.4707
+      "start_seconds": 6.55,
+      "end_seconds": 16.0393
     },
     {
       "index": 2,
       "scene_id": "scene_003",
       "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
-      "start_seconds": 17.4833,
-      "end_seconds": 23.8151
+      "start_seconds": 17.05,
+      "end_seconds": 23.129
     },
     {
       "index": 3,
       "scene_id": "scene_003",
       "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
-      "start_seconds": 23.9751,
-      "end_seconds": 36.1729
+      "start_seconds": 23.289,
+      "end_seconds": 35.2616
     },
     {
       "index": 4,
       "scene_id": "scene_004",
       "text": "Agora você já pode explicar o princípio por trás do tema.",
-      "start_seconds": 37.1833,
-      "end_seconds": 42.0143
+      "start_seconds": 36.2833,
+      "end_seconds": 40.8475
     },
     {
       "index": 5,
       "scene_id": "scene_004",
       "text": "Revise os pontos principais e note como cada etapa se conecta.",
-      "start_seconds": 42.1743,
-      "end_seconds": 47.0611
+      "start_seconds": 41.0075,
+      "end_seconds": 46.2931
     }
   ],
   "sentence_timeline": [
@@ -92,8 +92,8 @@
       "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
       "file": "sec_001_s01.wav",
       "start_seconds": 0.45,
-      "end_seconds": 5.9343,
-      "duration_seconds": 5.4843
+      "end_seconds": 5.5401,
+      "duration_seconds": 5.0901
     },
     {
       "index": 1,
@@ -101,9 +101,9 @@
       "section_id": "sec_002",
       "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
       "file": "sec_002_s01.wav",
-      "start_seconds": 6.95,
-      "end_seconds": 16.4707,
-      "duration_seconds": 9.5207
+      "start_seconds": 6.55,
+      "end_seconds": 16.0393,
+      "duration_seconds": 9.4893
     },
     {
       "index": 2,
@@ -111,9 +111,9 @@
       "section_id": "sec_003",
       "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
       "file": "sec_003_s01.wav",
-      "start_seconds": 17.4833,
-      "end_seconds": 23.8151,
-      "duration_seconds": 6.3318
+      "start_seconds": 17.05,
+      "end_seconds": 23.129,
+      "duration_seconds": 6.079
     },
     {
       "index": 3,
@@ -121,9 +121,9 @@
       "section_id": "sec_003",
       "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
       "file": "sec_003_s02.wav",
-      "start_seconds": 23.9751,
-      "end_seconds": 36.1729,
-      "duration_seconds": 12.1978
+      "start_seconds": 23.289,
+      "end_seconds": 35.2616,
+      "duration_seconds": 11.9726
     },
     {
       "index": 4,
@@ -131,9 +131,9 @@
       "section_id": "sec_004",
       "text": "Agora você já pode explicar o princípio por trás do tema.",
       "file": "sec_004_s01.wav",
-      "start_seconds": 37.1833,
-      "end_seconds": 42.0143,
-      "duration_seconds": 4.831
+      "start_seconds": 36.2833,
+      "end_seconds": 40.8475,
+      "duration_seconds": 4.5642
     },
     {
       "index": 5,
@@ -141,9 +141,9 @@
       "section_id": "sec_004",
       "text": "Revise os pontos principais e note como cada etapa se conecta.",
       "file": "sec_004_s02.wav",
-      "start_seconds": 42.1743,
-      "end_seconds": 47.0611,
-      "duration_seconds": 4.8868
+      "start_seconds": 41.0075,
+      "end_seconds": 46.2931,
+      "duration_seconds": 5.2856
     }
   ]
 }

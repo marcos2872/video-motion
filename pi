@@ -6,7 +6,32 @@
 # - instala um shim no PATH para que subagentes filhos também usem só as skills do projeto.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REAL_PI="${PI_BIN:-$(command -v pi)}"
+
+resolve_real_pi() {
+  local raw="$1"
+  local candidate dir
+  if [[ "$raw" == */* ]]; then
+    if [ ! -x "$raw" ] || [ -d "$raw" ]; then return 1; fi
+    candidate="$(cd "$(dirname "$raw")" && pwd)/$(basename "$raw")"
+    if [ "$candidate" -ef "$ROOT/.pi/bin/pi" ] || [ "$candidate" -ef "$ROOT/pi" ]; then return 1; fi
+    printf '%s\n' "$candidate"
+    return 0
+  fi
+  local IFS=':'
+  for dir in $PATH; do
+    candidate="${dir:-.}/$raw"
+    if [ -x "$candidate" ] && [ ! -d "$candidate" ] && ! [ "$candidate" -ef "$ROOT/.pi/bin/pi" ] && ! [ "$candidate" -ef "$ROOT/pi" ]; then
+      printf '%s\n' "$(cd "$(dirname "$candidate")" && pwd)/$(basename "$candidate")"
+      return 0
+    fi
+  done
+  return 1
+}
+
+if ! REAL_PI="$(resolve_real_pi "${PI_BIN:-pi}")"; then
+  echo "./pi: não encontrei o binário real do Pi (defina PI_BIN com o caminho absoluto, ex.: PI_BIN=/caminho/do/pi)." >&2
+  exit 127
+fi
 export VIDEO_PI_ROOT="$ROOT"
 export VIDEO_PI_REAL_BIN="$REAL_PI"
 export PATH="$ROOT/.pi/bin:$PATH"

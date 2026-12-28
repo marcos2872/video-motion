@@ -3,14 +3,14 @@
   "project_id": "demo-full",
   "topic": "Como funciona um motor a combustão",
   "status": "COMPLETED",
-  "generated_at": "2026-12-28T18:55:37.498Z",
+  "generated_at": "2026-12-28T21:47:32.729Z",
   "video": {
     "path": "videos/demo-full/video.mp4",
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_seconds": 47.6333,
-    "duration_frames": 1429,
+    "duration_seconds": 46.8667,
+    "duration_frames": 1406,
     "codec": "h264",
     "container": "mp4"
   },
@@ -18,73 +18,73 @@
     {
       "id": "video",
       "path": "videos/demo-full/video.mp4",
-      "sha256": "7c0325522ddcdcbe03f08db6ccafa2bb9f89f29f54f7daf2e01ccf198d03fbb1",
-      "size": 6100672
+      "sha256": "f7fb8fdbb942d3d870dbcbaffcabb91f9d203bf9428152a9a53272d0cdcd2fd4",
+      "size": 5159804
     },
     {
       "id": "audio_mix",
       "path": "videos/demo-full/audio/mix.wav",
-      "sha256": "3a49cc863870629748bceab24f70cbeecb468acfcccc4a112942b803aa71ab98",
-      "size": 9132862
+      "sha256": "08512233973194398bf3f657e7dcbe2c0f94e7b5b3e510493635281d58d7c08c",
+      "size": 8992094
     },
     {
       "id": "narration",
       "path": "videos/demo-full/audio/narration.wav",
-      "sha256": "5e2493181ed96321ef10a0fe5dcfabcf6fbb8b0316542475fda960ed7ab2ac01",
-      "size": 9145670
+      "sha256": "fc276b88828ccf348678818078a87885056556a133e40b0fe7ebec87647f5ce3",
+      "size": 8998486
     },
     {
       "id": "subtitles_srt",
       "path": "videos/demo-full/audio/captions.srt",
-      "sha256": "a01c16186f0be8e03882e8e79259d03437fbf7a39e173b34f92933ed25208248",
+      "sha256": "f90e6de1b7168c7a55956beda4340c1caa3d2453852c88f7dd55274aa420e5fa",
       "size": 800
     },
     {
       "id": "subtitles_vtt",
       "path": "videos/demo-full/audio/captions.vtt",
-      "sha256": "d1554ac12beb8916fc9e47c38ae6aa60b5410a49ac2aa8ecf292268bd4859e3a",
+      "sha256": "d3c357217b2578285679600824c8df62ca8fb8e55f663e001e4a06eb9365365f",
       "size": 808
     },
     {
       "id": "quality_report",
       "path": "videos/demo-full/meta/quality-report.json",
-      "sha256": "4b8e7939ce3e8c38655826adf823f47e7a2585d48c1efefa0c1f3c509d85e2f0",
-      "size": 28089
+      "sha256": "ac3699d895af0799e91326ed3c3c0700cf7b836cfbadc3061e872e21fe7c59f8",
+      "size": 28097
     },
     {
       "id": "quality_md",
       "path": "videos/demo-full/quality.md",
-      "sha256": "ddaf36e25f8652bc75ab96867da09d2ef43b80c01457229fa62f607d59d0078e",
-      "size": 3471
+      "sha256": "2db1a382eb7501dfa71edf246ff78b2f988d22eb68cfe515e60cbf3e950ea18f",
+      "size": 3461
     },
     {
       "id": "research_brief",
       "path": "videos/demo-full/meta/research.json",
-      "sha256": "1dec9315d5cbe30211bccb69b639377b8d7012586b8024fb9c5b4d3450d03123",
-      "size": 12878
+      "sha256": "934d4f04d0afd1ede046cf1ce0a7c616476d10298524cf559143e2467b97fea8",
+      "size": 12770
     },
     {
       "id": "research_md",
       "path": "videos/demo-full/research.md",
-      "sha256": "4e6408aaa903b80b8cd8819100cf0ec87c63b0235f62d905a06529e5033d053f",
-      "size": 12545
+      "sha256": "7cfa32ba2c08f04aa5aa43618c3b10dd509f4b07e145d323dc00d5746d0140ec",
+      "size": 12327
     },
     {
       "id": "script",
       "path": "videos/demo-full/meta/script.json",
-      "sha256": "f8a677f96102e64138d760912234a743e887148744507fcf46e7cfd4dbe34f64",
+      "sha256": "ea8d266e98cc09a16c0d1ef5d605f09d5eb4044c54d6d343fea49061ccf41922",
       "size": 4974
     },
     {
       "id": "script_md",
       "path": "videos/demo-full/script.md",
-      "sha256": "3ad0fe6bfe872abf10c002e080d378846fc5e8e56c67ba9652938b2cfe7b125f",
+      "sha256": "4441ea022b29cabc249fe45326301e98678b6f7ba1f7b01830e2403acd9254ff",
       "size": 2067
     },
     {
       "id": "fact_check",
       "path": "videos/demo-full/meta/fact-check.json",
-      "sha256": "9829be33df50c2360952d2dc1b8505118c017736542dd467166b2d45ef7dfc37",
+      "sha256": "bec180c7e82915a80fd0d5a0c671e9990595316b549d92a5aa21355a97b9391d",
       "size": 2912
     },
     {
@@ -108,31 +108,31 @@
     {
       "id": "preview_1",
       "path": "videos/demo-full/frames/scene_001.png",
-      "sha256": "30b91b8235000628385108eed1a48ec538413fa81ce36ff36d8847eda04ad482",
-      "size": 1131311
+      "sha256": "281297f54cd3c87bcfb42034cd9c1f440cf8f696501c875406201de50fbff0fa",
+      "size": 1132704
     },
     {
       "id": "preview_2",
       "path": "videos/demo-full/frames/scene_002.png",
-      "sha256": "5b345e09b06a26ffa7dd13185b9ae4794ebecc8ef612e02c2d1f853b3e4af868",
-      "size": 615326
+      "sha256": "1384cb9854448f70f21cc638fc42c84322216466c6b8d654faa4b1b41e42aa27",
+      "size": 667275
     },
     {
       "id": "preview_3",
       "path": "videos/demo-full/frames/scene_003.png",
-      "sha256": "85427d6a62e12766e7dcc137b41e1445af34c7b223432ee8068ea9ffe85a1d7b",
-      "size": 969065
+      "sha256": "4286bed28f34986685e4264dcd0023888022519e8e6c6651bf3852db095a9280",
+      "size": 969633
     },
     {
       "id": "preview_4",
       "path": "videos/demo-full/frames/scene_004.png",
-      "sha256": "59cade373ab7e0e6d985b5eba4aef0d77b676de8e4f657574e216476f0779e82",
-      "size": 932791
+      "sha256": "89996402a03667680003800d257d569f52f1b2a692d250f48dbbd16f61b74c69",
+      "size": 934613
     },
     {
       "id": "cad_step",
       "path": "videos/demo-full/assets/cad/piston_rig.step",
-      "sha256": "1b9e1e455fd96916ad6f04c550df5669c46d53d6bf73aa5ec033b22255560550",
+      "sha256": "578fbc89a7903dd3032f897137d48ebd1f094c179d94f3b762876397f61003cf",
       "size": 360250
     },
     {
@@ -144,7 +144,7 @@
     {
       "id": "cad_report",
       "path": "videos/demo-full/assets/cad/report.json",
-      "sha256": "3018234432862c2df930d196d5c9bb220b958b8cccaf7926dcafa47ba5c042d9",
+      "sha256": "ad146fe11123ccc3f4020a3a67853b30c16cbce53b2339c591a49a16f63e9454",
       "size": 3916
     },
     {
@@ -163,7 +163,7 @@
   "assets": [
     {
       "schema_version": "1.0",
-      "asset_id": "asset_piston_rig",
+      "asset_id": "asset_piston_rig_v2",
       "lineage": "asset_piston_rig",
       "version": "1",
       "asset_type": "cad_3d",
@@ -181,10 +181,10 @@
       "parameters": {
         "cad_spec_hash": "89314c34192c0b4e73f9dfb060c1174241b3338328cc5034cc360543d96507e9",
         "worker_script_hash": "619b26220e2b890d0a4647c5ccadf4367704666ae6527804ec94d29d5d79da6e",
-        "runner_hash": "e12255372dfeddba484df33db5e87f1534019b2dd2b01ac0ad1987bd03b7b8b3",
+        "runner_hash": "8a9347137d36612e6d19c5ea46f5e69a24941c4b8b85904f06cff644c16c4407",
         "requirements_hash": "5e4638950c98ad7856423b8d496a54f3d90057833f133340fca5ccde8bdf8bba"
       },
-      "parameters_hash": "54f381cdec62baff1a8ea8dd7bac9a80258d6402808c241d3b5abf1e822dfb3f",
+      "parameters_hash": "f61a558011231440dcbc3eb967230d46296415eef774d236f444a110c72d1dd7",
       "source_method": "generated",
       "source_project": "demo-full",
       "reused_by_projects": [
@@ -221,9 +221,9 @@
       "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
       "status": "APPROVED",
       "quarantine_reason": null,
-      "created_at": "2026-12-28T18:49:26.785Z",
-      "updated_at": "2026-12-28T18:49:26.785Z",
-      "library_path": "asset-library/asset_piston_rig"
+      "created_at": "2026-12-28T21:43:32.581Z",
+      "updated_at": "2026-12-28T21:43:32.581Z",
+      "library_path": "asset-library/asset_piston_rig_v2"
     },
     {
       "schema_version": "1.0",
@@ -330,17 +330,32 @@
       "title": "funcionamento motor combustao",
       "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
       "author_or_org": "brasilescola.uol.com.br",
-      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7msl27j1ktpv\". Use getsearchcontent({ responseId: \"my7msl27j1ktpv\", urlIndex: 0, offse",
+      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7t0hmnjzb2gq\". Use getsearchcontent({ responseId: \"my7t0hmnjzb2gq\", urlIndex: 0, offse",
       "license": {
         "type": "reference",
         "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
         "commercial_use_allowed": false,
         "attribution_required": true
       },
-      "retrieved_via": "web-search:degoog+fetch"
+      "retrieved_via": "web-search:auto+fetch"
     },
     {
       "source_id": "src_004",
+      "accessed_at": "2026-12-28",
+      "title": "motores4t etapas",
+      "url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+      "author_or_org": "www.if.ufrgs.br",
+      "excerpt": "<table width=\"760\" height=\"86\"><tbody><tr><td height=\"39\" width=\"124\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/topicos.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/topicos3.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"124\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/indice.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/indice1.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/ajuda.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/ajuda1.jpg\" height=\"33\" width=\"100\"></a></p></td></tr><tr><td height=\"39\" width=\"748\" colspan=\"6\"><font>\\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/maquinastermicas.htm\">M�quinas T�rmicas</a> \\ Combust�o interna \\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/motores4t.htm\">Motores 4 Tempos</a> \\ Etapas de Funcionamento</font></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"><p align=\"center\"><b>4 TEMPOS: ETAPAS DE FUNCIONAMENTO</b></p></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"></td></tr></tbody></table> | Figura 1 4 Etapas de Funcionamento de um motor tipo Otto. Fonte: Wikipedia. Acesso Jun/09. | A o lado temos uma anima��o dos 4 ciclos de um motor quatro tempos em funcionamento. | | --- | --- | A s m�quinas � combust�o interna do tipo Otto e Diesel, inventadas no final do s�culo XIX, s�o compostas de no m�nimo um cilindro, contendo um �mbolo m�vel (pist�o) e diversas pe�as m�veis. A figura 2 � uma representa��o esquem�tica e simplificada das partes principais de uma m�quina Otto. Figura 2 Descri��o dos componentes internos de um motor. A seguir est� descrito detalhadamente o funcionamento de um motor tipo Otto para cada ciclo de funcionamento. Esse ciclo descreve como funcionam os motores mais comumente usados com os combust�veis de gasolina e �l",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_005",
       "accessed_at": "2026-12-28",
       "title": "funcionamento motor combustao interna",
       "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
@@ -352,22 +367,7 @@
         "commercial_use_allowed": false,
         "attribution_required": true
       },
-      "retrieved_via": "web-search:degoog+fetch"
-    },
-    {
-      "source_id": "src_005",
-      "accessed_at": "2026-12-28",
-      "title": "Motor de combustão externa",
-      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
-      "author_or_org": "Wikipédia",
-      "excerpt": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. Em teoria, motores de combustão externa seriam os motores mais eficientes já inventados.\nNestes, o fluido de trabalho que circula é aquecido fora do motor. O fluido de trabalho pode ser vapor de água (nas máquinas a vapor, usinas termoelétricas e nucleares) ou gases nobres e mesmo o ar (no motor Stirling). De uma forma ou de outra, tais motores funcionam no princípio da máquina térmica, e diferem na maneira de fornecer calor para o fluido de trabalho. O fluido de trabalho pode ser de qualquer composição e o sistema pode ser monofásico (apenas líquido ou apenas gás) ou bifásico (líquido/gás ao memmo tempo). As substâncias são escolhidas é por sua condutividade térmica e baixa agressividade química. Apesar da alta eficiência das turbinas a vapor de mercúrio, seu uso no setor de energia é limitado devido à alta toxicidade deste elemento.\nOs motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor). No campo do transporte, seu uso no século XX diminuiu significativamente: os carros a vapor desapareceram das ruas e as locomotivas a vapor remanescentes são usadas principalmente em ferrovias de países do terceiro mundo.\nTendo sido historicamente os primeiros motores térmicos para transporte e indústria, os motores de combustão externa possibilitaram a revolução industrial. Apareceram em grandes quantidades nas locomotivas e navios a vapor do século XIX mudando completamente o transporte mundial. A produção de carvão mineral para abastecê-los com combustível aumentou o volume de operações de mineração.\nUma vez que dois terços da eletricidade no mundo é gerada em usinas termoelétricas principalmente com a ajuda de turbinas a vapor, e a produção de calor nas usinas nucleares também é realizada com sua ajuda, os motores de combustão externa permanecem os primeiros em termos de capacidade instalada n",
-      "license": {
-        "type": "CC BY-SA 4.0",
-        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
-        "commercial_use_allowed": true,
-        "attribution_required": true
-      },
-      "retrieved_via": "wikipedia-api-search"
+      "retrieved_via": "web-search:auto+fetch"
     },
     {
       "source_id": "src_006",
@@ -440,7 +440,7 @@
       "critical": true,
       "sources": [
         {
-          "source_id": "src_004",
+          "source_id": "src_005",
           "title": "funcionamento motor combustao interna",
           "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
           "author_or_org": "mundoeducacao.uol.com.br",
@@ -482,15 +482,15 @@
     "fallback_reason": null,
     "total_chars": 574,
     "total_sentences": 6,
-    "total_duration_seconds": 43.252,
+    "total_duration_seconds": 42.481,
     "estimated_cost": 0.008036,
     "cost_currency": "USD",
     "usage": {
       "requests": 6,
       "input_chars": 574,
-      "audio_bytes": 2076588
+      "audio_bytes": 2039548
     },
-    "createdAt": "2026-12-28T18:49:37.222Z"
+    "createdAt": "2026-12-28T21:43:45.108Z"
   },
   "audio": {
     "schema_version": "1.0",
@@ -507,21 +507,21 @@
     "music_wav": "videos/demo-full/audio/music.wav",
     "mix_wav": "videos/demo-full/audio/mix.wav",
     "stats": {
-      "duration_seconds": 47.57,
-      "mean_volume_db": -18.4,
+      "duration_seconds": 46.83,
+      "mean_volume_db": -18.2,
       "max_volume_db": -1.5,
-      "peak_level_db": -1.499683,
+      "peak_level_db": -1.500943,
       "flat_factor": 0
     },
     "narration_stats": {
-      "duration_seconds": 47.63,
-      "mean_volume_db": -28.3,
-      "max_volume_db": -8.9,
-      "peak_level_db": -8.940563,
-      "flat_factor": 4.436975
+      "duration_seconds": 46.87,
+      "mean_volume_db": -28.9,
+      "max_volume_db": -8.3,
+      "peak_level_db": -8.25046,
+      "flat_factor": 0
     },
-    "target_seconds": 47.6333,
-    "createdAt": "2026-12-28T18:49:44.120Z"
+    "target_seconds": 46.8667,
+    "createdAt": "2026-12-28T21:43:51.912Z"
   },
   "subtitles": {
     "srt": "audio/captions.srt",
@@ -532,7 +532,7 @@
     {
       "scene_id": "scene_001",
       "title": "Abertura",
-      "duration_frames": 195,
+      "duration_frames": 183,
       "visual_strategy": "motion_graphics",
       "router_decision": {
         "strategy": "motion_graphics",
@@ -544,7 +544,7 @@
     {
       "scene_id": "scene_002",
       "title": "O princípio",
-      "duration_frames": 316,
+      "duration_frames": 315,
       "visual_strategy": "anatomy_isometric",
       "router_decision": {
         "strategy": "anatomy_isometric",
@@ -558,7 +558,7 @@
     {
       "scene_id": "scene_003",
       "title": "Como as partes trabalham",
-      "duration_frames": 591,
+      "duration_frames": 577,
       "visual_strategy": "cad_3d",
       "router_decision": {
         "strategy": "cad_3d",
@@ -572,7 +572,7 @@
     {
       "scene_id": "scene_004",
       "title": "Resumo",
-      "duration_frames": 327,
+      "duration_frames": 331,
       "visual_strategy": "motion_graphics",
       "router_decision": {
         "strategy": "motion_graphics",
@@ -592,12 +592,12 @@
     "schema_version": "1.0",
     "currency": "BRL",
     "budget_limit": null,
-    "total": 0.067186,
+    "total": 0.075222,
     "by_currency": {
-      "USD": 0.067186
+      "USD": 0.075222
     },
     "by_category": {
-      "tts_narration": 0.067186
+      "tts_narration": 0.075222
     },
     "entries": [
       {
@@ -711,6 +711,20 @@
           "voice": "persona:masculina",
           "requests": 6
         }
+      },
+      {
+        "at": "2026-12-28T21:43:45.108Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 574,
+        "unit": "chars",
+        "cost": 0.008036,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
       }
     ]
   },
@@ -718,127 +732,127 @@
     "schema_version": "1.0",
     "tasks": {
       "research_project": {
-        "runs": 7,
+        "runs": 8,
         "failures": 0,
-        "total_ms": 59586,
-        "last_ms": 9564,
+        "total_ms": 66061,
+        "last_ms": 6475,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "draft_script": {
-        "runs": 7,
+        "runs": 8,
         "failures": 0,
-        "total_ms": 89,
+        "total_ms": 97,
         "last_ms": 8,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "fact_check_script": {
-        "runs": 7,
+        "runs": 8,
         "failures": 0,
-        "total_ms": 30,
+        "total_ms": 31,
         "last_ms": 1,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "create_storyboard": {
-        "runs": 8,
+        "runs": 9,
         "failures": 0,
-        "total_ms": 42,
+        "total_ms": 45,
         "last_ms": 3,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "plan_scene_assets": {
-        "runs": 8,
+        "runs": 9,
         "failures": 0,
-        "total_ms": 92,
-        "last_ms": 16,
+        "total_ms": 116,
+        "last_ms": 24,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "produce_scene_assets": {
-        "runs": 17,
+        "runs": 20,
         "failures": 0,
-        "total_ms": 21788,
-        "last_ms": 9,
+        "total_ms": 27294,
+        "last_ms": 5,
         "last_status": "completed",
         "last_attempt": 1
       },
       "tts_narration": {
-        "runs": 8,
+        "runs": 9,
         "failures": 0,
-        "total_ms": 82985,
-        "last_ms": 10415,
+        "total_ms": 95490,
+        "last_ms": 12505,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "align_timeline": {
-        "runs": 11,
+        "runs": 12,
         "failures": 0,
-        "total_ms": 43,
+        "total_ms": 46,
         "last_ms": 3,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "assemble_audio": {
-        "runs": 9,
+        "runs": 10,
         "failures": 0,
-        "total_ms": 63114,
-        "last_ms": 6860,
+        "total_ms": 69861,
+        "last_ms": 6747,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "prepare_remotion_assets": {
-        "runs": 12,
+        "runs": 13,
         "failures": 0,
-        "total_ms": 222,
-        "last_ms": 26,
+        "total_ms": 253,
+        "last_ms": 31,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "render_scene_previews": {
-        "runs": 10,
+        "runs": 11,
         "failures": 0,
-        "total_ms": 371518,
-        "last_ms": 34408,
+        "total_ms": 405676,
+        "last_ms": 34158,
         "last_status": "skipped",
         "last_attempt": 1
       },
       "render_video": {
-        "runs": 14,
+        "runs": 15,
         "failures": 0,
-        "total_ms": 1876270,
-        "last_ms": 183287,
-        "last_status": "completed",
+        "total_ms": 2032089,
+        "last_ms": 155819,
+        "last_status": "skipped",
         "last_attempt": 1
       },
       "run_quality_checks": {
-        "runs": 11,
+        "runs": 12,
         "failures": 0,
-        "total_ms": 152345,
-        "last_ms": 13441,
-        "last_status": "completed",
+        "total_ms": 165074,
+        "last_ms": 12729,
+        "last_status": "skipped",
         "last_attempt": 1
       },
       "package_delivery": {
-        "runs": 13,
+        "runs": 15,
         "failures": 0,
-        "total_ms": 1778,
-        "last_ms": 134,
+        "total_ms": 2067,
+        "last_ms": 145,
         "last_status": "started",
         "last_attempt": 1
       }
     },
     "retries": 0,
-    "task_runs": 142,
+    "task_runs": 159,
     "task_failures": 0,
-    "task_skips": 441,
-    "cache_hits": 441,
+    "task_skips": 494,
+    "cache_hits": 494,
     "cache_misses": 0,
-    "updated_at": "2026-12-28T18:55:37.496Z",
-    "render_ms": 183231,
-    "render_ms_per_frame": 128.22
+    "updated_at": "2026-12-28T21:47:32.727Z",
+    "render_ms": 155759,
+    "render_ms_per_frame": 110.78
   },
   "environment": {
     "schema_version": "1.0",
@@ -852,7 +866,7 @@
       "remotion": "4.0.552",
       "three": "0.188.0",
       "build123d": "0.15.0 (venv local .venv)",
-      "harness": ".pi local harness + launcher ./pi (isolated agent dir)",
+      "harness": ".pi local harness + launcher ./pi (global plugins, project skills)",
       "tts_provider": "boson-higgs-tts",
       "boson_model": "higgs-tts-3.1",
       "boson_voice": "persona:masculina (pt-BR nativo)",
@@ -873,44 +887,44 @@
     ]
   },
   "timeline": {
-    "total_frames": 1429,
-    "total_seconds": 47.6333,
+    "total_frames": 1406,
+    "total_seconds": 46.8667,
     "scene_timings": [
       {
         "scene_id": "scene_001",
         "start_frame": 0,
-        "end_frame": 195,
+        "end_frame": 183,
         "start_seconds": 0,
-        "end_seconds": 6.5,
-        "duration_frames": 195,
-        "duration_seconds": 6.5
+        "end_seconds": 6.1,
+        "duration_frames": 183,
+        "duration_seconds": 6.1
       },
       {
         "scene_id": "scene_002",
-        "start_frame": 195,
-        "end_frame": 511,
-        "start_seconds": 6.5,
-        "end_seconds": 17.0333,
-        "duration_frames": 316,
-        "duration_seconds": 10.5333
+        "start_frame": 183,
+        "end_frame": 498,
+        "start_seconds": 6.1,
+        "end_seconds": 16.6,
+        "duration_frames": 315,
+        "duration_seconds": 10.5
       },
       {
         "scene_id": "scene_003",
-        "start_frame": 511,
-        "end_frame": 1102,
-        "start_seconds": 17.0333,
-        "end_seconds": 36.7333,
-        "duration_frames": 591,
-        "duration_seconds": 19.7
+        "start_frame": 498,
+        "end_frame": 1075,
+        "start_seconds": 16.6,
+        "end_seconds": 35.8333,
+        "duration_frames": 577,
+        "duration_seconds": 19.2333
       },
       {
         "scene_id": "scene_004",
-        "start_frame": 1102,
-        "end_frame": 1429,
-        "start_seconds": 36.7333,
-        "end_seconds": 47.6333,
-        "duration_frames": 327,
-        "duration_seconds": 10.9
+        "start_frame": 1075,
+        "end_frame": 1406,
+        "start_seconds": 35.8333,
+        "end_seconds": 46.8667,
+        "duration_frames": 331,
+        "duration_seconds": 11.0333
       }
     ]
   }

@@ -60,4 +60,4 @@ Agora você já pode explicar o princípio por trás do tema. Revise os pontos p
 |---|---|---|
 | claim_001 | Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. | src_001 |
 | claim_002 | Motores de combustão interna também são popularmente chamados motores de explosão. | src_001 |
-| claim_003 | O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos. | src_004 |
+| claim_003 | O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos. | src_005 |

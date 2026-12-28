@@ -7,8 +7,10 @@ import { fileURLToPath } from "node:url";
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
 export function findWebAccessBinary(env = process.env) {
+  const agentDir = env.PI_CODING_AGENT_DIR || env.PI_GLOBAL_AGENT_DIR || join(homedir(), ".pi/agent");
   const candidates = [
     env.PI_WEB_ACCESS_MCP,
+    join(agentDir, "npm/node_modules/.bin/pi-web-access-mcp"),
     join(homedir(), ".pi/agent/npm/node_modules/.bin/pi-web-access-mcp"),
   ].filter(Boolean);
   return candidates.find((candidate) => existsSync(candidate)) || null;

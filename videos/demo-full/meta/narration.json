@@ -16,13 +16,13 @@
   "fallback_reason": null,
   "total_chars": 574,
   "total_sentences": 6,
-  "total_duration_seconds": 43.252,
+  "total_duration_seconds": 42.481,
   "estimated_cost": 0.008036,
   "cost_currency": "USD",
   "usage": {
     "requests": 6,
     "input_chars": 574,
-    "audio_bytes": 2076588
+    "audio_bytes": 2039548
   },
-  "createdAt": "2026-12-28T18:49:37.222Z"
+  "createdAt": "2026-12-28T21:43:45.108Z"
 }

@@ -10,7 +10,7 @@
     "remotion": "4.0.552",
     "three": "0.188.0",
     "build123d": "0.15.0 (venv local .venv)",
-    "harness": ".pi local harness + launcher ./pi (isolated agent dir)",
+    "harness": ".pi local harness + launcher ./pi (global plugins, project skills)",
     "tts_provider": "boson-higgs-tts",
     "boson_model": "higgs-tts-3.1",
     "boson_voice": "persona:masculina (pt-BR nativo)",

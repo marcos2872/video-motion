@@ -165,6 +165,7 @@ export async function researchTopic({
     try {
       client = await WebAccessMcp.open();
       ownClient = Boolean(client);
+      if (!client) warnings.push("Busca web: binário pi-web-access-mcp não encontrado; usando apenas Wikipédia.");
     } catch (error) {
       warnings.push(`Agente web indisponível: ${error.message}`);
       client = null;
@@ -339,7 +340,7 @@ const QUESTION_STOPWORDS = new Set([
 ]);
 
 export function searchTerms(text, limit = 4) {
-  const words = normalizeText(text).split(" ").filter((w) => w.length >= 4 && !PT_STOPWORDS.has(w) && !QUESTION_STOPWORDS.has(w));
+  const words = normalizeText(text).split(" ").filter((w) => w.length >= 3 && !PT_STOPWORDS.has(w) && !QUESTION_STOPWORDS.has(w));
   const unique = [];
   for (const word of words) {
     if (!unique.includes(word)) unique.push(word);
