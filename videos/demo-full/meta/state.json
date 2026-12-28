@@ -440,12 +440,12 @@
       "task_id": "demo-full:produce_scene_assets",
       "task_name": "produce_scene_assets",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:produce_scene_assets:b3a0c75f825f496f",
-      "input_hash": "b3a0c75f825f496fc6d15b891b4b673b0ab55a0fc8e9799fb027bd8f257e37c0",
+      "idempotency_key": "demo-full:produce_scene_assets:8b177b7d17005bab",
+      "input_hash": "8b177b7d17005bab1baa2480cb78c7b4d1cc8549c7e840ed2977c249bc81ddcd",
       "status": "completed",
-      "attempts": 14,
-      "started_at": "2026-12-28T18:15:19.315Z",
-      "finished_at": "2026-12-28T18:15:19.378Z",
+      "attempts": 15,
+      "started_at": "2026-12-28T18:34:41.431Z",
+      "finished_at": "2026-12-28T18:34:41.453Z",
       "outputs": [
         {
           "path": "videos/demo-full/assets/svg/piston_rig.svg",
@@ -615,9 +615,18 @@
         {
           "event": "completed",
           "at": "2026-12-28T18:15:19.378Z"
+        },
+        {
+          "event": "started",
+          "attempt": 15,
+          "at": "2026-12-28T18:34:41.431Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:34:41.453Z"
         }
       ],
-      "duration_ms": 4,
+      "duration_ms": 7,
       "cost": 0
     },
     "tts_narration": {
@@ -2335,6 +2344,24 @@
       "state": "COMPLETED",
       "from": "PACKAGING",
       "at": "2026-12-28T18:29:44.525Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T18:34:41.430Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T18:34:42.054Z",
+      "reason": "reconcile packaged delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T18:34:42.055Z",
       "reason": "project delivery packaged"
     }
   ]

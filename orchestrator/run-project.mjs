@@ -19,7 +19,7 @@ import { ApprovalRequiredError, CancelledError, CostManager, createLogger, Metri
 import { ProjectState } from "./lib/state.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const argIndex = process.argv.indexOf("--video") >= 0 ? process.argv.indexOf("--video") : process.argv.indexOf("--project");
+const argIndex = process.argv.indexOf("--video");
 let PROJECT_REL = argIndex >= 0 ? process.argv[argIndex + 1] : null;
 if (PROJECT_REL && !existsSync(resolve(ROOT, PROJECT_REL, "project.json")) && existsSync(resolve(ROOT, "videos", PROJECT_REL, "project.json"))) {
   PROJECT_REL = `videos/${PROJECT_REL}`;

@@ -42,10 +42,10 @@
       "last_attempt": 1
     },
     "produce_scene_assets": {
-      "runs": 14,
+      "runs": 15,
       "failures": 0,
-      "total_ms": 16256,
-      "last_ms": 4,
+      "total_ms": 16263,
+      "last_ms": 7,
       "last_status": "skipped",
       "last_attempt": 1
     },
@@ -115,12 +115,12 @@
     }
   },
   "retries": 0,
-  "task_runs": 125,
+  "task_runs": 126,
   "task_failures": 0,
-  "task_skips": 404,
-  "cache_hits": 404,
+  "task_skips": 431,
+  "cache_hits": 431,
   "cache_misses": 0,
-  "updated_at": "2026-12-28T18:32:01.891Z",
+  "updated_at": "2026-12-28T18:34:53.669Z",
   "render_ms": 156836,
   "render_ms_per_frame": 112.59
 }
