@@ -48,11 +48,13 @@ type ProjectFile = {
 
 const project = activeProject as unknown as ProjectFile;
 
-const fadeStyle = (frame: number, durationInFrames: number, transitionIn = "dissolve"): React.CSSProperties => {
-  const inFrames = transitionIn === "cut" ? 0 : 10;
-  const outFrames = 8;
-  const inOpacity = inFrames ? interpolate(frame, [0, inFrames], [0, 1], { extrapolateRight: "clamp" }) : 1;
-  const outOpacity = interpolate(frame, [Math.max(0, durationInFrames - outFrames), durationInFrames], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+const TRANSITION_FRAMES = 8;
+const fadeStyle = (frame: number, durationInFrames: number, transitionIn = "dissolve", extend = 0): React.CSSProperties => {
+  const inFrames = TRANSITION_FRAMES;
+  const inOpacity = interpolate(frame, [0, inFrames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const outOpacity = extend > 0
+    ? interpolate(frame, [durationInFrames, durationInFrames + extend], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+    : 1;
   return { opacity: Math.min(inOpacity, outOpacity) };
 };
 
@@ -75,14 +77,14 @@ const SceneChrome: React.FC<{ eyebrow: string; title: string; subtitle?: string;
   );
 };
 
-const HookScene: React.FC<{ scene: Scene; index: number; total: number }> = ({ scene, index, total }) => {
+const HookScene: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const frame = useCurrentFrame();
   const titleOverlay = scene.overlays?.find((o) => o.type === "title")?.text || project.topic;
   const subtitle = scene.narration_text?.split(/(?<=[.!?])\s+/)[0] || "";
   const zoom = interpolate(frame, [0, scene.duration_frames - 1], [1, 1.06]);
   const rings = [0, 1, 2, 3];
   return (
-    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, padding: "120px 72px", ...fadeStyle(frame, scene.duration_frames, "cut") }}>
+    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, padding: "120px 72px", ...fadeStyle(frame, scene.duration_frames, "cut", extend) }}>
       <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 42%, #1a2438 0%, #0B0F17 66%)" }} />
       <div style={{ position: "relative", display: "flex", flexDirection: "column", height: "100%" }}>
         <div style={{ fontFamily: "ui-monospace, Menlo, monospace", fontSize: 28, letterSpacing: 3, color: theme.accent }}>
@@ -148,7 +150,7 @@ const HookScene: React.FC<{ scene: Scene; index: number; total: number }> = ({ s
   );
 };
 
-const SvgScene: React.FC<{ scene: Scene; index: number; total: number }> = ({ scene, index, total }) => {
+const SvgScene: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const intro = spring({ frame, fps, config: { damping: 200 }, durationInFrames: 22 });
@@ -157,7 +159,7 @@ const SvgScene: React.FC<{ scene: Scene; index: number; total: number }> = ({ sc
   const source = scene.overlays?.find((o) => o.type === "source")?.text;
   const isAnatomy = scene.visual_strategy === "anatomy_isometric";
   return (
-    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, padding: "88px 68px 260px", ...fadeStyle(frame, scene.duration_frames, "dissolve") }}>
+    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, padding: "88px 68px 260px", ...fadeStyle(frame, scene.duration_frames, "dissolve", extend) }}>
       <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 44%, #162033 0%, #0B0F17 68%)" }} />
       <SceneChrome
         eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · ${isAnatomy ? "ANATOMY / SVG" : "DIAGRAMA / SVG"}`}
@@ -264,7 +266,7 @@ const Rig: React.FC<{ scene: THREE.Group; angleRad: number; crankRadius: number;
   return <primitive object={scene} />;
 };
 
-const CadScene: React.FC<{ scene: Scene; index: number; total: number }> = ({ scene, index, total }) => {
+const CadScene: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const frame = useCurrentFrame();
   const sceneGlb = useGlb(scene.cadAsset || "");
   const motion = (scene.motion || {}) as MotionSpec;
@@ -274,13 +276,13 @@ const CadScene: React.FC<{ scene: Scene; index: number; total: number }> = ({ sc
   const rodLength = params.rod_length_mm ?? 140;
   const startDeg = crankSpec.start_degrees ?? 0;
   const endDeg = crankSpec.end_degrees ?? 720;
-  const progress = scene.duration_frames > 1 ? frame / (scene.duration_frames - 1) : 1;
+  const progress = scene.duration_frames > 1 ? Math.min(1, frame / (scene.duration_frames - 1)) : 1;
   const angleDeg = interpolate(progress, [0, 1], [startDeg, endDeg]);
   const angleRad = degreesToRadians(angleDeg);
   const kin = sliderCrank({ thetaRad: angleRad, crankRadiusMm: crankRadius, rodLengthMm: rodLength });
   const fade = interpolate(frame, [0, 14], [0, 1], { extrapolateRight: "clamp" });
   return (
-    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, ...fadeStyle(frame, scene.duration_frames, "dissolve") }}>
+    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, ...fadeStyle(frame, scene.duration_frames, "dissolve", extend) }}>
       <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 44%, #162033 0%, #0B0F17 68%)" }} />
       <SceneChrome
         eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · BUILD123D → GLB → R3F`}
@@ -327,14 +329,14 @@ const CadScene: React.FC<{ scene: Scene; index: number; total: number }> = ({ sc
   );
 };
 
-const OutroScene: React.FC<{ scene: Scene; index: number; total: number }> = ({ scene, index, total }) => {
+const OutroScene: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const intro = spring({ frame, fps, config: { damping: 200 }, durationInFrames: 24 });
   const bullets = scene.overlays?.find((o) => o.type === "bullets")?.items || [];
   const source = scene.overlays?.find((o) => o.type === "source")?.text;
   return (
-    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, padding: "120px 72px", ...fadeStyle(frame, scene.duration_frames, "dissolve") }}>
+    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, padding: "120px 72px", ...fadeStyle(frame, scene.duration_frames, "dissolve", extend) }}>
       <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 40%, #1a2438 0%, #0B0F17 68%)" }} />
       <div style={{ position: "relative", opacity: intro, transform: `translateY(${(1 - intro) * 28}px)` }}>
         <div style={{ fontFamily: "ui-monospace, Menlo, monospace", fontSize: 26, letterSpacing: 3, color: theme.accent }}>
@@ -391,14 +393,14 @@ const CaptionOverlay: React.FC = () => {
   );
 };
 
-const SceneRenderer: React.FC<{ scene: Scene; index: number; total: number }> = ({ scene, index, total }) => {
+const SceneRenderer: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const kind = scene.asset_plan?.kind || "";
-  if (scene.visual_strategy === "cad_3d" || kind === "cad") return <CadScene scene={scene} index={index} total={total} />;
+  if (scene.visual_strategy === "cad_3d" || kind === "cad") return <CadScene scene={scene} index={index} total={total} extend={extend} />;
   if (scene.svgAsset && (kind === "anatomy" || kind === "svg_template" || scene.visual_strategy === "anatomy_isometric" || scene.visual_strategy === "svg_diagram")) {
-    return <SvgScene scene={scene} index={index} total={total} />;
+    return <SvgScene scene={scene} index={index} total={total} extend={extend} />;
   }
-  if (scene.asset_plan?.design === "outro" || index === project.scenes.length - 1) return <OutroScene scene={scene} index={index} total={total} />;
-  return <HookScene scene={scene} index={index} total={total} />;
+  if (scene.asset_plan?.design === "outro" || index === project.scenes.length - 1) return <OutroScene scene={scene} index={index} total={total} extend={extend} />;
+  return <HookScene scene={scene} index={index} total={total} extend={extend} />;
 };
 
 export const FullProject: React.FC = () => {
@@ -406,11 +408,14 @@ export const FullProject: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: theme.bg }}>
       <Audio src={staticFile(project.audio)} />
-      {scenes.map((scene, index) => (
-        <Sequence key={scene.scene_id} from={scene.start_frame} durationInFrames={scene.duration_frames}>
-          <SceneRenderer scene={scene} index={index} total={scenes.length} />
-        </Sequence>
-      ))}
+      {scenes.map((scene, index) => {
+        const extend = index < scenes.length - 1 ? TRANSITION_FRAMES : 0;
+        return (
+          <Sequence key={scene.scene_id} from={scene.start_frame} durationInFrames={scene.duration_frames + extend}>
+            <SceneRenderer scene={scene} index={index} total={scenes.length} extend={extend} />
+          </Sequence>
+        );
+      })}
       <CaptionOverlay />
     </AbsoluteFill>
   );

@@ -109,3 +109,25 @@ test("transient 5xx is retried and secret is redacted from errors", async () => 
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test("default config uses native pt-BR masculine reference and pitch_low instead of foreign-accent preset", async () => {
+  const { getBosonConfig, buildPayload, plainTextChars } = await import("../../workers/tts/boson_tts.mjs");
+  const cfg = getBosonConfig({ BOSON_AI_URL: "https://api.boson.ai/v1/audio/speech", BOSON_AI_KEY: "bai-test" });
+  assert.equal(cfg.voice, null);
+  assert.equal(cfg.persona, "masculina");
+  assert.equal(cfg.prosody, "pitch_low");
+  assert.equal(cfg.tempo, 1.22);
+  assert.equal(cfg.reference.source, "persona:masculina");
+  assert.match(cfg.reference.audio, /^data:audio\/mpeg;base64,/);
+  assert.match(cfg.reference.text, /Declaração Universal/);
+  const payload = buildPayload("Olá, Brasil.", cfg);
+  assert.equal(payload.input, "<|prosody:pitch_low|>Olá, Brasil.");
+  assert.equal(payload.ref_audio, cfg.reference.audio);
+  assert.equal(payload.voice, undefined);
+  assert.equal(payload.language, "por");
+  assert.equal(plainTextChars(payload.input), 12);
+  const custom = getBosonConfig({ BOSON_AI_KEY: "bai-test", BOSON_TTS_VOICE: "adam", BOSON_TTS_PROSODY: "none" });
+  assert.equal(custom.voice, "adam");
+  assert.equal(custom.reference, null);
+  assert.equal(custom.prosody, null);
+});

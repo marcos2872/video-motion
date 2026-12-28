@@ -47,7 +47,7 @@ Alternativos: `WAITING_APPROVAL`, `RETRYING`, `BLOCKED`, `FAILED`, `CANCELLED`. 
 | SVG template | `workers/svg/` para temas sem figura Anatomy dedicada |
 | build123d Worker | `workers/cad-build123d/build_model.py` em container offline; STEP/GLB + relatório |
 | Asset Registry | `orchestrator/lib/asset_registry.mjs` + `asset-library/` (source/exports/metadata, reuso, quarentena) |
-| TTS/Audio | `workers/tts/boson_tts.mjs` (Higgs TTS, WAV 24kHz, retry), `workers/tts/synthesize.py` (espeak-ng fallback), `workers/audio/audio_pipeline.mjs` (align, SRT/VTT, mix/ducking/loudnorm) |
+| TTS/Audio | `workers/tts/boson_tts.mjs` (Higgs TTS, voz nativa pt-BR por referência + pitch_low/tempo, WAV 24kHz, retry), `workers/tts/synthesize.py` (espeak-ng fallback), `workers/audio/audio_pipeline.mjs` (align, SRT/VTT, mix/ducking/loudnorm) |
 | Remotion | `apps/remotion/src/Root.tsx` (`Phase0Test` + `VideoProject`), `full/FullProject.tsx` (cenas dinâmicas + legendas) |
 | Três/R3F | `ThreeCanvas`, `sliderCrank` determinístico por frame, câmera/luzes declarativas, sem `useFrame` |
 | Quality Controller | `workers/quality/check_quality.mjs` (Fase 0) e `check_quality_full.mjs` (pipeline completo) |

@@ -31,7 +31,7 @@ npm run test:all
 4. Fact-check por sobreposição com fontes; claims críticas sem suporte bloqueiam (`WAITING_APPROVAL` ou erro).
 5. Storyboard + Asset Router; planejamento de assets consulta o registry.
 6. Produção de assets: gera ou reutiliza SVG Anatomy/template e CAD (container offline `video-motion/cad-worker:phase0`); registra em `asset-library/`.
-7. TTS: Boson AI Higgs TTS via `BOSON_AI_URL`/`BOSON_AI_KEY` (retry 5xx/timeout); fallback espeak-ng em `video-motion/tts-worker:phase1` (`--network none`).
+7. TTS: Boson AI Higgs TTS via `BOSON_AI_URL`/`BOSON_AI_KEY` (retry 5xx/timeout), voz masculina pt-BR nativa por clipe de referência + `pitch_low` + `tempo 1.22`; fallback espeak-ng em `video-motion/tts-worker:phase1` (`--network none`).
 8. Alinha timelines por duração real das sentenças, gera SRT/VTT e `active-project.json`.
 9. Monta narração alinhada + trilha sintética com sidechain ducking/loudnorm.
 10. Renderiza previews e vídeo (Remotion `--gl=angle`, concurrency 4); FFmpeg faz remux `+faststart`.
@@ -53,7 +53,10 @@ Todas podem vir do `.env` (ignorado pelo git) ou do ambiente do processo; valore
 |---|---|
 | `CHROME_BIN` | Chrome/Chromium para previews e Remotion (padrão `/usr/bin/google-chrome`) |
 | `BOSON_AI_URL` / `BOSON_AI_KEY` | endpoint e chave Higgs TTS |
-| `BOSON_TTS_MODEL` / `BOSON_TTS_VOICE` / `BOSON_TTS_LANGUAGE` | padrões `higgs-tts-3.1` / `louise` / `por` |
+| `BOSON_TTS_MODEL` / `BOSON_TTS_LANGUAGE` | padrões `higgs-tts-3.1` / `por` |
+| `BOSON_TTS_PERSONA` / `BOSON_TTS_PROSODY` / `BOSON_TTS_TEMPO` | padrões `masculina` (pt-BR nativo) / `pitch_low` (~−3 semitons) / `1.22` |
+| `BOSON_TTS_REF_AUDIO` / `BOSON_TTS_REF_TEXT` | clipe e transcrição literais para clonar outra voz (5–30 s, só voz autorizada) |
+| `BOSON_TTS_VOICE` | preset multilíngue alternativo (tem sotaque estrangeiro em pt-BR) |
 | `BOSON_TTS_CONCURRENCY` / `BOSON_TTS_MAX_ATTEMPTS` | padrões 2 / 4 |
 | `BOSON_TTS_PRICE_PER_M_CHARS` | custo para o Cost Manager (padrão 14 USD/1M chars) |
 | `TTS_PROVIDER` / `TTS_ALLOW_FALLBACK` | `auto`\|`boson`\|`espeak`; fallback padrão permitido |

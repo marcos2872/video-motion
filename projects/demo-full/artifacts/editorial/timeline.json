@@ -1,43 +1,43 @@
 {
   "schema_version": "1.0",
-  "total_frames": 1366,
-  "total_seconds": 45.5333,
+  "total_frames": 1473,
+  "total_seconds": 49.1,
   "scene_timings": [
     {
       "scene_id": "scene_001",
       "start_frame": 0,
-      "end_frame": 170,
+      "end_frame": 178,
       "start_seconds": 0,
-      "end_seconds": 5.6667,
-      "duration_frames": 170,
-      "duration_seconds": 5.6667
+      "end_seconds": 5.9333,
+      "duration_frames": 178,
+      "duration_seconds": 5.9333
     },
     {
       "scene_id": "scene_002",
-      "start_frame": 170,
-      "end_frame": 447,
-      "start_seconds": 5.6667,
-      "end_seconds": 14.9,
-      "duration_frames": 277,
-      "duration_seconds": 9.2333
+      "start_frame": 178,
+      "end_frame": 483,
+      "start_seconds": 5.9333,
+      "end_seconds": 16.1,
+      "duration_frames": 305,
+      "duration_seconds": 10.1667
     },
     {
       "scene_id": "scene_003",
-      "start_frame": 447,
-      "end_frame": 1088,
-      "start_seconds": 14.9,
-      "end_seconds": 36.2667,
-      "duration_frames": 641,
-      "duration_seconds": 21.3667
+      "start_frame": 483,
+      "end_frame": 1141,
+      "start_seconds": 16.1,
+      "end_seconds": 38.0333,
+      "duration_frames": 658,
+      "duration_seconds": 21.9333
     },
     {
       "scene_id": "scene_004",
-      "start_frame": 1088,
-      "end_frame": 1366,
-      "start_seconds": 36.2667,
-      "end_seconds": 45.5333,
-      "duration_frames": 278,
-      "duration_seconds": 9.2667
+      "start_frame": 1141,
+      "end_frame": 1473,
+      "start_seconds": 38.0333,
+      "end_seconds": 49.1,
+      "duration_frames": 332,
+      "duration_seconds": 11.0667
     }
   ],
   "captions": [
@@ -46,42 +46,42 @@
       "scene_id": "scene_001",
       "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
       "start_seconds": 0.45,
-      "end_seconds": 5.09
+      "end_seconds": 5.3696
     },
     {
       "index": 1,
       "scene_id": "scene_002",
       "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
-      "start_seconds": 6.1167,
-      "end_seconds": 14.3167
+      "start_seconds": 6.3833,
+      "end_seconds": 15.5341
     },
     {
       "index": 2,
       "scene_id": "scene_003",
       "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
-      "start_seconds": 15.35,
-      "end_seconds": 25.11
+      "start_seconds": 16.55,
+      "end_seconds": 26.335
     },
     {
       "index": 3,
       "scene_id": "scene_003",
       "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
-      "start_seconds": 25.27,
-      "end_seconds": 35.71
+      "start_seconds": 26.495,
+      "end_seconds": 37.4819
     },
     {
       "index": 4,
       "scene_id": "scene_004",
       "text": "Agora você já pode explicar o princípio por trás do tema.",
-      "start_seconds": 36.7167,
-      "end_seconds": 40.6767
+      "start_seconds": 38.4833,
+      "end_seconds": 43.1155
     },
     {
       "index": 5,
       "scene_id": "scene_004",
       "text": "Revise os pontos principais e note como cada etapa se conecta.",
-      "start_seconds": 40.8367,
-      "end_seconds": 44.9567
+      "start_seconds": 43.2755,
+      "end_seconds": 48.521
     }
   ],
   "sentence_timeline": [
@@ -92,8 +92,8 @@
       "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
       "file": "sec_001_s01.wav",
       "start_seconds": 0.45,
-      "end_seconds": 5.09,
-      "duration_seconds": 4.64
+      "end_seconds": 5.3696,
+      "duration_seconds": 4.9196
     },
     {
       "index": 1,
@@ -101,9 +101,9 @@
       "section_id": "sec_002",
       "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
       "file": "sec_002_s01.wav",
-      "start_seconds": 6.1167,
-      "end_seconds": 14.3167,
-      "duration_seconds": 8.2
+      "start_seconds": 6.3833,
+      "end_seconds": 15.5341,
+      "duration_seconds": 9.1508
     },
     {
       "index": 2,
@@ -111,9 +111,9 @@
       "section_id": "sec_003",
       "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
       "file": "sec_003_s01.wav",
-      "start_seconds": 15.35,
-      "end_seconds": 25.11,
-      "duration_seconds": 9.76
+      "start_seconds": 16.55,
+      "end_seconds": 26.335,
+      "duration_seconds": 9.785
     },
     {
       "index": 3,
@@ -121,9 +121,9 @@
       "section_id": "sec_003",
       "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
       "file": "sec_003_s02.wav",
-      "start_seconds": 25.27,
-      "end_seconds": 35.71,
-      "duration_seconds": 10.44
+      "start_seconds": 26.495,
+      "end_seconds": 37.4819,
+      "duration_seconds": 10.9869
     },
     {
       "index": 4,
@@ -131,9 +131,9 @@
       "section_id": "sec_004",
       "text": "Agora você já pode explicar o princípio por trás do tema.",
       "file": "sec_004_s01.wav",
-      "start_seconds": 36.7167,
-      "end_seconds": 40.6767,
-      "duration_seconds": 3.96
+      "start_seconds": 38.4833,
+      "end_seconds": 43.1155,
+      "duration_seconds": 4.6322
     },
     {
       "index": 5,
@@ -141,9 +141,9 @@
       "section_id": "sec_004",
       "text": "Revise os pontos principais e note como cada etapa se conecta.",
       "file": "sec_004_s02.wav",
-      "start_seconds": 40.8367,
-      "end_seconds": 44.9567,
-      "duration_seconds": 4.12
+      "start_seconds": 43.2755,
+      "end_seconds": 48.521,
+      "duration_seconds": 5.2455
     }
   ]
 }

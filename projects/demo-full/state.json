@@ -334,52 +334,52 @@
       "task_id": "demo-full:tts_narration",
       "task_name": "tts_narration",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:tts_narration:ebf9b2de596c28ee",
-      "input_hash": "ebf9b2de596c28ee7c89fb67069d8daa888e94361052161ba6f8d0f7cbd65d49",
+      "idempotency_key": "demo-full:tts_narration:c224cdf64cad27d0",
+      "input_hash": "c224cdf64cad27d0c169664442390afbdc580cf913b62744d89768ba46960fbd",
       "status": "completed",
-      "attempts": 2,
-      "started_at": "2026-12-28T14:34:31.246Z",
-      "finished_at": "2026-12-28T14:34:37.948Z",
+      "attempts": 4,
+      "started_at": "2026-12-28T15:04:01.714Z",
+      "finished_at": "2026-12-28T15:04:12.149Z",
       "outputs": [
         {
           "path": "projects/demo-full/artifacts/narration/sentences/timings.json",
-          "sha256": "8757c0f2c4c61170c30496cc3bd742b8aca547f615faf3c5f262142b2324d282",
-          "size": 3023
+          "sha256": "e9768b6aa46e853520e5754326409d50c1806475269fbf89c1471b56044c2797",
+          "size": 3205
         },
         {
           "path": "projects/demo-full/artifacts/metadata/narration.json",
-          "sha256": "ebae3b958797b9ee36f22ee032090e6be4d5bd5e11d88cec1ac9c0f43bb3c194",
-          "size": 514
+          "sha256": "a3ade8002fcd5c569ee2ab29f602ecdbac47b8c6c6b65a5454b4d2385515c97a",
+          "size": 682
         },
         {
           "path": "projects/demo-full/artifacts/narration/sentences/sec_001_s01.wav",
-          "sha256": "f268cd6ccee687f33058980d41b205ce7eed3b8fbe1684fb98f01577e9e4e258",
-          "size": 222764
+          "sha256": "d682d43a67bfd9376d02e54c26cd3318b8dbbf462421196d378c654d90b9ca5a",
+          "size": 236220
         },
         {
           "path": "projects/demo-full/artifacts/narration/sentences/sec_002_s01.wav",
-          "sha256": "32deafdebc9bb79705b0f5d6a342389484e575ae881ad611c7faf5fc7b3746a4",
-          "size": 393644
+          "sha256": "8d98ee7ed1153f74d35fa5ecf358a08ba00584f11aeb07827a1e9775e02c8a25",
+          "size": 439318
         },
         {
           "path": "projects/demo-full/artifacts/narration/sentences/sec_003_s01.wav",
-          "sha256": "594f9155bba38da39f25078e22fbe63fe93990e14fdfa018930f5e551ea1c621",
-          "size": 468524
+          "sha256": "261831b14368eac56cca0083d2aaa55396dd2e3145f47604baaaff5a5ffd5c68",
+          "size": 469760
         },
         {
           "path": "projects/demo-full/artifacts/narration/sentences/sec_003_s02.wav",
-          "sha256": "678ea4f58e821596d6e47d94bb43259571aff9b4fae4bc9a48aacd6fef7d5083",
-          "size": 501164
+          "sha256": "12013ddf6303b25569dc2d22a1eee7c60146c8c182fef5dcf5122daa6e2c11a2",
+          "size": 527448
         },
         {
           "path": "projects/demo-full/artifacts/narration/sentences/sec_004_s01.wav",
-          "sha256": "0d9c401b0dbfda3696343733655481cb6b5f0adf2bb4367e74f60d13ab8e552b",
-          "size": 190124
+          "sha256": "35567a6e4f8c8500313369fd56bffec4c7ea9f928bba3b45964c7f2747e4934f",
+          "size": 222426
         },
         {
           "path": "projects/demo-full/artifacts/narration/sentences/sec_004_s02.wav",
-          "sha256": "b7fcba31d42e29ed1ec6a9e5401ce6fd01a1fb8b52cef20c6f6e8078b8844e35",
-          "size": 197804
+          "sha256": "623aba8f410a0b667de18b5f73d08da8a698c214ecbb50fabe3633e512408c4b",
+          "size": 251864
         }
       ],
       "error": null,
@@ -401,46 +401,64 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:34:37.948Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:57:48.696Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:03.212Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:04:01.714Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:12.149Z"
         }
       ],
-      "duration_ms": 6684,
+      "duration_ms": 10423,
       "cost": 0
     },
     "align_timeline": {
       "task_id": "demo-full:align_timeline",
       "task_name": "align_timeline",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:align_timeline:5cdce69e699a1879",
-      "input_hash": "5cdce69e699a1879f7766f1225ac7ff0af3f7e05f81e0345be5fd2546f932839",
+      "idempotency_key": "demo-full:align_timeline:e7bdfc5609afc88e",
+      "input_hash": "e7bdfc5609afc88ecb68cc441b83a771a61ef451c7d02d65bd8588f5f594919f",
       "status": "completed",
-      "attempts": 3,
-      "started_at": "2026-12-28T14:34:37.951Z",
-      "finished_at": "2026-12-28T14:34:37.955Z",
+      "attempts": 5,
+      "started_at": "2026-12-28T15:04:12.166Z",
+      "finished_at": "2026-12-28T15:04:12.172Z",
       "outputs": [
         {
           "path": "projects/demo-full/project.json",
-          "sha256": "09fc8333beda4382686663c2e4d6c5c014499ff0fcc5d09426a21ac2021ed827",
-          "size": 13092
+          "sha256": "fba2a7c4fec9c53a4dad6dd7f85237f2c7f283c673fdd5720b8968f1e1bf0bf0",
+          "size": 13110
         },
         {
           "path": "projects/demo-full/artifacts/editorial/timeline.json",
-          "sha256": "2b2769fcda1a38a5838deeaceb346a66d9c442f91f31ebafa0ecfd08aa868864",
-          "size": 4546
+          "sha256": "140eb4c978f4a97403ed040a2d68cf07bf383bc35e502541ea9576893d419d22",
+          "size": 4564
         },
         {
           "path": "projects/demo-full/artifacts/subtitles/captions.srt",
-          "sha256": "dc37ed9ac789b736b5f45c7076b8d780f66645a7d75acc8bb1c04db350336860",
+          "sha256": "01ad0ad71c33243e6142d5b2b961cdfbf57aca7c12492b86443d24a95cb64bb4",
           "size": 847
         },
         {
           "path": "projects/demo-full/artifacts/subtitles/captions.vtt",
-          "sha256": "3cf463ca5c47349fc77e146acb17212f32f2e6b2ba07f310ff6614d8aeabff70",
+          "sha256": "d7a4b017b419fe5bda280c8d765f279e8ec0eece2b88c55249349aea856b2583",
           "size": 855
         },
         {
           "path": "projects/demo-full/artifacts/subtitles/captions.json",
-          "sha256": "9d107848e76aa454218301d9aa43bed1af96b7a80ca76fa1162315c55a63da97",
-          "size": 1576
+          "sha256": "3ad78b3317fc8c67d54a4bfe5731d0e86124554c5c64f315c29d1d0968db5ae6",
+          "size": 1578
         }
       ],
       "error": null,
@@ -471,41 +489,59 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:34:37.955Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T14:58:03.242Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:03.249Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:04:12.166Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:12.172Z"
         }
       ],
-      "duration_ms": 3,
+      "duration_ms": 4,
       "cost": 0
     },
     "assemble_audio": {
       "task_id": "demo-full:assemble_audio",
       "task_name": "assemble_audio",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:assemble_audio:a74f013535d3486f",
-      "input_hash": "a74f013535d3486fc901016345f7e3da84d971e2e231150e253562672bed80ba",
+      "idempotency_key": "demo-full:assemble_audio:b1634cd905234d28",
+      "input_hash": "b1634cd905234d2876fa31abf6a6203c8b47f3563580fe887539f8cf42c54b90",
       "status": "completed",
-      "attempts": 2,
-      "started_at": "2026-12-28T14:34:37.957Z",
-      "finished_at": "2026-12-28T14:34:44.071Z",
+      "attempts": 4,
+      "started_at": "2026-12-28T15:04:12.185Z",
+      "finished_at": "2026-12-28T15:04:19.618Z",
       "outputs": [
         {
           "path": "projects/demo-full/artifacts/narration/narration.wav",
-          "sha256": "0ac6824e1ab883a6e9169c57927da842e0a9109606949cf756018f79a718a713",
-          "size": 8742470
+          "sha256": "9abd19d2ff22596535399a8000a3269d28a9924ad1a4049dcbec850a1a6420a8",
+          "size": 9427278
         },
         {
           "path": "projects/demo-full/artifacts/narration/music.wav",
-          "sha256": "77aa410830f98e646d1a3c44ac9292c01f1afba0ac4282855b1d577bc29df504",
-          "size": 8742470
+          "sha256": "7f9eec5ece0ca6a42331d0a675be1a83556ae07a838843fb68afe9d2555f9565",
+          "size": 9427278
         },
         {
           "path": "projects/demo-full/artifacts/narration/mix.wav",
-          "sha256": "fde441764052cfd3163f3cf2df6c228881ba72f7d011fb61c08eb6e1be2450e9",
-          "size": 8729662
+          "sha256": "134119945a27575682118e57f046c28f0d44e8f3869e979e6011da7eaa4678ce",
+          "size": 9427278
         },
         {
           "path": "projects/demo-full/artifacts/metadata/audio_mix.json",
-          "sha256": "096a0e605b4723917297af53d14e550767cea9ce8da1f230d2cc18c5d0f00251",
-          "size": 841
+          "sha256": "b9dd109247aabeaee9cdebc43dfd53f5daf9568a164bc2487826eaa842f74fc0",
+          "size": 848
         }
       ],
       "error": null,
@@ -527,21 +563,39 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:34:44.071Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:58:03.264Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:12.149Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:04:12.185Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:19.618Z"
         }
       ],
-      "duration_ms": 5993,
+      "duration_ms": 7305,
       "cost": 0
     },
     "prepare_remotion_assets": {
       "task_id": "demo-full:prepare_remotion_assets",
       "task_name": "prepare_remotion_assets",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:prepare_remotion_assets:45e1f602d82c58d5",
-      "input_hash": "45e1f602d82c58d557822cd5a46c8eba3e760d7c03c4a93f6353b1ebbfd0eb47",
+      "idempotency_key": "demo-full:prepare_remotion_assets:0459f2d08be9b726",
+      "input_hash": "0459f2d08be9b726b1bb0eb20605d952fcf2bb7d44d37a8e9bfba1c7820d8900",
       "status": "completed",
-      "attempts": 2,
-      "started_at": "2026-12-28T14:34:44.110Z",
-      "finished_at": "2026-12-28T14:34:44.173Z",
+      "attempts": 4,
+      "started_at": "2026-12-28T15:04:19.670Z",
+      "finished_at": "2026-12-28T15:04:19.780Z",
       "outputs": [
         {
           "path": "apps/remotion/public/assets/demo-full/svg/piston_rig.svg",
@@ -555,13 +609,13 @@
         },
         {
           "path": "apps/remotion/public/assets/demo-full/audio/mix.wav",
-          "sha256": "fde441764052cfd3163f3cf2df6c228881ba72f7d011fb61c08eb6e1be2450e9",
-          "size": 8729662
+          "sha256": "134119945a27575682118e57f046c28f0d44e8f3869e979e6011da7eaa4678ce",
+          "size": 9427278
         },
         {
           "path": "apps/remotion/src/generated/active-project.json",
-          "sha256": "d810f61b8b937182bf89916ea57b38347c7aa49b0aacd41ebc153adbbfc28ee0",
-          "size": 10915
+          "sha256": "f1d63d9d377c7abc602d0bddfc1a2fcd5d0142cbf7034e9d958a31255ecafb2f",
+          "size": 10923
         }
       ],
       "error": null,
@@ -583,41 +637,59 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:34:44.173Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:58:12.203Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:12.320Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:04:19.670Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:19.780Z"
         }
       ],
-      "duration_ms": 3,
+      "duration_ms": 26,
       "cost": 0
     },
     "render_scene_previews": {
       "task_id": "demo-full:render_scene_previews",
       "task_name": "render_scene_previews",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:render_scene_previews:99ba22d7ca81671b",
-      "input_hash": "99ba22d7ca81671bfae6c12ad6f272ceb187eee084e039cf72c252439eb9f601",
+      "idempotency_key": "demo-full:render_scene_previews:c2802448715af560",
+      "input_hash": "c2802448715af5608ca83c0211af5daec29e171122b2e8106a40c033aa545518",
       "status": "completed",
-      "attempts": 2,
-      "started_at": "2026-12-28T14:34:44.178Z",
-      "finished_at": "2026-12-28T14:35:19.631Z",
+      "attempts": 4,
+      "started_at": "2026-12-28T15:04:19.799Z",
+      "finished_at": "2026-12-28T15:04:56.365Z",
       "outputs": [
         {
           "path": "projects/demo-full/artifacts/previews/scene_001.png",
-          "sha256": "2cd706edb5733ecae145eb15c8a5055f2617683e058893f5c4d1a663c8f73730",
-          "size": 1128536
+          "sha256": "884acfafc3d7a6c76418a030a2861556c8ec80eef9e7fe06e911fe1ab0c95fb8",
+          "size": 1131139
         },
         {
           "path": "projects/demo-full/artifacts/previews/scene_002.png",
-          "sha256": "9c40670a30b5f0b7f8182c90d09dbd542a60afc1a2f94baf9d5091f5a9588899",
-          "size": 614950
+          "sha256": "b47947540d7d7cebcf45bb1ab2cba9ac94f54d27155403e326c17eba2db2d5e2",
+          "size": 614801
         },
         {
           "path": "projects/demo-full/artifacts/previews/scene_003.png",
-          "sha256": "fcff16f23af92f5268ebf24ac397f527afe570590bb0564df9b7dea8497abefa",
-          "size": 970807
+          "sha256": "345f1a4ccfee863175ec9c1626e6d6e2ad28d9529ee2d73d3aa0821fed4260c6",
+          "size": 969683
         },
         {
           "path": "projects/demo-full/artifacts/previews/scene_004.png",
-          "sha256": "627f0f8f4aca160e9eed188dbd469688fa20c06aac6e87cfaafdd141386bd425",
-          "size": 935248
+          "sha256": "865b52224ac2de50d29e454887e22c2cd63c4eee5ddf9ea71529d78da6279ba8",
+          "size": 935105
         }
       ],
       "error": null,
@@ -639,36 +711,54 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:35:19.631Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T14:58:12.336Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T14:58:48.469Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:04:19.799Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:04:56.365Z"
         }
       ],
-      "duration_ms": 35434,
+      "duration_ms": 36546,
       "cost": 0
     },
     "render_video": {
       "task_id": "demo-full:render_video",
       "task_name": "render_video",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:render_video:e64e8816fd293da4",
-      "input_hash": "e64e8816fd293da4b46232d2bf4c41c1f42ec1fa896348717ef6d9e5e0e48e2a",
+      "idempotency_key": "demo-full:render_video:165c21220ec7cf3b",
+      "input_hash": "165c21220ec7cf3b1d8be6f742fa5f392dae2da8d1910c2bae95662929748495",
       "status": "completed",
-      "attempts": 3,
-      "started_at": "2026-12-28T14:35:19.648Z",
-      "finished_at": "2026-12-28T14:37:56.251Z",
+      "attempts": 5,
+      "started_at": "2026-12-28T15:04:56.393Z",
+      "finished_at": "2026-12-28T15:07:51.756Z",
       "outputs": [
         {
           "path": "projects/demo-full/artifacts/renders/project_raw.mp4",
-          "sha256": "151171fa819bdd21272897436ccce02fc30cec1034dee0847aec92e3f48e44a9",
-          "size": 5673965
+          "sha256": "9c33ba64a3f74498fcf353a214858da1f8b6544efc72e3dab44ed10b4ede2b25",
+          "size": 6012748
         },
         {
           "path": "projects/demo-full/artifacts/delivery/video.mp4",
-          "sha256": "07510e3b80e81d1464178ef7c4f13000fd7675015f44953c5233fb613d2d73a0",
-          "size": 5675015
+          "sha256": "5e2dd52bbdf78c1879f22081045fc03e8e99231478eb44b5507a0f0e7adf287b",
+          "size": 6012145
         },
         {
           "path": "projects/demo-full/artifacts/metadata/render.json",
-          "sha256": "8183fad8429316e3de3b6b994a718505398eb2ec94baa0bd9f75a50572154f9d",
-          "size": 1553
+          "sha256": "6000232f2b8e1f5c7d239ded985700980f9e7f59ca2cfd133294e302f832320d",
+          "size": 1550
         }
       ],
       "error": null,
@@ -695,26 +785,44 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:37:56.251Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T14:58:48.495Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:02:09.567Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:04:56.393Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:07:51.756Z"
         }
       ],
-      "duration_ms": 156550,
+      "duration_ms": 175313,
       "cost": 0
     },
     "run_quality_checks": {
       "task_id": "demo-full:run_quality_checks",
       "task_name": "run_quality_checks",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:run_quality_checks:aef93702cf24b1b0",
-      "input_hash": "aef93702cf24b1b00f18268b5f8de91fda295791274090673fd89159e0754142",
+      "idempotency_key": "demo-full:run_quality_checks:50d7f3cc86871f4d",
+      "input_hash": "50d7f3cc86871f4d1ffe741b09fb303a56066f0efb8ca43c2a6e886868a693df",
       "status": "completed",
-      "attempts": 2,
-      "started_at": "2026-12-28T14:37:56.292Z",
-      "finished_at": "2026-12-28T14:38:09.093Z",
+      "attempts": 4,
+      "started_at": "2026-12-28T15:07:51.841Z",
+      "finished_at": "2026-12-28T15:08:07.187Z",
       "outputs": [
         {
           "path": "projects/demo-full/artifacts/delivery/quality-report.json",
-          "sha256": "66a7c1c0b75c80b65a912fdaffa5f9444d900da453b9b8d56a21dced0299f399",
-          "size": 18467
+          "sha256": "875308e2ceea65093b184434d6edd3f71957c661cc71d16fc01eb310b549f6bc",
+          "size": 18548
         }
       ],
       "error": null,
@@ -736,31 +844,49 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:38:09.093Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T15:02:09.646Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:02:25.989Z"
+        },
+        {
+          "event": "started",
+          "attempt": 4,
+          "at": "2026-12-28T15:07:51.841Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:08:07.187Z"
         }
       ],
-      "duration_ms": 12800,
+      "duration_ms": 15345,
       "cost": 0
     },
     "package_delivery": {
       "task_id": "demo-full:package_delivery",
       "task_name": "package_delivery",
       "project_id": "demo-full",
-      "idempotency_key": "demo-full:package_delivery:1654f2d6dfa701ba",
-      "input_hash": "1654f2d6dfa701ba867a1b183c16084f3cfee7c07b2010a5953a1d8113fa4170",
+      "idempotency_key": "demo-full:package_delivery:f4f68f4830f75b2c",
+      "input_hash": "f4f68f4830f75b2ccb484bd3f8d3365dbb5c7b0f16eb5c1e5a94ef4ddd88fc50",
       "status": "completed",
-      "attempts": 4,
-      "started_at": "2026-12-28T14:47:58.918Z",
-      "finished_at": "2026-12-28T14:47:59.167Z",
+      "attempts": 5,
+      "started_at": "2026-12-28T15:08:07.221Z",
+      "finished_at": "2026-12-28T15:08:07.374Z",
       "outputs": [
         {
           "path": "projects/demo-full/artifacts/delivery/package-manifest.json",
-          "sha256": "b821581a7274a95629b8dce6eb96c7a6695bff381ac160dd85be5f9e1f1cc52e",
-          "size": 23967
+          "sha256": "8e2f0d681493a751529f60a0ff293322f18ff275e0a10c56c2cfef82b2aca9ee",
+          "size": 25006
         },
         {
           "path": "projects/demo-full/artifacts/delivery/report.md",
-          "sha256": "ddc7cb3ad6be1ab6fe3208cd7a358efbd537b93af67ee5ad1cf17cb4a2a72052",
-          "size": 7160
+          "sha256": "c90ab82e78d58737054efc5f7e2d983858f83e4e7047c4c539b5302e0d357ac3",
+          "size": 7916
         }
       ],
       "error": null,
@@ -800,9 +926,18 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:47:59.167Z"
+        },
+        {
+          "event": "started",
+          "attempt": 5,
+          "at": "2026-12-28T15:08:07.221Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T15:08:07.374Z"
         }
       ],
-      "duration_ms": 244,
+      "duration_ms": 151,
       "cost": 0
     }
   },
@@ -1027,6 +1162,72 @@
       "state": "COMPLETED",
       "from": "PACKAGING",
       "at": "2026-12-28T14:47:59.179Z",
+      "reason": "project delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T14:57:48.692Z",
+      "reason": "start task tts_narration"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T14:58:03.232Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T14:58:48.490Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T15:02:09.641Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "BLOCKED",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T15:02:25.994Z",
+      "reason": "quality gate failed"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "BLOCKED",
+      "at": "2026-12-28T15:04:01.709Z",
+      "reason": "start task tts_narration"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T15:04:12.158Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T15:04:56.387Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T15:07:51.816Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T15:08:07.216Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T15:08:07.382Z",
       "reason": "project delivery packaged"
     }
   ]

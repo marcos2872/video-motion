@@ -3,14 +3,14 @@
   "project_id": "demo-full",
   "topic": "Como funciona um motor a combustão",
   "status": "COMPLETED",
-  "generated_at": "2026-12-28T14:47:58.926Z",
+  "generated_at": "2026-12-28T15:08:07.224Z",
   "video": {
     "path": "projects/demo-full/artifacts/delivery/video.mp4",
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_seconds": 45.5333,
-    "duration_frames": 1366,
+    "duration_seconds": 49.1,
+    "duration_frames": 1473,
     "codec": "h264",
     "container": "mp4"
   },
@@ -18,38 +18,38 @@
     {
       "id": "video",
       "path": "projects/demo-full/artifacts/delivery/video.mp4",
-      "sha256": "07510e3b80e81d1464178ef7c4f13000fd7675015f44953c5233fb613d2d73a0",
-      "size": 5675015
+      "sha256": "5e2dd52bbdf78c1879f22081045fc03e8e99231478eb44b5507a0f0e7adf287b",
+      "size": 6012145
     },
     {
       "id": "audio_mix",
       "path": "projects/demo-full/artifacts/narration/mix.wav",
-      "sha256": "fde441764052cfd3163f3cf2df6c228881ba72f7d011fb61c08eb6e1be2450e9",
-      "size": 8729662
+      "sha256": "134119945a27575682118e57f046c28f0d44e8f3869e979e6011da7eaa4678ce",
+      "size": 9427278
     },
     {
       "id": "narration",
       "path": "projects/demo-full/artifacts/narration/narration.wav",
-      "sha256": "0ac6824e1ab883a6e9169c57927da842e0a9109606949cf756018f79a718a713",
-      "size": 8742470
+      "sha256": "9abd19d2ff22596535399a8000a3269d28a9924ad1a4049dcbec850a1a6420a8",
+      "size": 9427278
     },
     {
       "id": "subtitles_srt",
       "path": "projects/demo-full/artifacts/delivery/captions.srt",
-      "sha256": "dc37ed9ac789b736b5f45c7076b8d780f66645a7d75acc8bb1c04db350336860",
+      "sha256": "01ad0ad71c33243e6142d5b2b961cdfbf57aca7c12492b86443d24a95cb64bb4",
       "size": 847
     },
     {
       "id": "subtitles_vtt",
       "path": "projects/demo-full/artifacts/delivery/captions.vtt",
-      "sha256": "3cf463ca5c47349fc77e146acb17212f32f2e6b2ba07f310ff6614d8aeabff70",
+      "sha256": "d7a4b017b419fe5bda280c8d765f279e8ec0eece2b88c55249349aea856b2583",
       "size": 855
     },
     {
       "id": "quality_report",
       "path": "projects/demo-full/artifacts/delivery/quality-report.json",
-      "sha256": "66a7c1c0b75c80b65a912fdaffa5f9444d900da453b9b8d56a21dced0299f399",
-      "size": 18467
+      "sha256": "875308e2ceea65093b184434d6edd3f71957c661cc71d16fc01eb310b549f6bc",
+      "size": 18548
     },
     {
       "id": "research_brief",
@@ -78,26 +78,26 @@
     {
       "id": "preview_1",
       "path": "projects/demo-full/artifacts/previews/scene_001.png",
-      "sha256": "2cd706edb5733ecae145eb15c8a5055f2617683e058893f5c4d1a663c8f73730",
-      "size": 1128536
+      "sha256": "884acfafc3d7a6c76418a030a2861556c8ec80eef9e7fe06e911fe1ab0c95fb8",
+      "size": 1131139
     },
     {
       "id": "preview_2",
       "path": "projects/demo-full/artifacts/previews/scene_002.png",
-      "sha256": "9c40670a30b5f0b7f8182c90d09dbd542a60afc1a2f94baf9d5091f5a9588899",
-      "size": 614950
+      "sha256": "b47947540d7d7cebcf45bb1ab2cba9ac94f54d27155403e326c17eba2db2d5e2",
+      "size": 614801
     },
     {
       "id": "preview_3",
       "path": "projects/demo-full/artifacts/previews/scene_003.png",
-      "sha256": "fcff16f23af92f5268ebf24ac397f527afe570590bb0564df9b7dea8497abefa",
-      "size": 970807
+      "sha256": "345f1a4ccfee863175ec9c1626e6d6e2ad28d9529ee2d73d3aa0821fed4260c6",
+      "size": 969683
     },
     {
       "id": "preview_4",
       "path": "projects/demo-full/artifacts/previews/scene_004.png",
-      "sha256": "627f0f8f4aca160e9eed188dbd469688fa20c06aac6e87cfaafdd141386bd425",
-      "size": 935248
+      "sha256": "865b52224ac2de50d29e454887e22c2cd63c4eee5ddf9ea71529d78da6279ba8",
+      "size": 935105
     },
     {
       "id": "cad_step",
@@ -377,7 +377,12 @@
     "schema_version": "1.0",
     "provider": "boson-higgs-tts",
     "engine": "higgs-tts-3.1",
-    "voice": "louise",
+    "voice": "persona:masculina",
+    "voice_label": "Masculina (pt-BR nativo)",
+    "persona": "masculina",
+    "reference_source": "persona:masculina",
+    "prosody": "pitch_low",
+    "tempo": 1.22,
     "language": "por",
     "model": "higgs-tts-3.1",
     "parameters": {
@@ -386,20 +391,20 @@
     "fallback_reason": null,
     "total_chars": 613,
     "total_sentences": 6,
-    "total_duration_seconds": 41.12,
+    "total_duration_seconds": 44.72,
     "estimated_cost": 0.008582000000000001,
     "cost_currency": "USD",
     "usage": {
       "requests": 6,
       "input_chars": 613,
-      "audio_bytes": 1974024
+      "audio_bytes": 2147036
     },
-    "createdAt": "2026-12-28T14:34:37.928Z"
+    "createdAt": "2026-12-28T15:04:12.136Z"
   },
   "audio": {
     "schema_version": "1.0",
     "provider": "boson-higgs-tts",
-    "voice": "louise",
+    "voice": "persona:masculina",
     "model": "higgs-tts-3.1",
     "ducking": true,
     "music": {
@@ -411,21 +416,21 @@
     "music_wav": "projects/demo-full/artifacts/narration/music.wav",
     "mix_wav": "projects/demo-full/artifacts/narration/mix.wav",
     "stats": {
-      "duration_seconds": 45.47,
-      "mean_volume_db": -19.3,
+      "duration_seconds": 49.1,
+      "mean_volume_db": -18.1,
       "max_volume_db": -1.5,
       "peak_level_db": -1.499683,
       "flat_factor": 0
     },
     "narration_stats": {
-      "duration_seconds": 45.53,
-      "mean_volume_db": -27.8,
-      "max_volume_db": -4.3,
-      "peak_level_db": -4.27338,
+      "duration_seconds": 49.1,
+      "mean_volume_db": -29,
+      "max_volume_db": -11.1,
+      "peak_level_db": -11.105028,
       "flat_factor": 0
     },
-    "target_seconds": 45.5333,
-    "createdAt": "2026-12-28T14:34:43.951Z"
+    "target_seconds": 49.1,
+    "createdAt": "2026-12-28T15:04:19.490Z"
   },
   "subtitles": {
     "srt": "artifacts/subtitles/captions.srt",
@@ -436,7 +441,7 @@
     {
       "scene_id": "scene_001",
       "title": "Abertura",
-      "duration_frames": 170,
+      "duration_frames": 178,
       "visual_strategy": "motion_graphics",
       "router_decision": {
         "strategy": "motion_graphics",
@@ -448,7 +453,7 @@
     {
       "scene_id": "scene_002",
       "title": "O princípio",
-      "duration_frames": 277,
+      "duration_frames": 305,
       "visual_strategy": "anatomy_isometric",
       "router_decision": {
         "strategy": "anatomy_isometric",
@@ -462,7 +467,7 @@
     {
       "scene_id": "scene_003",
       "title": "Como as partes trabalham",
-      "duration_frames": 641,
+      "duration_frames": 658,
       "visual_strategy": "cad_3d",
       "router_decision": {
         "strategy": "cad_3d",
@@ -476,7 +481,7 @@
     {
       "scene_id": "scene_004",
       "title": "Resumo",
-      "duration_frames": 278,
+      "duration_frames": 332,
       "visual_strategy": "motion_graphics",
       "router_decision": {
         "strategy": "motion_graphics",
@@ -496,12 +501,12 @@
     "schema_version": "1.0",
     "currency": "BRL",
     "budget_limit": null,
-    "total": 0.017164,
+    "total": 0.034328,
     "by_currency": {
-      "USD": 0.017164
+      "USD": 0.034328
     },
     "by_category": {
-      "tts_narration": 0.017164
+      "tts_narration": 0.034328
     },
     "entries": [
       {
@@ -529,6 +534,34 @@
         "meta": {
           "model": "higgs-tts-3.1",
           "voice": "louise",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T14:58:03.194Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T15:04:12.137Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
           "requests": 6
         }
       }
@@ -586,79 +619,79 @@
         "last_attempt": 1
       },
       "tts_narration": {
-        "runs": 2,
+        "runs": 4,
         "failures": 0,
-        "total_ms": 12976,
-        "last_ms": 6684,
-        "last_status": "skipped",
+        "total_ms": 37897,
+        "last_ms": 10423,
+        "last_status": "completed",
         "last_attempt": 1
       },
       "align_timeline": {
-        "runs": 3,
+        "runs": 5,
         "failures": 0,
-        "total_ms": 11,
-        "last_ms": 3,
-        "last_status": "skipped",
+        "total_ms": 20,
+        "last_ms": 4,
+        "last_status": "completed",
         "last_attempt": 1
       },
       "assemble_audio": {
-        "runs": 2,
+        "runs": 4,
         "failures": 0,
-        "total_ms": 12310,
-        "last_ms": 5993,
-        "last_status": "skipped",
+        "total_ms": 28348,
+        "last_ms": 7305,
+        "last_status": "completed",
         "last_attempt": 1
       },
       "prepare_remotion_assets": {
-        "runs": 2,
+        "runs": 4,
         "failures": 0,
-        "total_ms": 48,
-        "last_ms": 3,
-        "last_status": "skipped",
+        "total_ms": 104,
+        "last_ms": 26,
+        "last_status": "completed",
         "last_attempt": 1
       },
       "render_scene_previews": {
-        "runs": 2,
+        "runs": 4,
         "failures": 0,
-        "total_ms": 79452,
-        "last_ms": 35434,
-        "last_status": "skipped",
+        "total_ms": 152112,
+        "last_ms": 36546,
+        "last_status": "completed",
         "last_attempt": 1
       },
       "render_video": {
-        "runs": 3,
+        "runs": 5,
         "failures": 0,
-        "total_ms": 316843,
-        "last_ms": 156550,
-        "last_status": "skipped",
+        "total_ms": 693157,
+        "last_ms": 175313,
+        "last_status": "completed",
         "last_attempt": 1
       },
       "run_quality_checks": {
-        "runs": 2,
+        "runs": 4,
         "failures": 0,
-        "total_ms": 25683,
-        "last_ms": 12800,
-        "last_status": "skipped",
+        "total_ms": 57368,
+        "last_ms": 15345,
+        "last_status": "completed",
         "last_attempt": 1
       },
       "package_delivery": {
-        "runs": 4,
+        "runs": 5,
         "failures": 0,
-        "total_ms": 375,
-        "last_ms": 125,
+        "total_ms": 619,
+        "last_ms": 244,
         "last_status": "started",
         "last_attempt": 1
       }
     },
     "retries": 0,
-    "task_runs": 36,
+    "task_runs": 51,
     "task_failures": 0,
-    "task_skips": 104,
-    "cache_hits": 104,
+    "task_skips": 172,
+    "cache_hits": 172,
     "cache_misses": 0,
-    "updated_at": "2026-12-28T14:47:58.922Z",
-    "render_ms": 156483,
-    "render_ms_per_frame": 114.56
+    "updated_at": "2026-12-28T15:08:07.222Z",
+    "render_ms": 175257,
+    "render_ms_per_frame": 118.98
   },
   "environment": {
     "schema_version": "1.0",
@@ -676,7 +709,9 @@
       "pi_durable": "1.12.0",
       "durable_backend": "Pi Durable (SQLite mirror) + JSON checkpoint",
       "tts_provider": "boson-higgs-tts",
-      "boson_model": "higgs-tts-3.1"
+      "boson_model": "higgs-tts-3.1",
+      "boson_voice": "persona:masculina (pt-BR nativo)",
+      "boson_prosody": "pitch_low"
     },
     "anatomy_skill": {
       "path": "skills/anatomy",
@@ -692,44 +727,44 @@
     ]
   },
   "timeline": {
-    "total_frames": 1366,
-    "total_seconds": 45.5333,
+    "total_frames": 1473,
+    "total_seconds": 49.1,
     "scene_timings": [
       {
         "scene_id": "scene_001",
         "start_frame": 0,
-        "end_frame": 170,
+        "end_frame": 178,
         "start_seconds": 0,
-        "end_seconds": 5.6667,
-        "duration_frames": 170,
-        "duration_seconds": 5.6667
+        "end_seconds": 5.9333,
+        "duration_frames": 178,
+        "duration_seconds": 5.9333
       },
       {
         "scene_id": "scene_002",
-        "start_frame": 170,
-        "end_frame": 447,
-        "start_seconds": 5.6667,
-        "end_seconds": 14.9,
-        "duration_frames": 277,
-        "duration_seconds": 9.2333
+        "start_frame": 178,
+        "end_frame": 483,
+        "start_seconds": 5.9333,
+        "end_seconds": 16.1,
+        "duration_frames": 305,
+        "duration_seconds": 10.1667
       },
       {
         "scene_id": "scene_003",
-        "start_frame": 447,
-        "end_frame": 1088,
-        "start_seconds": 14.9,
-        "end_seconds": 36.2667,
-        "duration_frames": 641,
-        "duration_seconds": 21.3667
+        "start_frame": 483,
+        "end_frame": 1141,
+        "start_seconds": 16.1,
+        "end_seconds": 38.0333,
+        "duration_frames": 658,
+        "duration_seconds": 21.9333
       },
       {
         "scene_id": "scene_004",
-        "start_frame": 1088,
-        "end_frame": 1366,
-        "start_seconds": 36.2667,
-        "end_seconds": 45.5333,
-        "duration_frames": 278,
-        "duration_seconds": 9.2667
+        "start_frame": 1141,
+        "end_frame": 1473,
+        "start_seconds": 38.0333,
+        "end_seconds": 49.1,
+        "duration_frames": 332,
+        "duration_seconds": 11.0667
       }
     ]
   }

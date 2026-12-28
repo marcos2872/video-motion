@@ -1,4 +1,6 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 import { splitSentences } from "../../orchestrator/lib/editorial.mjs";
 
@@ -33,23 +35,95 @@ export function parseWav(buffer) {
   return { ...fmt, dataSize, frames, duration_seconds: Number(seconds.toFixed(4)) };
 }
 
+// Native Brazilian Portuguese reference clips used by Boson voice cloning so
+// preset English-accented voices are not used for pt-BR narration.
+export const PT_BR_REFERENCE_PERSONAS = {
+  masculina: {
+    label: "Masculina (pt-BR nativo)",
+    file: fileURLToPath(new URL("../../templates/voices/pt-br-masculina.mp3", import.meta.url)),
+    text:
+      "Declaração Universal dos Direitos Humanos. Preâmbulo. Considerando que o reconhecimento da dignidade inerente a todos os membros da família humana e de seus direitos iguais e inalienáveis, é o fundamento da liberdade, da justiça e da paz no mundo.",
+  },
+};
+
+function fileToDataUri(filePath) {
+  const bytes = readFileSync(filePath);
+  const mime = filePath.toLowerCase().endsWith(".wav") ? "audio/wav" : filePath.toLowerCase().endsWith(".mp3") ? "audio/mpeg" : "application/octet-stream";
+  return `data:${mime};base64,${bytes.toString("base64")}`;
+}
+
+function resolveReference(env) {
+  const custom = (env.BOSON_TTS_REF_AUDIO || "").trim();
+  if (custom) {
+    let audio = custom;
+    if (!/^(https?:|data:)/i.test(custom)) {
+      if (!existsSync(custom)) throw new Error(`BOSON_TTS_REF_AUDIO não encontrado: ${custom}`);
+      audio = fileToDataUri(custom);
+    }
+    return {
+      source: "custom",
+      persona: null,
+      audio,
+      text: (env.BOSON_TTS_REF_TEXT || "").trim() || undefined,
+    };
+  }
+  const persona = (env.BOSON_TTS_PERSONA ?? "masculina").trim();
+  if (env.BOSON_TTS_VOICE || persona === "none" || persona === "") return null;
+  const cfg = PT_BR_REFERENCE_PERSONAS[persona];
+  if (!cfg) throw new Error(`BOSON_TTS_PERSONA desconhecida: ${persona} (use "masculina" ou defina BOSON_TTS_REF_AUDIO)`);
+  if (!existsSync(cfg.file)) throw new Error(`Arquivo de referência ausente: ${cfg.file}`);
+  return { source: `persona:${persona}`, persona, label: cfg.label, audio: fileToDataUri(cfg.file), text: cfg.text };
+}
+
 export function getBosonConfig(env = process.env) {
   const url = env.BOSON_AI_URL || "https://api.boson.ai/v1/audio/speech";
   const apiKey = env.BOSON_AI_KEY || env.BOSON_API_KEY || "";
   const model = env.BOSON_TTS_MODEL || "higgs-tts-3.1";
-  const voice = env.BOSON_TTS_VOICE || "louise";
   const language = env.BOSON_TTS_LANGUAGE || "por";
   if (!apiKey) return null;
+  const reference = resolveReference(env);
+  const voice = reference ? null : env.BOSON_TTS_VOICE || "louise";
+  const prosodyRaw = env.BOSON_TTS_PROSODY ?? "pitch_low";
+  const prosody = ["none", "off", ""].includes(String(prosodyRaw).trim().toLowerCase()) ? null : String(prosodyRaw).trim();
+  const tempoRaw = env.BOSON_TTS_TEMPO ?? (reference ? "1.22" : "1");
+  const tempo = Math.min(2, Math.max(0.5, Number(tempoRaw) || 1));
   return {
     url,
     apiKey,
     model,
     voice,
+    reference,
+    persona: reference?.persona || null,
+    prosody,
+    tempo,
     language,
     timeoutMs: Number(env.BOSON_TTS_TIMEOUT_MS || 60000),
     maxAttempts: Number(env.BOSON_TTS_MAX_ATTEMPTS || 4),
     pricePerMillionChars: Number(env.BOSON_TTS_PRICE_PER_M_CHARS || 14),
   };
+}
+
+export function buildPayload(text, config) {
+  const prosodyTag = config.prosody ? `<|prosody:${config.prosody}|>` : "";
+  const payload = {
+    model: config.model,
+    input: `${prosodyTag}${text}`,
+    response_format: "wav",
+    language: config.language,
+    normalize: true,
+    timestamps: false,
+  };
+  if (config.reference) {
+    payload.ref_audio = config.reference.audio;
+    if (config.reference.text) payload.ref_text = config.reference.text;
+  } else if (config.voice) {
+    payload.voice = config.voice;
+  }
+  return payload;
+}
+
+export function plainTextChars(text) {
+  return Array.from(String(text).replace(/<\|[^|>]+\|>/g, "")).length;
 }
 
 async function synthOneOnce({ text, config, fetchImpl }) {
@@ -62,15 +136,7 @@ async function synthOneOnce({ text, config, fetchImpl }) {
         Authorization: `Bearer ${config.apiKey}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({
-        model: config.model,
-        input: text,
-        voice: config.voice,
-        response_format: "wav",
-        language: config.language,
-        normalize: true,
-        timestamps: false,
-      }),
+      body: JSON.stringify(buildPayload(text, config)),
       signal: controller.signal,
     });
     if (!res.ok) {
@@ -132,16 +198,26 @@ export async function synthesizeWithBoson({ script, outDir, config, fetchImpl = 
       const filePath = join(outDir, fileName);
       const { buffer, wav } = await synthOne({ text: job.text, config, fetchImpl, logger });
       writeFileSync(filePath, buffer);
+      let finalWav = wav;
+      let finalBytes = buffer.length;
+      if (config.tempo && Math.abs(config.tempo - 1) > 0.001) {
+        const tmpPath = `${filePath}.tempo.wav`;
+        execFileSync("ffmpeg", ["-y", "-v", "error", "-i", filePath, "-filter:a", `atempo=${config.tempo}`, tmpPath], { stdio: "pipe" });
+        const processed = readFileSync(tmpPath);
+        renameSync(tmpPath, filePath);
+        finalWav = parseWav(processed);
+        finalBytes = processed.length;
+      }
       results.set(`${job.sectionId}:${job.idx}`, {
         index: job.idx,
         text: job.text,
         file: fileName,
-        duration_seconds: wav.duration_seconds,
-        frames: wav.frames,
-        sample_rate: wav.sampleRate,
-        channels: wav.channels,
-        sample_width: wav.bitsPerSample / 8,
-        bytes: buffer.length,
+        duration_seconds: finalWav.duration_seconds,
+        frames: finalWav.frames,
+        sample_rate: finalWav.sampleRate,
+        channels: finalWav.channels,
+        sample_width: finalWav.bitsPerSample / 8,
+        bytes: finalBytes,
       });
     }
   }
@@ -154,7 +230,7 @@ export async function synthesizeWithBoson({ script, outDir, config, fetchImpl = 
     for (let i = 0; i < count; i += 1) sentences.push(results.get(`${section.id}:${i}`));
     sections.push({ section_id: section.id, sentences });
   }
-  const totalChars = jobs.reduce((sum, j) => sum + j.text.length, 0);
+  const totalChars = jobs.reduce((sum, j) => sum + plainTextChars(j.text), 0);
   const totalSeconds = sections.reduce((sum, s) => sum + s.sentences.reduce((a, x) => a + x.duration_seconds, 0), 0);
   const cost = (totalChars / 1_000_000) * (config.pricePerMillionChars || 0);
   if (logger) logger.info?.("boson_tts_complete", `${jobs.length} frases, ${totalChars} caracteres, ${totalSeconds.toFixed(2)}s de áudio`);
@@ -162,7 +238,12 @@ export async function synthesizeWithBoson({ script, outDir, config, fetchImpl = 
     schema_version: "1.0",
     provider: "boson-higgs-tts",
     engine: config.model,
-    voice: config.voice,
+    voice: config.voice || (config.reference?.source ?? "reference"),
+    voice_label: config.reference?.label || config.voice || "reference",
+    persona: config.persona || null,
+    reference_source: config.reference?.source || null,
+    prosody: config.prosody || null,
+    tempo: config.tempo || 1,
     language: config.language,
     speed_wpm: null,
     sample_rate: sections[0]?.sentences[0]?.sample_rate || 24000,

@@ -14,7 +14,9 @@
     "pi_durable": "1.12.0",
     "durable_backend": "Pi Durable (SQLite mirror) + JSON checkpoint",
     "tts_provider": "boson-higgs-tts",
-    "boson_model": "higgs-tts-3.1"
+    "boson_model": "higgs-tts-3.1",
+    "boson_voice": "persona:masculina (pt-BR nativo)",
+    "boson_prosody": "pitch_low"
   },
   "anatomy_skill": {
     "path": "skills/anatomy",

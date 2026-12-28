@@ -50,77 +50,77 @@
       "last_attempt": 1
     },
     "tts_narration": {
-      "runs": 2,
+      "runs": 4,
       "failures": 0,
-      "total_ms": 12976,
-      "last_ms": 6684,
+      "total_ms": 37897,
+      "last_ms": 10423,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "align_timeline": {
-      "runs": 3,
+      "runs": 5,
       "failures": 0,
-      "total_ms": 11,
-      "last_ms": 3,
+      "total_ms": 20,
+      "last_ms": 4,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "assemble_audio": {
-      "runs": 2,
+      "runs": 4,
       "failures": 0,
-      "total_ms": 12310,
-      "last_ms": 5993,
+      "total_ms": 28348,
+      "last_ms": 7305,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "prepare_remotion_assets": {
-      "runs": 2,
+      "runs": 4,
       "failures": 0,
-      "total_ms": 48,
-      "last_ms": 3,
+      "total_ms": 104,
+      "last_ms": 26,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "render_scene_previews": {
-      "runs": 2,
+      "runs": 4,
       "failures": 0,
-      "total_ms": 79452,
-      "last_ms": 35434,
+      "total_ms": 152112,
+      "last_ms": 36546,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "render_video": {
-      "runs": 3,
+      "runs": 5,
       "failures": 0,
-      "total_ms": 316843,
-      "last_ms": 156550,
+      "total_ms": 693157,
+      "last_ms": 175313,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "run_quality_checks": {
-      "runs": 2,
+      "runs": 4,
       "failures": 0,
-      "total_ms": 25683,
-      "last_ms": 12800,
+      "total_ms": 57368,
+      "last_ms": 15345,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "package_delivery": {
-      "runs": 4,
+      "runs": 5,
       "failures": 0,
-      "total_ms": 619,
-      "last_ms": 244,
+      "total_ms": 770,
+      "last_ms": 151,
       "last_status": "skipped",
       "last_attempt": 1
     }
   },
   "retries": 0,
-  "task_runs": 36,
+  "task_runs": 51,
   "task_failures": 0,
-  "task_skips": 160,
-  "cache_hits": 160,
+  "task_skips": 214,
+  "cache_hits": 214,
   "cache_misses": 0,
-  "updated_at": "2026-12-28T14:51:29.060Z",
-  "render_ms": 156483,
-  "render_ms_per_frame": 114.56
+  "updated_at": "2026-12-28T15:10:52.184Z",
+  "render_ms": 175257,
+  "render_ms_per_frame": 118.98
 }

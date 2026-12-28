@@ -16,21 +16,21 @@
   "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
   "raw": {
     "path": "projects/demo-phase0/artifacts/renders/phase0_raw.mp4",
-    "sha256": "1e0fcabcc1a95136895c0adb8f19b879e7b9039db127c3e7fcb8b5963b8a2e2a"
+    "sha256": "9446e75d61de22b2b27a036f84bb109921572f75b1251596574b74a30bca9f2b"
   },
   "final": {
     "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
-    "sha256": "a471b9c5e10c4f9c4d5d613d957081fae2be4cf6751994535ff852a1d1903f2a"
+    "sha256": "e5f3f86f44d927d2ad7b414bcd706e06dffb9941c2404646ae4b023dd9bdfe4d"
   },
   "previews": [
     {
       "path": "projects/demo-phase0/artifacts/previews/scene_001.png",
-      "sha256": "7b19f1e3525479b936a1e0434faf1a3020a032d0d024603f7fabd8b7eb4304c0"
+      "sha256": "79de178df8075217d134038900d807e8fc66d70c639fd41fc054be69cd741e50"
     },
     {
       "path": "projects/demo-phase0/artifacts/previews/scene_002.png",
-      "sha256": "a825f96b09678c1433d55f2b8502628e780cf6db8ccb832436ef67dd6135b26c"
+      "sha256": "d921496a233b78dfe72d279cdecb56ed514bb1de71f5f9cae0e837d7d569671c"
     }
   ],
-  "created_at": "2026-12-28T14:50:36.846Z"
+  "created_at": "2026-12-28T15:10:30.114Z"
 }

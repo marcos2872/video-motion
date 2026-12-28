@@ -33,12 +33,12 @@ Fontes técnicas: Anatomy (https://github.com/wheresryan22/anatomy, MIT), build1
 - PASS `cad_glb_valid` — 574420 bytes
 - PASS `asset_licenses_known` — [{"asset_id":"asset_piston_svg","licenseOk":true,"hashOk":true},{"asset_id":"asset_piston_rig","licenseOk":true,"hashOk":true}]
 - PASS `asset_hashes_match` — [{"asset_id":"asset_piston_svg","licenseOk":true,"hashOk":true},{"asset_id":"asset_piston_rig","licenseOk":true,"hashOk":true}]
-- PASS `scene_previews_exist` — 567611,919333
+- PASS `scene_previews_exist` — 627336,916780
 - PASS `video_exists` — /home/marcos/Projetos/video-motion/projects/demo-phase0/artifacts/delivery/phase0-test.mp4
 - PASS `video_decodes` — ffmpeg decode ok
 - PASS `video_format_matches_spec` — video=h264 1080x1920 @30 audio=aac
 - PASS `video_duration_in_tolerance` — duration=8s target=8s
-- PASS `video_frames_not_blank` — [{"t":2,"yavg":21.8868,"ymax":255,"bytes":623663},{"t":6,"yavg":29.8445,"ymax":255,"bytes":535989}]
+- PASS `video_frames_not_blank` — [{"t":2,"yavg":21.8881,"ymax":255,"bytes":625312},{"t":6,"yavg":29.8445,"ymax":255,"bytes":535989}]
 - PASS `audio_not_silent` — mean_volume=-33.8 dB
 
 ## Versões

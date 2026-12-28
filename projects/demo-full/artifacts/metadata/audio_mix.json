@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "provider": "boson-higgs-tts",
-  "voice": "louise",
+  "voice": "persona:masculina",
   "model": "higgs-tts-3.1",
   "ducking": true,
   "music": {
@@ -13,19 +13,19 @@
   "music_wav": "projects/demo-full/artifacts/narration/music.wav",
   "mix_wav": "projects/demo-full/artifacts/narration/mix.wav",
   "stats": {
-    "duration_seconds": 45.47,
-    "mean_volume_db": -19.3,
+    "duration_seconds": 49.1,
+    "mean_volume_db": -18.1,
     "max_volume_db": -1.5,
     "peak_level_db": -1.499683,
     "flat_factor": 0
   },
   "narration_stats": {
-    "duration_seconds": 45.53,
-    "mean_volume_db": -27.8,
-    "max_volume_db": -4.3,
-    "peak_level_db": -4.27338,
+    "duration_seconds": 49.1,
+    "mean_volume_db": -29,
+    "max_volume_db": -11.1,
+    "peak_level_db": -11.105028,
     "flat_factor": 0
   },
-  "target_seconds": 45.5333,
-  "createdAt": "2026-12-28T14:34:43.951Z"
+  "target_seconds": 49.1,
+  "createdAt": "2026-12-28T15:04:19.490Z"
 }

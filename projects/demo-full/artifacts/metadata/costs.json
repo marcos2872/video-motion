@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "currency": "BRL",
   "budget_limit": null,
-  "total": 0.017164,
+  "total": 0.034328,
   "by_currency": {
-    "USD": 0.017164
+    "USD": 0.034328
   },
   "by_category": {
-    "tts_narration": 0.017164
+    "tts_narration": 0.034328
   },
   "entries": [
     {
@@ -35,6 +35,34 @@
       "meta": {
         "model": "higgs-tts-3.1",
         "voice": "louise",
+        "requests": 6
+      }
+    },
+    {
+      "at": "2026-12-28T14:58:03.194Z",
+      "category": "tts_narration",
+      "provider": "boson-higgs-tts",
+      "units": 613,
+      "unit": "chars",
+      "cost": 0.008582000000000001,
+      "currency": "USD",
+      "meta": {
+        "model": "higgs-tts-3.1",
+        "voice": "persona:masculina",
+        "requests": 6
+      }
+    },
+    {
+      "at": "2026-12-28T15:04:12.137Z",
+      "category": "tts_narration",
+      "provider": "boson-higgs-tts",
+      "units": 613,
+      "unit": "chars",
+      "cost": 0.008582000000000001,
+      "currency": "USD",
+      "meta": {
+        "model": "higgs-tts-3.1",
+        "voice": "persona:masculina",
         "requests": 6
       }
     }

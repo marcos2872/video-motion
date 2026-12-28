@@ -178,7 +178,7 @@
     {
       "id": "scene_previews_exist",
       "ok": true,
-      "detail": "567611,919333",
+      "detail": "627336,916780",
       "weight_group": "visual",
       "critical": false
     },
@@ -213,7 +213,7 @@
     {
       "id": "video_frames_not_blank",
       "ok": true,
-      "detail": "[{\"t\":2,\"yavg\":21.8868,\"ymax\":255,\"bytes\":623663},{\"t\":6,\"yavg\":29.8445,\"ymax\":255,\"bytes\":535989}]",
+      "detail": "[{\"t\":2,\"yavg\":21.8881,\"ymax\":255,\"bytes\":625312},{\"t\":6,\"yavg\":29.8445,\"ymax\":255,\"bytes\":535989}]",
       "weight_group": "visual",
       "critical": false
     },
@@ -243,9 +243,9 @@
   "video_frames": [
     {
       "t": 2,
-      "yavg": 21.8868,
+      "yavg": 21.8881,
       "ymax": 255,
-      "bytes": 623663
+      "bytes": 625312
     },
     {
       "t": 6,
@@ -311,5 +311,5 @@
       }
     }
   },
-  "evaluated_at": "2026-12-28T14:50:38.561Z"
+  "evaluated_at": "2026-12-28T15:10:31.941Z"
 }

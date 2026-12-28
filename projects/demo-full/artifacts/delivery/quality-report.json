@@ -169,7 +169,7 @@
     {
       "id": "subtitles_valid",
       "ok": true,
-      "detail": "6 legendas SRT/VTT sincronizadas dentro de 45.5333s",
+      "detail": "6 legendas SRT/VTT sincronizadas dentro de 49.1s",
       "group": "clarity",
       "critical": true
     },
@@ -197,28 +197,28 @@
     {
       "id": "asset_licenses_known",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"licenseOk\":true},{\"asset_id\":\"asset_piston_svg\",\"licenseOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"licenseOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"licenseOk\":true}]",
       "group": "assets",
       "critical": true
     },
     {
       "id": "asset_hashes_match",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"hashOk\":true},{\"asset_id\":\"asset_piston_svg\",\"hashOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"hashOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"hashOk\":true}]",
       "group": "assets",
       "critical": false
     },
     {
       "id": "registry_approved",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"registryOk\":true},{\"asset_id\":\"asset_piston_svg\",\"registryOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"registryOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"registryOk\":true}]",
       "group": "assets",
       "critical": true
     },
     {
       "id": "audio_not_silent",
       "ok": true,
-      "detail": "{\"mix\":{\"duration_seconds\":45.47,\"mean_volume_db\":-19.3,\"max_volume_db\":-1.5,\"peak_level_db\":-1.499683,\"flat_factor\":0},\"narration\":{\"duration_seconds\":45.53,\"mean_volume_db\":-27.8,\"max_volume_db\":-4.3,\"peak_level_db\":-4.27338,\"flat_factor\":0}}",
+      "detail": "{\"mix\":{\"duration_seconds\":49.1,\"mean_volume_db\":-18.1,\"max_volume_db\":-1.5,\"peak_level_db\":-1.499683,\"flat_factor\":0},\"narration\":{\"duration_seconds\":49.1,\"mean_volume_db\":-29,\"max_volume_db\":-11.1,\"peak_level_db\":-11.105028,\"flat_factor\":0}}",
       "group": "audio",
       "critical": true
     },
@@ -232,28 +232,28 @@
     {
       "id": "audio_sync",
       "ok": true,
-      "detail": "mix=45.47s timeline=45.5333s",
+      "detail": "mix=49.1s timeline=49.1s",
       "group": "audio",
       "critical": true
     },
     {
       "id": "previews_exist",
       "ok": true,
-      "detail": "1128536,614950,970807,935248",
+      "detail": "1131139,614801,969683,935105",
       "group": "visual",
       "critical": true
     },
     {
       "id": "previews_not_blank",
       "ok": true,
-      "detail": "[{\"yavg\":28.8628,\"ymax\":237},{\"yavg\":22.2163,\"ymax\":237},{\"yavg\":30.5533,\"ymax\":237},{\"yavg\":24.6578,\"ymax\":237}]",
+      "detail": "[{\"yavg\":28.8626,\"ymax\":237},{\"yavg\":22.2186,\"ymax\":237},{\"yavg\":30.5574,\"ymax\":237},{\"yavg\":24.6577,\"ymax\":237}]",
       "group": "visual",
       "critical": false
     },
     {
       "id": "safe_area_clear",
       "ok": true,
-      "detail": "[{\"top\":{\"yavg\":15.1614,\"ymax\":17},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.0498,\"ymax\":23},\"right\":{\"yavg\":18.0494,\"ymax\":23}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9471,\"ymax\":21},\"right\":{\"yavg\":16.9487,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":16.4538,\"ymax\":19},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.6427,\"ymax\":24},\"right\":{\"yavg\":18.6415,\"ymax\":24}}]",
+      "detail": "[{\"top\":{\"yavg\":15.1614,\"ymax\":17},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.0498,\"ymax\":23},\"right\":{\"yavg\":18.0498,\"ymax\":23}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9471,\"ymax\":21},\"right\":{\"yavg\":16.9487,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":16.4538,\"ymax\":19},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.6427,\"ymax\":24},\"right\":{\"yavg\":18.6415,\"ymax\":24}}]",
       "group": "visual",
       "critical": false
     },
@@ -281,28 +281,28 @@
     {
       "id": "video_duration_matches_timeline",
       "ok": true,
-      "detail": "video=45.55s timeline=45.5333s",
+      "detail": "video=49.11s timeline=49.1s",
       "group": "format",
       "critical": true
     },
     {
       "id": "video_duration_in_target_tolerance",
       "ok": true,
-      "detail": "video=45.55s target=45s tol=±11.3s",
+      "detail": "video=49.11s target=45s tol=±11.3s",
       "group": "format",
       "critical": false
     },
     {
       "id": "video_frames_not_blank",
       "ok": true,
-      "detail": "frames=46 minYMax=80 avgY=26.8",
+      "detail": "frames=49 minYMax=244 avgY=26.9",
       "group": "visual",
       "critical": true
     },
     {
       "id": "video_no_brightness_flashes",
       "ok": true,
-      "detail": "maxDeltaY=10.7",
+      "detail": "maxDeltaY=6.8",
       "group": "visual",
       "critical": false
     }
@@ -427,7 +427,7 @@
       "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9"
     },
     {
-      "asset_id": "asset_piston_svg",
+      "asset_id": "asset_piston_svg_v2",
       "asset_type": "svg",
       "licenseOk": true,
       "hashOk": true,
@@ -448,22 +448,22 @@
   },
   "audio": {
     "mix": {
-      "duration_seconds": 45.47,
-      "mean_volume_db": -19.3,
+      "duration_seconds": 49.1,
+      "mean_volume_db": -18.1,
       "max_volume_db": -1.5,
       "peak_level_db": -1.499683,
       "flat_factor": 0
     },
     "narration": {
-      "duration_seconds": 45.53,
-      "mean_volume_db": -27.8,
-      "max_volume_db": -4.3,
-      "peak_level_db": -4.27338,
+      "duration_seconds": 49.1,
+      "mean_volume_db": -29,
+      "max_volume_db": -11.1,
+      "peak_level_db": -11.105028,
       "flat_factor": 0
     }
   },
   "video": {
-    "duration": 45.55,
+    "duration": 49.11,
     "video": {
       "codec": "h264",
       "width": 1080,
@@ -477,52 +477,55 @@
   },
   "video_frames": {
     "yavg": [
-      28.5884,
-      28.6193,
-      28.7469,
-      28.78,
-      28.9101,
-      24.724,
-      22.087,
-      22.1051,
-      22.1387,
-      22.1524,
-      22.1885,
-      22.2131,
-      22.2233,
-      22.2396,
-      20.4881,
-      29.7753,
-      29.8454,
-      29.7736,
-      29.718,
-      29.6524,
-      29.7319,
-      29.8323,
-      29.9841,
-      30.0589,
-      30.097,
-      30.4531,
-      30.446,
-      30.4364,
-      30.3059,
-      30.1729,
-      30.1196,
-      30.1604,
-      30.2526,
-      30.3841,
-      30.4515,
-      30.4487,
-      19.701,
-      24.5147,
-      24.5131,
-      24.5163,
-      24.5159,
-      24.5628,
-      24.5625,
-      24.5628,
-      24.5625,
-      17.1993
+      28.5882,
+      28.6183,
+      28.7435,
+      28.7755,
+      28.8165,
+      27.9913,
+      22.028,
+      22.1004,
+      22.1126,
+      22.1449,
+      22.1585,
+      22.1796,
+      22.2015,
+      22.2147,
+      22.2371,
+      22.2512,
+      27.7038,
+      29.8415,
+      29.7964,
+      29.7409,
+      29.6744,
+      29.7038,
+      29.7938,
+      29.9319,
+      30.0166,
+      30.1028,
+      28.3375,
+      30.4425,
+      30.4403,
+      30.3804,
+      30.2457,
+      30.1433,
+      30.1375,
+      30.1782,
+      30.3083,
+      30.4036,
+      30.4508,
+      30.4427,
+      23.6637,
+      24.514,
+      24.5143,
+      24.5161,
+      24.5165,
+      24.5623,
+      24.5612,
+      24.5618,
+      24.5612,
+      24.5618,
+      24.561
     ],
     "ymax": [
       255,
@@ -530,7 +533,18 @@
       255,
       255,
       255,
-      210,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      244,
       255,
       255,
       255,
@@ -552,6 +566,7 @@
       255,
       255,
       255,
+      246,
       255,
       255,
       255,
@@ -561,18 +576,9 @@
       255,
       255,
       255,
-      111,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      255,
-      80
+      255
     ],
-    "count": 46
+    "count": 49
   },
   "previews": {
     "paths": [
@@ -596,7 +602,7 @@
           "ymax": 23
         },
         "right": {
-          "yavg": 18.0494,
+          "yavg": 18.0498,
           "ymax": 23
         }
       },
@@ -657,8 +663,8 @@
     ]
   },
   "timeline": {
-    "total_frames": 1366,
-    "total_seconds": 45.5333
+    "total_frames": 1473,
+    "total_seconds": 49.1
   },
-  "evaluated_at": "2026-12-28T14:38:09.092Z"
+  "evaluated_at": "2026-12-28T15:08:07.185Z"
 }

@@ -14,7 +14,7 @@ tema → pesquisa com fontes → roteiro → fact-check → storyboard → Asset
 | Projeto | O que prova | Vídeo | Quality |
 |---|---|---|---|
 | `projects/demo-phase0` | prova técnica mínima (Fase 0): SVG Anatomy + CAD STEP/GLB + R3F + MP4 | 1080×1920, 30 fps, 8 s | 100/100 |
-| `projects/demo-full` | pipeline editorial completo + Boson TTS + legendas + registry + router/custos | 1080×1920, 30 fps, 45,53 s | 100/100 (24 checks) |
+| `projects/demo-full` | pipeline editorial completo + Boson TTS (voz masculina pt-BR nativa) + legendas + registry + router/custos | 1080×1920, 30 fps, 49,1 s | 100/100 (24 checks) |
 
 - Vídeo principal: `projects/demo-full/artifacts/delivery/video.mp4`
 - Relatório: `projects/demo-full/artifacts/delivery/report.md`
@@ -77,7 +77,7 @@ Reexecutar um projeto concluído reaproveita todas as tarefas em cache (`task_sk
 - **Asset Router**: pontuação `0.30 clarity + 0.25 technical_fit + 0.15 reusability + 0.15 render_cost + 0.15 production_time` com restrições obrigatórias (geometria dimensional ⇒ CAD/hybrid; fluxo ⇒ SVG/motion).
 - **Anatomy/SVG**: `skills/anatomy` gera o corte isométrico; template SVG para temas genéricos; sanitização + validação XML/viewBox/segurança + preview Chrome.
 - **build123d**: `workers/cad-build123d` em container offline gera STEP/GLB nomeados e relatório geométrico.
-- **Narração**: Boson AI Higgs TTS (`POST /v1/audio/speech`, WAV 24 kHz, retry em 5xx/timeout, custo por caractere), com fallback offline espeak-ng em container `--network none`.
+- **Narração**: Boson AI Higgs TTS (`POST /v1/audio/speech`, WAV 24 kHz, retry em 5xx/timeout, custo por caractere), usando clipe de referência **pt-BR nativo masculino** (`templates/voices/pt-br-masculina.mp3`, sem sotaque estrangeiro) + `<|prosody:pitch_low|>` (mais grave) + `atempo 1.22`; `BOSON_TTS_REF_AUDIO/REF_TEXT` permitem clonar outra voz (inclusive a sua); fallback offline espeak-ng em container `--network none`.
 - **Áudio/legendas**: timestamps por sentença, SRT/VTT, trilha sintética determinística, sidechain ducking, limiter e loudness (`-16 LUFS`).
 - **Remotion**: composição dinâmica `VideoProject` com cenas motion-graphics, SVG, CAD R3F (`@remotion/three`, animação por frame, sem `useFrame`) e legendas sobrepostas.
 - **Asset Registry**: `asset-library/<id>/{source,exports,metadata}` com status `APPROVED`/`PENDING`/`QUARANTINED`, reuso por lineage + hash de parâmetros, quarentena de licença desconhecida.

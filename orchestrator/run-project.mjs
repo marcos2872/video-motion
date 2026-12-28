@@ -13,6 +13,7 @@ import { factCheckScript, generateScript, planStoryboard, researchTopic } from "
 import { loadDotEnv } from "./lib/env.mjs";
 import { hashDirectory, hashInput, sha256File } from "./lib/hash.mjs";
 import { getLlmConfig } from "./lib/llm.mjs";
+import { getBosonConfig } from "../workers/tts/boson_tts.mjs";
 import { PiDurableMirror } from "./lib/pi_durable_store.mjs";
 import { ApprovalRequiredError, CancelledError, CostManager, createLogger, Metrics, runTask } from "./lib/runner.mjs";
 import { ProjectState } from "./lib/state.mjs";
@@ -72,6 +73,8 @@ function collectEnvironment(projectDir) {
       durable_backend: "Pi Durable (SQLite mirror) + JSON checkpoint",
       tts_provider: process.env.BOSON_AI_KEY || process.env.BOSON_API_KEY ? "boson-higgs-tts" : "espeak-ng-container",
       boson_model: process.env.BOSON_TTS_MODEL || "higgs-tts-3.1",
+      boson_voice: process.env.BOSON_TTS_VOICE || (process.env.BOSON_TTS_REF_AUDIO ? "custom-reference" : "persona:masculina (pt-BR nativo)"),
+      boson_prosody: process.env.BOSON_TTS_PROSODY ?? "pitch_low",
     },
     anatomy_skill: {
       path: "skills/anatomy",
@@ -577,15 +580,31 @@ async function main() {
   const narDir = join(PROJECT_DIR, "artifacts/narration");
   const timingsPath = join(narDir, "sentences/timings.json");
   const narrationMetaPath = join(PROJECT_DIR, "artifacts/metadata/narration.json");
+  const bosonSafeConfig = (() => {
+    try {
+      const cfg = getBosonConfig(process.env);
+      if (!cfg) return null;
+      return {
+        model: cfg.model,
+        voice: cfg.voice,
+        persona: cfg.persona,
+        prosody: cfg.prosody,
+        tempo: cfg.tempo,
+        language: cfg.language,
+        reference_source: cfg.reference?.source || null,
+      };
+    } catch (error) {
+      return { error: error.message };
+    }
+  })();
   const ttsInputs = {
     script: sha256File(scriptPath),
     provider: process.env.TTS_PROVIDER || "auto",
     boson_configured: Boolean(process.env.BOSON_AI_KEY || process.env.BOSON_API_KEY),
-    boson_model: process.env.BOSON_TTS_MODEL || "higgs-tts-3.1",
-    boson_voice: process.env.BOSON_TTS_VOICE || "louise",
-    boson_language: process.env.BOSON_TTS_LANGUAGE || "por",
+    boson: bosonSafeConfig,
     tts_worker: sha256File(join(ROOT, "workers/tts/boson_tts.mjs")),
     synthesize_py: sha256File(join(ROOT, "workers/tts/synthesize.py")),
+    reference_audio: process.env.BOSON_TTS_REF_AUDIO && existsSync(process.env.BOSON_TTS_REF_AUDIO) ? sha256File(process.env.BOSON_TTS_REF_AUDIO) : null,
   };
   await executeTask({
     name: "tts_narration",
@@ -602,6 +621,11 @@ async function main() {
         provider: result.provider,
         engine: timings.engine,
         voice: timings.voice,
+        voice_label: timings.voice_label || timings.voice,
+        persona: timings.persona || null,
+        reference_source: timings.reference_source || null,
+        prosody: timings.prosody || null,
+        tempo: timings.tempo || 1,
         language: timings.language,
         model: timings.engine,
         parameters: { speed_wpm: timings.speed_wpm },

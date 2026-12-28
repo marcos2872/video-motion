@@ -2,7 +2,7 @@
 
 **Tema:** Como funciona um motor a combustão
 
-**Status:** COMPLETED — 1080×1920, 30 fps, 45.5333s (1366 frames)
+**Status:** COMPLETED — 1080×1920, 30 fps, 49.1s (1473 frames)
 
 **Quality gate:** APROVADO — score 100/100
 
@@ -38,10 +38,10 @@ Agora você já pode explicar o princípio por trás do tema. Revise os pontos p
 
 | Cena | Estratégia | Roteador (score) | Duração |
 |---|---|---|---|
-| scene_001 — Abertura | motion_graphics | 0.879 | 170 frames |
-| scene_002 — O princípio | anatomy_isometric | 0.838 | 277 frames |
-| scene_003 — Como as partes trabalham | cad_3d | 0.751 | 641 frames |
-| scene_004 — Resumo | motion_graphics | 0.879 | 278 frames |
+| scene_001 — Abertura | motion_graphics | 0.879 | 178 frames |
+| scene_002 — O princípio | anatomy_isometric | 0.838 | 305 frames |
+| scene_003 — Como as partes trabalham | cad_3d | 0.751 | 658 frames |
+| scene_004 — Resumo | motion_graphics | 0.879 | 332 frames |
 
 ## Assets e licenças
 
@@ -52,9 +52,9 @@ Agora você já pode explicar o princípio por trás do tema. Revise os pontos p
 
 ## Narração e legendas
 
-- Provider: boson-higgs-tts · engine higgs-tts-3.1 · voz louise · 6 frases · 41.12s
+- Provider: boson-higgs-tts · engine higgs-tts-3.1 · voz persona:masculina · 6 frases · 44.72s
 - Legendas: 6 sentenças em SRT/VTT sincronizadas
-- Mix: ducking=true, mean=-19.3 dB, peak=-1.499683 dB
+- Mix: ducking=true, mean=-18.1 dB, peak=-1.499683 dB
 
 ## Quality gate
 
@@ -62,26 +62,26 @@ Agora você já pode explicar o princípio por trás do tema. Revise os pontos p
 - PASS `sources_traceable` — 2 fontes com título/URL/data/trecho
 - PASS `no_placeholder_sources` — nenhuma fonte placeholder
 - PASS `script_sections_valid` — 4 seções de roteiro
-- PASS `subtitles_valid` — 6 legendas SRT/VTT sincronizadas dentro de 45.5333s
+- PASS `subtitles_valid` — 6 legendas SRT/VTT sincronizadas dentro de 49.1s
 - PASS `captions_cover_narration` — 6/6 sentenças
 - PASS `svg_assets_valid` — [{"file":"piston_rig.svg","xmlOk":true,"valid":true,"errors":[],"previewOk":true,"bytes":98219}]
 - PASS `cad_assets_valid` — {"geometry_valid":true,"step":true,"glb":true,"units":"mm"}
-- PASS `asset_licenses_known` — [{"asset_id":"asset_piston_rig","licenseOk":true},{"asset_id":"asset_piston_svg","licenseOk":true}]
-- PASS `asset_hashes_match` — [{"asset_id":"asset_piston_rig","hashOk":true},{"asset_id":"asset_piston_svg","hashOk":true}]
-- PASS `registry_approved` — [{"asset_id":"asset_piston_rig","registryOk":true},{"asset_id":"asset_piston_svg","registryOk":true}]
-- PASS `audio_not_silent` — {"mix":{"duration_seconds":45.47,"mean_volume_db":-19.3,"max_volume_db":-1.5,"peak_level_db":-1.499683,"flat_factor":0},"narration":{"duration_seconds":45.53,"mean_volume_db":-27.8,"max_volume_db":-4.3,"peak_level_db":-4.27338,"flat_factor":0}}
+- PASS `asset_licenses_known` — [{"asset_id":"asset_piston_rig","licenseOk":true},{"asset_id":"asset_piston_svg_v2","licenseOk":true}]
+- PASS `asset_hashes_match` — [{"asset_id":"asset_piston_rig","hashOk":true},{"asset_id":"asset_piston_svg_v2","hashOk":true}]
+- PASS `registry_approved` — [{"asset_id":"asset_piston_rig","registryOk":true},{"asset_id":"asset_piston_svg_v2","registryOk":true}]
+- PASS `audio_not_silent` — {"mix":{"duration_seconds":49.1,"mean_volume_db":-18.1,"max_volume_db":-1.5,"peak_level_db":-1.499683,"flat_factor":0},"narration":{"duration_seconds":49.1,"mean_volume_db":-29,"max_volume_db":-11.1,"peak_level_db":-11.105028,"flat_factor":0}}
 - PASS `audio_no_clipping` — {"peak":-1.499683,"max":-1.5,"flat":0}
-- PASS `audio_sync` — mix=45.47s timeline=45.5333s
-- PASS `previews_exist` — 1128536,614950,970807,935248
-- PASS `previews_not_blank` — [{"yavg":28.8628,"ymax":237},{"yavg":22.2163,"ymax":237},{"yavg":30.5533,"ymax":237},{"yavg":24.6578,"ymax":237}]
-- PASS `safe_area_clear` — [{"top":{"yavg":15.1614,"ymax":17},"bottom":{"yavg":15,"ymax":15},"left":{"yavg":18.0498,"ymax":23},"right":{"yavg":18.0494,"ymax":23}},{"top":{"yavg":15.0053,"ymax":16},"bottom":{"yavg":15,"ymax":15},"left":{"yavg":16.9471,"ymax":21},"right":{"yavg":16.9487,"ymax":21}},{"top":{"yavg":15.0053,"ymax":16},"bottom":{"yavg":15,"ymax":15},"left":{"yavg":17.4073,"ymax":22},"right":{"yavg":17.4071,"ymax":22}},{"top":{"yavg":16.4538,"ymax":19},"bottom":{"yavg":15,"ymax":15},"left":{"yavg":18.6427,"ymax":24},"right":{"yavg":18.6415,"ymax":24}}]
+- PASS `audio_sync` — mix=49.1s timeline=49.1s
+- PASS `previews_exist` — 1131139,614801,969683,935105
+- PASS `previews_not_blank` — [{"yavg":28.8626,"ymax":237},{"yavg":22.2186,"ymax":237},{"yavg":30.5574,"ymax":237},{"yavg":24.6577,"ymax":237}]
+- PASS `safe_area_clear` — [{"top":{"yavg":15.1614,"ymax":17},"bottom":{"yavg":15,"ymax":15},"left":{"yavg":18.0498,"ymax":23},"right":{"yavg":18.0498,"ymax":23}},{"top":{"yavg":15.0053,"ymax":16},"bottom":{"yavg":15,"ymax":15},"left":{"yavg":16.9471,"ymax":21},"right":{"yavg":16.9487,"ymax":21}},{"top":{"yavg":15.0053,"ymax":16},"bottom":{"yavg":15,"ymax":15},"left":{"yavg":17.4073,"ymax":22},"right":{"yavg":17.4071,"ymax":22}},{"top":{"yavg":16.4538,"ymax":19},"bottom":{"yavg":15,"ymax":15},"left":{"yavg":18.6427,"ymax":24},"right":{"yavg":18.6415,"ymax":24}}]
 - PASS `video_exists` — /home/marcos/Projetos/video-motion/projects/demo-full/artifacts/delivery/video.mp4
 - PASS `video_decodes` — ffmpeg decode ok
 - PASS `video_format_matches_spec` — video=h264 1080x1920 @30 audio=aac
-- PASS `video_duration_matches_timeline` — video=45.55s timeline=45.5333s
-- PASS `video_duration_in_target_tolerance` — video=45.55s target=45s tol=±11.3s
-- PASS `video_frames_not_blank` — frames=46 minYMax=80 avgY=26.8
-- PASS `video_no_brightness_flashes` — maxDeltaY=10.7
+- PASS `video_duration_matches_timeline` — video=49.11s timeline=49.1s
+- PASS `video_duration_in_target_tolerance` — video=49.11s target=45s tol=±11.3s
+- PASS `video_frames_not_blank` — frames=49 minYMax=244 avgY=26.9
+- PASS `video_no_brightness_flashes` — maxDeltaY=6.8
 
 ## Custos e métricas
 
@@ -91,12 +91,12 @@ Agora você já pode explicar o princípio por trás do tema. Revise os pontos p
     "schema_version": "1.0",
     "currency": "BRL",
     "budget_limit": null,
-    "total": 0.017164,
+    "total": 0.034328,
     "by_currency": {
-      "USD": 0.017164
+      "USD": 0.034328
     },
     "by_category": {
-      "tts_narration": 0.017164
+      "tts_narration": 0.034328
     },
     "entries": [
       {
@@ -126,15 +126,43 @@ Agora você já pode explicar o princípio por trás do tema. Revise os pontos p
           "voice": "louise",
           "requests": 6
         }
+      },
+      {
+        "at": "2026-12-28T14:58:03.194Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T15:04:12.137Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
       }
     ]
   },
   "metrics": {
-    "task_runs": 36,
+    "task_runs": 51,
     "retries": 0,
-    "cache_hits": 104,
-    "render_ms": 156483,
-    "render_ms_per_frame": 114.56
+    "cache_hits": 172,
+    "render_ms": 175257,
+    "render_ms_per_frame": 118.98
   }
 }
 ```

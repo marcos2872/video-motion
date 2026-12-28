@@ -39,15 +39,17 @@ Tema `Como funciona um motor a combustão`, alvo 45 s.
 - **Registry**: SVG Anatomy e CAD registrados e aprovados; segunda execução reaproveitou CAD;
   mudança de tokens do tema gerou `asset_piston_svg_v2` (invalidação de cache por parâmetro),
   mantendo o CAD reaproveitado.
-- **Narração**: Boson AI Higgs TTS (`higgs-tts-3.1`, voz `louise`, `language=por`) — 6 sentenças,
-  41,12 s de áudio; retry automático em 500 transitório (CUDA OOM do provedor) validado; fallback
-  espeak-ng testado quando o erro persiste. Custo registrado em USD (`$14/1M chars`): ~$0,0086 por
-  rodada de narração (ledger acumulado `$0,017164` em duas rodadas).
+- **Narração**: Boson AI Higgs TTS (`higgs-tts-3.1`, `language=por`) com clipe de referência
+  **pt-BR nativo masculino** (`templates/voices/pt-br-masculina.mp3`), `<|prosody:pitch_low|>` e
+  `atempo 1.22` — evita o sotaque estrangeiro dos presets (`louise` etc.). 6 sentenças, 44,72 s de
+  áudio; retry automático em 500 transitório (CUDA OOM do provedor) validado; fallback espeak-ng
+  testado quando o erro persiste. Custo USD ~$0,0086 por rodada de narração.
 - **Legendas**: 6 sentenças SRT/VTT com timestamps reais por sentença; cobertura 6/6.
 - **Áudio**: narração alinhada + trilha sintética com `sidechaincompress` (ducking), `alimiter`,
-  `loudnorm` (−16 LUFS), duração 45,47 s; mix `mean −19,3 dB`, `peak −1,5 dB`, sem clipping.
-- **Vídeo final**: 1080×1920, 30 fps, 1366 frames (45,53 s), H.264/AAC, 5,4 MB; render local com
-  `--gl=angle` em ~156 s (≈114 ms/frame). `ffmpeg` decodifica sem erros.
+  `loudnorm` (−16 LUFS), duração 49,1 s; mix `mean −18,1 dB`, `peak −1,5 dB`, sem clipping.
+- **Vídeo final**: 1080×1920, 30 fps, 1473 frames (49,1 s), H.264/AAC; render local com
+  `--gl=angle` em ~175 s (≈119 ms/frame). `ffmpeg` decodifica sem erros; transições em crossfade
+  sem frames pretos.
 - **Quality gate**: 24/24 checks, score 100/100, zero falhas críticas.
 - **Pi Durable**: espelho SQLite real (`Harness`/`defineDoc`/`openNodeSqliteStorage`) grava snapshot
   e eventos de tarefa por projeto; reabertura testada.
