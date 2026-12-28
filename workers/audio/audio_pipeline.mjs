@@ -1,7 +1,6 @@
-import { execFileSync, spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
+import { mkdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
-import { splitSentences } from "../../orchestrator/lib/editorial.mjs";
 import { loadDotEnv } from "../../orchestrator/lib/env.mjs";
 import { getBosonConfig, synthesizeWithBoson } from "../tts/boson_tts.mjs";
 
@@ -16,23 +15,27 @@ function run(bin, args, opts = {}) {
 
 export async function runTts({ rootDir, projectDir, script, voice = undefined, logger = { info: () => {}, warn: () => {} } }) {
   loadDotEnv(rootDir);
-  const narDir = join(projectDir, "audio");
-  const sentencesDir = join(narDir, "sentences");
-  mkdirSync(narDir, { recursive: true });
-  rmSync(sentencesDir, { recursive: true, force: true });
-  mkdirSync(sentencesDir, { recursive: true });
-
   const bosonConfig = getBosonConfig(process.env);
   if (!bosonConfig) {
     throw new Error("Não foi possível gerar o áudio: Boson TTS não configurado (defina BOSON_AI_URL e BOSON_AI_KEY no .env).");
   }
+  const narDir = join(projectDir, "audio");
+  const sentencesDir = join(narDir, "sentences");
+  const stagingDir = join(narDir, `.sentences.tmp-${process.pid}-${Date.now()}`);
+  mkdirSync(narDir, { recursive: true });
+  rmSync(stagingDir, { recursive: true, force: true });
+  mkdirSync(stagingDir, { recursive: true });
+
   try {
     const config = { ...bosonConfig, voice: voice || bosonConfig.voice };
-    const { timings, cost } = await synthesizeWithBoson({ script, outDir: sentencesDir, config, logger });
+    const { timings, cost } = await synthesizeWithBoson({ script, outDir: stagingDir, config, logger });
     timings.fallback_reason = null;
-    writeFileSync(join(sentencesDir, "timings.json"), JSON.stringify(timings, null, 2) + "\n");
+    writeFileSync(join(stagingDir, "timings.json"), JSON.stringify(timings, null, 2) + "\n");
+    rmSync(sentencesDir, { recursive: true, force: true });
+    renameSync(stagingDir, sentencesDir);
     return { jobPath: null, timings, cost, costCurrency: "USD", provider: "boson-higgs-tts", fallbackReason: null, sentencesDir };
   } catch (error) {
+    rmSync(stagingDir, { recursive: true, force: true });
     throw new Error(`Não foi possível gerar o áudio com Boson TTS (voz configurada): ${error.message}`);
   }
 }
