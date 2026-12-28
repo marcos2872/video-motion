@@ -43,6 +43,13 @@ render MP4.
 - frames de amostra não vazios;
 - legendas/safe areas (quando houver) respeitadas.
 
+## Animação de SVG
+
+- `SvgScene` embute o SVG inline (`svgMarkup` gerado em `prepare_remotion_assets`) e o `AnimatedSvg`
+  aplica `data-anim="spin|pulse|flow|oscillate"` por `useCurrentFrame()`/`useLayoutEffect`.
+- Toda cena explicativa deve animar o funcionamento do objeto (ver `skills/animation/SKILL.md`);
+  zoom/fade sozinho não conta.
+
 ## Erros comuns
 
 - Versões diferentes entre `remotion` e `@remotion/*`.

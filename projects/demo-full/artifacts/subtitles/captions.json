@@ -1,49 +1,49 @@
 {
   "schema_version": "1.0",
   "language": "pt-BR",
-  "total_seconds": 52.3,
+  "total_seconds": 47,
   "captions": [
     {
       "index": 0,
       "scene_id": "scene_001",
       "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
       "start_seconds": 0.45,
-      "end_seconds": 5.698
+      "end_seconds": 5.8315
     },
     {
       "index": 1,
       "scene_id": "scene_002",
       "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
-      "start_seconds": 6.7167,
-      "end_seconds": 16.2076
+      "start_seconds": 6.85,
+      "end_seconds": 16.1316
     },
     {
       "index": 2,
-      "scene_id": "scene_002",
-      "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
-      "start_seconds": 16.3676,
-      "end_seconds": 26.5419
+      "scene_id": "scene_003",
+      "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
+      "start_seconds": 17.15,
+      "end_seconds": 23.2202
     },
     {
       "index": 3,
       "scene_id": "scene_003",
       "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
-      "start_seconds": 27.55,
-      "end_seconds": 40.405
+      "start_seconds": 23.3802,
+      "end_seconds": 35.5204
     },
     {
       "index": 4,
       "scene_id": "scene_004",
       "text": "Agora você já pode explicar o princípio por trás do tema.",
-      "start_seconds": 41.4167,
-      "end_seconds": 46.302
+      "start_seconds": 36.55,
+      "end_seconds": 40.8584
     },
     {
       "index": 5,
       "scene_id": "scene_004",
       "text": "Revise os pontos principais e note como cada etapa se conecta.",
-      "start_seconds": 46.462,
-      "end_seconds": 51.7197
+      "start_seconds": 41.0184,
+      "end_seconds": 46.4381
     }
   ]
 }

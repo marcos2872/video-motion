@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "asset_id": "asset_piston_svg_v2",
+  "asset_id": "asset_piston_svg_v3",
   "lineage": "asset_piston_svg",
   "version": "1",
   "asset_type": "svg",
@@ -17,10 +17,10 @@
   "software_version": "kit-1.0",
   "parameters": {
     "topic": "Como funciona um motor a combustão",
-    "generator_hash": "abfb183d7693541f7697120f70a58cf6a31656fd43b012cf4a5a020c33416a61",
+    "generator_hash": "560b2dc9849613dc37e7d823baec1f20a84a5dea50d614ab70778d323ca41000",
     "theme_hash": "6a32a44e338a0769513444868a7f9b6a32950d22d8366c51217844d5d899693a"
   },
-  "parameters_hash": "859cf9c4e039fa33a6c4c89e620f89f0f74257c4e8c359b97da034cd5e14f784",
+  "parameters_hash": "28982075a5664e241004cd98126c9883bed1100e582aca1fc21286b441ab100e",
   "source_method": "generated",
   "source_project": "demo-full",
   "reused_by_projects": [
@@ -58,10 +58,10 @@
     "preview_bytes": 107958,
     "visual_review": "passed"
   },
-  "hash": "sha256:fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
+  "hash": "sha256:8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
   "status": "APPROVED",
   "quarantine_reason": null,
-  "created_at": "2026-12-28T14:34:31.232Z",
-  "updated_at": "2026-12-28T14:34:31.232Z",
-  "library_path": "asset-library/asset_piston_svg_v2"
+  "created_at": "2026-12-28T17:39:55.429Z",
+  "updated_at": "2026-12-28T17:39:55.429Z",
+  "library_path": "asset-library/asset_piston_svg_v3"
 }

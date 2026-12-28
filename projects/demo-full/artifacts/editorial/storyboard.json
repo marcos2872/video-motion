@@ -9,7 +9,7 @@
       "narration_sentences": [
         "Vamos entender como funciona um motor a combustão em etapas simples."
       ],
-      "duration_frames": 152,
+      "duration_frames": 169,
       "learning_objective": "Apresentar o tema: Como funciona um motor a combustão",
       "visual_strategy": "motion_graphics",
       "assets": [],
@@ -41,12 +41,11 @@
       "scene_id": "scene_002",
       "title": "O princípio",
       "narration_segment_id": "voice_002",
-      "narration_text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
+      "narration_text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
       "narration_sentences": [
-        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
-        "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto."
+        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica."
       ],
-      "duration_frames": 587,
+      "duration_frames": 298,
       "learning_objective": "Explicar: Os fundamentos",
       "visual_strategy": "anatomy_isometric",
       "assets": [
@@ -69,8 +68,8 @@
           "type": "bullets",
           "items": [
             "Energia",
-            "Transforma",
-            "Combustão"
+            "Proveniente",
+            "Transforma"
           ]
         },
         {
@@ -81,8 +80,7 @@
       "transition_in": "dissolve",
       "transition_out": "dissolve",
       "fact_claim_ids": [
-        "claim_001",
-        "claim_002"
+        "claim_001"
       ],
       "section_id": "sec_002",
       "router_decision": {
@@ -96,11 +94,12 @@
       "scene_id": "scene_003",
       "title": "Como as partes trabalham",
       "narration_segment_id": "voice_003",
-      "narration_text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+      "narration_text": "Motores de combustão interna também são popularmente chamados motores de explosão. O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
       "narration_sentences": [
+        "Motores de combustão interna também são popularmente chamados motores de explosão.",
         "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos."
       ],
-      "duration_frames": 395,
+      "duration_frames": 598,
       "learning_objective": "Explicar: Na prática",
       "visual_strategy": "cad_3d",
       "assets": [
@@ -128,7 +127,7 @@
       "motion": {
         "schema_version": "1.0",
         "motion_id": "piston-cycle-v1",
-        "duration_frames": 395,
+        "duration_frames": 598,
         "fps": 30,
         "components": {
           "crankshaft": {
@@ -193,6 +192,7 @@
       "transition_in": "dissolve",
       "transition_out": "dissolve",
       "fact_claim_ids": [
+        "claim_002",
         "claim_003"
       ],
       "section_id": "sec_003",
@@ -212,7 +212,7 @@
         "Agora você já pode explicar o princípio por trás do tema.",
         "Revise os pontos principais e note como cada etapa se conecta."
       ],
-      "duration_frames": 293,
+      "duration_frames": 326,
       "learning_objective": "Consolidar os pontos principais",
       "visual_strategy": "motion_graphics",
       "assets": [],
@@ -232,8 +232,8 @@
           "type": "bullets",
           "items": [
             "Motor",
-            "Combustão",
-            "Interna"
+            "Interna",
+            "Combustão"
           ]
         }
       ],

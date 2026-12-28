@@ -61,11 +61,13 @@ test("API and dashboard endpoints work end-to-end", async (t) => {
   const settings = await fetch(`${base}/projects/${id}/settings`, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ visual_mode: "2d_animado" }),
+    body: JSON.stringify({ visual_mode: "2d_animado", target_duration_seconds: 120 }),
   }).then((r) => r.json());
   assert.equal(settings.visual_mode, "2d_animated");
+  assert.equal(settings.target_duration_seconds, 120);
   const afterSettings = await fetch(`${base}/projects/${id}`).then((r) => r.json());
   assert.equal(afterSettings.project.visual_mode, "2d_animated");
+  assert.equal(afterSettings.project.target_duration_seconds, 120);
 
   const events = await fetch(`${base}/projects/${id}/events`).then((r) => r.json());
   assert.ok(Array.isArray(events.events));

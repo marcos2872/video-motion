@@ -15,7 +15,7 @@
 
 | Asset | Tipo | Licença | Uso comercial | Atribuição | Validação | Hash |
 |---|---|---|---|---|---|---|
-| asset_piston_svg | svg | generated | true | false | SVG XML + viewBox + preview | sha256:fef307c98c11604c… |
+| asset_piston_svg | svg | generated | true | false | SVG XML + viewBox + preview | sha256:8fda0394c2465586… |
 | asset_piston_rig | cad_3d | generated | true | false | STEP/GLB + geometria + nós | sha256:a0b80f7c85647e87… |
 | asset_audio_bed | audio | generated | true | false | WAV sintético | sha256:c6c90b00269a857c… |
 
@@ -38,7 +38,7 @@ Fontes técnicas: Anatomy (https://github.com/wheresryan22/anatomy, MIT), build1
 - PASS `video_decodes` — ffmpeg decode ok
 - PASS `video_format_matches_spec` — video=h264 1080x1920 @30 audio=aac
 - PASS `video_duration_in_tolerance` — duration=8s target=8s
-- PASS `video_frames_not_blank` — [{"t":2,"yavg":21.8896,"ymax":255,"bytes":626473},{"t":6,"yavg":29.8445,"ymax":255,"bytes":535989}]
+- PASS `video_frames_not_blank` — [{"t":2,"yavg":21.8881,"ymax":255,"bytes":625312},{"t":6,"yavg":29.8445,"ymax":255,"bytes":535989}]
 - PASS `audio_not_silent` — mean_volume=-33.8 dB
 
 ## Versões

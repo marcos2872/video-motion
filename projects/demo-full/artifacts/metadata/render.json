@@ -5,8 +5,8 @@
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "duration_frames": 1569,
-  "duration_seconds": 52.3,
+  "duration_frames": 1410,
+  "duration_seconds": 47,
   "renderer": "Remotion",
   "remotion_version": "4.0.552",
   "three_version": "0.188.0",
@@ -15,33 +15,33 @@
   "codec": "h264",
   "audio_codec": "aac",
   "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
-  "render_ms": 189569,
-  "ms_per_frame": 120.82,
+  "render_ms": 158707,
+  "ms_per_frame": 112.56,
   "raw": {
     "path": "projects/demo-full/artifacts/renders/project_raw.mp4",
-    "sha256": "7fec9b2fcd39ca0771ef1b8e5b87986fb34051a1dcf68d568ff16eb28a4a1ed7"
+    "sha256": "c0d5ed381b0ff3c96e0cef4222dcd9d72b4a540844224bf0d42d5cf40c6237f6"
   },
   "final": {
     "path": "projects/demo-full/artifacts/delivery/video.mp4",
-    "sha256": "90aadeb41eb36897fa3d1e4f06fd44381d4526acb033a1b02c87c68e3d10085a"
+    "sha256": "33a1c439e5bf7a17f4d5aa5685247c9b6f7bd84c9e45c4a4c42f3aae234a2994"
   },
   "previews": [
     {
       "path": "projects/demo-full/artifacts/previews/scene_001.png",
-      "sha256": "e193cc08e50b9b81c2313c9a0cc908a72866625c0aa1b766d6c0914a3b1c380a"
+      "sha256": "a6f76c1adeb4f68f997efa42cdf5e19a43faaf6aa15210827d7d3a936bb2df1a"
     },
     {
       "path": "projects/demo-full/artifacts/previews/scene_002.png",
-      "sha256": "815f9d62ae46c6c4d92afd0ff1c3379c4e2beb7b9b7de72316ee1e69991f5923"
+      "sha256": "693985119ed5e003bacaa920f98bfc05e5a7512b0b673c6ee1b9e03154ffd954"
     },
     {
       "path": "projects/demo-full/artifacts/previews/scene_003.png",
-      "sha256": "8dc8036f21741cac234140b5491bc6cbcb2c276e3b34da9657eaedbc0fc8a8a9"
+      "sha256": "6939a7149ff9c2216527c02975a70bc8d46ad8844c81c12a42928c7060f26009"
     },
     {
       "path": "projects/demo-full/artifacts/previews/scene_004.png",
-      "sha256": "bc4574808f99da1dd8459adb059d9136fbe727724515c7ba387bafbdfe85bd26"
+      "sha256": "34971082564a7e82244a926aac894ca1494b2c89ec73ec399d0dea82bdefacb9"
     }
   ],
-  "createdAt": "2026-12-28T16:38:17.210Z"
+  "createdAt": "2026-12-28T17:43:28.076Z"
 }

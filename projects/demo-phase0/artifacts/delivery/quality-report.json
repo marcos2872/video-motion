@@ -213,7 +213,7 @@
     {
       "id": "video_frames_not_blank",
       "ok": true,
-      "detail": "[{\"t\":2,\"yavg\":21.8896,\"ymax\":255,\"bytes\":626473},{\"t\":6,\"yavg\":29.8445,\"ymax\":255,\"bytes\":535989}]",
+      "detail": "[{\"t\":2,\"yavg\":21.8881,\"ymax\":255,\"bytes\":625312},{\"t\":6,\"yavg\":29.8445,\"ymax\":255,\"bytes\":535989}]",
       "weight_group": "visual",
       "critical": false
     },
@@ -243,9 +243,9 @@
   "video_frames": [
     {
       "t": 2,
-      "yavg": 21.8896,
+      "yavg": 21.8881,
       "ymax": 255,
-      "bytes": 626473
+      "bytes": 625312
     },
     {
       "t": 6,
@@ -311,5 +311,5 @@
       }
     }
   },
-  "evaluated_at": "2026-12-28T16:40:55.028Z"
+  "evaluated_at": "2026-12-28T17:44:49.014Z"
 }

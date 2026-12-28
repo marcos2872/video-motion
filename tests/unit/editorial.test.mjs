@@ -281,3 +281,22 @@ test("agente de pesquisa coleta múltiplos documentos web, filtra idioma e busca
   assert.equal(brief.model_candidates[0].license.type, "CC Attribution");
   assert.ok(calls.some(([name]) => name === "web_search"));
 });
+
+test("roteiro preenche alvo de 120s com mais fontes/trechos e mais cenas", () => {
+  const longProject = { ...project, project_id: "proj_120", target_duration_seconds: 120 };
+  const many = Array.from({ length: 6 }, (_, idx) => ({
+    text: `O sistema ${idx + 1} converte energia elétrica em movimento através de bobinas e ímãs permanentes, enquanto o controlador eletrônico sincroniza as fases para manter o rotor girando com eficiência.`,
+  }));
+  const longResearch = {
+    ...researchFixture,
+    sources: [{
+      ...researchFixture.sources[0],
+      excerpt: many.map((m) => m.text).join(" "),
+    }],
+  };
+  const script = buildOfflineScript({ project: longProject, research: longResearch });
+  const words = script.sections.reduce((sum, sec) => sum + sec.narration.split(/\s+/).length, 0);
+  assert.ok(words >= 180, `esperava >=180 palavras, veio ${words}`);
+  assert.ok(script.sections.length >= 4, `esperava >=4 seções, veio ${script.sections.length}`);
+  assert.ok(script.estimated_duration_seconds >= 80, `estimativa curta: ${script.estimated_duration_seconds}`);
+});

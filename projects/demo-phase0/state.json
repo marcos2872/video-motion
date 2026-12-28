@@ -7,17 +7,17 @@
       "task_id": "demo_phase0:generate_anatomy_svg",
       "task_name": "generate_anatomy_svg",
       "project_id": "demo_phase0",
-      "idempotency_key": "demo_phase0:generate_anatomy_svg:fe3ff8b63732c2a5",
-      "input_hash": "fe3ff8b63732c2a5411e4aabca91c6f2d72a815676b302361dd56496b993c894",
+      "idempotency_key": "demo_phase0:generate_anatomy_svg:851f9a02d05904e0",
+      "input_hash": "851f9a02d05904e0f53bfb7cd8d5d96d6702a02f52ee3860d1eb9442cedac9a5",
       "status": "completed",
-      "attempts": 2,
-      "started_at": "2026-12-28T14:42:38.900Z",
-      "finished_at": "2026-12-28T14:42:40.266Z",
+      "attempts": 3,
+      "started_at": "2026-12-28T17:43:51.723Z",
+      "finished_at": "2026-12-28T17:43:53.752Z",
       "outputs": [
         {
           "path": "projects/demo-phase0/artifacts/svg/piston_rig.svg",
-          "sha256": "fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
-          "size": 98219
+          "sha256": "8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+          "size": 98291
         },
         {
           "path": "projects/demo-phase0/artifacts/svg/piston_rig.preview.png",
@@ -26,7 +26,7 @@
         },
         {
           "path": "projects/demo-phase0/artifacts/metadata/asset_piston_svg.json",
-          "sha256": "e3bb7f343d17a943ae70359b6dfec91f323bfe1ffc894a41241f9e1ef83b2616",
+          "sha256": "7db41178857b3693db8550c8f600877bd556856c6b394fb99754d6e587e10085",
           "size": 1552
         }
       ],
@@ -49,6 +49,15 @@
         {
           "event": "completed",
           "at": "2026-12-28T14:42:40.266Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T17:43:51.723Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:43:53.752Z"
         }
       ]
     },
@@ -159,17 +168,17 @@
       "task_id": "demo_phase0:prepare_scene_assets",
       "task_name": "prepare_scene_assets",
       "project_id": "demo_phase0",
-      "idempotency_key": "demo_phase0:prepare_scene_assets:ba1778d420913b44",
-      "input_hash": "ba1778d420913b44fad42a48be41a82f7586ca9c04a7fc3fe820d27f4b06d8d3",
+      "idempotency_key": "demo_phase0:prepare_scene_assets:c1b4a80cdb84d234",
+      "input_hash": "c1b4a80cdb84d2345e882e3c8aa05aba6f418aacb636dc4e9f09fb035df650a8",
       "status": "completed",
-      "attempts": 2,
-      "started_at": "2026-12-28T13:35:59.613Z",
-      "finished_at": "2026-12-28T13:35:59.643Z",
+      "attempts": 3,
+      "started_at": "2026-12-28T17:43:53.771Z",
+      "finished_at": "2026-12-28T17:43:53.799Z",
       "outputs": [
         {
           "path": "apps/remotion/public/assets/svg/piston_rig.svg",
-          "sha256": "fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
-          "size": 98219
+          "sha256": "8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+          "size": 98291
         },
         {
           "path": "apps/remotion/public/assets/cad/piston_rig.glb",
@@ -206,6 +215,15 @@
         {
           "event": "completed",
           "at": "2026-12-28T13:35:59.643Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-28T17:43:53.771Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:43:53.799Z"
         }
       ]
     },
@@ -213,12 +231,12 @@
       "task_id": "demo_phase0:render_scene_previews",
       "task_name": "render_scene_previews",
       "project_id": "demo_phase0",
-      "idempotency_key": "demo_phase0:render_scene_previews:10cacf73bd08237d",
-      "input_hash": "10cacf73bd08237d848ace684ee1bc8e7123cdc57c5de63ca8f07f3e834da85f",
+      "idempotency_key": "demo_phase0:render_scene_previews:bb1a3158dc2dbcf8",
+      "input_hash": "bb1a3158dc2dbcf8c283de019648e7971ff10bad56985b550b2504945b839e46",
       "status": "completed",
-      "attempts": 7,
-      "started_at": "2026-12-28T16:38:54.425Z",
-      "finished_at": "2026-12-28T16:39:14.561Z",
+      "attempts": 8,
+      "started_at": "2026-12-28T17:43:53.809Z",
+      "finished_at": "2026-12-28T17:44:10.409Z",
       "outputs": [
         {
           "path": "projects/demo-phase0/artifacts/previews/scene_001.png",
@@ -295,6 +313,15 @@
         {
           "event": "completed",
           "at": "2026-12-28T16:39:14.561Z"
+        },
+        {
+          "event": "started",
+          "attempt": 8,
+          "at": "2026-12-28T17:43:53.809Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:44:10.409Z"
         }
       ]
     },
@@ -302,26 +329,26 @@
       "task_id": "demo_phase0:render_video",
       "task_name": "render_video",
       "project_id": "demo_phase0",
-      "idempotency_key": "demo_phase0:render_video:0bfd40e84e6e824a",
-      "input_hash": "0bfd40e84e6e824a00a55862110d76cce1e13c5774690080b54d1bedc0288383",
+      "idempotency_key": "demo_phase0:render_video:b3a32b81f6208e9a",
+      "input_hash": "b3a32b81f6208e9a1e8750d7edc8b90090c66f82416d64169bd3b4cf3b46b582",
       "status": "completed",
-      "attempts": 11,
-      "started_at": "2026-12-28T16:40:11.266Z",
-      "finished_at": "2026-12-28T16:40:53.196Z",
+      "attempts": 12,
+      "started_at": "2026-12-28T17:44:10.427Z",
+      "finished_at": "2026-12-28T17:44:47.386Z",
       "outputs": [
         {
           "path": "projects/demo-phase0/artifacts/renders/phase0_raw.mp4",
-          "sha256": "10a1bde0aa1f310c18eddd68cc1e370e0e2b6d6297133cbec68fcf0c3281cd9c",
-          "size": 2271485
+          "sha256": "9446e75d61de22b2b27a036f84bb109921572f75b1251596574b74a30bca9f2b",
+          "size": 2268236
         },
         {
           "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
-          "sha256": "8d2a0c6975dc12bac46aa905fa84dd4a3a7b97285109cdf34ade0190c86c2e09",
-          "size": 2170495
+          "sha256": "e5f3f86f44d927d2ad7b414bcd706e06dffb9941c2404646ae4b023dd9bdfe4d",
+          "size": 2167246
         },
         {
           "path": "projects/demo-phase0/artifacts/metadata/render.json",
-          "sha256": "3c06a550935e2628a93fb9dadf8e426759e8f087c6061901a01d6a97a387fffe",
+          "sha256": "4fe9ae5712f671efacdff28cfd444c1f106157bb887f4a25a27e622b5c84d0d3",
           "size": 1150
         }
       ],
@@ -413,6 +440,15 @@
         {
           "event": "completed",
           "at": "2026-12-28T16:40:53.196Z"
+        },
+        {
+          "event": "started",
+          "attempt": 12,
+          "at": "2026-12-28T17:44:10.427Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:44:47.386Z"
         }
       ]
     },
@@ -420,16 +456,16 @@
       "task_id": "demo_phase0:run_quality_checks",
       "task_name": "run_quality_checks",
       "project_id": "demo_phase0",
-      "idempotency_key": "demo_phase0:run_quality_checks:0f86e356ce2b1b9b",
-      "input_hash": "0f86e356ce2b1b9be32cfdbb5ef904ae6eccfc3fd2d09f74aebf13288d9e8a32",
+      "idempotency_key": "demo_phase0:run_quality_checks:85a0b5e8b84de7b9",
+      "input_hash": "85a0b5e8b84de7b94f2d5d3d728dd0ae4b58d3d10c3d229f7580b0ad7566fdd0",
       "status": "completed",
-      "attempts": 9,
-      "started_at": "2026-12-28T16:40:53.222Z",
-      "finished_at": "2026-12-28T16:40:55.029Z",
+      "attempts": 10,
+      "started_at": "2026-12-28T17:44:47.408Z",
+      "finished_at": "2026-12-28T17:44:49.014Z",
       "outputs": [
         {
           "path": "projects/demo-phase0/artifacts/delivery/quality-report.json",
-          "sha256": "a87bfdde2472f27bcd5420a689782c374d1f46b1475bf3b7b73e898c49f24139",
+          "sha256": "1d2b148c3be4c2562124c8479fe5727d83f6f7e0bf35801dcfc07668cb6954d0",
           "size": 7177
         }
       ],
@@ -511,6 +547,15 @@
         {
           "event": "completed",
           "at": "2026-12-28T16:40:55.029Z"
+        },
+        {
+          "event": "started",
+          "attempt": 10,
+          "at": "2026-12-28T17:44:47.408Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:44:49.014Z"
         }
       ]
     },
@@ -518,21 +563,21 @@
       "task_id": "demo_phase0:package_delivery",
       "task_name": "package_delivery",
       "project_id": "demo_phase0",
-      "idempotency_key": "demo_phase0:package_delivery:265f5dd78b83e1fb",
-      "input_hash": "265f5dd78b83e1fb503bc16e5fd4f87b03e5f6777b720bcd34388822c8d56d5a",
+      "idempotency_key": "demo_phase0:package_delivery:e9b1a2676957d0d7",
+      "input_hash": "e9b1a2676957d0d74b782284c486e55721c1726889aa80d1dfe4d0cc42a9097d",
       "status": "completed",
-      "attempts": 10,
-      "started_at": "2026-12-28T16:40:55.041Z",
-      "finished_at": "2026-12-28T16:40:55.072Z",
+      "attempts": 11,
+      "started_at": "2026-12-28T17:44:49.025Z",
+      "finished_at": "2026-12-28T17:44:49.061Z",
       "outputs": [
         {
           "path": "projects/demo-phase0/artifacts/delivery/package-manifest.json",
-          "sha256": "c1f52741ecee87b895a0b49f1f21cea17f70da6164fbcc4b692dca78e63eea18",
+          "sha256": "2cb2e81b192b58bf3cbf0468dd5aeef5d72a7db2389b196a5f0966018f7d3f5f",
           "size": 8339
         },
         {
           "path": "projects/demo-phase0/artifacts/delivery/report.md",
-          "sha256": "c7a603ba3274c5213cf5768487d961e3d066182c4e0792be04ed27c3714ff0dc",
+          "sha256": "b1affddb1bd011793c535aa68df4fa6056daa8862a5a75532609ba7315bf7edf",
           "size": 3441
         }
       ],
@@ -627,6 +672,15 @@
         {
           "event": "completed",
           "at": "2026-12-28T16:40:55.072Z"
+        },
+        {
+          "event": "started",
+          "attempt": 11,
+          "at": "2026-12-28T17:44:49.025Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T17:44:49.061Z"
         }
       ]
     }
@@ -912,6 +966,42 @@
       "state": "COMPLETED",
       "from": "PACKAGING",
       "at": "2026-12-28T16:40:55.073Z",
+      "reason": "phase0 delivery packaged"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "COMPLETED",
+      "at": "2026-12-28T17:43:51.722Z",
+      "reason": "start task generate_anatomy_svg"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T17:43:53.809Z",
+      "reason": "start task render_scene_previews"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T17:44:10.426Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T17:44:47.407Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T17:44:49.025Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T17:44:49.061Z",
       "reason": "phase0 delivery packaged"
     }
   ]

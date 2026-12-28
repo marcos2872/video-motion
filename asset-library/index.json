@@ -7,7 +7,7 @@
       "lineage": "asset_piston_svg",
       "version": "1",
       "asset_type": "svg",
-      "subject": "Como funciona um motor a combustão",
+      "subject": "Como funciona um motor a combust\u00e3o",
       "tags": [
         "svg",
         "anatomy",
@@ -15,11 +15,11 @@
         "mechanism"
       ],
       "units": "px",
-      "scale": "1px = 1 unidade isométrica",
+      "scale": "1px = 1 unidade isom\u00e9trica",
       "software": "anatomy-skill",
       "software_version": "kit-1.0",
       "parameters": {
-        "topic": "Como funciona um motor a combustão",
+        "topic": "Como funciona um motor a combust\u00e3o",
         "generator_hash": "abfb183d7693541f7697120f70a58cf6a31656fd43b012cf4a5a020c33416a61",
         "theme_hash": "1a1da42e5187c1d35827b60a9793f11b67a3836b18702aa9a6da97769761053f"
       },
@@ -73,7 +73,7 @@
       "lineage": "asset_piston_rig",
       "version": "1",
       "asset_type": "cad_3d",
-      "subject": "Como funciona um motor a combustão",
+      "subject": "Como funciona um motor a combust\u00e3o",
       "tags": [
         "cad",
         "3d",
@@ -135,7 +135,7 @@
       "lineage": "asset_piston_svg",
       "version": "1",
       "asset_type": "svg",
-      "subject": "Como funciona um motor a combustão",
+      "subject": "Como funciona um motor a combust\u00e3o",
       "tags": [
         "svg",
         "anatomy",
@@ -143,11 +143,11 @@
         "mechanism"
       ],
       "units": "px",
-      "scale": "1px = 1 unidade isométrica",
+      "scale": "1px = 1 unidade isom\u00e9trica",
       "software": "anatomy-skill",
       "software_version": "kit-1.0",
       "parameters": {
-        "topic": "Como funciona um motor a combustão",
+        "topic": "Como funciona um motor a combust\u00e3o",
         "generator_hash": "abfb183d7693541f7697120f70a58cf6a31656fd43b012cf4a5a020c33416a61",
         "theme_hash": "6a32a44e338a0769513444868a7f9b6a32950d22d8366c51217844d5d899693a"
       },
@@ -201,7 +201,7 @@
       "lineage": "asset_piston_rig",
       "version": "1",
       "asset_type": "cad_3d",
-      "subject": "Como funciona um motor a combustão",
+      "subject": "Como funciona um motor a combust\u00e3o",
       "tags": [
         "cad",
         "3d",
@@ -256,6 +256,72 @@
       "quarantine_reason": null,
       "created_at": "2026-12-28T16:34:04.432Z",
       "updated_at": "2026-12-28T16:34:04.432Z"
+    },
+    "asset_piston_svg_v3": {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_svg_v3",
+      "lineage": "asset_piston_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Como funciona um motor a combust\u00e3o",
+      "tags": [
+        "svg",
+        "anatomy",
+        "piston",
+        "mechanism"
+      ],
+      "units": "px",
+      "scale": "1px = 1 unidade isom\u00e9trica",
+      "software": "anatomy-skill",
+      "software_version": "kit-1.0",
+      "parameters": {
+        "topic": "Como funciona um motor a combust\u00e3o",
+        "generator_hash": "560b2dc9849613dc37e7d823baec1f20a84a5dea50d614ab70778d323ca41000",
+        "theme_hash": "6a32a44e338a0769513444868a7f9b6a32950d22d8366c51217844d5d899693a"
+      },
+      "parameters_hash": "28982075a5664e241004cd98126c9883bed1100e582aca1fc21286b441ab100e",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "source/piston_rig.svg"
+      ],
+      "render_files": [
+        "exports/piston_rig.svg",
+        "exports/piston_rig.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://github.com/wheresryan22/anatomy",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 107958,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T17:39:55.429Z",
+      "updated_at": "2026-12-28T17:39:55.429Z"
     }
   }
 }

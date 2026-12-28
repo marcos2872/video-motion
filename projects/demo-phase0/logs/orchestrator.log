@@ -306,3 +306,31 @@
 [2026-12-28T16:41:09.752Z] INFO quality_gate: score=100 passed=true
 [2026-12-28T16:41:09.763Z] INFO task_skipped: package_delivery cache hit
 [2026-12-28T16:41:09.763Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4
+[2026-12-28T17:43:51.385Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T17:43:51.723Z] INFO task_started: generate_anatomy_svg attempt 3
+[2026-12-28T17:43:53.753Z] INFO task_completed: generate_anatomy_svg
+[2026-12-28T17:43:53.757Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T17:43:53.763Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T17:43:53.772Z] INFO task_started: prepare_scene_assets attempt 3
+[2026-12-28T17:43:53.799Z] INFO task_completed: prepare_scene_assets
+[2026-12-28T17:43:53.810Z] INFO task_started: render_scene_previews attempt 8
+[2026-12-28T17:44:10.409Z] INFO task_completed: render_scene_previews
+[2026-12-28T17:44:10.427Z] INFO task_started: render_video attempt 12
+[2026-12-28T17:44:47.386Z] INFO task_completed: render_video
+[2026-12-28T17:44:47.409Z] INFO task_started: run_quality_checks attempt 10
+[2026-12-28T17:44:49.015Z] INFO task_completed: run_quality_checks
+[2026-12-28T17:44:49.015Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T17:44:49.026Z] INFO task_started: package_delivery attempt 11
+[2026-12-28T17:44:49.061Z] INFO task_completed: package_delivery
+[2026-12-28T17:44:49.062Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4
+[2026-12-28T17:44:57.379Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T17:44:57.674Z] INFO task_skipped: generate_anatomy_svg cache hit
+[2026-12-28T17:44:57.678Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T17:44:57.683Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T17:44:57.700Z] INFO task_skipped: prepare_scene_assets cache hit
+[2026-12-28T17:44:57.718Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T17:44:57.748Z] INFO task_skipped: render_video cache hit
+[2026-12-28T17:44:57.762Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T17:44:57.762Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T17:44:57.771Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T17:44:57.772Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4

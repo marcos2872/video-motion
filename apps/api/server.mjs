@@ -321,9 +321,15 @@ export function createApiServer() {
             project.visual_mode = mode;
             input.visual_mode = mode;
           }
+          if (body.target_duration_seconds !== undefined) {
+            const duration = Number(body.target_duration_seconds);
+            if (!Number.isFinite(duration) || duration < 8 || duration > 600) return json(res, 400, { error: "target_duration_seconds inválido (8 a 600)" });
+            project.target_duration_seconds = duration;
+            input.target_duration_seconds = duration;
+          }
           writeFileSync(join(dir, "project.json"), JSON.stringify(project, null, 2) + "\n");
           writeFileSync(join(dir, "input.json"), JSON.stringify(input, null, 2) + "\n");
-          return json(res, 200, { saved: true, project_id: id, visual_mode: project.visual_mode || "mixed" });
+          return json(res, 200, { saved: true, project_id: id, visual_mode: project.visual_mode || "mixed", target_duration_seconds: project.target_duration_seconds });
         }
         if (req.method === "POST" && action === "run") {
           if (running.has(id) && running.get(id).exitCode === null) return json(res, 409, { error: "project already running", pid: running.get(id).pid });

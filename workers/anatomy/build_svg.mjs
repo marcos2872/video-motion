@@ -161,8 +161,7 @@ const body = [
   supports(),
   cylinderBlock(),
   crankshaft(),
-  piston(),
-  connectingRod(),
+  `<g data-anim="oscillate" data-axis="y" data-amp="14" data-turns="2">${piston()}${connectingRod()}</g>`,
 ];
 
 const svg = k.figureSvg({

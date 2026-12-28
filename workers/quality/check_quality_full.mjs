@@ -231,6 +231,30 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
   const safeAreaOk = previewsOk && borders.every((b) => Object.values(b).every((s) => s.ymax !== null && s.ymax < 120));
   add("safe_area_clear", safeAreaOk, JSON.stringify(borders), { group: "visual" });
 
+  // --- functional animation -------------------------------------------
+  const sceneAnimation = [];
+  let allScenesAnimated = Array.isArray(project.scenes) && project.scenes.length > 0;
+  for (const scene of project.scenes || []) {
+    const plan = scene.asset_plan || {};
+    let ok = false;
+    let detail = "motion graphics";
+    if (plan.kind === "svg_template" || plan.kind === "anatomy") {
+      const file = plan.kind === "anatomy" ? "piston_rig.svg" : `${scene.scene_id}_diagram.svg`;
+      const svgPath = join(projectDir, "artifacts/svg", file);
+      ok = existsSync(svgPath) && readFileSync(svgPath, "utf8").includes('data-anim="');
+      detail = ok ? `${file} animado` : `${file} sem data-anim`;
+    } else if (plan.kind === "cad" || plan.kind === "procedural_3d" || scene.visual_strategy === "procedural_webgl") {
+      const comps = Object.keys(scene.motion?.components || {});
+      ok = comps.length > 0 && Boolean(scene.motion?.motion_id);
+      detail = ok ? `${scene.motion.motion_id} (${comps.join(",")})` : "MotionSpec ausente";
+    } else if (plan.kind === "motion_graphics") {
+      ok = true;
+    }
+    if (!ok) allScenesAnimated = false;
+    sceneAnimation.push({ scene_id: scene.scene_id, ok, detail });
+  }
+  add("scenes_animated", allScenesAnimated, JSON.stringify(sceneAnimation), { group: "visual" });
+
   // --- video ----------------------------------------------------------
   const videoExists = existsSync(videoPath);
   add("video_exists", videoExists, videoPath, { critical: true, group: "format" });
@@ -276,7 +300,7 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
   const groupChecks = {
     factual: ["fact_check_passed", "sources_traceable", "no_placeholder_sources"],
     clarity: ["script_sections_valid", "subtitles_valid", "captions_cover_narration"],
-    visual: ["previews_not_blank", "video_frames_not_blank", "video_no_brightness_flashes", "safe_area_clear"],
+    visual: ["previews_not_blank", "video_frames_not_blank", "video_no_brightness_flashes", "safe_area_clear", "scenes_animated"],
     audio: ["audio_not_silent", "audio_no_clipping", "audio_sync"],
     assets: ["svg_assets_valid", "cad_assets_valid", "asset_licenses_known", "asset_hashes_match", "registry_approved"],
     format: ["video_exists", "video_decodes", "video_format_matches_spec", "video_duration_matches_timeline", "video_duration_in_target_tolerance"],

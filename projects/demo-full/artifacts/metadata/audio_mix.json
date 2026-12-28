@@ -13,19 +13,19 @@
   "music_wav": "projects/demo-full/artifacts/narration/music.wav",
   "mix_wav": "projects/demo-full/artifacts/narration/mix.wav",
   "stats": {
-    "duration_seconds": 52.3,
-    "mean_volume_db": -18,
+    "duration_seconds": 47,
+    "mean_volume_db": -18.5,
     "max_volume_db": -1.5,
     "peak_level_db": -1.499683,
     "flat_factor": 0
   },
   "narration_stats": {
-    "duration_seconds": 52.3,
-    "mean_volume_db": -28.1,
-    "max_volume_db": -9.6,
-    "peak_level_db": -9.564986,
+    "duration_seconds": 47,
+    "mean_volume_db": -28.6,
+    "max_volume_db": -8,
+    "peak_level_db": -8.038557,
     "flat_factor": 0
   },
-  "target_seconds": 52.3,
-  "createdAt": "2026-12-28T16:34:24.092Z"
+  "target_seconds": 47,
+  "createdAt": "2026-12-28T17:40:14.969Z"
 }

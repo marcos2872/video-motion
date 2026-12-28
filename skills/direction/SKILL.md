@@ -21,6 +21,7 @@ Em todo projeto, como autoridade central de planejamento (um diretor, ferramenta
 
 ## Critérios de validação
 Transições de estado válidas, claims críticas apoiadas, licenças conhecidas, score ≥ 80 e zero falhas críticas.
+Duração final dentro da tolerância do alvo configurado (80–120% do alvo; alvos longos exigem mais fontes/trechos na pesquisa e roteiro proporcional) e animação funcional em toda cena explicativa (`skills/animation/SKILL.md`).
 
 ## Erros comuns
 Publicar sem gate, ignorar fato sem suporte, reexecutar tarefas já cacheadas ou ultrapassar orçamento.

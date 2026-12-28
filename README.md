@@ -14,7 +14,7 @@ tema → pesquisa com fontes → roteiro → fact-check → storyboard → Asset
 | Projeto | O que prova | Vídeo | Quality |
 |---|---|---|---|
 | `projects/demo-phase0` | prova técnica mínima (Fase 0): SVG Anatomy + CAD STEP/GLB + R3F + MP4 | 1080×1920, 30 fps, 8 s | 100/100 |
-| `projects/demo-full` | pipeline editorial completo + agente de pesquisa web + Boson TTS (voz masculina pt-BR nativa) + legendas + registry + router/custos | 1080×1920, 30 fps, 52,3 s | 100/100 (24 checks) |
+| `projects/demo-full` | pipeline editorial completo + agente de pesquisa web + Boson TTS (voz masculina pt-BR nativa) + legendas + registry + router/custos + animação funcional | 1080×1920, 30 fps, 47 s | 100/100 (25 checks) |
 
 - Vídeo principal: `projects/demo-full/artifacts/delivery/video.mp4`
 - Relatório: `projects/demo-full/artifacts/delivery/report.md`

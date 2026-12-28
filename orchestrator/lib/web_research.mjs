@@ -173,6 +173,7 @@ export async function searchWebDocuments({
   maxDocs = 4,
   logger = null,
   queries = null,
+  excerptChars = 2200,
 }) {
   const out = { sources: [], queries: [], provider: null, errors: [] };
   if (!client) return out;
@@ -226,7 +227,7 @@ export async function searchWebDocuments({
         out.errors.push(`fetch ${url}: conteúdo insuficiente`);
         continue;
       }
-      const excerpt = cleanExtractedText(fetched.text);
+      const excerpt = cleanExtractedText(fetched.text, excerptChars);
       if (excerpt.length < 120) continue;
       if (!languageMatches(excerpt, language)) {
         out.errors.push(`fetch ${url}: idioma incompatível com ${language}`);

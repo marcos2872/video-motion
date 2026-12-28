@@ -366,6 +366,9 @@ function renderDetail(d) {
               ${[['mixed','Misto (2D + 3D)'],['2d','2D diagramas'],['2d_animated','2D animado'],['2d_anatomy','2D anatomy (técnico)'],['3d','3D (build123d CAD)']].map(([v,l]) => `<option value="${v}" ${(p.visual_mode || 'mixed') === v ? 'selected' : ''}>${l}</option>`).join('')}
             </select>
           </label>
+          <label style="flex-direction:row;align-items:center;gap:8px;text-transform:none;font-family:var(--sans);font-size:12px;color:var(--mid)">Duração alvo (s)
+            <input id="setting-target-duration" type="number" min="8" max="600" value="${esc(p.target_duration_seconds || 48)}" style="width:84px" />
+          </label>
           <button class="btn" id="btn-save-settings" ${running ? 'disabled' : ''}>Salvar configuração</button>
         </div>
         <div class="progress" title="${completed}/${taskEntries.length} tarefas concluídas"><div style="width:${pct}%"></div></div>
@@ -449,8 +452,9 @@ function bindDetailActions(d, video) {
   bind('#btn-save-settings', async () => {
     try {
       const mode = $('#setting-visual-mode').value;
-      await api('/projects/' + encodeURIComponent(id) + '/settings', { method: 'POST', body: { visual_mode: mode } });
-      toast('Configuração salva: ' + mode + ' — clique Executar para aplicar.');
+      const duration = Number($('#setting-target-duration').value);
+      await api('/projects/' + encodeURIComponent(id) + '/settings', { method: 'POST', body: { visual_mode: mode, target_duration_seconds: duration } });
+      toast('Configuração salva: ' + mode + ' · ' + duration + 's — clique Executar para aplicar.');
       await selectProject(id, false);
     } catch (error) { toast('Erro ao salvar: ' + error.message); }
   });

@@ -1,4 +1,4 @@
-import React, { useEffect, useLayoutEffect, useMemo, useState } from "react";
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig, cancelRender, continueRender, delayRender } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
@@ -31,6 +31,7 @@ type Scene = {
   motion?: Record<string, unknown>;
   motion_2d?: boolean;
   svgAsset?: string;
+  svgMarkup?: string;
   cadAsset?: string;
   narration_text?: string;
 };
@@ -52,8 +53,9 @@ const project = activeProject as unknown as ProjectFile;
 
 const TRANSITION_FRAMES = 8;
 const fadeStyle = (frame: number, durationInFrames: number, transitionIn = "dissolve", extend = 0): React.CSSProperties => {
-  const inFrames = TRANSITION_FRAMES;
-  const inOpacity = interpolate(frame, [0, inFrames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const inOpacity = transitionIn === "cut"
+    ? 1
+    : interpolate(frame, [0, TRANSITION_FRAMES], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const outOpacity = extend > 0
     ? interpolate(frame, [durationInFrames, durationInFrames + extend], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
     : 1;
@@ -152,6 +154,57 @@ const HookScene: React.FC<{ scene: Scene; index: number; total: number; extend?:
   );
 };
 
+const AnimatedSvg: React.FC<{ markup: string; frame: number; durationInFrames: number; fps: number }> = ({ markup, frame, durationInFrames, fps }) => {
+  const ref = useRef<HTMLDivElement>(null);
+  const progress = durationInFrames > 1 ? Math.min(1, frame / (durationInFrames - 1)) : 1;
+  const time = frame / (fps || 30);
+  useLayoutEffect(() => {
+    const container = ref.current;
+    const svg = container?.querySelector("svg") as SVGSVGElement | null;
+    if (!svg) return;
+    svg.style.width = "100%";
+    svg.style.height = "auto";
+    svg.style.display = "block";
+    svg.querySelectorAll('[data-anim="spin"]').forEach((node) => {
+      const el = node as SVGElement;
+      const cx = Number(el.getAttribute("data-cx") || 500);
+      const cy = Number(el.getAttribute("data-cy") || 500);
+      const turns = Number(el.getAttribute("data-turns") || 2);
+      const direction = Number(el.getAttribute("data-direction") || 1);
+      el.setAttribute("transform", `rotate(${(progress * turns * 360 * direction).toFixed(2)} ${cx} ${cy})`);
+    });
+    svg.querySelectorAll('[data-anim="pulse"]').forEach((node) => {
+      const el = node as SVGElement;
+      const min = Number(el.getAttribute("data-min") || 0.45);
+      const delay = Number(el.getAttribute("data-delay") || 0);
+      const period = Number(el.getAttribute("data-period") || 1.5);
+      const wave = 0.5 + 0.5 * Math.sin((progress * period - delay) * Math.PI * 2);
+      el.style.opacity = (min + (1 - min) * wave).toFixed(3);
+    });
+    svg.querySelectorAll('[data-anim="flow"]').forEach((node) => {
+      const el = node as SVGElement;
+      const dash = el.getAttribute("data-dash") || "8 12";
+      const values = dash.split(/\s+/).map(Number).filter((n) => Number.isFinite(n) && n > 0);
+      const period = values.reduce((sum, n) => sum + n, 0) || 20;
+      const speed = Number(el.getAttribute("data-flow") || 100);
+      const offset = (time * speed) % period;
+      el.style.strokeDasharray = dash;
+      el.style.strokeDashoffset = (-offset).toFixed(2);
+    });
+    svg.querySelectorAll('[data-anim="oscillate"]').forEach((node) => {
+      const el = node as SVGElement;
+      const axis = el.getAttribute("data-axis") || "y";
+      const amp = Number(el.getAttribute("data-amp") || 10);
+      const turns = Number(el.getAttribute("data-turns") || 2);
+      const offset = Math.sin(progress * Math.PI * 2 * turns) * amp;
+      const dx = axis === "x" ? offset : 0;
+      const dy = axis === "y" ? offset : 0;
+      el.setAttribute("transform", `translate(${dx.toFixed(2)} ${dy.toFixed(2)})`);
+    });
+  }, [markup, frame, durationInFrames, fps, progress, time]);
+  return <div ref={ref} style={{ width: "100%", lineHeight: 0 }} dangerouslySetInnerHTML={{ __html: markup }} />;
+};
+
 const SvgScene: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -217,8 +270,14 @@ const SvgScene: React.FC<{ scene: Scene; index: number; total: number; extend?: 
           <span style={{ color: theme.mid }}>{scene.svgAsset?.split("/").pop()?.toUpperCase()}</span>
           <span style={{ color: theme.accent }}>{animated ? "2D ANIMADO · SVG VALIDADO" : "SVG VALIDADO"}</span>
         </div>
-        <div style={{ padding: 12, background: "#0B0F17" }}>
-          <Img src={staticFile(scene.svgAsset || "")} style={{ width: "100%", height: "auto", display: "block", transform: `scale(${zoom})` }} />
+        <div style={{ padding: 12, background: "#0B0F17", overflow: "hidden" }}>
+          {scene.svgMarkup ? (
+            <div style={{ transform: `scale(${zoom})`, transformOrigin: "50% 50%" }}>
+              <AnimatedSvg markup={scene.svgMarkup} frame={frame} durationInFrames={scene.duration_frames} fps={fps} />
+            </div>
+          ) : (
+            <Img src={staticFile(scene.svgAsset || "")} style={{ width: "100%", height: "auto", display: "block", transform: `scale(${zoom})` }} />
+          )}
         </div>
       </div>
       <div style={{ position: "relative", marginTop: 28, display: "flex", gap: 18, flexWrap: "wrap" }}>

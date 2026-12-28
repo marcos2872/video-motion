@@ -3,14 +3,14 @@
   "project_id": "demo-full",
   "topic": "Como funciona um motor a combustão",
   "status": "COMPLETED",
-  "generated_at": "2026-12-28T16:38:32.819Z",
+  "generated_at": "2026-12-28T17:43:40.981Z",
   "video": {
     "path": "projects/demo-full/artifacts/delivery/video.mp4",
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_seconds": 52.3,
-    "duration_frames": 1569,
+    "duration_seconds": 47,
+    "duration_frames": 1410,
     "codec": "h264",
     "container": "mp4"
   },
@@ -18,86 +18,86 @@
     {
       "id": "video",
       "path": "projects/demo-full/artifacts/delivery/video.mp4",
-      "sha256": "90aadeb41eb36897fa3d1e4f06fd44381d4526acb033a1b02c87c68e3d10085a",
-      "size": 5940771
+      "sha256": "33a1c439e5bf7a17f4d5aa5685247c9b6f7bd84c9e45c4a4c42f3aae234a2994",
+      "size": 6037786
     },
     {
       "id": "audio_mix",
       "path": "projects/demo-full/artifacts/narration/mix.wav",
-      "sha256": "5881c113abf72bce16d5c74f2c597520649a4260221debe89e9c0b58a5ab1390",
-      "size": 10041678
+      "sha256": "8eb08f43ea543301bbdf9dde268f0c959dfde40344a80eb52888ad896bc51754",
+      "size": 9024078
     },
     {
       "id": "narration",
       "path": "projects/demo-full/artifacts/narration/narration.wav",
-      "sha256": "5eaf2796b79664c26d1628ede0d6d7229ef2a7272f529a7be55ea67904ef5a0d",
-      "size": 10041678
+      "sha256": "8031c023d9ac351c7a13cbd53308d944bf2468867faf353870d7047c5a05d9ac",
+      "size": 9024078
     },
     {
       "id": "subtitles_srt",
       "path": "projects/demo-full/artifacts/delivery/captions.srt",
-      "sha256": "c9c0f919ac1dfa3ef8debb7f96958b6a63ff22cc00b6654504cf787050287b34",
-      "size": 868
+      "sha256": "84683e4375b6ab883d06e063596b40868668ffb05052d538c523a30800e634e8",
+      "size": 800
     },
     {
       "id": "subtitles_vtt",
       "path": "projects/demo-full/artifacts/delivery/captions.vtt",
-      "sha256": "e6ff9e91fa04f31140fdd8435cd6d10d8902ead5cea6031f2d610238513cb389",
-      "size": 876
+      "sha256": "9ca49e1b261bc7d16b59d6d7b9de14e8e0fe4811b1c93e73828d87e25248936c",
+      "size": 808
     },
     {
       "id": "quality_report",
       "path": "projects/demo-full/artifacts/delivery/quality-report.json",
-      "sha256": "705517dcc3fa5b5eb62ef45d621dfbe7db4e975893723d6970c517313a3e913d",
-      "size": 33015
+      "sha256": "d305e9bde665d5c1b53b17d2fcc83cba02b9648ee19d7f4b6911f400d99d9faa",
+      "size": 28115
     },
     {
       "id": "research_brief",
       "path": "projects/demo-full/artifacts/research/brief.json",
-      "sha256": "580d97620cb22f1bfe51b1daccb7196ced40f9ada1bfa0b8a75b7c8fc9b55a04",
-      "size": 18016
+      "sha256": "89172b56d74e61a65694d129831e079e7f594e0b0424e544fdd2fe521fa5578f",
+      "size": 12878
     },
     {
       "id": "script",
       "path": "projects/demo-full/artifacts/editorial/script.json",
-      "sha256": "ed284e6973e15fb889693fabf4d65d3dd107f86c1145840f0bda630dfd6be94d",
-      "size": 5143
+      "sha256": "f8a677f96102e64138d760912234a743e887148744507fcf46e7cfd4dbe34f64",
+      "size": 4974
     },
     {
       "id": "fact_check",
       "path": "projects/demo-full/artifacts/editorial/fact-check.json",
-      "sha256": "403b88357a2aa02352c1c096815cdbd833aa6642caf32c48f70f6f170916f6f8",
-      "size": 3014
+      "sha256": "9829be33df50c2360952d2dc1b8505118c017736542dd467166b2d45ef7dfc37",
+      "size": 2912
     },
     {
       "id": "storyboard",
       "path": "projects/demo-full/artifacts/editorial/storyboard.json",
-      "sha256": "1c345dfcd36f0536a2772a5a0bf5e04c115db6f16def91da1aafa3d4020713a2",
-      "size": 9589
+      "sha256": "49fe100d34a48872bfe1c8c679a7d5a747654bffdabb0f57b3dfb2fb1e9ba080",
+      "size": 9454
     },
     {
       "id": "preview_1",
       "path": "projects/demo-full/artifacts/previews/scene_001.png",
-      "sha256": "e193cc08e50b9b81c2313c9a0cc908a72866625c0aa1b766d6c0914a3b1c380a",
-      "size": 1131149
+      "sha256": "a6f76c1adeb4f68f997efa42cdf5e19a43faaf6aa15210827d7d3a936bb2df1a",
+      "size": 1128682
     },
     {
       "id": "preview_2",
       "path": "projects/demo-full/artifacts/previews/scene_002.png",
-      "sha256": "815f9d62ae46c6c4d92afd0ff1c3379c4e2beb7b9b7de72316ee1e69991f5923",
-      "size": 620926
+      "sha256": "693985119ed5e003bacaa920f98bfc05e5a7512b0b673c6ee1b9e03154ffd954",
+      "size": 615150
     },
     {
       "id": "preview_3",
       "path": "projects/demo-full/artifacts/previews/scene_003.png",
-      "sha256": "8dc8036f21741cac234140b5491bc6cbcb2c276e3b34da9657eaedbc0fc8a8a9",
-      "size": 969803
+      "sha256": "6939a7149ff9c2216527c02975a70bc8d46ad8844c81c12a42928c7060f26009",
+      "size": 969200
     },
     {
       "id": "preview_4",
       "path": "projects/demo-full/artifacts/previews/scene_004.png",
-      "sha256": "bc4574808f99da1dd8459adb059d9136fbe727724515c7ba387bafbdfe85bd26",
-      "size": 932898
+      "sha256": "34971082564a7e82244a926aac894ca1494b2c89ec73ec399d0dea82bdefacb9",
+      "size": 932559
     },
     {
       "id": "cad_step",
@@ -120,8 +120,8 @@
     {
       "id": "svg_piston_rig",
       "path": "projects/demo-full/artifacts/svg/piston_rig.svg",
-      "sha256": "fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
-      "size": 98219
+      "sha256": "8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+      "size": 98291
     },
     {
       "id": "svg_piston_preview",
@@ -133,33 +133,40 @@
   "assets": [
     {
       "schema_version": "1.0",
-      "asset_id": "asset_piston_rig",
+      "asset_id": "asset_piston_rig_v2",
+      "lineage": "asset_piston_rig",
+      "version": "1",
       "asset_type": "cad_3d",
-      "source_method": "generated",
-      "source_project": "demo-full",
-      "source_files": [
-        "artifacts/cad/piston_rig.step"
-      ],
-      "render_files": [
-        "artifacts/cad/piston_rig.glb"
-      ],
-      "units": "mm",
+      "subject": "Como funciona um motor a combustão",
       "tags": [
         "cad",
         "3d",
         "piston",
         "mechanism"
       ],
-      "subject": "Como funciona um motor a combustão",
+      "units": "mm",
+      "scale": "1:1",
       "software": "build123d",
       "software_version": "0.15.0",
       "parameters": {
-        "crank_radius_mm": 40,
-        "rod_length_mm": 140,
-        "bore_diameter_mm": 44,
-        "piston_length_mm": 44,
-        "mechanism_plane_z_mm": 60
+        "cad_spec_hash": "89314c34192c0b4e73f9dfb060c1174241b3338328cc5034cc360543d96507e9",
+        "worker_script_hash": "b5050dc794ce363ed5394f16e7cb4ecd258d98b58daa3a46fb6a2e1b821f95e0",
+        "dockerfile_hash": "ce6dfca6f04d75011bcef8187582b10433f9c1ab0a01f7b3ab695e64b8be4c7e"
       },
+      "parameters_hash": "6997899cc8feed7fb0342b49c503f7eabf17f4fc56fa9a033658a2a4e3c625c2",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "artifacts/cad/piston_rig.step",
+        "artifacts/cad/report.json"
+      ],
+      "render_files": [
+        "artifacts/cad/piston_rig.glb"
+      ],
       "license": {
         "type": "generated",
         "source_url": "https://build123d.readthedocs.io/",
@@ -180,55 +187,19 @@
         "dimensions_checked": true,
         "visual_review": "pending_preview"
       },
-      "provenance": {
-        "cad_id": "demo-full_cad_piston_rig_v1",
-        "tool": {
-          "library": "build123d",
-          "version": "0.15.0",
-          "kernel": "OpenCascade"
-        },
-        "worker_image": "video-motion/cad-worker:phase0",
-        "parameters": {
-          "crank_radius_mm": 40,
-          "rod_length_mm": 140,
-          "bore_diameter_mm": 44,
-          "piston_length_mm": 44,
-          "mechanism_plane_z_mm": 60
-        },
-        "created_at": "2026-12-28T16:34:03+00:00"
-      },
       "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
-      "source_hash": "sha256:86a5d88212313ee56cf2ed90a1c0badf7044d269837cd74bdb51ea4f5c593bde"
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T16:34:04.432Z",
+      "updated_at": "2026-12-28T16:34:04.432Z",
+      "library_path": "asset-library/asset_piston_rig_v2"
     },
     {
       "schema_version": "1.0",
-      "asset_id": "asset_piston_svg_v2",
-      "lineage": "asset_piston_svg",
-      "version": "1",
+      "asset_id": "asset_piston_svg",
       "asset_type": "svg",
-      "subject": "Como funciona um motor a combustão",
-      "tags": [
-        "svg",
-        "anatomy",
-        "piston",
-        "mechanism"
-      ],
-      "units": "px",
-      "scale": "1px = 1 unidade isométrica",
-      "software": "anatomy-skill",
-      "software_version": "kit-1.0",
-      "parameters": {
-        "topic": "Como funciona um motor a combustão",
-        "generator_hash": "abfb183d7693541f7697120f70a58cf6a31656fd43b012cf4a5a020c33416a61",
-        "theme_hash": "6a32a44e338a0769513444868a7f9b6a32950d22d8366c51217844d5d899693a"
-      },
-      "parameters_hash": "859cf9c4e039fa33a6c4c89e620f89f0f74257c4e8c359b97da034cd5e14f784",
       "source_method": "generated",
       "source_project": "demo-full",
-      "reused_by_projects": [
-        "demo-full"
-      ],
-      "reused_count": 0,
       "source_files": [
         "artifacts/svg/piston_rig.svg"
       ],
@@ -236,6 +207,17 @@
         "artifacts/svg/piston_rig.svg",
         "artifacts/svg/piston_rig.preview.png"
       ],
+      "units": "px",
+      "tags": [
+        "svg",
+        "anatomy",
+        "piston",
+        "mechanism"
+      ],
+      "subject": "Como funciona um motor a combustão",
+      "scale": "1px = 1 unidade isométrica",
+      "software": "anatomy-skill",
+      "software_version": "kit-1.0",
       "license": {
         "type": "generated",
         "source_url": "https://github.com/wheresryan22/anatomy",
@@ -260,12 +242,15 @@
         "preview_bytes": 107958,
         "visual_review": "passed"
       },
-      "hash": "sha256:fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
-      "status": "APPROVED",
-      "quarantine_reason": null,
-      "created_at": "2026-12-28T14:34:31.232Z",
-      "updated_at": "2026-12-28T14:34:31.232Z",
-      "library_path": "asset-library/asset_piston_svg_v2"
+      "provenance": {
+        "generator": "skills/anatomy (kit/iso-kit.mjs + kit/lathe.mjs)",
+        "skill": "anatomy",
+        "license": "MIT",
+        "brief": "Ilustração isométrica de corte para o tema: Como funciona um motor a combustão",
+        "input_hash": "98f1c96d4408072e37da07b4b5e4da8e2b4e2d0aa40732a53570dc4bcfbbc28e",
+        "created_at": "2026-12-28T17:39:55.424Z"
+      },
+      "hash": "sha256:8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e"
     }
   ],
   "sources": [
@@ -305,14 +290,14 @@
       "title": "funcionamento motor combustao",
       "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
       "author_or_org": "brasilescola.uol.com.br",
-      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7hybi3mjerqn\". Use getsearchcontent({ responseId: \"my7hybi3mjerqn\", urlIndex: 0, offse",
+      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7kb9rlrdp7q0\". Use getsearchcontent({ responseId: \"my7kb9rlrdp7q0\", urlIndex: 0, offse",
       "license": {
         "type": "reference",
         "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
         "commercial_use_allowed": false,
         "attribution_required": true
       },
-      "retrieved_via": "web-search:duckduckgo+fetch"
+      "retrieved_via": "web-search:degoog+fetch"
     },
     {
       "source_id": "src_004",
@@ -327,25 +312,10 @@
         "commercial_use_allowed": false,
         "attribution_required": true
       },
-      "retrieved_via": "web-search:duckduckgo+fetch"
+      "retrieved_via": "web-search:degoog+fetch"
     },
     {
       "source_id": "src_005",
-      "accessed_at": "2026-12-28",
-      "title": "como funciona um motor a combustão",
-      "url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-      "author_or_org": "www.fisicar.com.br",
-      "excerpt": "Do combustível ao movimento, entenda como química e mecânica trabalham juntas no coração dos automóveis. Admissão, compressão, explosão e escape: em cada ciclo, só um dos quatro tempos empurra o pistão. Ilustração: FísiCar. Você já se perguntou o que acontece quando gira a chave ou aperta o botão de partida do veículo? O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto. Pistões, válvulas, velas de ignição e outras peças trabalham em sincronia perfeita para dar vida ao veículo, em um exemplo fascinante de ciência e engenharia aplicada. Esse tipo de motor, presente na maioria dos automóveis convencionais, é chamado de motor a combustão interna, porque a queima do combustível acontece dentro dele. Vamos entender o que acontece no motor, quais são suas partes principais e por que esse processo funciona tão bem (e tão rápido). Em resumo O motor transforma a energia química do combustível em energia mecânica por meio da combustão. O ciclo de quatro tempos tem admissão, compressão, combustão e escape, repetidos milhares de vezes por minuto. Nos carros de passeio, só cerca de 25% a 35% da energia do combustível vira movimento; o resto vira calor. Motores em linha, em V, em W e boxer têm arranjos diferentes dos cilindros, mas todos seguem o mesmo ciclo. Neste texto Do combustível ao movimento Tipos de motores a combustão O ciclo de quatro tempos: o coração do motor As peças principais do motor E como tudo isso funciona tão bem? E quanto ao futuro? Do combustível ao movimento O primeiro passo é o combustível, que pode ser gasolina, etanol (álcool), diesel, gás natural ou até biodiesel. Todos eles têm algo em comum: armazenam energia química. O motor é responsável por transformar essa energia em energia mecânica, ou seja, em movimento. Essa transformação acontece por meio de uma reação química chamada combustão. Quando o combustível é misturado com ar (mais precisamente com o ox",
-      "license": {
-        "type": "reference",
-        "source_url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-        "commercial_use_allowed": false,
-        "attribution_required": true
-      },
-      "retrieved_via": "web-search:duckduckgo+fetch"
-    },
-    {
-      "source_id": "src_006",
       "accessed_at": "2026-12-28",
       "title": "Motor a diesel",
       "url": "https://pt.wikipedia.org/wiki/Motor_a_diesel",
@@ -360,7 +330,7 @@
       "retrieved_via": "wikipedia-api-search"
     },
     {
-      "source_id": "src_007",
+      "source_id": "src_006",
       "accessed_at": "2026-12-28",
       "title": "Motor de combustão externa",
       "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
@@ -369,21 +339,6 @@
       "license": {
         "type": "CC BY-SA 4.0",
         "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
-        "commercial_use_allowed": true,
-        "attribution_required": true
-      },
-      "retrieved_via": "wikipedia-api-search"
-    },
-    {
-      "source_id": "src_008",
-      "accessed_at": "2026-12-28",
-      "title": "Motor Wankel",
-      "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
-      "author_or_org": "Wikipédia",
-      "excerpt": "Motor Wankel - é um motor rotativo de combustão interna, inventado por Felix Wankel, que utiliza rotores com formato semelhante ao de um triângulo em vez dos pistões dos motores alternativos convencionais.\nWankel concebeu seu motor rotativo por volta de 1924 e obteve sua primeira carta patente em 1933. Durante a década de 1940, dedicou-se a melhorar o seu projeto. Ainda nas décadas de 1950 e 1960, houve um esforço considerável no desenvolvimento de motores rotativos. Eram particularmente interessantes por funcionar de um modo suave e silencioso, devido à simplicidade de seu mecanismo, e também pelo número reduzido de peças, comparado com os motores alternativos a pistão.\nDiferentemente dos motores com cilindro e pistão, o motor Wankel não utiliza o princípio da biela e manivela. Ele não produz nenhum movimento alternativo, por isso tem um funcionamento mais suave, com menos atrito, menos vibração e mais silencioso. O conjunto inclui também um número reduzido de peças. Estas vantagens o tornam uma atraente solução técnica que encontra uma vasta gama de aplicações em todas as áreas de transportes (carros, motocicletas e aeronaves). As maiores dificuldades em sua aplicação em larga escala são a vedação interna entre as câmaras, baixa durabilidade e alto consumo de combustível, porém vem sendo aprimorado devido aos recursos do controle eletrônico e novas tecnologias de fabricação. Em 2009, no setor automobilístico, a Mazda era o único fabricante que ainda incorporava esses motores em seus veículos.\nEm 22 de junho de 2012, a Mazda fabricou seu último motor Wankel tradicional como tracionador de um veículo; assim, o motor parou de ser fabricado, já que a Mazda era a única fabricante que o usava.\nApós a interrupção da produção em larga escala no setor automotivo convencional, o motor Wankel continuou a ser estudado e utilizado em aplicações específicas. A partir da década de 2020, a Mazda anunciou o retorno do motor Wankel em configurações híbridas, atuando como gerador au",
-      "license": {
-        "type": "CC BY-SA 4.0",
-        "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
         "commercial_use_allowed": true,
         "attribution_required": true
       },
@@ -416,21 +371,21 @@
     },
     {
       "claim_id": "claim_002",
-      "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
+      "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
       "status": "supported",
       "confidence": 0.99,
       "critical": true,
       "sources": [
         {
-          "source_id": "src_005",
-          "title": "como funciona um motor a combustão",
-          "url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-          "author_or_org": "www.fisicar.com.br",
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
           "accessed_at": "2026-12-28",
           "license": {
-            "type": "reference",
-            "source_url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-            "commercial_use_allowed": false,
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
             "attribution_required": true
           }
         }
@@ -485,17 +440,17 @@
       "speed_wpm": null
     },
     "fallback_reason": null,
-    "total_chars": 643,
+    "total_chars": 574,
     "total_sentences": 6,
-    "total_duration_seconds": 47.911,
-    "estimated_cost": 0.009002,
+    "total_duration_seconds": 42.602,
+    "estimated_cost": 0.008036,
     "cost_currency": "USD",
     "usage": {
       "requests": 6,
-      "input_chars": 643,
-      "audio_bytes": 2300210
+      "input_chars": 574,
+      "audio_bytes": 2045342
     },
-    "createdAt": "2026-12-28T16:34:15.174Z"
+    "createdAt": "2026-12-28T17:40:08.025Z"
   },
   "audio": {
     "schema_version": "1.0",
@@ -512,21 +467,21 @@
     "music_wav": "projects/demo-full/artifacts/narration/music.wav",
     "mix_wav": "projects/demo-full/artifacts/narration/mix.wav",
     "stats": {
-      "duration_seconds": 52.3,
-      "mean_volume_db": -18,
+      "duration_seconds": 47,
+      "mean_volume_db": -18.5,
       "max_volume_db": -1.5,
       "peak_level_db": -1.499683,
       "flat_factor": 0
     },
     "narration_stats": {
-      "duration_seconds": 52.3,
-      "mean_volume_db": -28.1,
-      "max_volume_db": -9.6,
-      "peak_level_db": -9.564986,
+      "duration_seconds": 47,
+      "mean_volume_db": -28.6,
+      "max_volume_db": -8,
+      "peak_level_db": -8.038557,
       "flat_factor": 0
     },
-    "target_seconds": 52.3,
-    "createdAt": "2026-12-28T16:34:24.092Z"
+    "target_seconds": 47,
+    "createdAt": "2026-12-28T17:40:14.969Z"
   },
   "subtitles": {
     "srt": "artifacts/subtitles/captions.srt",
@@ -537,7 +492,7 @@
     {
       "scene_id": "scene_001",
       "title": "Abertura",
-      "duration_frames": 188,
+      "duration_frames": 192,
       "visual_strategy": "motion_graphics",
       "router_decision": {
         "strategy": "motion_graphics",
@@ -549,7 +504,7 @@
     {
       "scene_id": "scene_002",
       "title": "O princípio",
-      "duration_frames": 625,
+      "duration_frames": 309,
       "visual_strategy": "anatomy_isometric",
       "router_decision": {
         "strategy": "anatomy_isometric",
@@ -563,7 +518,7 @@
     {
       "scene_id": "scene_003",
       "title": "Como as partes trabalham",
-      "duration_frames": 416,
+      "duration_frames": 582,
       "visual_strategy": "cad_3d",
       "router_decision": {
         "strategy": "cad_3d",
@@ -577,7 +532,7 @@
     {
       "scene_id": "scene_004",
       "title": "Resumo",
-      "duration_frames": 340,
+      "duration_frames": 327,
       "visual_strategy": "motion_graphics",
       "router_decision": {
         "strategy": "motion_graphics",
@@ -597,12 +552,12 @@
     "schema_version": "1.0",
     "currency": "BRL",
     "budget_limit": null,
-    "total": 0.04333,
+    "total": 0.051366,
     "by_currency": {
-      "USD": 0.04333
+      "USD": 0.051366
     },
     "by_category": {
-      "tts_narration": 0.04333
+      "tts_narration": 0.051366
     },
     "entries": [
       {
@@ -674,6 +629,20 @@
           "voice": "persona:masculina",
           "requests": 6
         }
+      },
+      {
+        "at": "2026-12-28T17:40:08.026Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 574,
+        "unit": "chars",
+        "cost": 0.008036,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 6
+        }
       }
     ]
   },
@@ -681,127 +650,127 @@
     "schema_version": "1.0",
     "tasks": {
       "research_project": {
-        "runs": 4,
+        "runs": 5,
         "failures": 0,
-        "total_ms": 32656,
-        "last_ms": 29634,
+        "total_ms": 43678,
+        "last_ms": 11022,
         "last_status": "completed",
         "last_attempt": 1
       },
       "draft_script": {
-        "runs": 4,
+        "runs": 5,
         "failures": 0,
-        "total_ms": 66,
-        "last_ms": 14,
+        "total_ms": 74,
+        "last_ms": 8,
         "last_status": "completed",
         "last_attempt": 1
       },
       "fact_check_script": {
-        "runs": 4,
+        "runs": 5,
         "failures": 0,
-        "total_ms": 26,
-        "last_ms": 11,
+        "total_ms": 28,
+        "last_ms": 2,
         "last_status": "completed",
         "last_attempt": 1
       },
       "create_storyboard": {
-        "runs": 5,
+        "runs": 6,
         "failures": 0,
-        "total_ms": 32,
-        "last_ms": 5,
+        "total_ms": 35,
+        "last_ms": 3,
         "last_status": "completed",
         "last_attempt": 1
       },
       "plan_scene_assets": {
-        "runs": 5,
+        "runs": 6,
         "failures": 0,
-        "total_ms": 33,
-        "last_ms": 14,
+        "total_ms": 54,
+        "last_ms": 21,
         "last_status": "completed",
         "last_attempt": 1
       },
       "produce_scene_assets": {
-        "runs": 7,
+        "runs": 9,
         "failures": 0,
-        "total_ms": 12913,
-        "last_ms": 5819,
+        "total_ms": 14368,
+        "last_ms": 1435,
         "last_status": "completed",
         "last_attempt": 1
       },
       "tts_narration": {
-        "runs": 5,
+        "runs": 6,
         "failures": 0,
-        "total_ms": 48595,
-        "last_ms": 10698,
+        "total_ms": 61130,
+        "last_ms": 12535,
         "last_status": "completed",
         "last_attempt": 1
       },
       "align_timeline": {
-        "runs": 7,
+        "runs": 8,
         "failures": 0,
-        "total_ms": 30,
-        "last_ms": 4,
+        "total_ms": 32,
+        "last_ms": 2,
         "last_status": "completed",
         "last_attempt": 1
       },
       "assemble_audio": {
-        "runs": 5,
+        "runs": 6,
         "failures": 0,
-        "total_ms": 37177,
-        "last_ms": 8829,
+        "total_ms": 44081,
+        "last_ms": 6904,
         "last_status": "completed",
         "last_attempt": 1
       },
       "prepare_remotion_assets": {
-        "runs": 7,
+        "runs": 8,
         "failures": 0,
-        "total_ms": 157,
-        "last_ms": 33,
+        "total_ms": 180,
+        "last_ms": 23,
         "last_status": "completed",
         "last_attempt": 1
       },
       "render_scene_previews": {
-        "runs": 6,
+        "runs": 7,
         "failures": 0,
-        "total_ms": 233549,
-        "last_ms": 43006,
+        "total_ms": 267495,
+        "last_ms": 33946,
         "last_status": "completed",
         "last_attempt": 1
       },
       "render_video": {
-        "runs": 7,
+        "runs": 8,
         "failures": 0,
-        "total_ms": 1059700,
-        "last_ms": 189641,
+        "total_ms": 1218467,
+        "last_ms": 158767,
         "last_status": "completed",
         "last_attempt": 1
       },
       "run_quality_checks": {
-        "runs": 6,
+        "runs": 7,
         "failures": 0,
-        "total_ms": 86753,
-        "last_ms": 15424,
+        "total_ms": 99485,
+        "last_ms": 12732,
         "last_status": "completed",
         "last_attempt": 1
       },
       "package_delivery": {
-        "runs": 7,
+        "runs": 8,
         "failures": 0,
-        "total_ms": 910,
-        "last_ms": 140,
+        "total_ms": 1090,
+        "last_ms": 180,
         "last_status": "started",
         "last_attempt": 1
       }
     },
     "retries": 0,
-    "task_runs": 79,
+    "task_runs": 94,
     "task_failures": 0,
-    "task_skips": 270,
-    "cache_hits": 270,
+    "task_skips": 297,
+    "cache_hits": 297,
     "cache_misses": 0,
-    "updated_at": "2026-12-28T16:38:32.816Z",
-    "render_ms": 189569,
-    "render_ms_per_frame": 120.82
+    "updated_at": "2026-12-28T17:43:40.979Z",
+    "render_ms": 158707,
+    "render_ms_per_frame": 112.56
   },
   "environment": {
     "schema_version": "1.0",
@@ -837,44 +806,44 @@
     ]
   },
   "timeline": {
-    "total_frames": 1569,
-    "total_seconds": 52.3,
+    "total_frames": 1410,
+    "total_seconds": 47,
     "scene_timings": [
       {
         "scene_id": "scene_001",
         "start_frame": 0,
-        "end_frame": 188,
+        "end_frame": 192,
         "start_seconds": 0,
-        "end_seconds": 6.2667,
-        "duration_frames": 188,
-        "duration_seconds": 6.2667
+        "end_seconds": 6.4,
+        "duration_frames": 192,
+        "duration_seconds": 6.4
       },
       {
         "scene_id": "scene_002",
-        "start_frame": 188,
-        "end_frame": 813,
-        "start_seconds": 6.2667,
-        "end_seconds": 27.1,
-        "duration_frames": 625,
-        "duration_seconds": 20.8333
+        "start_frame": 192,
+        "end_frame": 501,
+        "start_seconds": 6.4,
+        "end_seconds": 16.7,
+        "duration_frames": 309,
+        "duration_seconds": 10.3
       },
       {
         "scene_id": "scene_003",
-        "start_frame": 813,
-        "end_frame": 1229,
-        "start_seconds": 27.1,
-        "end_seconds": 40.9667,
-        "duration_frames": 416,
-        "duration_seconds": 13.8667
+        "start_frame": 501,
+        "end_frame": 1083,
+        "start_seconds": 16.7,
+        "end_seconds": 36.1,
+        "duration_frames": 582,
+        "duration_seconds": 19.4
       },
       {
         "scene_id": "scene_004",
-        "start_frame": 1229,
-        "end_frame": 1569,
-        "start_seconds": 40.9667,
-        "end_seconds": 52.3,
-        "duration_frames": 340,
-        "duration_seconds": 11.3333
+        "start_frame": 1083,
+        "end_frame": 1410,
+        "start_seconds": 36.1,
+        "end_seconds": 47,
+        "duration_frames": 327,
+        "duration_seconds": 10.9
       }
     ]
   }

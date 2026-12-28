@@ -19,6 +19,9 @@ test("diagrama de motor brushless é específico do tema e SVG válido", () => {
     assert.match(svg, /ESTATOR/);
     assert.match(svg, /ÍMÃS N\/S/);
     assert.ok(!/pist[aã]o|virabrequim/i.test(svg));
+    assert.match(svg, /data-anim="spin"/);
+    assert.match(svg, /data-anim="pulse"/);
+    assert.match(svg, /data-anim="flow"/);
     const validation = validateSvg(svg);
     assert.equal(validation.valid, true, validation.errors.join("; "));
   }
@@ -34,5 +37,7 @@ test("diagrama genérico mantém template técnico sem arte de motor", () => {
   });
   assert.match(svg, /DIAGRAMA TÉCNICO/);
   assert.doesNotMatch(svg, /MOTOR BRUSHLESS/);
+  assert.match(svg, /data-anim="pulse"/);
+  assert.match(svg, /data-anim="flow"/);
   assert.equal(validateSvg(svg).valid, true);
 });

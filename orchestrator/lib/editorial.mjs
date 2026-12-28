@@ -144,7 +144,10 @@ export async function researchTopic({
   const host = wikipediaHostFor(project.language || input.language);
   const configured = Array.isArray(input.research?.sources) ? input.research.sources : [];
   const accessed_at = new Date().toISOString().slice(0, 10);
-  const maxSources = Math.max(2, Number(input.research?.max_sources || 8));
+  const targetSeconds = Number(project.target_duration_seconds || input.target_duration_seconds || 48);
+  const maxSources = Math.max(2, Number(input.research?.max_sources || Math.min(14, Math.max(6, Math.ceil(targetSeconds / 15) + 2))));
+  const excerptLimit = Math.min(6000, Math.max(2000, Number(input.research?.excerpt_chars || targetSeconds * 40)));
+  const webDocsTarget = Math.min(8, Math.max(3, Number(input.research?.web_docs || Math.ceil(targetSeconds / 20))));
   const seenUrls = new Set();
   const addSource = (source) => {
     if (!source?.url || seenUrls.has(source.url) || sources.length >= maxSources) return null;
@@ -181,7 +184,7 @@ export async function researchTopic({
             title: cfg.title || url,
             url,
             author_or_org: cfg.author_or_org || new URL(url).hostname,
-            excerpt: String(cfg.excerpt).slice(0, 1800),
+            excerpt: String(cfg.excerpt).slice(0, excerptLimit),
             license: cfg.license || { type: "reference", source_url: url, commercial_use_allowed: false, attribution_required: true },
             retrieved_via: "provided_fixture",
           });
@@ -198,7 +201,7 @@ export async function researchTopic({
               title: page.title,
               url,
               author_or_org: "Wikipédia",
-              excerpt: page.extract.slice(0, 2000),
+              excerpt: page.extract.slice(0, excerptLimit),
               license: { type: "CC BY-SA 4.0", source_url: url, commercial_use_allowed: true, attribution_required: true },
               retrieved_via: "wikipedia-api-extract",
             });
@@ -208,7 +211,7 @@ export async function researchTopic({
               title: cfg.title || url,
               url,
               author_or_org: parsed.hostname,
-              excerpt: text.slice(0, 2000),
+              excerpt: text.slice(0, excerptLimit),
               license: cfg.license || { type: "reference", source_url: url, commercial_use_allowed: false, attribution_required: true },
               retrieved_via: "http-html-text",
             });
@@ -228,7 +231,8 @@ export async function researchTopic({
         language: project.language,
         client,
         provider: searchProvider || input.research?.search_provider || null,
-        maxDocs: Number(input.research?.web_docs || 4),
+        maxDocs: webDocsTarget,
+        excerptChars: excerptLimit,
         queries: [
           `${coreQuery} como funciona`,
           `${coreQuery} componentes princípio funcionamento`,
@@ -240,18 +244,27 @@ export async function researchTopic({
       webInfo.queries = web.queries;
       webInfo.errors = web.errors;
       for (const source of web.sources) {
-        if (addSource({ ...source, excerpt: source.excerpt.slice(0, 2000) })) webInfo.documents += 1;
+        if (addSource({ ...source, excerpt: source.excerpt.slice(0, excerptLimit) })) webInfo.documents += 1;
       }
       for (const error of web.errors) warnings.push(`Busca web: ${error}`);
     }
 
     if (wikiSearch && sources.length < maxSources) {
       try {
-        const titles = await wikiSearchTitles(host, coreQuery, fetchImpl, 6);
+        const wikiQueries = targetSeconds >= 60 && coreQuery
+          ? [...new Set([coreQuery, `${coreQuery} componentes`, `${coreQuery} funcionamento`])]
+          : [coreQuery];
+        const titleSet = new Set();
+        for (const wikiQuery of wikiQueries) {
+          const found = await wikiSearchTitles(host, wikiQuery, fetchImpl, 8);
+          for (const title of found) titleSet.add(title);
+        }
+        const titles = [...titleSet];
         if (!titles.length) warnings.push(`Wikipedia sem resultados para "${coreQuery}"`);
         let addedWiki = 0;
+        const wikiLimit = Math.min(8, Math.max(3, Math.ceil(targetSeconds / 25)));
         for (const title of titles) {
-          if (sources.length >= maxSources || addedWiki >= 3) break;
+          if (sources.length >= maxSources || addedWiki >= wikiLimit) break;
           const page = await wikiExtract(host, title, fetchImpl, { intro: false });
           const pageText = normalizeText(`${page.title} ${page.extract.slice(0, 400)}`);
           if (terms.length && !terms.some((term) => pageText.includes(term))) continue;
@@ -260,7 +273,7 @@ export async function researchTopic({
             title: page.title,
             url,
             author_or_org: "Wikipédia",
-            excerpt: page.extract.slice(0, 2000),
+            excerpt: page.extract.slice(0, excerptLimit),
             license: { type: "CC BY-SA 4.0", source_url: url, commercial_use_allowed: true, attribution_required: true },
             retrieved_via: "wikipedia-api-search",
           })) addedWiki += 1;
@@ -407,12 +420,13 @@ function pronunciationsFor(text) {
 
 function estimateDuration(text) {
   const words = String(text).trim().split(/\s+/).filter(Boolean).length;
-  return Number(Math.max(1.5, words / 2.35 + 0.4).toFixed(2));
+  return Number(Math.max(1.5, words / 2.1 + 0.4).toFixed(2));
 }
 
 export function buildOfflineScript({ project, research }) {
   const fps = project.video?.fps || 30;
-  const targetWords = Math.max(45, Math.round((project.target_duration_seconds || 50) * 2.2));
+  const targetSeconds = Number(project.target_duration_seconds || 50);
+  const targetWords = Math.max(45, Math.round(targetSeconds * 1.95));
   const terms = searchTerms(project.topic, 5);
   const sentences = collectFactSentences(research, terms);
   if (!sentences.length) throw new Error("Fontes não contêm frases utilizáveis para o roteiro");
@@ -429,13 +443,17 @@ export function buildOfflineScript({ project, research }) {
   const chosen = [];
   const perSource = new Map();
   let words = 0;
-  for (const candidate of ranked) {
-    if ((perSource.get(candidate.source.source_id) || 0) >= 2) continue;
-    if (chosen.length >= 1 && words + candidate.wordCount > factBudget * 1.15) continue;
-    chosen.push(candidate);
-    perSource.set(candidate.source.source_id, (perSource.get(candidate.source.source_id) || 0) + 1);
-    words += candidate.wordCount;
-    if (words >= factBudget * 0.85) break;
+  for (const limit of [2, 4, 99]) {
+    for (const candidate of ranked) {
+      if (chosen.includes(candidate)) continue;
+      if ((perSource.get(candidate.source.source_id) || 0) >= limit) continue;
+      if (words >= factBudget * 1.02) break;
+      if (chosen.length >= 1 && words + candidate.wordCount > factBudget * 1.18) continue;
+      chosen.push(candidate);
+      perSource.set(candidate.source.source_id, (perSource.get(candidate.source.source_id) || 0) + 1);
+      words += candidate.wordCount;
+    }
+    if (words >= factBudget * 0.92) break;
   }
   if (chosen.length < 2) {
     for (const candidate of ranked) {
@@ -444,7 +462,8 @@ export function buildOfflineScript({ project, research }) {
     }
   }
   chosen.sort((a, b) => a.order - b.order);
-  const groups = splitIntoBalanced(chosen, Math.min(2, chosen.length), (item) => item.text.split(/\s+/).length);
+  const desiredGroups = Math.max(1, Math.min(chosen.length, Math.max(2, Math.ceil(targetSeconds / 30))));
+  const groups = splitIntoBalanced(chosen, desiredGroups, (item) => item.text.split(/\s+/).length);
   const claims = [];
   const sections = [];
 
@@ -477,13 +496,14 @@ export function buildOfflineScript({ project, research }) {
   groups.forEach((group, index) => {
     const narration = group.map((g) => g.text).join(" ");
     const claimIds = group.map((g) => makeClaim(g, g.source));
-    const titles = ["O princípio", "Como as partes trabalham"];
+    const titles = ["O princípio", "Como as partes trabalham", "Componentes e controle", "Aplicações e detalhes", "Detalhes adicionais"];
+    const screens = ["Os fundamentos", "Na prática", "Anatomia do sistema", "Aplicações", "Outros detalhes"];
     sections.push({
       id: `sec_${String(sections.length + 1).padStart(3, "0")}`,
       role: "explanation",
       title: titles[index] || `Detalhe ${index + 1}`,
       narration,
-      on_screen_text: index === 0 ? "Os fundamentos" : "Na prática",
+      on_screen_text: screens[index] || `Detalhe ${index + 1}`,
       bullets: keywordsOf(narration, 3),
       pronunciations: pronunciationsFor(narration),
       claim_ids: claimIds,

@@ -11,10 +11,10 @@
   "language": "por",
   "speed_wpm": null,
   "sample_rate": 24000,
-  "total_chars": 643,
+  "total_chars": 574,
   "total_sentences": 6,
-  "total_duration_seconds": 47.911,
-  "estimated_cost": 0.009002,
+  "total_duration_seconds": 42.602,
+  "estimated_cost": 0.008036,
   "sections": [
     {
       "section_id": "sec_001",
@@ -23,12 +23,12 @@
           "index": 0,
           "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
           "file": "sec_001_s01.wav",
-          "duration_seconds": 5.248,
-          "frames": 125952,
+          "duration_seconds": 5.3815,
+          "frames": 129155,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 251982
+          "bytes": 258388
         }
       ]
     },
@@ -39,23 +39,12 @@
           "index": 0,
           "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
           "file": "sec_002_s01.wav",
-          "duration_seconds": 9.4909,
-          "frames": 227781,
+          "duration_seconds": 9.2816,
+          "frames": 222758,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 455640
-        },
-        {
-          "index": 1,
-          "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
-          "file": "sec_002_s02.wav",
-          "duration_seconds": 10.1743,
-          "frames": 244184,
-          "sample_rate": 24000,
-          "channels": 1,
-          "sample_width": 2,
-          "bytes": 488446
+          "bytes": 445594
         }
       ]
     },
@@ -64,14 +53,25 @@
       "sentences": [
         {
           "index": 0,
-          "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+          "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
           "file": "sec_003_s01.wav",
-          "duration_seconds": 12.855,
-          "frames": 308521,
+          "duration_seconds": 6.0702,
+          "frames": 145686,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 617120
+          "bytes": 291450
+        },
+        {
+          "index": 1,
+          "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+          "file": "sec_003_s02.wav",
+          "duration_seconds": 12.1402,
+          "frames": 291364,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "bytes": 582806
         }
       ]
     },
@@ -82,31 +82,31 @@
           "index": 0,
           "text": "Agora você já pode explicar o princípio por trás do tema.",
           "file": "sec_004_s01.wav",
-          "duration_seconds": 4.8853,
-          "frames": 117248,
+          "duration_seconds": 4.3084,
+          "frames": 103401,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 234574
+          "bytes": 206880
         },
         {
           "index": 1,
           "text": "Revise os pontos principais e note como cada etapa se conecta.",
           "file": "sec_004_s02.wav",
-          "duration_seconds": 5.2577,
-          "frames": 126185,
+          "duration_seconds": 5.4197,
+          "frames": 130073,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 252448
+          "bytes": 260224
         }
       ]
     }
   ],
   "usage": {
     "requests": 6,
-    "input_chars": 643,
-    "audio_bytes": 2300210
+    "input_chars": 574,
+    "audio_bytes": 2045342
   },
   "fallback_reason": null
 }

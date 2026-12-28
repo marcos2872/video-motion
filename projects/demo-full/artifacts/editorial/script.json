@@ -5,7 +5,7 @@
   "language": "pt-BR",
   "fps": 30,
   "target_duration_seconds": 45,
-  "estimated_duration_seconds": 47.56,
+  "estimated_duration_seconds": 46.36,
   "generated_by": {
     "provider": "offline_template",
     "model": null,
@@ -25,31 +25,30 @@
       "bullets": [],
       "pronunciations": [],
       "claim_ids": [],
-      "estimated_duration_seconds": 5.08
+      "estimated_duration_seconds": 5.64
     },
     {
       "id": "sec_002",
       "role": "explanation",
       "title": "O princípio",
-      "narration": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
+      "narration": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
       "on_screen_text": "Os fundamentos",
       "bullets": [
         "Energia",
-        "Transforma",
-        "Combustão"
+        "Proveniente",
+        "Transforma"
       ],
       "pronunciations": [],
       "claim_ids": [
-        "claim_001",
-        "claim_002"
+        "claim_001"
       ],
-      "estimated_duration_seconds": 19.55
+      "estimated_duration_seconds": 9.92
     },
     {
       "id": "sec_003",
       "role": "explanation",
       "title": "Como as partes trabalham",
-      "narration": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+      "narration": "Motores de combustão interna também são popularmente chamados motores de explosão. O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
       "on_screen_text": "Na prática",
       "bullets": [
         "Motor",
@@ -58,9 +57,10 @@
       ],
       "pronunciations": [],
       "claim_ids": [
+        "claim_002",
         "claim_003"
       ],
-      "estimated_duration_seconds": 13.17
+      "estimated_duration_seconds": 19.92
     },
     {
       "id": "sec_004",
@@ -70,12 +70,12 @@
       "on_screen_text": "Pontos principais",
       "bullets": [
         "Motor",
-        "Combustão",
-        "Interna"
+        "Interna",
+        "Combustão"
       ],
       "pronunciations": [],
       "claim_ids": [],
-      "estimated_duration_seconds": 9.76
+      "estimated_duration_seconds": 10.88
     }
   ],
   "claims": [
@@ -104,21 +104,21 @@
     },
     {
       "claim_id": "claim_002",
-      "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
+      "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
       "status": "supported",
       "confidence": 0.9,
       "critical": true,
       "sources": [
         {
-          "source_id": "src_005",
-          "title": "como funciona um motor a combustão",
-          "url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-          "author_or_org": "www.fisicar.com.br",
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
           "accessed_at": "2026-12-28",
           "license": {
-            "type": "reference",
-            "source_url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-            "commercial_use_allowed": false,
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
             "attribution_required": true
           }
         }

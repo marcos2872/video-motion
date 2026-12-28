@@ -54,6 +54,7 @@ function buildBrushlessSvg({ title, subtitle = "", bullets = [], sceneNumber = "
   const R_ROTOR = 152;
   const R_MAGNET = 112;
   parts.push(`<circle cx="${cx}" cy="${cy}" r="${R_STATOR + 24}" fill="none" stroke="${theme.line}" stroke-width="2" stroke-dasharray="8 12"/>`);
+  parts.push(`<circle cx="${cx}" cy="${cy}" r="${R_STATOR + 12}" fill="none" stroke="${theme.face}" stroke-width="3" opacity="0.65" data-anim="flow" data-dash="8 22" data-flow="120"/>`);
   parts.push(`<circle cx="${cx}" cy="${cy}" r="${R_STATOR}" fill="${theme.paper}" stroke="${theme.face}" stroke-width="4"/>`);
   for (let i = 0; i < 12; i += 1) {
     const a = (i * 30 - 90) * Math.PI / 180;
@@ -65,22 +66,24 @@ function buildBrushlessSvg({ title, subtitle = "", bullets = [], sceneNumber = "
     const coilColor = i % 3 === 0 ? theme.face : i % 3 === 1 ? "#7fb2ff" : "#9be0a8";
     const cxp = cx + Math.cos(a) * (R_STATOR - 26);
     const cyp = cy + Math.sin(a) * (R_STATOR - 26);
-    parts.push(`<rect x="${(cxp - 18).toFixed(1)}" y="${(cyp - 12).toFixed(1)}" width="36" height="24" rx="8" fill="${coilColor}" opacity="0.88" transform="rotate(${i * 30} ${cxp.toFixed(1)} ${cyp.toFixed(1)})"/>`);
+    parts.push(`<rect x="${(cxp - 18).toFixed(1)}" y="${(cyp - 12).toFixed(1)}" width="36" height="24" rx="8" fill="${coilColor}" opacity="0.88" transform="rotate(${i * 30} ${cxp.toFixed(1)} ${cyp.toFixed(1)})" data-anim="pulse" data-delay="${(i / 12).toFixed(3)}" data-period="1.5"/>`);
   }
-  parts.push(`<circle cx="${cx}" cy="${cy}" r="${R_ROTOR}" fill="${theme.card2 || "#0e141e"}" stroke="${theme.mid}" stroke-width="3"/>`);
+  const rotorParts = [];
+  rotorParts.push(`<circle cx="${cx}" cy="${cy}" r="${R_ROTOR}" fill="${theme.card2 || "#0e141e"}" stroke="${theme.mid}" stroke-width="3"/>`);
   for (let i = 0; i < 8; i += 1) {
     const a = (i * 45 + 22.5 - 90) * Math.PI / 180;
     const x = cx + Math.cos(a) * R_MAGNET;
     const y = cy + Math.sin(a) * R_MAGNET;
     const ns = i % 2 === 0 ? "N" : "S";
     const fill = ns === "N" ? theme.face : "#7fb2ff";
-    parts.push(`<rect x="${(x - 22).toFixed(1)}" y="${(y - 15).toFixed(1)}" width="44" height="30" rx="9" fill="${fill}" transform="rotate(${i * 45 + 22.5} ${x.toFixed(1)} ${y.toFixed(1)})"/>`);
-    parts.push(`<text x="${x.toFixed(1)}" y="${(y + 7).toFixed(1)}" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="${theme.page}" transform="rotate(${i * 45 + 22.5} ${x.toFixed(1)} ${y.toFixed(1)})">${ns}</text>`);
+    rotorParts.push(`<rect x="${(x - 22).toFixed(1)}" y="${(y - 15).toFixed(1)}" width="44" height="30" rx="9" fill="${fill}" transform="rotate(${i * 45 + 22.5} ${x.toFixed(1)} ${y.toFixed(1)})"/>`);
+    rotorParts.push(`<text x="${x.toFixed(1)}" y="${(y + 7).toFixed(1)}" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" fill="${theme.page}" transform="rotate(${i * 45 + 22.5} ${x.toFixed(1)} ${y.toFixed(1)})">${ns}</text>`);
   }
-  parts.push(`<circle cx="${cx}" cy="${cy}" r="46" fill="${theme.paper}" stroke="${theme.face}" stroke-width="4"/>`);
-  parts.push(`<circle cx="${cx}" cy="${cy}" r="20" fill="${theme.face}"/>`);
-  parts.push(`<path d="M${cx - 44} ${cy - 84} A96 96 0 0 1 ${cx + 44} ${cy - 84}" fill="none" stroke="${theme.face}" stroke-width="5" stroke-linecap="round"/>`);
-  parts.push(`<path d="M${cx + 44} ${cy - 84} L${cx + 31} ${cy - 91} M${cx + 44} ${cy - 84} L${cx + 30} ${cy - 73}" fill="none" stroke="${theme.face}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`);
+  rotorParts.push(`<circle cx="${cx}" cy="${cy}" r="46" fill="${theme.paper}" stroke="${theme.face}" stroke-width="4"/>`);
+  rotorParts.push(`<circle cx="${cx}" cy="${cy}" r="20" fill="${theme.face}"/>`);
+  rotorParts.push(`<path d="M${cx - 44} ${cy - 84} A96 96 0 0 1 ${cx + 44} ${cy - 84}" fill="none" stroke="${theme.face}" stroke-width="5" stroke-linecap="round"/>`);
+  rotorParts.push(`<path d="M${cx + 44} ${cy - 84} L${cx + 31} ${cy - 91} M${cx + 44} ${cy - 84} L${cx + 30} ${cy - 73}" fill="none" stroke="${theme.face}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`);
+  parts.push(`<g data-anim="spin" data-cx="${cx}" data-cy="${cy}" data-turns="3">${rotorParts.join("")}</g>`);
 
   // Callouts on left/right; variant drive adds the electronic commutation loop.
   const callout = (x, y, text, anchor = "start") => {
@@ -103,15 +106,15 @@ function buildBrushlessSvg({ title, subtitle = "", bullets = [], sceneNumber = "
     parts.push(`<rect x="88" y="772" width="150" height="74" rx="16" fill="${theme.paper}" stroke="${theme.face}" stroke-width="2"/>`);
     parts.push(`<text x="163" y="803" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="${theme.face}">DRIVER / ESC</text>`);
     parts.push(`<text x="163" y="827" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" fill="${theme.mid}">6 MOSFETs</text>`);
-    parts.push(`<path d="M238 808 C310 808 330 760 400 730" fill="none" stroke="${theme.face}" stroke-width="3" stroke-dasharray="10 8"/>`);
+    parts.push(`<path d="M238 808 C310 808 330 760 400 730" fill="none" stroke="${theme.face}" stroke-width="3" stroke-dasharray="10 8" data-anim="flow" data-dash="10 8" data-flow="140"/>`);
     parts.push(`<path d="M390 724 L402 729 L392 738" fill="none" stroke="${theme.face}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`);
     parts.push(`<text x="272" y="862" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="${theme.mid}">3 FASES A-B-C</text>`);
     parts.push(`<rect x="792" y="772" width="144" height="74" rx="16" fill="${theme.paper}" stroke="#7fb2ff" stroke-width="2"/>`);
     parts.push(`<text x="864" y="803" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#7fb2ff">HALL / FGO</text>`);
     parts.push(`<text x="864" y="827" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" fill="${theme.mid}">posição</text>`);
-    parts.push(`<path d="M788 808 C720 808 690 770 625 735" fill="none" stroke="#7fb2ff" stroke-width="3" stroke-dasharray="10 8"/>`);
+    parts.push(`<path d="M788 808 C720 808 690 770 625 735" fill="none" stroke="#7fb2ff" stroke-width="3" stroke-dasharray="10 8" data-anim="flow" data-dash="10 8" data-flow="130"/>`);
     parts.push(`<path d="M632 742 L620 735 L632 728" fill="none" stroke="#7fb2ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`);
-    parts.push(`<path d="M264 808 C320 890 690 890 792 808" fill="none" stroke="${theme.mid}" stroke-width="2" stroke-dasharray="6 8"/>`);
+    parts.push(`<path d="M264 808 C320 890 690 890 792 808" fill="none" stroke="${theme.mid}" stroke-width="2" stroke-dasharray="6 8" data-anim="flow" data-dash="6 8" data-flow="100"/>`);
   }
 
   const keyItems = bullets.length ? bullets.slice(0, 3) : ["Estator fixo", "Rotor com ímãs", "Comutação eletrônica"];
@@ -159,17 +162,19 @@ export function buildDiagramSvg({ topic = "", title, subtitle = "", bullets = []
   items.slice(0, 3).forEach((item, index) => {
     const x = startX + index * (nodeW + gap);
     const accent = index === 1;
-    parts.push(`<rect x="${x}" y="${nodeY}" width="${nodeW}" height="${nodeH}" rx="22" fill="${accent ? "#1c2738" : theme.paper}" stroke="${accent ? theme.face : theme.line || "#263247"}" stroke-width="${accent ? 3 : 2}"/>`);
-    parts.push(`<circle cx="${x + 36}" cy="${nodeY + 40}" r="16" fill="${accent ? theme.face : theme.shade3}"/>`);
-    parts.push(`<text x="${x + 36}" y="${nodeY + 47}" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="700" fill="${accent ? theme.page : theme.mid}">${index + 1}</text>`);
+    const nodeParts = [];
+    nodeParts.push(`<rect x="${x}" y="${nodeY}" width="${nodeW}" height="${nodeH}" rx="22" fill="${accent ? "#1c2738" : theme.paper}" stroke="${accent ? theme.face : theme.line || "#263247"}" stroke-width="${accent ? 3 : 2}"/>`);
+    nodeParts.push(`<circle cx="${x + 36}" cy="${nodeY + 40}" r="16" fill="${accent ? theme.face : theme.shade3}"/>`);
+    nodeParts.push(`<text x="${x + 36}" y="${nodeY + 47}" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="700" fill="${accent ? theme.page : theme.mid}">${index + 1}</text>`);
     const lines = wrap(item, 18).slice(0, 3);
     lines.forEach((line, lineIdx) => {
-      parts.push(`<text x="${x + 68}" y="${nodeY + 48 + lineIdx * 30}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="${lineIdx === 0 ? 25 : 20}" font-weight="${lineIdx === 0 ? 650 : 400}" fill="${theme.hi}">${escapeXml(line)}</text>`);
+      nodeParts.push(`<text x="${x + 68}" y="${nodeY + 48 + lineIdx * 30}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="${lineIdx === 0 ? 25 : 20}" font-weight="${lineIdx === 0 ? 650 : 400}" fill="${theme.hi}">${escapeXml(line)}</text>`);
     });
+    parts.push(`<g data-anim="pulse" data-delay="${(index * 0.28).toFixed(2)}" data-period="1.8" data-min="0.55">${nodeParts.join("")}</g>`);
     if (index < items.slice(0, 3).length - 1) {
       const ax = x + nodeW + 10;
       const ay = nodeY + nodeH / 2;
-      parts.push(`<path d="M${ax} ${ay} H${ax + gap - 20}" stroke="${theme.face}" stroke-width="3" stroke-linecap="round"/>`);
+      parts.push(`<path d="M${ax} ${ay} H${ax + gap - 20}" stroke="${theme.face}" stroke-width="3" stroke-linecap="round" data-anim="flow" data-dash="8 12" data-flow="130"/>`);
       parts.push(`<path d="M${ax + gap - 32} ${ay - 10} L${ax + gap - 18} ${ay} L${ax + gap - 32} ${ay + 10}" fill="none" stroke="${theme.face}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`);
     }
   });

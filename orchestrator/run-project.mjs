@@ -172,6 +172,7 @@ async function main() {
     inputs: {
       topic: project.topic,
       language: project.language,
+      target_duration_seconds: project.target_duration_seconds,
       research: inputRaw.research || {},
       editorial: editorialHash(),
       web_research: sha256File(join(ROOT, "orchestrator/lib/web_research.mjs")),
@@ -855,6 +856,7 @@ async function main() {
           const dest = join(pubBase, "svg/piston_rig.svg");
           copyFileSync(src, dest);
           sp.svgAsset = `assets/${pid}/svg/piston_rig.svg`;
+          sp.svgMarkup = readFileSync(src, "utf8").replace(/^\s*<\?xml[^>]*\?>\s*/i, "");
           outputs.push(relRoot(dest));
         } else if (plan.kind === "svg_template") {
           const name = `${scene.scene_id}_diagram.svg`;
@@ -862,6 +864,7 @@ async function main() {
           const dest = join(pubBase, "svg", name);
           copyFileSync(src, dest);
           sp.svgAsset = `assets/${pid}/svg/${name}`;
+          sp.svgMarkup = readFileSync(src, "utf8").replace(/^\s*<\?xml[^>]*\?>\s*/i, "");
           outputs.push(relRoot(dest));
         } else if (plan.kind === "cad") {
           const dest = join(pubBase, "cad/piston_rig.glb");

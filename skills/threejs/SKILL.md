@@ -39,6 +39,12 @@ sincronizada com a timeline do Remotion.
 5. Ajustar câmera para o enquadramento vertical 9:16 e luzes direcionais + ambiente.
 6. Validar frames de referência (TDC, meio curso, BDC).
 
+## Animação obrigatória
+
+- O componente `motion_id` deve animar as peças que o roteiro explica (ex.: `brushless-rotor-v1`
+  gira `rotor`/`magnets`/`shaft`; `piston-cycle-v1` resolve `slider_crank`). Ver
+  `skills/animation/SKILL.md`.
+
 ## Critérios de validação
 
 - GLB contém os nós esperados;

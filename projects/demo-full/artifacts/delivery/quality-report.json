@@ -63,6 +63,10 @@
         {
           "id": "safe_area_clear",
           "ok": true
+        },
+        {
+          "id": "scenes_animated",
+          "ok": true
         }
       ]
     },
@@ -148,7 +152,7 @@
     {
       "id": "sources_traceable",
       "ok": true,
-      "detail": "8 fontes com título/URL/data/trecho",
+      "detail": "6 fontes com título/URL/data/trecho",
       "group": "factual",
       "critical": true
     },
@@ -169,7 +173,7 @@
     {
       "id": "subtitles_valid",
       "ok": true,
-      "detail": "6 legendas SRT/VTT sincronizadas dentro de 52.3s",
+      "detail": "6 legendas SRT/VTT sincronizadas dentro de 47s",
       "group": "clarity",
       "critical": true
     },
@@ -183,7 +187,7 @@
     {
       "id": "svg_assets_valid",
       "ok": true,
-      "detail": "[{\"file\":\"piston_rig.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":98219}]",
+      "detail": "[{\"file\":\"piston_rig.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":98291}]",
       "group": "assets",
       "critical": true
     },
@@ -197,28 +201,28 @@
     {
       "id": "asset_licenses_known",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"licenseOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"licenseOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig_v2\",\"licenseOk\":true},{\"asset_id\":\"asset_piston_svg\",\"licenseOk\":true}]",
       "group": "assets",
       "critical": true
     },
     {
       "id": "asset_hashes_match",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"hashOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"hashOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig_v2\",\"hashOk\":true},{\"asset_id\":\"asset_piston_svg\",\"hashOk\":true}]",
       "group": "assets",
       "critical": false
     },
     {
       "id": "registry_approved",
       "ok": true,
-      "detail": "[{\"asset_id\":\"asset_piston_rig\",\"registryOk\":true},{\"asset_id\":\"asset_piston_svg_v2\",\"registryOk\":true}]",
+      "detail": "[{\"asset_id\":\"asset_piston_rig_v2\",\"registryOk\":true},{\"asset_id\":\"asset_piston_svg\",\"registryOk\":true}]",
       "group": "assets",
       "critical": true
     },
     {
       "id": "audio_not_silent",
       "ok": true,
-      "detail": "{\"mix\":{\"duration_seconds\":52.3,\"mean_volume_db\":-18,\"max_volume_db\":-1.5,\"peak_level_db\":-1.499683,\"flat_factor\":0},\"narration\":{\"duration_seconds\":52.3,\"mean_volume_db\":-28.1,\"max_volume_db\":-9.6,\"peak_level_db\":-9.564986,\"flat_factor\":0}}",
+      "detail": "{\"mix\":{\"duration_seconds\":47,\"mean_volume_db\":-18.5,\"max_volume_db\":-1.5,\"peak_level_db\":-1.499683,\"flat_factor\":0},\"narration\":{\"duration_seconds\":47,\"mean_volume_db\":-28.6,\"max_volume_db\":-8,\"peak_level_db\":-8.038557,\"flat_factor\":0}}",
       "group": "audio",
       "critical": true
     },
@@ -232,28 +236,35 @@
     {
       "id": "audio_sync",
       "ok": true,
-      "detail": "mix=52.3s timeline=52.3s",
+      "detail": "mix=47s timeline=47s",
       "group": "audio",
       "critical": true
     },
     {
       "id": "previews_exist",
       "ok": true,
-      "detail": "1131149,620926,969803,932898",
+      "detail": "1128682,615150,969200,932559",
       "group": "visual",
       "critical": true
     },
     {
       "id": "previews_not_blank",
       "ok": true,
-      "detail": "[{\"yavg\":28.8627,\"ymax\":237},{\"yavg\":22.4502,\"ymax\":237},{\"yavg\":30.8431,\"ymax\":237},{\"yavg\":24.5744,\"ymax\":237}]",
+      "detail": "[{\"yavg\":28.8634,\"ymax\":237},{\"yavg\":22.2147,\"ymax\":237},{\"yavg\":30.8269,\"ymax\":237},{\"yavg\":24.575,\"ymax\":237}]",
       "group": "visual",
       "critical": false
     },
     {
       "id": "safe_area_clear",
       "ok": true,
-      "detail": "[{\"top\":{\"yavg\":15.1614,\"ymax\":17},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.0498,\"ymax\":23},\"right\":{\"yavg\":18.0498,\"ymax\":23}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9471,\"ymax\":21},\"right\":{\"yavg\":16.9487,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":16.4538,\"ymax\":19},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.6427,\"ymax\":24},\"right\":{\"yavg\":18.6415,\"ymax\":24}}]",
+      "detail": "[{\"top\":{\"yavg\":15.1614,\"ymax\":17},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.0498,\"ymax\":23},\"right\":{\"yavg\":18.0494,\"ymax\":23}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9471,\"ymax\":21},\"right\":{\"yavg\":16.9487,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4071,\"ymax\":22}},{\"top\":{\"yavg\":16.4538,\"ymax\":19},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.6427,\"ymax\":24},\"right\":{\"yavg\":18.6415,\"ymax\":24}}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "scenes_animated",
+      "ok": true,
+      "detail": "[{\"scene_id\":\"scene_001\",\"ok\":true,\"detail\":\"motion graphics\"},{\"scene_id\":\"scene_002\",\"ok\":true,\"detail\":\"piston_rig.svg animado\"},{\"scene_id\":\"scene_003\",\"ok\":true,\"detail\":\"piston-cycle-v1 (crankshaft,piston,connecting_rod)\"},{\"scene_id\":\"scene_004\",\"ok\":true,\"detail\":\"motion graphics\"}]",
       "group": "visual",
       "critical": false
     },
@@ -281,28 +292,28 @@
     {
       "id": "video_duration_matches_timeline",
       "ok": true,
-      "detail": "video=52.31s timeline=52.3s",
+      "detail": "video=47.02s timeline=47s",
       "group": "format",
       "critical": true
     },
     {
       "id": "video_duration_in_target_tolerance",
       "ok": true,
-      "detail": "video=52.31s target=45s tol=±11.3s",
+      "detail": "video=47.02s target=45s tol=±11.3s",
       "group": "format",
       "critical": false
     },
     {
       "id": "video_frames_not_blank",
       "ok": true,
-      "detail": "frames=52 minYMax=206 avgY=25.6",
+      "detail": "frames=47 minYMax=172 avgY=26.7",
       "group": "visual",
       "critical": true
     },
     {
       "id": "video_no_brightness_flashes",
       "ok": true,
-      "detail": "maxDeltaY=9.2",
+      "detail": "maxDeltaY=8.7",
       "group": "visual",
       "critical": false
     }
@@ -334,21 +345,21 @@
     },
     {
       "claim_id": "claim_002",
-      "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
+      "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
       "status": "supported",
       "confidence": 0.99,
       "critical": true,
       "sources": [
         {
-          "source_id": "src_005",
-          "title": "como funciona um motor a combustão",
-          "url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-          "author_or_org": "www.fisicar.com.br",
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
           "accessed_at": "2026-12-28",
           "license": {
-            "type": "reference",
-            "source_url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-            "commercial_use_allowed": false,
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
             "attribution_required": true
           }
         }
@@ -416,14 +427,14 @@
       "title": "funcionamento motor combustao",
       "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
       "author_or_org": "brasilescola.uol.com.br",
-      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7hybi3mjerqn\". Use getsearchcontent({ responseId: \"my7hybi3mjerqn\", urlIndex: 0, offse",
+      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7kb9rlrdp7q0\". Use getsearchcontent({ responseId: \"my7kb9rlrdp7q0\", urlIndex: 0, offse",
       "license": {
         "type": "reference",
         "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
         "commercial_use_allowed": false,
         "attribution_required": true
       },
-      "retrieved_via": "web-search:duckduckgo+fetch"
+      "retrieved_via": "web-search:degoog+fetch"
     },
     {
       "source_id": "src_004",
@@ -438,25 +449,10 @@
         "commercial_use_allowed": false,
         "attribution_required": true
       },
-      "retrieved_via": "web-search:duckduckgo+fetch"
+      "retrieved_via": "web-search:degoog+fetch"
     },
     {
       "source_id": "src_005",
-      "accessed_at": "2026-12-28",
-      "title": "como funciona um motor a combustão",
-      "url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-      "author_or_org": "www.fisicar.com.br",
-      "excerpt": "Do combustível ao movimento, entenda como química e mecânica trabalham juntas no coração dos automóveis. Admissão, compressão, explosão e escape: em cada ciclo, só um dos quatro tempos empurra o pistão. Ilustração: FísiCar. Você já se perguntou o que acontece quando gira a chave ou aperta o botão de partida do veículo? O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto. Pistões, válvulas, velas de ignição e outras peças trabalham em sincronia perfeita para dar vida ao veículo, em um exemplo fascinante de ciência e engenharia aplicada. Esse tipo de motor, presente na maioria dos automóveis convencionais, é chamado de motor a combustão interna, porque a queima do combustível acontece dentro dele. Vamos entender o que acontece no motor, quais são suas partes principais e por que esse processo funciona tão bem (e tão rápido). Em resumo O motor transforma a energia química do combustível em energia mecânica por meio da combustão. O ciclo de quatro tempos tem admissão, compressão, combustão e escape, repetidos milhares de vezes por minuto. Nos carros de passeio, só cerca de 25% a 35% da energia do combustível vira movimento; o resto vira calor. Motores em linha, em V, em W e boxer têm arranjos diferentes dos cilindros, mas todos seguem o mesmo ciclo. Neste texto Do combustível ao movimento Tipos de motores a combustão O ciclo de quatro tempos: o coração do motor As peças principais do motor E como tudo isso funciona tão bem? E quanto ao futuro? Do combustível ao movimento O primeiro passo é o combustível, que pode ser gasolina, etanol (álcool), diesel, gás natural ou até biodiesel. Todos eles têm algo em comum: armazenam energia química. O motor é responsável por transformar essa energia em energia mecânica, ou seja, em movimento. Essa transformação acontece por meio de uma reação química chamada combustão. Quando o combustível é misturado com ar (mais precisamente com o ox",
-      "license": {
-        "type": "reference",
-        "source_url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
-        "commercial_use_allowed": false,
-        "attribution_required": true
-      },
-      "retrieved_via": "web-search:duckduckgo+fetch"
-    },
-    {
-      "source_id": "src_006",
       "accessed_at": "2026-12-28",
       "title": "Motor a diesel",
       "url": "https://pt.wikipedia.org/wiki/Motor_a_diesel",
@@ -471,7 +467,7 @@
       "retrieved_via": "wikipedia-api-search"
     },
     {
-      "source_id": "src_007",
+      "source_id": "src_006",
       "accessed_at": "2026-12-28",
       "title": "Motor de combustão externa",
       "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
@@ -484,26 +480,11 @@
         "attribution_required": true
       },
       "retrieved_via": "wikipedia-api-search"
-    },
-    {
-      "source_id": "src_008",
-      "accessed_at": "2026-12-28",
-      "title": "Motor Wankel",
-      "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
-      "author_or_org": "Wikipédia",
-      "excerpt": "Motor Wankel - é um motor rotativo de combustão interna, inventado por Felix Wankel, que utiliza rotores com formato semelhante ao de um triângulo em vez dos pistões dos motores alternativos convencionais.\nWankel concebeu seu motor rotativo por volta de 1924 e obteve sua primeira carta patente em 1933. Durante a década de 1940, dedicou-se a melhorar o seu projeto. Ainda nas décadas de 1950 e 1960, houve um esforço considerável no desenvolvimento de motores rotativos. Eram particularmente interessantes por funcionar de um modo suave e silencioso, devido à simplicidade de seu mecanismo, e também pelo número reduzido de peças, comparado com os motores alternativos a pistão.\nDiferentemente dos motores com cilindro e pistão, o motor Wankel não utiliza o princípio da biela e manivela. Ele não produz nenhum movimento alternativo, por isso tem um funcionamento mais suave, com menos atrito, menos vibração e mais silencioso. O conjunto inclui também um número reduzido de peças. Estas vantagens o tornam uma atraente solução técnica que encontra uma vasta gama de aplicações em todas as áreas de transportes (carros, motocicletas e aeronaves). As maiores dificuldades em sua aplicação em larga escala são a vedação interna entre as câmaras, baixa durabilidade e alto consumo de combustível, porém vem sendo aprimorado devido aos recursos do controle eletrônico e novas tecnologias de fabricação. Em 2009, no setor automobilístico, a Mazda era o único fabricante que ainda incorporava esses motores em seus veículos.\nEm 22 de junho de 2012, a Mazda fabricou seu último motor Wankel tradicional como tracionador de um veículo; assim, o motor parou de ser fabricado, já que a Mazda era a única fabricante que o usava.\nApós a interrupção da produção em larga escala no setor automotivo convencional, o motor Wankel continuou a ser estudado e utilizado em aplicações específicas. A partir da década de 2020, a Mazda anunciou o retorno do motor Wankel em configurações híbridas, atuando como gerador au",
-      "license": {
-        "type": "CC BY-SA 4.0",
-        "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
-        "commercial_use_allowed": true,
-        "attribution_required": true
-      },
-      "retrieved_via": "wikipedia-api-search"
     }
   ],
   "assets": [
     {
-      "asset_id": "asset_piston_rig",
+      "asset_id": "asset_piston_rig_v2",
       "asset_type": "cad_3d",
       "licenseOk": true,
       "hashOk": true,
@@ -517,7 +498,7 @@
       "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9"
     },
     {
-      "asset_id": "asset_piston_svg_v2",
+      "asset_id": "asset_piston_svg",
       "asset_type": "svg",
       "licenseOk": true,
       "hashOk": true,
@@ -528,7 +509,7 @@
         "commercial_use_allowed": true,
         "attribution_required": false
       },
-      "hash": "sha256:fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1"
+      "hash": "sha256:8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e"
     }
   ],
   "subtitles": {
@@ -538,22 +519,22 @@
   },
   "audio": {
     "mix": {
-      "duration_seconds": 52.3,
-      "mean_volume_db": -18,
+      "duration_seconds": 47,
+      "mean_volume_db": -18.5,
       "max_volume_db": -1.5,
       "peak_level_db": -1.499683,
       "flat_factor": 0
     },
     "narration": {
-      "duration_seconds": 52.3,
-      "mean_volume_db": -28.1,
-      "max_volume_db": -9.6,
-      "peak_level_db": -9.564986,
+      "duration_seconds": 47,
+      "mean_volume_db": -28.6,
+      "max_volume_db": -8,
+      "peak_level_db": -8.038557,
       "flat_factor": 0
     }
   },
   "video": {
-    "duration": 52.31,
+    "duration": 47.02,
     "video": {
       "codec": "h264",
       "width": 1080,
@@ -567,58 +548,53 @@
   },
   "video_frames": {
     "yavg": [
-      28.5858,
-      28.6131,
-      28.6535,
-      28.7671,
-      28.8096,
-      28.9292,
-      19.69,
-      22.0726,
-      22.0776,
-      22.0941,
-      22.1004,
-      22.1157,
-      22.1215,
-      22.1382,
-      22.1422,
-      22.1597,
-      22.4034,
-      22.4111,
-      22.4292,
-      22.4344,
-      22.4433,
-      22.4382,
-      22.4536,
-      22.4573,
-      22.4696,
-      22.4774,
-      22.4796,
-      27.7219,
-      30.4693,
-      30.3727,
-      30.3491,
-      30.5139,
-      30.6962,
-      30.7312,
-      30.7235,
-      30.6715,
-      30.4766,
-      30.4172,
-      30.5435,
-      30.7129,
-      28.3373,
-      24.3761,
-      24.4306,
-      24.4299,
-      24.4299,
-      24.4299,
-      24.4759,
-      24.4756,
-      24.4756,
-      24.4776,
-      24.4771,
-      24.4772
+      28.5827,
+      28.6143,
+      28.6501,
+      28.7662,
+      28.8062,
+      28.9233,
+      23.6133,
+      22.082,
+      22.1007,
+      22.1522,
+      22.1785,
+      22.1801,
+      22.1868,
+      22.2234,
+      22.2579,
+      22.2893,
+      20.5354,
+      29.2578,
+      29.2795,
+      29.1872,
+      29.1323,
+      29.1495,
+      29.2512,
+      30.6117,
+      30.7205,
+      30.7362,
+      30.7283,
+      30.7349,
+      30.6616,
+      30.5149,
+      30.3939,
+      30.4303,
+      30.5159,
+      30.6543,
+      30.7465,
+      30.7337,
+      23.5157,
+      24.4308,
+      24.4304,
+      24.4304,
+      24.4304,
+      24.4748,
+      24.4781,
+      24.4781,
+      24.4781,
+      24.4781,
+      23.7127
     ],
     "ymax": [
       255,
@@ -627,7 +603,7 @@
       255,
       255,
       255,
-      206,
+      172,
       255,
       255,
       255,
@@ -648,7 +624,6 @@
       255,
       255,
       255,
-      235,
       255,
       255,
       255,
@@ -658,11 +633,7 @@
       255,
       255,
       255,
-      255,
-      255,
-      255,
-      255,
-      255,
+      238,
       255,
       255,
       255,
@@ -674,7 +645,7 @@
       255,
       255
     ],
-    "count": 52
+    "count": 47
   },
   "previews": {
     "paths": [
@@ -698,7 +669,7 @@
           "ymax": 23
         },
         "right": {
-          "yavg": 18.0498,
+          "yavg": 18.0494,
           "ymax": 23
         }
       },
@@ -759,8 +730,8 @@
     ]
   },
   "timeline": {
-    "total_frames": 1569,
-    "total_seconds": 52.3
+    "total_frames": 1410,
+    "total_seconds": 47
   },
-  "evaluated_at": "2026-12-28T16:38:32.781Z"
+  "evaluated_at": "2026-12-28T17:43:40.943Z"
 }
