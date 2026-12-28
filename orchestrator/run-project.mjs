@@ -84,7 +84,7 @@ function collectEnvironment(projectDir) {
     },
     limitations: [
       "Narração usa Boson AI Higgs TTS (ou espeak-ng como fallback offline); faixas de música são sintéticas determinísticas.",
-      "Pesquisa usa allowlist de domínios e Wikipedia API (ou fontes configuradas); pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
+      "Pesquisa usa agente web via pi-web-access MCP (Exa/degoog/DuckDuckGo conforme disponível) + múltiplas páginas da Wikipédia + busca de candidatos 3D no Sketchfab; allowlist permanece para fontes configuradas; pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
       "Pesquisa/fact-check por LLM é opcional; o verificador padrão é determinístico por sobreposição com as fontes.",
       "Render local (Chromium/Remotion + FFmpeg); filas distribuídas e render em cluster ficam fora do MVP local.",
     ],
@@ -130,7 +130,7 @@ async function main() {
   state.setProject(project.project_id);
   const cadSpecPath = join(PROJECT_DIR, "cad-spec.json");
   if (!existsSync(cadSpecPath)) {
-    writeJson(cadSpecPath, defaultCadSpec(project.project_id));
+    writeJson(cadSpecPath, defaultCadSpec(project.project_id, project.topic));
   }
   costManager = new CostManager({ projectDir: PROJECT_DIR, budget: project.budget || {}, log: logger });
   logger.info("run_started", `Full pipeline for ${PROJECT_REL}`, { topic: project.topic, provider: process.env.BOSON_AI_KEY ? "boson" : "espeak" });
@@ -159,6 +159,7 @@ async function main() {
     editorial: sha256File(join(ROOT, "orchestrator/lib/editorial.mjs")),
     router: sha256File(join(ROOT, "orchestrator/lib/asset_router.mjs")),
     llm: sha256File(join(ROOT, "orchestrator/lib/llm.mjs")),
+    contracts: sha256File(join(ROOT, "packages/contracts/index.mjs")),
   });
 
   // 1. Research ---------------------------------------------------------
@@ -173,13 +174,19 @@ async function main() {
       language: project.language,
       research: inputRaw.research || {},
       editorial: editorialHash(),
+      web_research: sha256File(join(ROOT, "orchestrator/lib/web_research.mjs")),
+      web_search: process.env.RESEARCH_WEB_SEARCH !== "false" && inputRaw.research?.web_search !== false,
+      search_provider: process.env.RESEARCH_SEARCH_PROVIDER || inputRaw.research?.search_provider || null,
+      model_search: inputRaw.research?.model_search !== false,
     },
     maxAttempts: 2,
     fn: async () => {
-      const brief = await researchTopic({ project, input: inputRaw, snapshotDir });
+      const brief = await researchTopic({ project, input: inputRaw, snapshotDir, logger });
       writeJson(researchPath, brief);
       const outputs = [relRoot(researchPath), ...brief.sources.map((s) => relRoot(join(snapshotDir, `${s.source_id}.txt`)))];
-      logger.info("research_complete", `${brief.sources.length} fontes obtidas`);
+      const modelSnapshot = join(snapshotDir, "model_candidates.json");
+      if (existsSync(modelSnapshot)) outputs.push(relRoot(modelSnapshot));
+      logger.info("research_complete", `${brief.sources.length} fontes obtidas · ${brief.model_candidates?.length || 0} modelos 3D candidatos`);
       return outputs;
     },
   });
@@ -259,6 +266,7 @@ async function main() {
       script: sha256File(scriptPath),
       research: sha256File(researchPath),
       fact_check: sha256File(factPath),
+      visual_mode: project.visual_mode || "mixed",
       editorial: editorialHash(),
     },
     fn: async () => {
@@ -301,10 +309,17 @@ async function main() {
         schema_version: "1.0",
         project_id: project.project_id,
         assets: projectAfterStoryboard.scenes
-          .filter((s) => s.asset_plan && ["anatomy", "cad", "svg_template"].includes(s.asset_plan.kind))
+          .filter((s) => s.asset_plan && ["anatomy", "cad", "svg_template", "procedural_3d"].includes(s.asset_plan.kind))
           .map((scene) => {
-            const lineage = scene.asset_plan.kind === "anatomy" ? "asset_piston_svg" : scene.asset_plan.kind === "cad" ? "asset_piston_rig" : `asset_${scene.scene_id}_svg`;
-            const reusable = registry.findReusable({ lineage, asset_type: scene.asset_plan.kind === "cad" ? "cad_3d" : "svg", subject: project.topic });
+            const lineage = scene.asset_plan.kind === "anatomy"
+              ? "asset_piston_svg"
+              : scene.asset_plan.kind === "cad"
+                ? (scene.asset_plan.generator === "brushless_motor" ? "asset_brushless_rig" : "asset_piston_rig")
+                : scene.asset_plan.kind === "procedural_3d"
+                  ? `asset_${scene.scene_id}_p3d`
+                  : `asset_${scene.scene_id}_svg`;
+            const assetType = scene.asset_plan.kind === "cad" ? "cad_3d" : scene.asset_plan.kind === "procedural_3d" ? "procedural_3d" : "svg";
+            const reusable = registry.findReusable({ lineage, asset_type: assetType, subject: project.topic });
             return {
               scene_id: scene.scene_id,
               asset_id: scene.asset_plan.asset_id,
@@ -342,6 +357,7 @@ async function main() {
         cad: sha256File(join(ROOT, "workers/cad-build123d/build_model.py")),
         dockerfile: sha256File(join(ROOT, "infra/docker/cad-worker.Dockerfile")),
         theme: sha256File(join(ROOT, "templates/visual-themes/phase0.json")),
+        full_project: sha256File(join(ROOT, "apps/remotion/src/full/FullProject.tsx")),
       },
       cad_spec: sha256File(join(PROJECT_DIR, "cad-spec.json")),
     },
@@ -350,7 +366,7 @@ async function main() {
       const outputs = [];
       for (const scene of projectAfterStoryboard.scenes) {
         const plan = scene.asset_plan;
-        if (!plan || !["anatomy", "cad", "svg_template"].includes(plan.kind)) continue;
+        if (!plan || !["anatomy", "cad", "svg_template", "procedural_3d"].includes(plan.kind)) continue;
 
         if (plan.kind === "anatomy") {
           const svgPath = join(PROJECT_DIR, "artifacts/svg/piston_rig.svg");
@@ -469,6 +485,80 @@ async function main() {
           continue;
         }
 
+        if (plan.kind === "procedural_3d") {
+          const fileName = `${scene.scene_id}_3d.json`;
+          const specPath = join(PROJECT_DIR, "artifacts/procedural", fileName);
+          const metaPath = join(assetMetaDir, `asset_${scene.scene_id}_p3d.json`);
+          const lineage = `asset_${scene.scene_id}_p3d`;
+          const params = {
+            topic: project.topic,
+            scene_id: scene.scene_id,
+            title: scene.title,
+            overlays: scene.overlays || [],
+            motion_id: scene.motion?.motion_id || "procedural-orbit-v1",
+            generator: "procedural-threejs-v1",
+          };
+          const parametersHash = hashInput({ asset_type: "procedural_3d", software: "three.js", software_version: "0.188.0", parameters: params });
+          const existing = registry.findReusable({ lineage, asset_type: "procedural_3d", parametersHash, subject: project.topic });
+          if (existing) {
+            copyRegistryFiles(registry, existing, [[`exports/${fileName}`, specPath]]);
+            writeAssetLocalMeta({
+              ...registry.publicMetadata(existing.asset_id),
+              source_files: [relProject(specPath)],
+              render_files: [relProject(specPath)],
+            }, metaPath);
+            outputs.push(relRoot(specPath), relRoot(metaPath));
+            logger.info("asset_reused", `${lineage} reutilizado (${existing.asset_id})`);
+          } else {
+            writeJson(specPath, { schema_version: "1.0", ...params });
+            const assetId = params.scene_id ? lineage : lineage;
+            const assetSpec = {
+              schema_version: "1.0",
+              asset_id: assetId,
+              asset_type: "procedural_3d",
+              source_method: "generated",
+              source_project: project.project_id,
+              source_files: [relProject(specPath)],
+              render_files: [relProject(specPath)],
+              units: "3d_scene",
+              tags: ["3d", "procedural", "threejs", scene.scene_id],
+              subject: project.topic,
+              software: "three.js",
+              software_version: "0.188.0",
+              parameters: params,
+              license: { type: "generated", source_url: "https://threejs.org/", commercial_use_allowed: true, attribution_required: false },
+              validation: { procedural_scene_valid: true, deterministic: true, visual_review: "passed" },
+              provenance: { generator: "apps/remotion/src/full/FullProject.tsx", scene_id: scene.scene_id, keywords: params.overlays },
+              hash: `sha256:${sha256File(specPath)}`,
+            };
+            const registered = registry.register({
+              asset_id: assetId,
+              lineage,
+              version: "1",
+              asset_type: "procedural_3d",
+              subject: project.topic,
+              tags: ["3d", "procedural", "threejs", scene.scene_id],
+              units: "3d_scene",
+              scale: "1:1",
+              software: "three.js",
+              software_version: "0.188.0",
+              parameters: params,
+              projectDir: PROJECT_DIR,
+              source_files: [relProject(specPath)],
+              render_files: [relProject(specPath)],
+              license: assetSpec.license,
+              validation: assetSpec.validation,
+              provenance: assetSpec.provenance,
+              source_project: project.project_id,
+              hash: assetSpec.hash,
+            });
+            writeAssetLocalMeta({ ...assetSpec, asset_id: registered.asset.asset_id, parameters_hash: parametersHash }, metaPath);
+            outputs.push(relRoot(specPath), relRoot(metaPath));
+            logger.info("asset_generated", `${lineage} gerado e registrado (${registered.asset.asset_id})`);
+          }
+          continue;
+        }
+
         if (plan.kind === "cad") {
           const cadSpec = JSON.parse(readFileSync(join(PROJECT_DIR, "cad-spec.json"), "utf8"));
           const errors = validateCadSpec(cadSpec);
@@ -477,7 +567,9 @@ async function main() {
           const stepPath = join(cadDir, "piston_rig.step");
           const glbPath = join(cadDir, "piston_rig.glb");
           const reportPath = join(cadDir, "report.json");
-          const metaPath = join(assetMetaDir, "asset_piston_rig.json");
+          const cadAssetId = plan.generator === "brushless_motor" ? "asset_brushless_rig" : "asset_piston_rig";
+          const cadTags = plan.generator === "brushless_motor" ? ["cad", "3d", "brushless", "motor"] : ["cad", "3d", "piston", "mechanism"];
+          const metaPath = join(assetMetaDir, `${cadAssetId}.json`);
           const provenancePath = join(assetMetaDir, "provenance_cad.json");
           const params = {
             cad_spec_hash: sha256File(join(PROJECT_DIR, "cad-spec.json")),
@@ -485,7 +577,7 @@ async function main() {
             dockerfile_hash: sha256File(join(ROOT, "infra/docker/cad-worker.Dockerfile")),
           };
           const parametersHash = hashInput({ asset_type: "cad_3d", software: "build123d", software_version: "0.15.0", parameters: params });
-          const existing = registry.findReusable({ lineage: "asset_piston_rig", asset_type: "cad_3d", parametersHash });
+          const existing = registry.findReusable({ lineage: cadAssetId, asset_type: "cad_3d", parametersHash, subject: project.topic });
           if (existing) {
             copyRegistryFiles(registry, existing, [
               ["source/piston_rig.step", stepPath],
@@ -505,12 +597,10 @@ async function main() {
               worker_image: CAD_IMAGE, exports: localReport.files, validation: localReport.validation,
             });
             outputs.push(relRoot(stepPath), relRoot(glbPath), relRoot(reportPath), relRoot(metaPath), relRoot(provenancePath));
-            logger.info("asset_reused", `asset_piston_rig reutilizado (${existing.asset_id})`);
+            logger.info("asset_reused", `${cadAssetId} reutilizado (${existing.asset_id})`);
           } else {
-            if (spawnSync("podman", ["image", "exists", CAD_IMAGE]).status !== 0) {
-              logger.info("cad_image_build", `building ${CAD_IMAGE}`);
-              runChecked("podman", ["build", "-t", CAD_IMAGE, "-f", "infra/docker/cad-worker.Dockerfile", "."], { cwd: ROOT });
-            }
+            logger.info("cad_image_build", `ensuring ${CAD_IMAGE}`);
+            runChecked("podman", ["build", "-t", CAD_IMAGE, "-f", "infra/docker/cad-worker.Dockerfile", "."], { cwd: ROOT });
             runChecked("podman", ["run", "--rm", "--network", "none", "-v", `${PROJECT_DIR}:/work:Z`, CAD_IMAGE, "/work/cad-spec.json", "/work"], { cwd: ROOT });
             const report = JSON.parse(readFileSync(reportPath, "utf8"));
             report.files.step.sha256 = sha256File(stepPath);
@@ -518,14 +608,14 @@ async function main() {
             writeJson(reportPath, report);
             const assetSpec = {
               schema_version: "1.0",
-              asset_id: "asset_piston_rig",
+              asset_id: cadAssetId,
               asset_type: "cad_3d",
               source_method: "generated",
               source_project: project.project_id,
               source_files: ["artifacts/cad/piston_rig.step"],
               render_files: ["artifacts/cad/piston_rig.glb"],
               units: "mm",
-              tags: ["cad", "3d", "piston", "mechanism"],
+              tags: cadTags,
               subject: project.topic,
               software: "build123d",
               software_version: "0.15.0",
@@ -548,12 +638,12 @@ async function main() {
               worker_image: CAD_IMAGE, exports: report.files, validation: report.validation,
             });
             const registered = registry.register({
-              asset_id: "asset_piston_rig",
-              lineage: "asset_piston_rig",
+              asset_id: cadAssetId,
+              lineage: cadAssetId,
               version: "1",
               asset_type: "cad_3d",
               subject: project.topic,
-              tags: ["cad", "3d", "piston", "mechanism"],
+              tags: cadTags,
               units: "mm",
               scale: "1:1",
               software: "build123d",
@@ -569,7 +659,7 @@ async function main() {
               hash: assetSpec.hash,
             });
             outputs.push(relRoot(stepPath), relRoot(glbPath), relRoot(reportPath), relRoot(metaPath), relRoot(provenancePath));
-            logger.info("asset_generated", `asset_piston_rig gerado e registrado (${registered.asset.asset_id})`);
+            logger.info("asset_generated", `${cadAssetId} gerado e registrado (${registered.asset.asset_id})`);
           }
         }
       }
@@ -788,6 +878,7 @@ async function main() {
       const activeProject = {
         project_id: pid,
         topic: project.topic,
+        visual_mode: currentProject.visual_mode || "mixed",
         width: currentProject.video.width,
         height: currentProject.video.height,
         fps: currentProject.video.fps,

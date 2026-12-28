@@ -129,6 +129,13 @@
           <label>Resolução<select name="resolution"><option value="1080x1920">1080×1920 (9:16)</option><option value="1920x1080">1920×1080 (16:9)</option></select></label>
           <label>Autonomia<select name="autonomy"><option value="automatic">automática</option><option value="approval_gated">com aprovação</option></select></label>
         </div>
+        <label>Modo visual<select name="visual_mode">
+          <option value="mixed">Misto (2D + 3D)</option>
+          <option value="2d">2D diagramas</option>
+          <option value="2d_animated">2D animado</option>
+          <option value="2d_anatomy">2D anatomy (técnico)</option>
+          <option value="3d">3D (build123d CAD)</option>
+        </select></label>
         <div class="row2">
           <label>Público<input name="audience" type="text" value="público geral" /></label>
           <label>Orçamento máx. (opcional)<input name="budget_limit" type="number" min="0" step="0.01" placeholder="livre" /></label>
@@ -262,6 +269,15 @@ function schedulePoll(detail) {
   }
 }
 
+function renderModelCandidates(models) {
+  if (!models || !models.length) return '<div class="empty">Nenhum modelo 3D encontrado na pesquisa.</div>';
+  return models.map((m) => `
+    <div class="source">
+      <div class="st"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a></div>
+      <div class="mono">${esc(m.source || '')}${m.author_or_org ? ' · ' + esc(m.author_or_org) : ''} · ${esc(m.license?.type || 'licença n/d')}${m.license?.commercial_use_allowed ? ' · uso comercial ok' : ' · verificar licença'}${m.download_requires_auth ? ' · download requer API/token' : ''}</div>
+    </div>`).join('');
+}
+
 function renderSources(sources) {
   if (!sources.length) return '<div class="empty">Nenhuma fonte registrada.</div>';
   return sources.map((s) => `
@@ -342,8 +358,16 @@ function renderDetail(d) {
       <div class="hero">
         <div class="sub"><span class="mono">${esc(p.project_id || d.id)}</span> ${statusPill(status)} <span>${esc(p.language || '')}</span> <span>${esc(p.video?.width)}×${esc(p.video?.height)} · ${esc(p.video?.fps)} fps</span></div>
         <h1>${esc(p.topic || d.id)}</h1>
-        <div class="sub">${esc(p.audience || '')} · ${esc(p.tone || '')} · alvo ${esc(p.target_duration_seconds || '—')}s${d.timeline ? ' · final ' + esc(d.timeline.total_seconds) + 's (' + esc(d.timeline.total_frames) + ' frames)' : ''}</div>
+        <div class="sub">${esc(p.audience || '')} · ${esc(p.tone || '')} · modo <b style="color:var(--accent)">${esc(p.visual_mode || 'mixed')}</b> · alvo ${esc(p.target_duration_seconds || '—')}s${d.timeline ? ' · final ' + esc(d.timeline.total_seconds) + 's (' + esc(d.timeline.total_frames) + ' frames)' : ''}</div>
         <div style="overflow:auto; white-space:nowrap; padding:2px 0">${stages}</div>
+        <div class="actions" style="align-items:center;margin-top:4px">
+          <label style="flex-direction:row;align-items:center;gap:8px;text-transform:none;font-family:var(--sans);font-size:12px;color:var(--mid)">Modo visual
+            <select id="setting-visual-mode">
+              ${[['mixed','Misto (2D + 3D)'],['2d','2D diagramas'],['2d_animated','2D animado'],['2d_anatomy','2D anatomy (técnico)'],['3d','3D (build123d CAD)']].map(([v,l]) => `<option value="${v}" ${(p.visual_mode || 'mixed') === v ? 'selected' : ''}>${l}</option>`).join('')}
+            </select>
+          </label>
+          <button class="btn" id="btn-save-settings" ${running ? 'disabled' : ''}>Salvar configuração</button>
+        </div>
         <div class="progress" title="${completed}/${taskEntries.length} tarefas concluídas"><div style="width:${pct}%"></div></div>
         <div class="actions">
           <button class="btn primary" id="btn-run" ${running ? 'disabled' : ''}>${running || ['RESEARCHING','SCRIPTING','FACT_CHECKING','STORYBOARDING','ASSET_PLANNING','ASSET_PRODUCTION','SCENE_RENDERING','EDITING','QUALITY_CHECK','PACKAGING'].includes(status) ? 'Em execução…' : 'Executar'}</button>
@@ -368,7 +392,9 @@ function renderDetail(d) {
         <div class="timeline">${taskEntries.length ? taskEntries.map(([name, t]) => `<div class="task"><span class="dot ${esc(t.status)}"></span><span>${esc(name)}${t.error ? ' — ' + esc(t.error.message || '') : ''}</span><span class="dur">${esc(t.status)} · ${esc(formatMs(t.duration_ms))}${t.attempts > 1 ? ' · ' + t.attempts + ' tentativas' : ''}</span></div>`).join('') : '<div class="empty">Sem tarefas ainda.</div>'}</div>
       </section>
       <section class="panel col-4"><h2>Quality gate</h2>${renderQuality(quality)}</section>
-      <section class="panel col-6"><h2>Fontes</h2>${renderSources(d.sources || [])}</section>
+      <section class="panel col-6"><h2>Fontes</h2>${renderSources(d.sources || [])}
+        <h3 style="font-size:17px">Modelos 3D pesquisados</h3>${renderModelCandidates(d.model_candidates || [])}
+      </section>
       <section class="panel col-6"><h2>Fact-check</h2>${renderClaims(d.fact_check)}</section>
       <section class="panel col-8"><h2>Roteiro e cenas</h2>
         ${d.script?.sections?.length ? d.script.sections.map((s, i) => `<div class="claim"><div class="ct"><span>${String(i + 1).padStart(2, '0')} · ${esc(s.title)}</span><span class="pill">${esc(s.role)}</span></div><div>${esc(s.narration)}</div></div>`).join('') : '<div class="empty">Roteiro ainda não gerado.</div>'}
@@ -420,6 +446,14 @@ function bindDetailActions(d, video) {
     catch (error) { toast('Erro: ' + error.message); }
   });
   bind('#btn-delete', () => requestDelete(d));
+  bind('#btn-save-settings', async () => {
+    try {
+      const mode = $('#setting-visual-mode').value;
+      await api('/projects/' + encodeURIComponent(id) + '/settings', { method: 'POST', body: { visual_mode: mode } });
+      toast('Configuração salva: ' + mode + ' — clique Executar para aplicar.');
+      await selectProject(id, false);
+    } catch (error) { toast('Erro ao salvar: ' + error.message); }
+  });
   bind('#btn-watch', () => {
     const dialog = $('#video-dialog');
     $('#dialog-title').textContent = 'Vídeo final — ' + (d.project?.topic || id);
@@ -477,6 +511,7 @@ $('#create-form').addEventListener('submit', async (event) => {
     autonomy: form.get('autonomy'),
     audience: form.get('audience'),
     tone: form.get('tone'),
+    visual_mode: form.get('visual_mode'),
   };
   if (form.get('budget_limit')) payload.budget_limit = Number(form.get('budget_limit'));
   const urls = String(form.get('sources') || '').split(/\n+/).map((x) => x.trim()).filter(Boolean);

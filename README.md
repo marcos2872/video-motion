@@ -14,7 +14,7 @@ tema → pesquisa com fontes → roteiro → fact-check → storyboard → Asset
 | Projeto | O que prova | Vídeo | Quality |
 |---|---|---|---|
 | `projects/demo-phase0` | prova técnica mínima (Fase 0): SVG Anatomy + CAD STEP/GLB + R3F + MP4 | 1080×1920, 30 fps, 8 s | 100/100 |
-| `projects/demo-full` | pipeline editorial completo + Boson TTS (voz masculina pt-BR nativa) + legendas + registry + router/custos | 1080×1920, 30 fps, 49,1 s | 100/100 (24 checks) |
+| `projects/demo-full` | pipeline editorial completo + agente de pesquisa web + Boson TTS (voz masculina pt-BR nativa) + legendas + registry + router/custos | 1080×1920, 30 fps, 52,3 s | 100/100 (24 checks) |
 
 - Vídeo principal: `projects/demo-full/artifacts/delivery/video.mp4`
 - Relatório: `projects/demo-full/artifacts/delivery/report.md`
@@ -71,7 +71,7 @@ Reexecutar um projeto concluído reaproveita todas as tarefas em cache (`task_sk
 
 ## Componentes
 
-- **Pesquisa**: `workers/research` (implementado em `orchestrator/lib/editorial.mjs`) consulta fontes configuradas ou Wikipedia API com allowlist de domínios, salva snapshot e trechos com licença.
+- **Pesquisa**: agente web em `orchestrator/lib/web_research.mjs` (MCP `pi-web-access` com Exa/degoog/DuckDuckGo + `fetch_content`), complementado por múltiplas páginas da Wikipédia; fontes configuradas continuam com allowlist; filtra idioma pt-BR, salva snapshots/licenças e pesquisa candidatos de modelos 3D (Sketchfab com licença/autor).
 - **LLM opcional**: provider OpenAI-compatible configurável por `LLM_BASE_URL`/`LLM_API_KEY`/`LLM_MODEL`; sem provider, roteiro determinístico a partir das fontes.
 - **Fact-check**: verificação determinística de sobreposição com as fontes; afirmação crítica sem suporte bloqueia produção (`WAITING_APPROVAL` ou falha).
 - **Asset Router**: pontuação `0.30 clarity + 0.25 technical_fit + 0.15 reusability + 0.15 render_cost + 0.15 production_time` com restrições obrigatórias (geometria dimensional ⇒ CAD/hybrid; fluxo ⇒ SVG/motion).
@@ -111,5 +111,5 @@ docs/                    arquitetura, operação, licenças, quality gates, vali
 - Backend padrão de persistência/storage é o filesystem do projeto (`state.json`, `asset-library/`); o compose e as migrations Postgres/MinIO/Redis estão presentes e documentados, mas o runtime local validado não os exige nem os exercita.
 - Filas/render distribuídos e workers horizontalmente escaláveis ficam para deployment futuro; render local usa Chromium `--gl=angle` (≈110 ms/frame em 1080×1920).
 - Revisão visual do quality gate é determinística (luminância, safe-area de borda, não-vazio); julgamento estético/semântico fica fora do gate automático.
-- Pesquisa ao vivo depende de rede (Wikipedia API/URLs na allowlist) ou de fontes fornecidas no `input.json`; o pipeline LLM é opcional e não faz parte do caminho offline padrão.
+- Pesquisa ao vivo depende de rede (agente `pi-web-access` / Wikipedia); em indisponibilidade usa-fontes configuradas no `input.json`. Candidatos de modelos 3D do Sketchfab são registrados na pesquisa; download automático requer token/conta. O pipeline LLM é opcional.
 - O primeiro tema mecanismo suporta geração CAD/SVG Anatomy dedicados; temas genéricos usam SVG template + motion graphics.

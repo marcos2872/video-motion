@@ -29,7 +29,7 @@ Ambiente: Linux, Node v22.24.0, npm 10.9.9, Google Chrome 159.0.8154.112 headles
 
 Tema `Como funciona um motor a combustão`, alvo 45 s.
 
-- **Pesquisa real**: Wikipedia API (pt), 2 fontes (`Motor de combustão interna`, `Pistão`), snapshot
+- **Pesquisa real**: agente web (`pi-web-access` MCP: Exa/degoog/DuckDuckGo + fetch) + múltiplas páginas da Wikipédia (pt), 8 fontes com snapshot
   e licença CC BY-SA 4.0.
 - **Roteiro**: 4 seções (hook + 2 explicações + conclusão), 3 claims; provider LLM opcional não
   configurado ⇒ template determinístico sobre as fontes.
@@ -41,14 +41,14 @@ Tema `Como funciona um motor a combustão`, alvo 45 s.
   mantendo o CAD reaproveitado.
 - **Narração**: Boson AI Higgs TTS (`higgs-tts-3.1`, `language=por`) com clipe de referência
   **pt-BR nativo masculino** (`templates/voices/pt-br-masculina.mp3`), `<|prosody:pitch_low|>` e
-  `atempo 1.22` — evita o sotaque estrangeiro dos presets (`louise` etc.). 6 sentenças, 44,72 s de
+  `atempo 1.22` — evita o sotaque estrangeiro dos presets (`louise` etc.). 6 sentenças, 47,91 s de
   áudio; retry automático em 500 transitório (CUDA OOM do provedor) validado; fallback espeak-ng
   testado quando o erro persiste. Custo USD ~$0,0086 por rodada de narração.
 - **Legendas**: 6 sentenças SRT/VTT com timestamps reais por sentença; cobertura 6/6.
 - **Áudio**: narração alinhada + trilha sintética com `sidechaincompress` (ducking), `alimiter`,
-  `loudnorm` (−16 LUFS), duração 49,1 s; mix `mean −18,1 dB`, `peak −1,5 dB`, sem clipping.
-- **Vídeo final**: 1080×1920, 30 fps, 1473 frames (49,1 s), H.264/AAC; render local com
-  `--gl=angle` em ~175 s (≈119 ms/frame). `ffmpeg` decodifica sem erros; transições em crossfade
+  `loudnorm` (−16 LUFS), duração 52,3 s; mix `mean −18,0 dB`, `peak −1,5 dB`, sem clipping.
+- **Vídeo final**: 1080×1920, 30 fps, 1569 frames (52,3 s), H.264/AAC; render local com
+  `--gl=angle` em ~190 s (≈121 ms/frame). `ffmpeg` decodifica sem erros; transições em crossfade
   sem frames pretos.
 - **Quality gate**: 24/24 checks, score 100/100, zero falhas críticas.
 - **Pi Durable**: espelho SQLite real (`Harness`/`defineDoc`/`openNodeSqliteStorage`) grava snapshot

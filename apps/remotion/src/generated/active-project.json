@@ -1,11 +1,12 @@
 {
   "project_id": "demo-full",
   "topic": "Como funciona um motor a combustão",
+  "visual_mode": "mixed",
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "total_frames": 1473,
-  "total_seconds": 49.1,
+  "total_frames": 1569,
+  "total_seconds": 52.3,
   "audio": "assets/demo-full/audio/mix.wav",
   "scenes": [
     {
@@ -17,7 +18,7 @@
       "narration_sentences": [
         "Vamos entender como funciona um motor a combustão em etapas simples."
       ],
-      "duration_frames": 178,
+      "duration_frames": 188,
       "learning_objective": "Apresentar o tema: Como funciona um motor a combustão",
       "visual_strategy": "motion_graphics",
       "assets": [],
@@ -25,6 +26,7 @@
         "kind": "motion_graphics",
         "design": "hook"
       },
+      "motion_2d": false,
       "camera": {},
       "motion": {},
       "overlays": [
@@ -43,12 +45,12 @@
         "constraint": "flow_preferred"
       },
       "narration_start_seconds": 0.45,
-      "narration_end_seconds": 5.37,
+      "narration_end_seconds": 5.698,
       "narration_sentences_timed": [
         {
           "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
           "start_seconds": 0.45,
-          "end_seconds": 5.3696
+          "end_seconds": 5.698
         }
       ],
       "start_frame": 0
@@ -58,11 +60,12 @@
       "scene_id": "scene_002",
       "title": "O princípio",
       "narration_segment_id": "voice_002",
-      "narration_text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "narration_text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
       "narration_sentences": [
-        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica."
+        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+        "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto."
       ],
-      "duration_frames": 305,
+      "duration_frames": 625,
       "learning_objective": "Explicar: Os fundamentos",
       "visual_strategy": "anatomy_isometric",
       "assets": [
@@ -73,6 +76,7 @@
         "generator": "piston_rig",
         "asset_id": "asset_piston_svg"
       },
+      "motion_2d": false,
       "camera": {},
       "motion": {},
       "overlays": [
@@ -84,8 +88,8 @@
           "type": "bullets",
           "items": [
             "Energia",
-            "Proveniente",
-            "Transforma"
+            "Transforma",
+            "Combustão"
           ]
         },
         {
@@ -96,7 +100,8 @@
       "transition_in": "dissolve",
       "transition_out": "dissolve",
       "fact_claim_ids": [
-        "claim_001"
+        "claim_001",
+        "claim_002"
       ],
       "section_id": "sec_002",
       "router_decision": {
@@ -104,29 +109,33 @@
         "score": 0.838,
         "constraint": "components_preferred"
       },
-      "narration_start_seconds": 6.383,
-      "narration_end_seconds": 15.534,
+      "narration_start_seconds": 6.717,
+      "narration_end_seconds": 26.542,
       "narration_sentences_timed": [
         {
           "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
-          "start_seconds": 6.3833,
-          "end_seconds": 15.5341
+          "start_seconds": 6.7167,
+          "end_seconds": 16.2076
+        },
+        {
+          "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
+          "start_seconds": 16.3676,
+          "end_seconds": 26.5419
         }
       ],
       "svgAsset": "assets/demo-full/svg/piston_rig.svg",
-      "start_frame": 178
+      "start_frame": 188
     },
     {
       "schema_version": "1.0",
       "scene_id": "scene_003",
       "title": "Como as partes trabalham",
       "narration_segment_id": "voice_003",
-      "narration_text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases. A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "narration_text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
       "narration_sentences": [
-        "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
-        "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura."
+        "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos."
       ],
-      "duration_frames": 658,
+      "duration_frames": 416,
       "learning_objective": "Explicar: Na prática",
       "visual_strategy": "cad_3d",
       "assets": [
@@ -137,6 +146,7 @@
         "generator": "piston_rig",
         "asset_id": "asset_piston_rig"
       },
+      "motion_2d": false,
       "camera": {
         "type": "orbit",
         "start": [
@@ -153,7 +163,7 @@
       "motion": {
         "schema_version": "1.0",
         "motion_id": "piston-cycle-v1",
-        "duration_frames": 658,
+        "duration_frames": 416,
         "fps": 30,
         "components": {
           "crankshaft": {
@@ -205,9 +215,9 @@
         {
           "type": "bullets",
           "items": [
-            "Processo",
-            "Termodinâmicos",
-            "Temperatura"
+            "Motor",
+            "Explosão",
+            "Interna"
           ]
         },
         {
@@ -218,7 +228,6 @@
       "transition_in": "dissolve",
       "transition_out": "dissolve",
       "fact_claim_ids": [
-        "claim_002",
         "claim_003"
       ],
       "section_id": "sec_003",
@@ -227,22 +236,17 @@
         "score": 0.751,
         "constraint": "mandatory_geometry"
       },
-      "narration_start_seconds": 16.55,
-      "narration_end_seconds": 37.482,
+      "narration_start_seconds": 27.55,
+      "narration_end_seconds": 40.405,
       "narration_sentences_timed": [
         {
-          "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
-          "start_seconds": 16.55,
-          "end_seconds": 26.335
-        },
-        {
-          "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
-          "start_seconds": 26.495,
-          "end_seconds": 37.4819
+          "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+          "start_seconds": 27.55,
+          "end_seconds": 40.405
         }
       ],
       "cadAsset": "assets/demo-full/cad/piston_rig.glb",
-      "start_frame": 483
+      "start_frame": 813
     },
     {
       "schema_version": "1.0",
@@ -254,7 +258,7 @@
         "Agora você já pode explicar o princípio por trás do tema.",
         "Revise os pontos principais e note como cada etapa se conecta."
       ],
-      "duration_frames": 332,
+      "duration_frames": 340,
       "learning_objective": "Consolidar os pontos principais",
       "visual_strategy": "motion_graphics",
       "assets": [],
@@ -262,6 +266,7 @@
         "kind": "motion_graphics",
         "design": "outro"
       },
+      "motion_2d": false,
       "camera": {},
       "motion": {},
       "overlays": [
@@ -272,9 +277,9 @@
         {
           "type": "bullets",
           "items": [
-            "Processo",
-            "Energia",
-            "Termodinâmicos"
+            "Motor",
+            "Combustão",
+            "Interna"
           ]
         }
       ],
@@ -287,21 +292,21 @@
         "score": 0.879,
         "constraint": "flow_preferred"
       },
-      "narration_start_seconds": 38.483,
-      "narration_end_seconds": 48.521,
+      "narration_start_seconds": 41.417,
+      "narration_end_seconds": 51.72,
       "narration_sentences_timed": [
         {
           "text": "Agora você já pode explicar o princípio por trás do tema.",
-          "start_seconds": 38.4833,
-          "end_seconds": 43.1155
+          "start_seconds": 41.4167,
+          "end_seconds": 46.302
         },
         {
           "text": "Revise os pontos principais e note como cada etapa se conecta.",
-          "start_seconds": 43.2755,
-          "end_seconds": 48.521
+          "start_seconds": 46.462,
+          "end_seconds": 51.7197
         }
       ],
-      "start_frame": 1141
+      "start_frame": 1229
     }
   ],
   "captions": [
@@ -310,42 +315,42 @@
       "scene_id": "scene_001",
       "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
       "start_seconds": 0.45,
-      "end_seconds": 5.3696
+      "end_seconds": 5.698
     },
     {
       "index": 1,
       "scene_id": "scene_002",
       "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
-      "start_seconds": 6.3833,
-      "end_seconds": 15.5341
+      "start_seconds": 6.7167,
+      "end_seconds": 16.2076
     },
     {
       "index": 2,
-      "scene_id": "scene_003",
-      "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
-      "start_seconds": 16.55,
-      "end_seconds": 26.335
+      "scene_id": "scene_002",
+      "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
+      "start_seconds": 16.3676,
+      "end_seconds": 26.5419
     },
     {
       "index": 3,
       "scene_id": "scene_003",
-      "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
-      "start_seconds": 26.495,
-      "end_seconds": 37.4819
+      "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+      "start_seconds": 27.55,
+      "end_seconds": 40.405
     },
     {
       "index": 4,
       "scene_id": "scene_004",
       "text": "Agora você já pode explicar o princípio por trás do tema.",
-      "start_seconds": 38.4833,
-      "end_seconds": 43.1155
+      "start_seconds": 41.4167,
+      "end_seconds": 46.302
     },
     {
       "index": 5,
       "scene_id": "scene_004",
       "text": "Revise os pontos principais e note como cada etapa se conecta.",
-      "start_seconds": 43.2755,
-      "end_seconds": 48.521
+      "start_seconds": 46.462,
+      "end_seconds": 51.7197
     }
   ]
 }

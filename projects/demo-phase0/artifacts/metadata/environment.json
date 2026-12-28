@@ -14,7 +14,7 @@
   },
   "containers": {
     "cad_worker_image": "video-motion/cad-worker:phase0",
-    "cad_worker_image_id": "060cc0e65ff4c0236f757e8ca455b10af5f2b38ddb889de489365df4a99615eb"
+    "cad_worker_image_id": "112e42f06aca49593c370d9bf62fbf2ed1e79e195a006d05183307ad7a73c9b7"
   },
   "anatomy_skill": {
     "path": "skills/anatomy",

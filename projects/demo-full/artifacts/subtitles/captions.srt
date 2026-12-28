@@ -1,36 +1,36 @@
 1
-00:00:00,450 --> 00:00:05,370
+00:00:00,450 --> 00:00:05,698
 Vamos entender como funciona um motor a
 combustão em etapas simples.
 
 2
-00:00:06,383 --> 00:00:15,534
+00:00:06,717 --> 00:00:16,208
 Motor de combustão interna é uma máquina
 térmica que transforma a energia
 proveniente de uma reação química em
 energia mecânica.
 
 3
-00:00:16,550 --> 00:00:26,335
-O processo de conversão dá-se através de
-ciclos termodinâmicos que envolvem
-expansão, compressão e mudança de
-temperatura dos gases.
+00:00:16,368 --> 00:00:26,542
+O motor a combustão é uma central de
+energia que transforma a queima do
+combustível em movimento, repetindo esse
+processo milhares de vezes por minuto.
 
 4
-00:00:26,495 --> 00:00:37,482
-A sua criação se dá durante o processo da
-Revolução Industrial no século XVIII,
-período em que ocorrem as transições e a
-introdução dos novos processos de
-manufatura.
+00:00:27,550 --> 00:00:40,405
+O motor que normalmente equipa os
+automóveis movidos a gasolina é o motor de
+combustão interna, também chamado de motor
+de explosão interna ou motor a explosão de
+quatro tempos.
 
 5
-00:00:38,483 --> 00:00:43,116
+00:00:41,417 --> 00:00:46,302
 Agora você já pode explicar o princípio
 por trás do tema.
 
 6
-00:00:43,276 --> 00:00:48,521
+00:00:46,462 --> 00:00:51,720
 Revise os pontos principais e note como
 cada etapa se conecta.

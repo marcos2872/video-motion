@@ -14,15 +14,15 @@
     "speed_wpm": null
   },
   "fallback_reason": null,
-  "total_chars": 613,
+  "total_chars": 643,
   "total_sentences": 6,
-  "total_duration_seconds": 44.72,
-  "estimated_cost": 0.008582000000000001,
+  "total_duration_seconds": 47.911,
+  "estimated_cost": 0.009002,
   "cost_currency": "USD",
   "usage": {
     "requests": 6,
-    "input_chars": 613,
-    "audio_bytes": 2147036
+    "input_chars": 643,
+    "audio_bytes": 2300210
   },
-  "createdAt": "2026-12-28T15:04:12.136Z"
+  "createdAt": "2026-12-28T16:34:15.174Z"
 }

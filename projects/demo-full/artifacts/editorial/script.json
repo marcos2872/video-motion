@@ -5,7 +5,7 @@
   "language": "pt-BR",
   "fps": 30,
   "target_duration_seconds": 45,
-  "estimated_duration_seconds": 44.15,
+  "estimated_duration_seconds": 47.56,
   "generated_by": {
     "provider": "offline_template",
     "model": null,
@@ -31,36 +31,36 @@
       "id": "sec_002",
       "role": "explanation",
       "title": "O princípio",
-      "narration": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "narration": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
       "on_screen_text": "Os fundamentos",
       "bullets": [
         "Energia",
-        "Proveniente",
-        "Transforma"
+        "Transforma",
+        "Combustão"
       ],
       "pronunciations": [],
       "claim_ids": [
-        "claim_001"
+        "claim_001",
+        "claim_002"
       ],
-      "estimated_duration_seconds": 8.91
+      "estimated_duration_seconds": 19.55
     },
     {
       "id": "sec_003",
       "role": "explanation",
       "title": "Como as partes trabalham",
-      "narration": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases. A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "narration": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
       "on_screen_text": "Na prática",
       "bullets": [
-        "Processo",
-        "Termodinâmicos",
-        "Temperatura"
+        "Motor",
+        "Explosão",
+        "Interna"
       ],
       "pronunciations": [],
       "claim_ids": [
-        "claim_002",
         "claim_003"
       ],
-      "estimated_duration_seconds": 20.4
+      "estimated_duration_seconds": 13.17
     },
     {
       "id": "sec_004",
@@ -69,9 +69,9 @@
       "narration": "Agora você já pode explicar o princípio por trás do tema. Revise os pontos principais e note como cada etapa se conecta.",
       "on_screen_text": "Pontos principais",
       "bullets": [
-        "Processo",
-        "Energia",
-        "Termodinâmicos"
+        "Motor",
+        "Combustão",
+        "Interna"
       ],
       "pronunciations": [],
       "claim_ids": [],
@@ -104,21 +104,21 @@
     },
     {
       "claim_id": "claim_002",
-      "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+      "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
       "status": "supported",
       "confidence": 0.9,
       "critical": true,
       "sources": [
         {
-          "source_id": "src_001",
-          "title": "Motor de combustão interna",
-          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
-          "author_or_org": "Wikipédia",
+          "source_id": "src_005",
+          "title": "como funciona um motor a combustão",
+          "url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
+          "author_or_org": "www.fisicar.com.br",
           "accessed_at": "2026-12-28",
           "license": {
-            "type": "CC BY-SA 4.0",
-            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
-            "commercial_use_allowed": true,
+            "type": "reference",
+            "source_url": "https://www.fisicar.com.br/post/como-funciona-um-motor-a-combust%C3%A3o",
+            "commercial_use_allowed": false,
             "attribution_required": true
           }
         }
@@ -127,21 +127,21 @@
     },
     {
       "claim_id": "claim_003",
-      "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
       "status": "supported",
       "confidence": 0.9,
       "critical": true,
       "sources": [
         {
-          "source_id": "src_001",
-          "title": "Motor de combustão interna",
-          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
-          "author_or_org": "Wikipédia",
+          "source_id": "src_004",
+          "title": "funcionamento motor combustao interna",
+          "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+          "author_or_org": "mundoeducacao.uol.com.br",
           "accessed_at": "2026-12-28",
           "license": {
-            "type": "CC BY-SA 4.0",
-            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
-            "commercial_use_allowed": true,
+            "type": "reference",
+            "source_url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+            "commercial_use_allowed": false,
             "attribution_required": true
           }
         }

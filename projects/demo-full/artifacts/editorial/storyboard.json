@@ -17,6 +17,7 @@
         "kind": "motion_graphics",
         "design": "hook"
       },
+      "motion_2d": false,
       "camera": {},
       "motion": {},
       "overlays": [
@@ -40,11 +41,12 @@
       "scene_id": "scene_002",
       "title": "O princípio",
       "narration_segment_id": "voice_002",
-      "narration_text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "narration_text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
       "narration_sentences": [
-        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica."
+        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+        "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto."
       ],
-      "duration_frames": 267,
+      "duration_frames": 587,
       "learning_objective": "Explicar: Os fundamentos",
       "visual_strategy": "anatomy_isometric",
       "assets": [
@@ -55,6 +57,7 @@
         "generator": "piston_rig",
         "asset_id": "asset_piston_svg"
       },
+      "motion_2d": false,
       "camera": {},
       "motion": {},
       "overlays": [
@@ -66,8 +69,8 @@
           "type": "bullets",
           "items": [
             "Energia",
-            "Proveniente",
-            "Transforma"
+            "Transforma",
+            "Combustão"
           ]
         },
         {
@@ -78,7 +81,8 @@
       "transition_in": "dissolve",
       "transition_out": "dissolve",
       "fact_claim_ids": [
-        "claim_001"
+        "claim_001",
+        "claim_002"
       ],
       "section_id": "sec_002",
       "router_decision": {
@@ -92,12 +96,11 @@
       "scene_id": "scene_003",
       "title": "Como as partes trabalham",
       "narration_segment_id": "voice_003",
-      "narration_text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases. A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "narration_text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
       "narration_sentences": [
-        "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
-        "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura."
+        "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos."
       ],
-      "duration_frames": 612,
+      "duration_frames": 395,
       "learning_objective": "Explicar: Na prática",
       "visual_strategy": "cad_3d",
       "assets": [
@@ -108,6 +111,7 @@
         "generator": "piston_rig",
         "asset_id": "asset_piston_rig"
       },
+      "motion_2d": false,
       "camera": {
         "type": "orbit",
         "start": [
@@ -124,7 +128,7 @@
       "motion": {
         "schema_version": "1.0",
         "motion_id": "piston-cycle-v1",
-        "duration_frames": 612,
+        "duration_frames": 395,
         "fps": 30,
         "components": {
           "crankshaft": {
@@ -176,9 +180,9 @@
         {
           "type": "bullets",
           "items": [
-            "Processo",
-            "Termodinâmicos",
-            "Temperatura"
+            "Motor",
+            "Explosão",
+            "Interna"
           ]
         },
         {
@@ -189,7 +193,6 @@
       "transition_in": "dissolve",
       "transition_out": "dissolve",
       "fact_claim_ids": [
-        "claim_002",
         "claim_003"
       ],
       "section_id": "sec_003",
@@ -217,6 +220,7 @@
         "kind": "motion_graphics",
         "design": "outro"
       },
+      "motion_2d": false,
       "camera": {},
       "motion": {},
       "overlays": [
@@ -227,9 +231,9 @@
         {
           "type": "bullets",
           "items": [
-            "Processo",
-            "Energia",
-            "Termodinâmicos"
+            "Motor",
+            "Combustão",
+            "Interna"
           ]
         }
       ],
@@ -326,5 +330,7 @@
       "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
     }
   ],
-  "mechanism": true
+  "mechanism": true,
+  "visual_kind": "piston",
+  "visual_mode": "mixed"
 }

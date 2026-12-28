@@ -11,7 +11,7 @@ ProjectSpec + input.json + CADSpec default
    v
 run-project.mjs  (checkpoint JSON + espelho Pi Durable SQLite)
    |
-   +-- research_project        fetch/allowlist → fontes + snapshots
+   +-- research_project        agente web (pi-web-access MCP) + Wikipédia multi-página + candidatos 3D (Sketchfab) + snapshots
    +-- draft_script            LLM opcional ou template determinístico sobre fontes
    +-- fact_check_script       claims supported/partially/unsupported; crítico sem suporte bloqueia/aguarda aprovação
    +-- create_storyboard       seções → cenas + Asset Router (score + restrições obrigatórias)

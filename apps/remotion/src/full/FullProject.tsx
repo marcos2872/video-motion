@@ -29,6 +29,7 @@ type Scene = {
   asset_plan?: { kind?: string; design?: string };
   overlays?: Overlay[];
   motion?: Record<string, unknown>;
+  motion_2d?: boolean;
   svgAsset?: string;
   cadAsset?: string;
   narration_text?: string;
@@ -36,6 +37,7 @@ type Scene = {
 type ProjectFile = {
   project_id: string;
   topic: string;
+  visual_mode?: string;
   width: number;
   height: number;
   fps: number;
@@ -154,15 +156,45 @@ const SvgScene: React.FC<{ scene: Scene; index: number; total: number; extend?: 
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const intro = spring({ frame, fps, config: { damping: 200 }, durationInFrames: 22 });
-  const zoom = interpolate(frame, [0, scene.duration_frames - 1], [1, 1.04]);
+  const animated = Boolean(scene.motion_2d) || project.visual_mode === "2d_animated";
+  const progress = scene.duration_frames > 1 ? Math.min(1, frame / (scene.duration_frames - 1)) : 1;
+  const zoom = animated
+    ? 1.02 + progress * 0.09 + Math.sin(progress * Math.PI * 2) * 0.015
+    : interpolate(frame, [0, scene.duration_frames - 1], [1, 1.04]);
+  const drift = animated ? Math.sin(progress * Math.PI * 2) * 16 : 0;
   const bullets = scene.overlays?.find((o) => o.type === "bullets")?.items || [];
   const source = scene.overlays?.find((o) => o.type === "source")?.text;
   const isAnatomy = scene.visual_strategy === "anatomy_isometric";
+  const label = animated ? "2D ANIMADO / SVG" : isAnatomy ? "ANATOMY / SVG" : "DIAGRAMA / SVG";
   return (
     <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, padding: "88px 68px 260px", ...fadeStyle(frame, scene.duration_frames, "dissolve", extend) }}>
       <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 44%, #162033 0%, #0B0F17 68%)" }} />
+      {animated ? (
+        <div style={{ position: "absolute", inset: 0, overflow: "hidden", opacity: 0.55 }}>
+          {[0, 1, 2].map((i) => {
+            const size = 520 + i * 240;
+            return (
+              <div
+                key={i}
+                style={{
+                  position: "absolute",
+                  left: "50%",
+                  top: "48%",
+                  width: size,
+                  height: size,
+                  marginLeft: -size / 2,
+                  marginTop: -size / 2,
+                  borderRadius: "50%",
+                  border: `2px dashed ${i === 1 ? theme.accent : theme.line}`,
+                  transform: `rotate(${(progress * 360 * (i % 2 ? -1 : 1) * 0.35).toFixed(1)}deg)`,
+                }}
+              />
+            );
+          })}
+        </div>
+      ) : null}
       <SceneChrome
-        eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · ${isAnatomy ? "ANATOMY / SVG" : "DIAGRAMA / SVG"}`}
+        eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · ${label}`}
         title={scene.title}
         subtitle={(scene.overlays?.find((o) => o.type === "title")?.text || "").slice(0, 110)}
         frame={frame}
@@ -177,25 +209,28 @@ const SvgScene: React.FC<{ scene: Scene; index: number; total: number; extend?: 
           overflow: "hidden",
           background: theme.card,
           boxShadow: `0 0 0 2px ${theme.line}, 0 30px 70px rgba(0,0,0,.45)`,
-          transform: `scale(${0.95 + 0.05 * intro})`,
+          transform: `translateX(${drift.toFixed(1)}px) scale(${0.95 + 0.05 * intro})`,
           opacity: intro,
         }}
       >
         <div style={{ display: "flex", justifyContent: "space-between", padding: "22px 30px", borderBottom: `1px solid ${theme.line}`, fontFamily: "ui-monospace, Menlo, monospace", fontSize: 24 }}>
           <span style={{ color: theme.mid }}>{scene.svgAsset?.split("/").pop()?.toUpperCase()}</span>
-          <span style={{ color: theme.accent }}>SVG VALIDADO</span>
+          <span style={{ color: theme.accent }}>{animated ? "2D ANIMADO · SVG VALIDADO" : "SVG VALIDADO"}</span>
         </div>
         <div style={{ padding: 12, background: "#0B0F17" }}>
           <Img src={staticFile(scene.svgAsset || "")} style={{ width: "100%", height: "auto", display: "block", transform: `scale(${zoom})` }} />
         </div>
       </div>
       <div style={{ position: "relative", marginTop: 28, display: "flex", gap: 18, flexWrap: "wrap" }}>
-        {bullets.slice(0, 3).map((b, i) => (
-          <div key={i} style={{ padding: "16px 22px", border: `2px solid ${theme.line}`, borderRadius: 18, background: theme.card, fontSize: 28, color: theme.ink }}>
-            <span style={{ color: theme.accent, fontFamily: "ui-monospace, Menlo, monospace", marginRight: 12 }}>{String(i + 1).padStart(2, "0")}</span>
-            {b}
-          </div>
-        ))}
+        {bullets.slice(0, 3).map((b, i) => {
+          const bIn = animated ? spring({ frame: Math.max(0, frame - i * 7), fps, config: { damping: 200 }, durationInFrames: 18 }) : 1;
+          return (
+            <div key={i} style={{ padding: "16px 22px", border: `2px solid ${theme.line}`, borderRadius: 18, background: theme.card, fontSize: 28, color: theme.ink, opacity: bIn, transform: `translateY(${(1 - bIn) * 26}px)` }}>
+              <span style={{ color: theme.accent, fontFamily: "ui-monospace, Menlo, monospace", marginRight: 12 }}>{String(i + 1).padStart(2, "0")}</span>
+              {b}
+            </div>
+          );
+        })}
       </div>
       {source ? <div style={{ position: "relative", marginTop: 18, fontSize: 22, color: theme.dim, fontFamily: "ui-monospace, Menlo, monospace" }}>FONTE · {source}</div> : null}
     </AbsoluteFill>
@@ -207,8 +242,10 @@ const PLANE_Z = 60 * MM;
 const TARGET = new THREE.Vector3(0, 0.055, -0.095);
 
 type MotionSpec = {
+  motion_id?: string;
   components?: {
     crankshaft?: { start_degrees?: number; end_degrees?: number };
+    rotor?: { start_degrees?: number; end_degrees?: number };
     piston?: { parameters?: { crank_radius_mm?: number; rod_length_mm?: number } };
   };
 };
@@ -239,21 +276,38 @@ function useGlb(url: string): THREE.Group | null {
   return scene;
 }
 
-const CameraRig: React.FC<{ progress: number }> = ({ progress }) => {
+const CameraRig: React.FC<{
+  progress: number;
+  target: THREE.Vector3;
+  radiusStart: number;
+  radiusEnd: number;
+  heightStart: number;
+  heightEnd: number;
+  angleStart: number;
+  angleEnd: number;
+}> = ({ progress, target, radiusStart, radiusEnd, heightStart, heightEnd, angleStart, angleEnd }) => {
   const { camera } = useThree();
   useLayoutEffect(() => {
-    const angle = interpolate(progress, [0, 1], [0.62, 0.44]);
-    const radius = interpolate(progress, [0, 1], [0.86, 0.76]);
-    const height = interpolate(progress, [0, 1], [0.36, 0.33]);
-    camera.position.set(Math.cos(angle) * radius, height, -0.095 + Math.sin(angle) * radius);
-    camera.lookAt(TARGET);
+    const angle = interpolate(progress, [0, 1], [angleStart, angleEnd]);
+    const radius = interpolate(progress, [0, 1], [radiusStart, radiusEnd]);
+    const height = interpolate(progress, [0, 1], [heightStart, heightEnd]);
+    camera.position.set(Math.cos(angle) * radius, height, target.z + Math.sin(angle) * radius);
+    camera.lookAt(target);
     camera.updateProjectionMatrix();
-  }, [camera, progress]);
+  }, [camera, progress, target, radiusStart, radiusEnd, heightStart, heightEnd, angleStart, angleEnd]);
   return null;
 };
 
-const Rig: React.FC<{ scene: THREE.Group; angleRad: number; crankRadius: number; rodLength: number }> = ({ scene, angleRad, crankRadius, rodLength }) => {
+const Rig: React.FC<{ scene: THREE.Group; angleRad: number; crankRadius: number; rodLength: number; mode: "piston" | "brushless" }> = ({ scene, angleRad, crankRadius, rodLength, mode }) => {
   useLayoutEffect(() => {
+    if (mode === "brushless") {
+      for (const name of ["rotor", "magnets", "shaft"]) {
+        const node = scene.getObjectByName(name);
+        if (node) node.rotation.set(0, 0, angleRad);
+      }
+      scene.updateMatrixWorld(true);
+      return;
+    }
     const kin = sliderCrank({ thetaRad: angleRad, crankRadiusMm: crankRadius, rodLengthMm: rodLength });
     const crank = scene.getObjectByName("crankshaft");
     const rod = scene.getObjectByName("connecting_rod");
@@ -262,32 +316,49 @@ const Rig: React.FC<{ scene: THREE.Group; angleRad: number; crankRadius: number;
     if (rod) { rod.position.set(kin.crankPin.x * MM, kin.crankPin.y * MM, PLANE_Z); rod.rotation.set(0, 0, kin.rodAngleRad); }
     if (piston) { piston.position.set(0, kin.pistonPin.y * MM, PLANE_Z); piston.rotation.set(0, 0, 0); }
     scene.updateMatrixWorld(true);
-  }, [scene, angleRad, crankRadius, rodLength]);
+  }, [scene, angleRad, crankRadius, rodLength, mode]);
   return <primitive object={scene} />;
 };
+
+const BRUSHLESS_TARGET = new THREE.Vector3(0, 0, 0);
 
 const CadScene: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const frame = useCurrentFrame();
   const sceneGlb = useGlb(scene.cadAsset || "");
   const motion = (scene.motion || {}) as MotionSpec;
+  const isBrushless = motion.motion_id === "brushless-rotor-v1";
   const crankSpec = motion.components?.crankshaft || {};
+  const rotorSpec = motion.components?.rotor || {};
   const params = motion.components?.piston?.parameters || {};
   const crankRadius = params.crank_radius_mm ?? 40;
   const rodLength = params.rod_length_mm ?? 140;
-  const startDeg = crankSpec.start_degrees ?? 0;
-  const endDeg = crankSpec.end_degrees ?? 720;
+  const startDeg = isBrushless ? rotorSpec.start_degrees ?? 0 : crankSpec.start_degrees ?? 0;
+  const endDeg = isBrushless ? rotorSpec.end_degrees ?? 720 : crankSpec.end_degrees ?? 720;
   const progress = scene.duration_frames > 1 ? Math.min(1, frame / (scene.duration_frames - 1)) : 1;
   const angleDeg = interpolate(progress, [0, 1], [startDeg, endDeg]);
   const angleRad = degreesToRadians(angleDeg);
-  const kin = sliderCrank({ thetaRad: angleRad, crankRadiusMm: crankRadius, rodLengthMm: rodLength });
+  const kin = isBrushless ? null : sliderCrank({ thetaRad: angleRad, crankRadiusMm: crankRadius, rodLengthMm: rodLength });
   const fade = interpolate(frame, [0, 14], [0, 1], { extrapolateRight: "clamp" });
+  const labels = isBrushless
+    ? [
+        ["Rotor", `${angleDeg.toFixed(0)}° (Z)`],
+        ["Ímãs", "8 polos N/S"],
+        ["Estator", "12 bobinas 3φ"],
+        ["Eixo", "rotação em Z"],
+      ]
+    : [
+        ["Virabrequim", `${angleDeg.toFixed(0)}° (Z)`],
+        ["Pistão", `${kin?.pistonPin.y.toFixed(1)} mm em Y`],
+        ["Curso a partir do TDC", `${kin?.pistonStrokeMm.toFixed(1)} mm`],
+        ["Biela", `${((kin?.rodAngleRad ?? 0) * 180 / Math.PI).toFixed(1)}°`],
+      ];
   return (
     <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, ...fadeStyle(frame, scene.duration_frames, "dissolve", extend) }}>
       <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 44%, #162033 0%, #0B0F17 68%)" }} />
       <SceneChrome
-        eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · BUILD123D → GLB → R3F`}
+        eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · ${isBrushless ? "3D MOTOR BRUSHLESS" : "BUILD123D → GLB → R3F"}`}
         title={scene.title}
-        subtitle="Geometria CAD em milímetros animada por frame com slider_crank."
+        subtitle={isBrushless ? "Geometria 3D build123d/OpenCascade com rotor e ímãs girando por frame." : "Geometria CAD em milímetros animada por frame com slider_crank."}
         frame={frame}
         durationInFrames={scene.duration_frames}
         fadeIn
@@ -297,33 +368,108 @@ const CadScene: React.FC<{ scene: Scene; index: number; total: number; extend?: 
           <ThreeCanvas
             width={1080}
             height={1160}
-            camera={{ fov: 34, near: 0.01, far: 20, position: [0.55, 0.36, 0.42] }}
+            camera={{ fov: 34, near: 0.01, far: 20, position: isBrushless ? [0.2, 0.14, 0.18] : [0.55, 0.36, 0.42] }}
             style={{ width: 1080, height: 1160, background: "transparent" }}
             gl={{ antialias: true, alpha: true, preserveDrawingBuffer: true }}
           >
-            <CameraRig progress={progress} />
+            <CameraRig
+              progress={progress}
+              target={isBrushless ? BRUSHLESS_TARGET : TARGET}
+              radiusStart={isBrushless ? 0.24 : 0.86}
+              radiusEnd={isBrushless ? 0.19 : 0.76}
+              heightStart={isBrushless ? 0.14 : 0.36}
+              heightEnd={isBrushless ? 0.11 : 0.33}
+              angleStart={isBrushless ? 0.82 : 0.62}
+              angleEnd={isBrushless ? 0.62 : 0.44}
+            />
             <ambientLight intensity={1.3} />
             <directionalLight position={[2.4, 3.2, 2.2]} intensity={2.8} color="#fff4e2" />
             <directionalLight position={[-2.0, 1.2, -1.6]} intensity={0.9} color="#7fb2ff" />
             <directionalLight position={[0.5, -1.5, 1.2]} intensity={0.5} color="#ffb454" />
-            <Rig scene={sceneGlb} angleRad={angleRad} crankRadius={crankRadius} rodLength={rodLength} />
+            <Rig scene={sceneGlb} angleRad={angleRad} crankRadius={crankRadius} rodLength={rodLength} mode={isBrushless ? "brushless" : "piston"} />
           </ThreeCanvas>
         ) : null}
       </AbsoluteFill>
       <div style={{ position: "absolute", left: 72, right: 72, bottom: 310, opacity: fade }}>
         <div style={{ border: `2px solid ${theme.line}`, background: "rgba(17,23,34,.92)", borderRadius: 24, padding: "22px 28px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px 24px" }}>
-          {[
-            ["Virabrequim", `${angleDeg.toFixed(0)}° (Z)`],
-            ["Pistão", `${kin.pistonPin.y.toFixed(1)} mm em Y`],
-            ["Curso a partir do TDC", `${kin.pistonStrokeMm.toFixed(1)} mm`],
-            ["Biela", `${(kin.rodAngleRad * 180 / Math.PI).toFixed(1)}°`],
-          ].map(([label, value]) => (
+          {labels.map(([label, value]) => (
             <div key={label} style={{ display: "flex", justifyContent: "space-between", fontFamily: "ui-monospace, Menlo, monospace", fontSize: 24 }}>
               <span style={{ color: theme.dim }}>{label.toUpperCase()}</span>
               <span style={{ color: theme.ink }}>{value}</span>
             </div>
           ))}
         </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const Procedural3DScene: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
+  const frame = useCurrentFrame();
+  const progress = scene.duration_frames > 1 ? Math.min(1, frame / (scene.duration_frames - 1)) : 1;
+  const bullets = scene.overlays?.find((o) => o.type === "bullets")?.items || [];
+  const source = scene.overlays?.find((o) => o.type === "source")?.text;
+  const fade = interpolate(frame, [0, 14], [0, 1], { extrapolateRight: "clamp" });
+  const progressAngle = progress * Math.PI * 2;
+  const pulse = 1 + Math.sin(progress * Math.PI * 4) * 0.05;
+  return (
+    <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, ...fadeStyle(frame, scene.duration_frames, "dissolve", extend) }}>
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 44%, #162033 0%, #0B0F17 68%)" }} />
+      <SceneChrome
+        eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · 3D PROCEDURAL / THREE.JS`}
+        title={scene.title}
+        subtitle="Visualização 3D gerada a partir dos conceitos da pesquisa e do roteiro."
+        frame={frame}
+        durationInFrames={scene.duration_frames}
+        fadeIn
+      />
+      <AbsoluteFill style={{ top: 330, bottom: 430, left: 70, right: 70 }}>
+        <ThreeCanvas
+          width={940}
+          height={1160}
+          camera={{ fov: 38, near: 0.01, far: 20, position: [0, 0.22, 1.65] }}
+          style={{ width: 940, height: 1160, background: "transparent" }}
+          gl={{ antialias: true, alpha: true, preserveDrawingBuffer: true }}
+        >
+          <ambientLight intensity={1.1} />
+          <directionalLight position={[2.4, 3.2, 2.2]} intensity={2.6} color="#fff4e2" />
+          <directionalLight position={[-2.0, 1.2, -1.6]} intensity={1.1} color="#7fb2ff" />
+          <group rotation={[0.22, progressAngle, 0.08]}>
+            <mesh scale={pulse}>
+              <icosahedronGeometry args={[0.21, 1]} />
+              <meshStandardMaterial color="#FFB454" roughness={0.28} metalness={0.5} />
+            </mesh>
+            <mesh rotation={[Math.PI / 2, 0, progressAngle]}>
+              <torusGeometry args={[0.34, 0.012, 16, 96]} />
+              <meshStandardMaterial color="#7fb2ff" emissive="#1b3b66" roughness={0.3} metalness={0.6} />
+            </mesh>
+            <mesh rotation={[0, Math.PI / 2, -progressAngle * 0.8]}>
+              <torusGeometry args={[0.43, 0.008, 12, 96]} />
+              <meshStandardMaterial color="#9be0a8" emissive="#153d2c" roughness={0.35} metalness={0.4} />
+            </mesh>
+            {[0, 1, 2, 3].map((i) => {
+              const a = progressAngle * (i % 2 ? -0.8 : 1) + (i * Math.PI) / 2;
+              const radius = 0.34 + (i % 2) * 0.09;
+              return (
+                <mesh key={i} position={[Math.cos(a) * radius, Math.sin(a * 0.8) * 0.12, Math.sin(a) * radius]}>
+                  <sphereGeometry args={[0.032, 20, 20]} />
+                  <meshStandardMaterial color={i % 2 ? "#9be0a8" : "#7fb2ff"} roughness={0.25} metalness={0.4} />
+                </mesh>
+              );
+            })}
+          </group>
+        </ThreeCanvas>
+      </AbsoluteFill>
+      <div style={{ position: "absolute", left: 72, right: 72, bottom: 280, opacity: fade }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 14 }}>
+          {bullets.slice(0, 4).map((b, i) => (
+            <div key={i} style={{ padding: "14px 20px", border: `2px solid ${i === 0 ? theme.accent : theme.line}`, borderRadius: 18, background: i === 0 ? theme.accentSoft : "rgba(17,23,34,.92)", fontSize: 25, color: theme.ink }}>
+              <span style={{ color: theme.accent, fontFamily: "ui-monospace, Menlo, monospace", marginRight: 10 }}>{String(i + 1).padStart(2, "0")}</span>
+              {b}
+            </div>
+          ))}
+        </div>
+        {source ? <div style={{ marginTop: 16, fontSize: 20, color: theme.dim, fontFamily: "ui-monospace, Menlo, monospace" }}>FONTE · {source}</div> : null}
       </div>
     </AbsoluteFill>
   );
@@ -395,6 +541,7 @@ const CaptionOverlay: React.FC = () => {
 
 const SceneRenderer: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const kind = scene.asset_plan?.kind || "";
+  if (scene.visual_strategy === "procedural_webgl" || kind === "procedural_3d") return <Procedural3DScene scene={scene} index={index} total={total} extend={extend} />;
   if (scene.visual_strategy === "cad_3d" || kind === "cad") return <CadScene scene={scene} index={index} total={total} extend={extend} />;
   if (scene.svgAsset && (kind === "anatomy" || kind === "svg_template" || scene.visual_strategy === "anatomy_isometric" || scene.visual_strategy === "svg_diagram")) {
     return <SvgScene scene={scene} index={index} total={total} extend={extend} />;

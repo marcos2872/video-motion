@@ -16,11 +16,11 @@
   "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
   "raw": {
     "path": "projects/demo-phase0/artifacts/renders/phase0_raw.mp4",
-    "sha256": "90216fb6f040dc110a1f73e406bfe79ff68c874b399996ebb16a9d30784f51b4"
+    "sha256": "10a1bde0aa1f310c18eddd68cc1e370e0e2b6d6297133cbec68fcf0c3281cd9c"
   },
   "final": {
     "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
-    "sha256": "d9d5dec3f715e06aa3f89f517f5ac1dbcb41cf5712279256c1e4d524f7598367"
+    "sha256": "8d2a0c6975dc12bac46aa905fa84dd4a3a7b97285109cdf34ade0190c86c2e09"
   },
   "previews": [
     {
@@ -32,5 +32,5 @@
       "sha256": "d921496a233b78dfe72d279cdecb56ed514bb1de71f5f9cae0e837d7d569671c"
     }
   ],
-  "created_at": "2026-12-28T15:47:23.748Z"
+  "created_at": "2026-12-28T16:40:53.162Z"
 }

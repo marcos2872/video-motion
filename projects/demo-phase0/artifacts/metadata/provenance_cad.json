@@ -26,7 +26,7 @@
   "exports": {
     "step": {
       "path": "artifacts/cad/piston_rig.step",
-      "sha256": "b4b4f61f1d33744261d680be08ebf7947ea49cc4a638c04934b9bd8bfe3afcfb"
+      "sha256": "e7654294840212cdda7a57d6f9b1411d5f781c4df721d377d184b0d64d55ba22"
     },
     "glb": {
       "path": "artifacts/cad/piston_rig.glb",

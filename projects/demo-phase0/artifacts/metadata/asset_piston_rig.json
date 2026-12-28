@@ -47,8 +47,8 @@
     },
     "worker_image": "video-motion/cad-worker:phase0",
     "input_spec_hash": "sha256:0a57554d01fb335da0844c7442b9793534f424998950b1b9601527969b69cd0b",
-    "created_at": "2026-12-28T13:29:38+00:00"
+    "created_at": "2026-12-28T16:38:53+00:00"
   },
   "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
-  "source_hash": "sha256:b4b4f61f1d33744261d680be08ebf7947ea49cc4a638c04934b9bd8bfe3afcfb"
+  "source_hash": "sha256:e7654294840212cdda7a57d6f9b1411d5f781c4df721d377d184b0d64d55ba22"
 }

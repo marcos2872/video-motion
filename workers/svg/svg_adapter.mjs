@@ -46,7 +46,7 @@ export function generateDiagramAsset({ rootDir, projectDir, scene, sceneIndex = 
     bullets,
     eyebrow: "DIAGRAMA TÉCNICO",
     sceneNumber: String(sceneIndex + 1).padStart(2, "0"),
-    variant: sceneIndex <= 1 ? "motor" : "drive",
+    variant: scene.asset_plan?.variant || (sceneIndex <= 1 ? "motor" : "drive"),
   });
   const sanitized = sanitizeSvg(raw);
   writeFileSync(svgPath, sanitized);

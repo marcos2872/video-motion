@@ -1,4 +1,6 @@
 import { chatJson } from "./llm.mjs";
+import { isBrushlessTopic, normalizeVisualMode } from "../../packages/contracts/index.mjs";
+import { WebAccessMcp, searchModelCandidates, searchWebDocuments } from "./web_research.mjs";
 
 export const DEFAULT_ALLOWED_DOMAINS = [
   "wikipedia.org", "*.wikipedia.org", "nasa.gov", "*.nasa.gov",
@@ -71,12 +73,12 @@ async function httpText(url, { fetchImpl = globalThis.fetch, timeoutMs = 15000 }
   }
 }
 
-async function wikiExtract(host, title, fetchImpl) {
+async function wikiExtract(host, title, fetchImpl, { intro = true } = {}) {
   const params = new URLSearchParams({
     action: "query",
     prop: "extracts",
     explaintext: "1",
-    exintro: "1",
+    exintro: intro ? "1" : "0",
     redirects: "1",
     titles: title,
     format: "json",
@@ -89,17 +91,21 @@ async function wikiExtract(host, title, fetchImpl) {
   return { title: page.title, extract: page.extract };
 }
 
-async function wikiSearch(host, query, fetchImpl) {
+async function wikiSearchTitles(host, query, fetchImpl, limit = 5) {
   const params = new URLSearchParams({
     action: "query",
     list: "search",
     srsearch: query,
-    srlimit: "1",
+    srlimit: String(limit),
     format: "json",
   });
   const raw = await httpText(`https://${host}/w/api.php?${params.toString()}`, { fetchImpl });
   const json = JSON.parse(raw);
-  return json?.query?.search?.[0]?.title || null;
+  return (json?.query?.search || []).map((item) => item.title).filter(Boolean);
+}
+
+async function wikiSearch(host, query, fetchImpl) {
+  return (await wikiSearchTitles(host, query, fetchImpl, 1))[0] || null;
 }
 
 function stripHtml(html) {
@@ -120,102 +126,172 @@ function wikipediaHostFor(language) {
   return `${/^[a-z]{2,3}$/.test(code) ? code : "pt"}.wikipedia.org`;
 }
 
-export async function researchTopic({ project, input = {}, fetchImpl = globalThis.fetch, allowedDomains = [], snapshotDir = null }) {
+export async function researchTopic({
+  project,
+  input = {},
+  fetchImpl = globalThis.fetch,
+  allowedDomains = [],
+  snapshotDir = null,
+  webClient = undefined,
+  webSearch = undefined,
+  wikiSearch = true,
+  modelSearch = true,
+  searchProvider = null,
+  logger = null,
+}) {
   const sources = [];
   const warnings = [];
   const host = wikipediaHostFor(project.language || input.language);
   const configured = Array.isArray(input.research?.sources) ? input.research.sources : [];
   const accessed_at = new Date().toISOString().slice(0, 10);
-
+  const maxSources = Math.max(2, Number(input.research?.max_sources || 8));
+  const seenUrls = new Set();
   const addSource = (source) => {
+    if (!source?.url || seenUrls.has(source.url) || sources.length >= maxSources) return null;
+    seenUrls.add(source.url);
     const source_id = `src_${String(sources.length + 1).padStart(3, "0")}`;
-    sources.push({ source_id, accessed_at, ...source });
+    const entry = { source_id, accessed_at, ...source };
+    sources.push(entry);
+    return entry;
   };
 
-  if (configured.length) {
-    for (const cfg of configured.slice(0, 4)) {
-      const url = cfg.url;
-      if (!isAllowedUrl(url, allowedDomains)) {
-        warnings.push(`Fonte fora da allowlist ignorada: ${url}`);
-        continue;
-      }
-      if (cfg.excerpt) {
-        addSource({
-          title: cfg.title || url,
-          url,
-          author_or_org: cfg.author_or_org || new URL(url).hostname,
-          excerpt: String(cfg.excerpt).slice(0, 1800),
-          license: cfg.license || { type: "reference", source_url: url, commercial_use_allowed: false, attribution_required: true },
-          retrieved_via: "provided_fixture",
-        });
-        continue;
-      }
-      try {
-        const parsed = new URL(url);
-        const wikiTitle = /wikipedia\.org$/.test(parsed.hostname) && parsed.pathname.startsWith("/wiki/")
-          ? decodeURIComponent(parsed.pathname.slice("/wiki/".length)).replace(/_/g, " ")
-          : null;
-        if (wikiTitle) {
-          const page = await wikiExtract(parsed.hostname, wikiTitle, fetchImpl);
-          addSource({
-            title: page.title,
-            url,
-            author_or_org: "Wikipédia",
-            excerpt: page.extract.slice(0, 1800),
-            license: { type: "CC BY-SA 4.0", source_url: url, commercial_use_allowed: true, attribution_required: true },
-            retrieved_via: "wikipedia-api-extract",
-          });
-        } else {
-          const text = stripHtml(await httpText(url, { fetchImpl }));
+  const webEnabled = webSearch ?? (input.research?.web_search !== false && process.env.RESEARCH_WEB_SEARCH !== "false");
+  let client = webClient;
+  let ownClient = false;
+  if (webEnabled && client === undefined) {
+    try {
+      client = await WebAccessMcp.open();
+      ownClient = Boolean(client);
+    } catch (error) {
+      warnings.push(`Agente web indisponível: ${error.message}`);
+      client = null;
+    }
+  }
+
+  try {
+    if (configured.length) {
+      for (const cfg of configured.slice(0, 6)) {
+        const url = cfg.url;
+        if (!isAllowedUrl(url, allowedDomains)) {
+          warnings.push(`Fonte fora da allowlist ignorada: ${url}`);
+          continue;
+        }
+        if (cfg.excerpt) {
           addSource({
             title: cfg.title || url,
             url,
-            author_or_org: parsed.hostname,
-            excerpt: text.slice(0, 1800),
+            author_or_org: cfg.author_or_org || new URL(url).hostname,
+            excerpt: String(cfg.excerpt).slice(0, 1800),
             license: cfg.license || { type: "reference", source_url: url, commercial_use_allowed: false, attribution_required: true },
-            retrieved_via: "http-html-text",
+            retrieved_via: "provided_fixture",
           });
+          continue;
+        }
+        try {
+          const parsed = new URL(url);
+          const wikiTitle = /wikipedia\.org$/.test(parsed.hostname) && parsed.pathname.startsWith("/wiki/")
+            ? decodeURIComponent(parsed.pathname.slice("/wiki/".length)).replace(/_/g, " ")
+            : null;
+          if (wikiTitle) {
+            const page = await wikiExtract(parsed.hostname, wikiTitle, fetchImpl, { intro: false });
+            addSource({
+              title: page.title,
+              url,
+              author_or_org: "Wikipédia",
+              excerpt: page.extract.slice(0, 2000),
+              license: { type: "CC BY-SA 4.0", source_url: url, commercial_use_allowed: true, attribution_required: true },
+              retrieved_via: "wikipedia-api-extract",
+            });
+          } else {
+            const text = stripHtml(await httpText(url, { fetchImpl }));
+            addSource({
+              title: cfg.title || url,
+              url,
+              author_or_org: parsed.hostname,
+              excerpt: text.slice(0, 2000),
+              license: cfg.license || { type: "reference", source_url: url, commercial_use_allowed: false, attribution_required: true },
+              retrieved_via: "http-html-text",
+            });
+          }
+        } catch (error) {
+          warnings.push(`Falha ao obter fonte ${url}: ${error.message}`);
+        }
+      }
+    }
+
+    const webInfo = { provider: null, queries: [], errors: [], documents: 0 };
+    const terms = searchTerms(project.topic);
+    const coreQuery = terms.length ? terms.join(" ") : project.topic;
+    if (webEnabled && client) {
+      const web = await searchWebDocuments({
+        topic: coreQuery,
+        language: project.language,
+        client,
+        provider: searchProvider || input.research?.search_provider || null,
+        maxDocs: Number(input.research?.web_docs || 4),
+        queries: [
+          `${coreQuery} como funciona`,
+          `${coreQuery} componentes princípio funcionamento`,
+          `${coreQuery} documentação técnica`,
+        ],
+        logger,
+      });
+      webInfo.provider = web.provider;
+      webInfo.queries = web.queries;
+      webInfo.errors = web.errors;
+      for (const source of web.sources) {
+        if (addSource({ ...source, excerpt: source.excerpt.slice(0, 2000) })) webInfo.documents += 1;
+      }
+      for (const error of web.errors) warnings.push(`Busca web: ${error}`);
+    }
+
+    if (wikiSearch && sources.length < maxSources) {
+      try {
+        const titles = await wikiSearchTitles(host, coreQuery, fetchImpl, 6);
+        if (!titles.length) warnings.push(`Wikipedia sem resultados para "${coreQuery}"`);
+        let addedWiki = 0;
+        for (const title of titles) {
+          if (sources.length >= maxSources || addedWiki >= 3) break;
+          const page = await wikiExtract(host, title, fetchImpl, { intro: false });
+          const pageText = normalizeText(`${page.title} ${page.extract.slice(0, 400)}`);
+          if (terms.length && !terms.some((term) => pageText.includes(term))) continue;
+          const url = `https://${host}/wiki/${encodeURIComponent(page.title.replace(/ /g, "_"))}`;
+          if (addSource({
+            title: page.title,
+            url,
+            author_or_org: "Wikipédia",
+            excerpt: page.extract.slice(0, 2000),
+            license: { type: "CC BY-SA 4.0", source_url: url, commercial_use_allowed: true, attribution_required: true },
+            retrieved_via: "wikipedia-api-search",
+          })) addedWiki += 1;
         }
       } catch (error) {
-        warnings.push(`Falha ao obter fonte ${url}: ${error.message}`);
+        warnings.push(`Pesquisa Wikipedia falhou: ${error.message}`);
       }
     }
+  } finally {
+    if (ownClient && client) client.close();
   }
 
-  if (!sources.length) {
-    try {
-      const title = await wikiSearch(host, project.topic, fetchImpl);
-      if (title) {
-        const page = await wikiExtract(host, title, fetchImpl);
-        const q = encodeURIComponent(page.title.replace(/ /g, "_"));
-        addSource({
-          title: page.title,
-          url: `https://${host}/wiki/${q}`,
-          author_or_org: "Wikipédia",
-          excerpt: page.extract.slice(0, 1800),
-          license: { type: "CC BY-SA 4.0", source_url: `https://${host}/wiki/${q}`, commercial_use_allowed: true, attribution_required: true },
-          retrieved_via: "wikipedia-api-search",
-        });
-      }
-    } catch (error) {
-      warnings.push(`Pesquisa Wikipedia falhou: ${error.message}`);
-    }
-  }
+  if (!sources.length) throw new Error(`Nenhuma fonte obtida para o tema "${project.topic}". ${warnings.join(" | ")}`);
 
-  if (!sources.length) {
-    throw new Error(`Nenhuma fonte obtida para o tema "${project.topic}". ${warnings.join(" | ")}`);
+  let modelCandidates = [];
+  if (modelSearch && input.research?.model_search !== false) {
+    modelCandidates = await searchModelCandidates({ topic: searchTerms(project.topic).join(" ") || project.topic, fetchImpl });
   }
-
   const brief = {
     schema_version: "1.0",
     topic: project.topic,
     language: project.language,
     fetched_at: new Date().toISOString(),
     sources,
+    model_candidates: modelCandidates,
     notes: {
       warnings,
       divergences: [],
       allowed_domains: [...DEFAULT_ALLOWED_DOMAINS, ...allowedDomains],
+      web_search: { enabled: webEnabled, documents: sources.filter((s) => String(s.retrieved_via || "").startsWith("web-search")).length },
+      model_candidates_found: modelCandidates.length,
     },
   };
   if (snapshotDir) {
@@ -224,6 +300,9 @@ export async function researchTopic({ project, input = {}, fetchImpl = globalThi
     mkdirSync(snapshotDir, { recursive: true });
     for (const source of sources) {
       writeFileSync(join(snapshotDir, `${source.source_id}.txt`), `${source.title}\n${source.url}\n\n${source.excerpt}\n`);
+    }
+    if (modelCandidates.length) {
+      writeFileSync(join(snapshotDir, "model_candidates.json"), JSON.stringify(modelCandidates, null, 2) + "\n");
     }
   }
   return brief;
@@ -240,6 +319,22 @@ function sourceCitation(source) {
   };
 }
 
+const QUESTION_STOPWORDS = new Set([
+  "como", "funciona", "funcionam", "funcionamento", "que", "qual", "quais", "porque", "explica", "explicacao",
+  "explique", "entenda", "entender", "passo", "passos", "simples", "etapas", "tema", "assunto", "sobre",
+  "tudo", "voce", "pode", "podem", "faz", "fazer", "sao", "um", "uma", "uns", "umas", "dos", "das", "nos", "nas",
+]);
+
+export function searchTerms(text, limit = 4) {
+  const words = normalizeText(text).split(" ").filter((w) => w.length >= 4 && !PT_STOPWORDS.has(w) && !QUESTION_STOPWORDS.has(w));
+  const unique = [];
+  for (const word of words) {
+    if (!unique.includes(word)) unique.push(word);
+    if (unique.length >= limit) break;
+  }
+  return unique;
+}
+
 export function keywordsOf(text, limit = 3) {
   const counts = new Map();
   for (const word of String(text || "").replace(/[^A-Za-zÀ-ÿ0-9\s-]/g, " ").split(/\s+/)) {
@@ -253,18 +348,37 @@ export function keywordsOf(text, limit = 3) {
     .map(([word]) => word.charAt(0).toUpperCase() + word.slice(1));
 }
 
-function collectFactSentences(research) {
+function collectFactSentences(research, terms = []) {
   const seen = new Set();
   const out = [];
+  const boilerplate = /(leia tambem|leia mais|saiba mais|clique aqui|neste artigo|nesse artigo|este artigo|esse artigo|mundo da eletrica|pensando nessas duvidas|vamos la|voce vai|confira|assine|newsletter|cookies|politica de privacidade|todos os direitos|publicidade|anuncio|whatsapp|compartilhe|siga a|instagram|facebook|youtube|ver mais|continuar lendo|fonte:|créditos|creditos)/;
+  let order = 0;
   for (const source of research.sources) {
+    const sourceTerms = searchTerms(source.title || "", 3);
     for (const raw of splitSentences(source.excerpt)) {
-      const sentence = raw.replace(/ː/g, ":").replace(/\s+/g, " ").trim();
-      if (sentence.length < 45 || sentence.length > 230) continue;
-      if (/^==|https?:\/\//.test(sentence)) continue;
+      const sentence = raw
+        .replace(/ː/g, ":")
+        .replace(/\[\d+\]\s*:?/g, "")
+        .replace(/\*\*?|__?|`/g, "")
+        .replace(/^\s*[-*+]\s+/, "")
+        .replace(/\s+/g, " ")
+        .trim();
+      if (sentence.length < 45 || sentence.length > 240) continue;
+      if (/^==|https?:\/\//.test(sentence) || sentence.includes(" | ")) continue;
       const key = normalizeText(sentence);
       if (seen.has(key)) continue;
       seen.add(key);
-      out.push({ text: sentence, source });
+      const norm = normalizeText(sentence);
+      if (boilerplate.test(norm)) continue;
+      let score = 0;
+      for (const term of terms) if (term && norm.includes(normalizeText(term))) score += 4;
+      for (const term of sourceTerms) if (term.length >= 4 && norm.includes(term)) score += 1;
+      const definitionHits = (norm.match(/\b(e|sao|consiste|funciona|funcionam|usa|usam|possui|contem|gira|converte|transforma|produz|gera|transmite|atraves|formado|composto|enquanto|quando|permite|ocorre|chamado|referencia|principio|energia|campo|objeto|processo)\b/g) || []).length;
+      score += Math.min(4, definitionHits);
+      const wordCount = sentence.split(/\s+/).filter(Boolean).length;
+      if (wordCount < 10) score -= 3;
+      if (wordCount > 42) score -= 2;
+      out.push({ text: sentence, source, score, order: order++, wordCount });
     }
   }
   return out;
@@ -299,7 +413,8 @@ function estimateDuration(text) {
 export function buildOfflineScript({ project, research }) {
   const fps = project.video?.fps || 30;
   const targetWords = Math.max(45, Math.round((project.target_duration_seconds || 50) * 2.2));
-  const sentences = collectFactSentences(research);
+  const terms = searchTerms(project.topic, 5);
+  const sentences = collectFactSentences(research, terms);
   if (!sentences.length) throw new Error("Fontes não contêm frases utilizáveis para o roteiro");
 
   const cleanedTopic = project.topic.replace(/[.?]+$/, "");
@@ -310,22 +425,25 @@ export function buildOfflineScript({ project, research }) {
   const outroWords = outroText.split(/\s+/).length;
   const factBudget = Math.max(25, targetWords - hookWords - outroWords);
 
+  const ranked = [...sentences].sort((a, b) => b.score - a.score || a.order - b.order);
   const chosen = [];
+  const perSource = new Map();
   let words = 0;
-  for (const sentence of sentences) {
-    const w = sentence.text.split(/\s+/).length;
-    if (chosen.length >= 2 && words + w > factBudget * 1.12) break;
-    chosen.push(sentence);
-    words += w;
+  for (const candidate of ranked) {
+    if ((perSource.get(candidate.source.source_id) || 0) >= 2) continue;
+    if (chosen.length >= 1 && words + candidate.wordCount > factBudget * 1.15) continue;
+    chosen.push(candidate);
+    perSource.set(candidate.source.source_id, (perSource.get(candidate.source.source_id) || 0) + 1);
+    words += candidate.wordCount;
     if (words >= factBudget * 0.85) break;
   }
-  if (chosen.length < 2 && sentences.length >= 2) {
-    for (const sentence of sentences) {
+  if (chosen.length < 2) {
+    for (const candidate of ranked) {
       if (chosen.length >= 2) break;
-      if (!chosen.includes(sentence)) chosen.push(sentence);
+      if (!chosen.includes(candidate)) chosen.push(candidate);
     }
   }
-
+  chosen.sort((a, b) => a.order - b.order);
   const groups = splitIntoBalanced(chosen, Math.min(2, chosen.length), (item) => item.text.split(/\s+/).length);
   const claims = [];
   const sections = [];
@@ -549,9 +667,18 @@ export function isMechanismTopic(project, research) {
   return MECHANISM_RE.test(text);
 }
 
-export function planStoryboard({ project, script, research, router, mechanism = null }) {
+export function detectVisualKind(project, research) {
+  if (isMechanismTopic(project, research)) return "piston";
+  const researchText = `${project.topic} ${(research?.sources || []).map((s) => s.excerpt).join(" ")}`;
+  if (isBrushlessTopic(project.topic) || /brushless|sem escovas/i.test(researchText)) return "brushless";
+  return "generic";
+}
+
+export function planStoryboard({ project, script, research, router, mechanism = null, visualMode = null }) {
   const fps = project.video?.fps || 30;
-  const topicIsMechanism = mechanism === null ? isMechanismTopic(project, research) : mechanism;
+  const visualKind = mechanism === false ? "generic" : detectVisualKind(project, research);
+  const mode = normalizeVisualMode(visualMode || project.visual_mode) || "mixed";
+  const topicIsMechanism = visualKind !== "generic";
   let explanationIndex = 0;
   const scenes = [];
   const decisions = [];
@@ -561,43 +688,138 @@ export function planStoryboard({ project, script, research, router, mechanism = 
     let requirements;
     let plannedAssets = [];
     let assetPlan = {};
+    let forcedStrategy = null;
+    let motion2d = false;
+
+    const svgPlan = () => {
+      const assetId = `asset_${scene_id}_svg`;
+      plannedAssets = [assetId];
+      assetPlan = { kind: "svg_template", generator: visualKind === "brushless" ? "brushless_diagram" : "diagram_template", asset_id: assetId };
+      if (visualKind === "brushless") assetPlan.variant = explanationIndex === 0 ? "motor" : "drive";
+      requirements = { requires_flow: true, requires_sequence: true };
+      forcedStrategy = "svg_diagram";
+    };
+    const pistonAnatomyPlan = () => {
+      plannedAssets = ["asset_piston_svg"];
+      assetPlan = { kind: "anatomy", generator: "piston_rig", asset_id: "asset_piston_svg" };
+      requirements = { requires_components: true, requires_motion: true };
+      forcedStrategy = "anatomy_isometric";
+    };
+    const cadPlan = () => {
+      if (visualKind === "piston") {
+        plannedAssets = ["asset_piston_rig"];
+        assetPlan = { kind: "cad", generator: "piston_rig", asset_id: "asset_piston_rig" };
+      } else {
+        plannedAssets = ["asset_brushless_rig"];
+        assetPlan = { kind: "cad", generator: "brushless_motor", asset_id: "asset_brushless_rig" };
+      }
+      requirements = { requires_dimensional_geometry: true, requires_motion: true };
+      forcedStrategy = "cad_3d";
+    };
+    const proceduralPlan = () => {
+      const assetId = `asset_${scene_id}_3d`;
+      plannedAssets = [assetId];
+      assetPlan = { kind: "procedural_3d", generator: "procedural_threejs", asset_id: assetId };
+      requirements = { requires_components: true, requires_motion: true };
+      forcedStrategy = "procedural_webgl";
+    };
+
     if (section.role === "hook") {
       requirements = { typographic: true, requires_motion: true, abstract_process: true };
       assetPlan = { kind: "motion_graphics", design: "hook" };
+      forcedStrategy = "motion_graphics";
     } else if (section.role === "conclusion") {
       requirements = { typographic: true, requires_motion: true, abstract_process: true };
       assetPlan = { kind: "motion_graphics", design: "outro" };
-    } else if (topicIsMechanism) {
-      if (explanationIndex === 0) {
-        requirements = { requires_components: true, requires_motion: true };
-        plannedAssets = ["asset_piston_svg"];
-        assetPlan = { kind: "anatomy", generator: "piston_rig", asset_id: "asset_piston_svg" };
+      forcedStrategy = "motion_graphics";
+    } else {
+      if (mode === "2d") {
+        svgPlan();
+      } else if (mode === "2d_animated") {
+        svgPlan();
+        motion2d = true;
+      } else if (mode === "2d_anatomy") {
+        if (visualKind === "piston" && explanationIndex === 0) pistonAnatomyPlan();
+        else svgPlan();
+      } else if (mode === "3d") {
+        if (visualKind === "piston" || visualKind === "brushless") cadPlan();
+        else proceduralPlan();
+      } else if (visualKind === "piston") {
+        if (explanationIndex === 0) pistonAnatomyPlan();
+        else cadPlan();
+      } else if (visualKind === "brushless") {
+        if (explanationIndex === 0) svgPlan();
+        else cadPlan();
+      } else if (explanationIndex === 0) {
+        svgPlan();
       } else {
-        requirements = { requires_dimensional_geometry: true, requires_motion: true };
-        plannedAssets = ["asset_piston_rig"];
-        assetPlan = { kind: "cad", generator: "piston_rig", asset_id: "asset_piston_rig" };
+        proceduralPlan();
       }
       explanationIndex += 1;
-    } else {
-      requirements = { requires_flow: true, requires_sequence: true };
-      const assetId = `asset_${scene_id}_svg`;
-      plannedAssets = [assetId];
-      assetPlan = { kind: "svg_template", generator: "diagram_template", asset_id: assetId };
     }
 
     const route = router.routeAsset({ requirements });
-    decisions.push({
+    const chosenStrategy = forcedStrategy || route.strategy;
+    const decision = {
       scene_id,
-      strategy: route.strategy,
+      strategy: chosenStrategy,
       score: route.score,
       constraint: route.constraint,
       candidates: route.candidates.slice(0, 3).map((c) => ({ strategy: c.strategy, score: c.score })),
-      reason: route.reason,
-    });
+      reason: forcedStrategy && forcedStrategy !== route.strategy
+        ? `${route.reason} Modo visual "${mode}" fixou ${forcedStrategy}.`
+        : route.reason,
+    };
+    decisions.push(decision);
 
     const estimatedFrames = Math.max(60, Math.round(section.estimated_duration_seconds * fps));
     const sentences = splitSentences(section.narration);
     const sourceTitles = [...new Set((research.sources || []).map((s) => s.title))].slice(0, 2);
+    let motion = {};
+    if (chosenStrategy === "cad_3d") {
+      const startDeg = visualKind === "brushless" ? explanationIndex * 180 : 0;
+      if (visualKind === "brushless") {
+        motion = {
+          schema_version: "1.0",
+          motion_id: "brushless-rotor-v1",
+          duration_frames: estimatedFrames,
+          fps,
+          components: {
+            rotor: { type: "rotation", axis: "z", start_degrees: startDeg, end_degrees: startDeg + 720 },
+            magnets: { type: "rotation", axis: "z", start_degrees: startDeg, end_degrees: startDeg + 720 },
+            shaft: { type: "rotation", axis: "z", start_degrees: startDeg, end_degrees: startDeg + 720 },
+            stator_core: { type: "static" },
+          },
+          camera: { type: "orbit", start: [0.6, 0.35, 0.65], end: [0.5, 0.42, 0.55] },
+        };
+      } else {
+        motion = {
+          schema_version: "1.0",
+          motion_id: "piston-cycle-v1",
+          duration_frames: estimatedFrames,
+          fps,
+          components: {
+            crankshaft: { type: "rotation", axis: "z", start_degrees: 0, end_degrees: 720 },
+            piston: { type: "parametric_translation", axis: "y", driver: "crankshaft_angle", formula: "slider_crank", parameters: { crank_radius_mm: 40, rod_length_mm: 140 } },
+            connecting_rod: { type: "parametric_translation", axis: "y", driver: "crankshaft_angle", formula: "slider_crank", parameters: { crank_radius_mm: 40, rod_length_mm: 140 } },
+          },
+          camera: { type: "orbit", start: [0.6, 0.4, 0.55], end: [0.5, 0.38, 0.65] },
+        };
+      }
+    } else if (chosenStrategy === "procedural_webgl") {
+      motion = {
+        schema_version: "1.0",
+        motion_id: "procedural-orbit-v1",
+        duration_frames: estimatedFrames,
+        fps,
+        components: {
+          core: { type: "rotation", axis: "y", start_degrees: 0, end_degrees: 360 },
+          ring: { type: "rotation", axis: "z", start_degrees: 0, end_degrees: 240 },
+          satellite: { type: "rotation", axis: "x", start_degrees: 0, end_degrees: 180 },
+        },
+        camera: { type: "orbit", start: [0.6, 0.35, 0.65], end: [0.5, 0.42, 0.55] },
+      };
+    }
     const scene = {
       schema_version: "1.0",
       scene_id,
@@ -611,24 +833,12 @@ export function planStoryboard({ project, script, research, router, mechanism = 
         : section.role === "conclusion"
           ? "Consolidar os pontos principais"
           : `Explicar: ${section.on_screen_text}`,
-      visual_strategy: route.strategy,
+      visual_strategy: chosenStrategy,
       assets: plannedAssets,
       asset_plan: assetPlan,
-      camera: route.strategy === "cad_3d" ? { type: "orbit", start: [0.6, 0.4, 0.55], end: [0.5, 0.38, 0.65] } : {},
-      motion: route.strategy === "cad_3d"
-        ? {
-            schema_version: "1.0",
-            motion_id: "piston-cycle-v1",
-            duration_frames: estimatedFrames,
-            fps,
-            components: {
-              crankshaft: { type: "rotation", axis: "z", start_degrees: 0, end_degrees: 720 },
-              piston: { type: "parametric_translation", axis: "y", driver: "crankshaft_angle", formula: "slider_crank", parameters: { crank_radius_mm: 40, rod_length_mm: 140 } },
-              connecting_rod: { type: "parametric_translation", axis: "y", driver: "crankshaft_angle", formula: "slider_crank", parameters: { crank_radius_mm: 40, rod_length_mm: 140 } },
-            },
-            camera: { type: "orbit", start: [0.6, 0.4, 0.55], end: [0.5, 0.38, 0.65] },
-          }
-        : {},
+      motion_2d: motion2d,
+      camera: chosenStrategy === "cad_3d" ? { type: "orbit", start: [0.6, 0.4, 0.55], end: [0.5, 0.38, 0.65] } : {},
+      motion,
       overlays: [
         { type: "title", text: section.on_screen_text },
         ...(section.bullets?.length ? [{ type: "bullets", items: section.bullets }] : []),
@@ -638,10 +848,10 @@ export function planStoryboard({ project, script, research, router, mechanism = 
       transition_out: section.role === "conclusion" ? "cut" : "dissolve",
       fact_claim_ids: section.claim_ids || [],
       section_id: section.id,
-      router_decision: { strategy: route.strategy, score: route.score, constraint: route.constraint },
+      router_decision: { strategy: chosenStrategy, score: route.score, constraint: route.constraint },
     };
     scenes.push(scene);
   });
 
-  return { scenes, decisions, mechanism: topicIsMechanism };
+  return { scenes, decisions, mechanism: topicIsMechanism, visual_kind: visualKind, visual_mode: mode };
 }

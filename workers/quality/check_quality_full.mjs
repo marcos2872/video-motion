@@ -131,10 +131,12 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
   add("captions_cover_narration", captionsJson.captions.length === timeline.captions.length, `${captionsJson.captions.length}/${timeline.captions.length} sentenças`, { group: "clarity" });
 
   // --- SVG assets -----------------------------------------------------
+  const plannedAssets = (project.scenes || []).flatMap((s) => (s.asset_plan && s.asset_plan.kind ? [s.asset_plan.kind] : []));
+  const requiresSvg = plannedAssets.some((kind) => ["anatomy", "svg_template"].includes(kind));
   const svgDir = join(projectDir, "artifacts/svg");
   const svgFiles = existsSync(svgDir) ? readdirSync(svgDir).filter((f) => f.endsWith(".svg")).sort() : [];
   const svgResults = [];
-  let allSvgValid = svgFiles.length > 0;
+  let allSvgValid = svgFiles.length > 0 || !requiresSvg;
   for (const file of svgFiles) {
     const full = join(svgDir, file);
     let xmlOk = false;
@@ -153,7 +155,6 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
   add("svg_assets_valid", allSvgValid, JSON.stringify(svgResults), { critical: true, group: "assets" });
 
   // --- CAD assets -----------------------------------------------------
-  const plannedAssets = (project.scenes || []).flatMap((s) => (s.asset_plan && s.asset_plan.kind ? [s.asset_plan.kind] : []));
   const requiresCad = plannedAssets.includes("cad");
   let cadOk = true;
   let cadDetail = "n/a (nenhuma cena CAD)";
@@ -169,7 +170,8 @@ export function runFullQualityChecks({ rootDir, projectDir, project, videoPath, 
       let glbOk = false;
       if (existsSync(glbPath)) {
         const buf = readFileSync(glbPath);
-        glbOk = buf.length > 20 && buf.subarray(0, 4).toString() === "glTF" && (report.glb_nodes || []).includes("crankshaft") && (report.glb_nodes || []).includes("connecting_rod") && (report.glb_nodes || []).includes("piston");
+        const expected = report.expected_components || ["crankshaft", "connecting_rod", "piston"];
+        glbOk = buf.length > 20 && buf.subarray(0, 4).toString() === "glTF" && expected.every((name) => (report.glb_nodes || []).includes(name));
       }
       const v = report.validation || {};
       cadOk = v.geometry_valid === true && v.step_valid === true && v.glb_valid === true && stepOk && glbOk;

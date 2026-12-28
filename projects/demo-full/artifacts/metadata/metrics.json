@@ -2,125 +2,125 @@
   "schema_version": "1.0",
   "tasks": {
     "research_project": {
-      "runs": 3,
+      "runs": 4,
       "failures": 0,
-      "total_ms": 3022,
-      "last_ms": 639,
+      "total_ms": 32656,
+      "last_ms": 29634,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "draft_script": {
-      "runs": 3,
+      "runs": 4,
       "failures": 0,
-      "total_ms": 52,
+      "total_ms": 66,
       "last_ms": 14,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "fact_check_script": {
-      "runs": 3,
+      "runs": 4,
       "failures": 0,
-      "total_ms": 15,
-      "last_ms": 3,
+      "total_ms": 26,
+      "last_ms": 11,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "create_storyboard": {
-      "runs": 4,
+      "runs": 5,
       "failures": 0,
-      "total_ms": 27,
-      "last_ms": 3,
+      "total_ms": 32,
+      "last_ms": 5,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "plan_scene_assets": {
-      "runs": 4,
+      "runs": 5,
       "failures": 0,
-      "total_ms": 19,
+      "total_ms": 33,
       "last_ms": 14,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "produce_scene_assets": {
-      "runs": 6,
+      "runs": 8,
       "failures": 0,
-      "total_ms": 7094,
-      "last_ms": 8,
+      "total_ms": 12933,
+      "last_ms": 20,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "tts_narration": {
-      "runs": 4,
+      "runs": 5,
       "failures": 0,
-      "total_ms": 37897,
-      "last_ms": 10423,
+      "total_ms": 48595,
+      "last_ms": 10698,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "align_timeline": {
-      "runs": 6,
+      "runs": 7,
       "failures": 0,
-      "total_ms": 26,
-      "last_ms": 6,
+      "total_ms": 30,
+      "last_ms": 4,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "assemble_audio": {
-      "runs": 4,
+      "runs": 5,
       "failures": 0,
-      "total_ms": 28348,
-      "last_ms": 7305,
+      "total_ms": 37177,
+      "last_ms": 8829,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "prepare_remotion_assets": {
-      "runs": 6,
+      "runs": 7,
       "failures": 0,
-      "total_ms": 124,
-      "last_ms": 17,
+      "total_ms": 157,
+      "last_ms": 33,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "render_scene_previews": {
-      "runs": 5,
+      "runs": 6,
       "failures": 0,
-      "total_ms": 190543,
-      "last_ms": 38431,
+      "total_ms": 233549,
+      "last_ms": 43006,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "render_video": {
-      "runs": 6,
+      "runs": 7,
       "failures": 0,
-      "total_ms": 870059,
-      "last_ms": 176902,
+      "total_ms": 1059700,
+      "last_ms": 189641,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "run_quality_checks": {
-      "runs": 5,
+      "runs": 6,
       "failures": 0,
-      "total_ms": 71329,
-      "last_ms": 13961,
+      "total_ms": 86753,
+      "last_ms": 15424,
       "last_status": "skipped",
       "last_attempt": 1
     },
     "package_delivery": {
-      "runs": 6,
+      "runs": 7,
       "failures": 0,
-      "total_ms": 910,
-      "last_ms": 140,
+      "total_ms": 1090,
+      "last_ms": 180,
       "last_status": "skipped",
       "last_attempt": 1
     }
   },
   "retries": 0,
-  "task_runs": 65,
+  "task_runs": 80,
   "task_failures": 0,
-  "task_skips": 270,
-  "cache_hits": 270,
+  "task_skips": 297,
+  "cache_hits": 297,
   "cache_misses": 0,
-  "updated_at": "2026-12-28T15:51:33.368Z",
-  "render_ms": 176842,
-  "render_ms_per_frame": 120.06
+  "updated_at": "2026-12-28T16:41:10.864Z",
+  "render_ms": 189569,
+  "render_ms_per_frame": 120.82
 }

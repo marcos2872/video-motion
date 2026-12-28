@@ -31,7 +31,7 @@ test("API and dashboard endpoints work end-to-end", async (t) => {
   const created = await fetch(`${base}/projects`, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ project_id: id, topic: "Teste de API", target_duration_seconds: 20, autonomy: "approval_gated" }),
+    body: JSON.stringify({ project_id: id, topic: "Teste de API", target_duration_seconds: 20, autonomy: "approval_gated", visual_mode: "3d" }),
   });
   assert.equal(created.status, 201);
   const createdBody = await created.json();
@@ -39,6 +39,7 @@ test("API and dashboard endpoints work end-to-end", async (t) => {
   assert.equal(createdBody.project.topic, "Teste de API");
   assert.deepEqual(createdBody.project.scenes, []);
   assert.ok(existsSync(join(ROOT, "projects", id, "cad-spec.json")));
+  assert.equal(createdBody.project.visual_mode, "3d");
 
   const detail = await fetch(`${base}/projects/${id}`).then((r) => r.json());
   assert.equal(detail.id, id);
@@ -56,6 +57,15 @@ test("API and dashboard endpoints work end-to-end", async (t) => {
   assert.equal(approve.approved, "fact_check");
   assert.equal(approve.resumed, false);
   assert.ok(existsSync(join(ROOT, "projects", id, "approvals.json")));
+
+  const settings = await fetch(`${base}/projects/${id}/settings`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ visual_mode: "2d_animado" }),
+  }).then((r) => r.json());
+  assert.equal(settings.visual_mode, "2d_animated");
+  const afterSettings = await fetch(`${base}/projects/${id}`).then((r) => r.json());
+  assert.equal(afterSettings.project.visual_mode, "2d_animated");
 
   const events = await fetch(`${base}/projects/${id}/events`).then((r) => r.json());
   assert.ok(Array.isArray(events.events));

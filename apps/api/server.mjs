@@ -4,6 +4,7 @@ import { createServer } from "node:http";
 import { basename, dirname, extname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createProject } from "../../orchestrator/create_project.mjs";
+import { normalizeVisualMode } from "../../packages/contracts/index.mjs";
 import { loadDotEnv } from "../../orchestrator/lib/env.mjs";
 import { readEvents } from "../../orchestrator/lib/runner.mjs";
 import { ProjectState } from "../../orchestrator/lib/state.mjs";
@@ -123,6 +124,7 @@ function summarizeProject(dir, id) {
         }
       : { current_state: "CREATED", history: [], tasks: {} },
     sources: research?.sources || [],
+    model_candidates: research?.model_candidates || [],
     fact_check: factCheck || null,
     script: script ? { generated_by: script.generated_by, sections: script.sections, estimated_duration_seconds: script.estimated_duration_seconds } : null,
     storyboard: storyboard || null,
@@ -308,6 +310,21 @@ export function createApiServer() {
           return serveFile(res, join(dir, "artifacts/subtitles", file));
         }
 
+        if (req.method === "POST" && action === "settings") {
+          if (running.has(id) && running.get(id).exitCode === null) return json(res, 409, { error: "Projeto em execução. Cancele antes de alterar configurações." });
+          const body = await readBody(req);
+          const project = readJsonIf(join(dir, "project.json")) || {};
+          const input = readJsonIf(join(dir, "input.json")) || {};
+          if (body.visual_mode !== undefined) {
+            const mode = normalizeVisualMode(body.visual_mode);
+            if (!mode) return json(res, 400, { error: "visual_mode inválido" });
+            project.visual_mode = mode;
+            input.visual_mode = mode;
+          }
+          writeFileSync(join(dir, "project.json"), JSON.stringify(project, null, 2) + "\n");
+          writeFileSync(join(dir, "input.json"), JSON.stringify(input, null, 2) + "\n");
+          return json(res, 200, { saved: true, project_id: id, visual_mode: project.visual_mode || "mixed" });
+        }
         if (req.method === "POST" && action === "run") {
           if (running.has(id) && running.get(id).exitCode === null) return json(res, 409, { error: "project already running", pid: running.get(id).pid });
           const cancelFile = join(dir, "CANCEL");

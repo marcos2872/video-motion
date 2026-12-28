@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { defaultCadSpec, validateProjectSpec } from "../packages/contracts/index.mjs";
+import { defaultCadSpec, normalizeVisualMode, validateProjectSpec } from "../packages/contracts/index.mjs";
 import { loadDotEnv } from "./lib/env.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -34,6 +34,8 @@ export function normalizeProjectInput(raw = {}, projectId = null) {
   const autonomy = raw.autonomy === "approval_gated" ? "approval_gated" : "automatic";
   const budgetLimit = raw.budget_limit ?? raw.budget?.max_total ?? null;
   const language = raw.language || "pt-BR";
+  const visualMode = normalizeVisualMode(raw.visual_mode ?? raw.visualMode);
+  if (!visualMode) throw new Error("visual_mode inválido (use mixed, 2d, 2d_animated, 2d_anatomy ou 3d)");
   const id = projectId || raw.project_id || newProjectId(topic);
   if (!/^[a-zA-Z0-9][a-zA-Z0-9_-]{1,63}$/.test(id)) throw new Error("project_id inválido");
   const video = {
@@ -51,6 +53,7 @@ export function normalizeProjectInput(raw = {}, projectId = null) {
     audience: raw.audience || "público geral",
     tone: raw.tone || "educativo e direto",
     visual_style: raw.visual_style || "technical_educational",
+    visual_mode: visualMode,
     target_duration_seconds: targetDuration,
     video,
     aspect_ratio: raw.aspect_ratio || (width > height ? "16:9" : "9:16"),
@@ -66,6 +69,7 @@ export function normalizeProjectInput(raw = {}, projectId = null) {
     ...raw,
     topic,
     language,
+    visual_mode: visualMode,
     fps,
     resolution,
     target_duration_seconds: targetDuration,
@@ -91,7 +95,7 @@ export function createProject({ rootDir = ROOT, projectId = null, input = {}, en
   writeFileSync(join(projectDir, "input.json"), JSON.stringify(normalizedInput, null, 2) + "\n");
   const cadSpecPath = join(projectDir, "cad-spec.json");
   if (!existsSync(cadSpecPath) || overwrite) {
-    writeFileSync(cadSpecPath, JSON.stringify(defaultCadSpec(project.project_id), null, 2) + "\n");
+    writeFileSync(cadSpecPath, JSON.stringify(defaultCadSpec(project.project_id, project.topic), null, 2) + "\n");
   }
   return { project, input: normalizedInput, projectDir };
 }
@@ -115,6 +119,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
         autonomy: get("autonomy") || undefined,
         resolution: get("resolution") || undefined,
         fps: get("fps") ? Number(get("fps")) : undefined,
+        visual_mode: get("visual-mode") || undefined,
         budget_limit: get("budget") ? Number(get("budget")) : undefined,
       },
     });

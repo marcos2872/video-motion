@@ -11,10 +11,10 @@
   "language": "por",
   "speed_wpm": null,
   "sample_rate": 24000,
-  "total_chars": 613,
+  "total_chars": 643,
   "total_sentences": 6,
-  "total_duration_seconds": 44.72,
-  "estimated_cost": 0.008582,
+  "total_duration_seconds": 47.911,
+  "estimated_cost": 0.009002,
   "sections": [
     {
       "section_id": "sec_001",
@@ -23,12 +23,12 @@
           "index": 0,
           "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
           "file": "sec_001_s01.wav",
-          "duration_seconds": 4.9196,
-          "frames": 118071,
+          "duration_seconds": 5.248,
+          "frames": 125952,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 236220
+          "bytes": 251982
         }
       ]
     },
@@ -39,12 +39,23 @@
           "index": 0,
           "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
           "file": "sec_002_s01.wav",
-          "duration_seconds": 9.1508,
-          "frames": 219620,
+          "duration_seconds": 9.4909,
+          "frames": 227781,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 439318
+          "bytes": 455640
+        },
+        {
+          "index": 1,
+          "text": "O motor a combustão é uma central de energia que transforma a queima do combustível em movimento, repetindo esse processo milhares de vezes por minuto.",
+          "file": "sec_002_s02.wav",
+          "duration_seconds": 10.1743,
+          "frames": 244184,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "bytes": 488446
         }
       ]
     },
@@ -53,25 +64,14 @@
       "sentences": [
         {
           "index": 0,
-          "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+          "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
           "file": "sec_003_s01.wav",
-          "duration_seconds": 9.785,
-          "frames": 234841,
+          "duration_seconds": 12.855,
+          "frames": 308521,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 469760
-        },
-        {
-          "index": 1,
-          "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
-          "file": "sec_003_s02.wav",
-          "duration_seconds": 10.9869,
-          "frames": 263685,
-          "sample_rate": 24000,
-          "channels": 1,
-          "sample_width": 2,
-          "bytes": 527448
+          "bytes": 617120
         }
       ]
     },
@@ -82,31 +82,31 @@
           "index": 0,
           "text": "Agora você já pode explicar o princípio por trás do tema.",
           "file": "sec_004_s01.wav",
-          "duration_seconds": 4.6322,
-          "frames": 111174,
+          "duration_seconds": 4.8853,
+          "frames": 117248,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 222426
+          "bytes": 234574
         },
         {
           "index": 1,
           "text": "Revise os pontos principais e note como cada etapa se conecta.",
           "file": "sec_004_s02.wav",
-          "duration_seconds": 5.2455,
-          "frames": 125893,
+          "duration_seconds": 5.2577,
+          "frames": 126185,
           "sample_rate": 24000,
           "channels": 1,
           "sample_width": 2,
-          "bytes": 251864
+          "bytes": 252448
         }
       ]
     }
   ],
   "usage": {
     "requests": 6,
-    "input_chars": 613,
-    "audio_bytes": 2147036
+    "input_chars": 643,
+    "audio_bytes": 2300210
   },
   "fallback_reason": null
 }
