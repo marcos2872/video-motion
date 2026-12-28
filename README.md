@@ -1,93 +1,115 @@
 # Video Motion Factory
 
-Implementação executável da **Fase 0** de `SPEC.md`: um projeto de vídeo educativo vertical é transformado em
+Fábrica automatizada de vídeos educativos 2D/3D conforme `SPEC.md`, com pipeline executável de ponta a ponta:
 
-1. uma **cena SVG isométrica** gerada com a skill Anatomy, sanitizada e validada;
-2. um **modelo CAD** paramétrico (pistão + biela + virabrequim) gerado com `build123d`, exportado em **STEP** e **GLB**;
-3. uma **cena 3D animada** no Remotion com `@remotion/three` + React Three Fiber, usando a fórmula determinística `slider_crank`;
-4. um **MP4 1080×1920, 30 fps, H.264/AAC** renderizado pelo Remotion e remuxado pelo FFmpeg;
-5. logs, metadados, hashes, licenças, relatório de quality gate e manifesto de entrega.
+```text
+tema → pesquisa com fontes → roteiro → fact-check → storyboard → Asset Router
+     → SVG Anatomy / build123d STEP+GLB / registry → narração Boson Higgs TTS
+     → legendas SRT/VTT → mix com ducking → Remotion (SVG + R3F) + FFmpeg
+     → quality gate → pacote + relatório
+```
 
-O estado do pipeline é durável em JSON (`state.json`), com `idempotency_key` por tarefa, retry e cache por hash de entrada.
+## Entregas validadas
 
-## Resultado validado
+| Projeto | O que prova | Vídeo | Quality |
+|---|---|---|---|
+| `projects/demo-phase0` | prova técnica mínima (Fase 0): SVG Anatomy + CAD STEP/GLB + R3F + MP4 | 1080×1920, 30 fps, 8 s | 100/100 |
+| `projects/demo-full` | pipeline editorial completo + Boson TTS + legendas + registry + router/custos | 1080×1920, 30 fps, 45,53 s | 100/100 (24 checks) |
 
-| Item | Resultado |
-|---|---|
-| Projeto fixture | `projects/demo-phase0` |
-| Vídeo final | `projects/demo-phase0/artifacts/delivery/phase0-test.mp4` |
-| Quality gate | **100/100, aprovado** |
-| Vídeo | 1080×1920, 30 fps, 8 s, H.264 + AAC |
-| SVG | XML válido, viewBox 1000×1000, sanitizado, preview em PNG |
-| CAD | STEP + GLB com 7 componentes nomeados; `crankshaft`, `connecting_rod` e `piston` separados |
-| Idempotência | segunda execução reaproveita todas as 8 tarefas via cache |
-| Testes unitários | `npm test` (12/12) |
+- Vídeo principal: `projects/demo-full/artifacts/delivery/video.mp4`
+- Relatório: `projects/demo-full/artifacts/delivery/report.md`
+- Manifesto: `projects/demo-full/artifacts/delivery/package-manifest.json`
+- Quality gate: `projects/demo-full/artifacts/delivery/quality-report.json`
+- Previews: `projects/demo-full/artifacts/previews/*.png`
 
 ## Pré-requisitos
 
-- Node.js 20.19+ (validado em v22.24.0) e npm;
-- `podman` com acesso rootless (validado com podman 6.2.1) para o worker CAD;
-- Google Chrome/Chromium (`/usr/bin/google-chrome` ou `CHROME_BIN`);
-- FFmpeg 7+ (`ffmpeg`, sem necessidade de `ffprobe`).
+- Node.js 22.19+ (validado em v22.24.0) e npm;
+- `podman` rootless (worker CAD e fallback espeak offline); Docker também funciona trocando o binário;
+- Google Chrome/Chromium (`CHROME_BIN`, padrão `/usr/bin/google-chrome`);
+- FFmpeg 7+ (sem necessidade de `ffprobe`);
+- opcional: `.env` com `BOSON_AI_URL` e `BOSON_AI_KEY` para narração Higgs TTS. Sem a chave, o pipeline usa o worker offline espeak-ng;
 
 ## Executar
 
 ```bash
 npm --prefix apps/remotion install
+npm install
 
-# A Fase 0 completa: SVG -> CAD (container) -> previews -> MP4 -> quality gate -> pacote
+# Pipeline completo de um projeto existente
+node orchestrator/run-project.mjs --project projects/demo-full
+
+# Criar projeto novo (tema + parâmetros) e rodar
+node orchestrator/create_project.mjs --project-id meu-video --topic "Como funciona uma fotossíntese" --duration 48
+node orchestrator/run-project.mjs --project projects/meu-video
+
+# Fase 0 (prova mínima)
 node orchestrator/run-phase0.mjs
 
-# Rodar de novo deve pular todas as tarefas já concluídas (log "cache hit")
-node orchestrator/run-phase0.mjs
+# Dashboard + API (http://127.0.0.1:8787)
+npm run api
 
-# Testes unitários
-npm test
+# Testes
+npm test                  # 29 testes unitários
+npm run test:integration  # API, retomada/idempotência, Pi Durable, entregas
+npm run test:golden       # SSIM das referências + metadados do vídeo
+npm run test:all
 ```
 
-A primeira execução compila a imagem do worker CAD automaticamente se ela não existir:
-`video-motion/cad-worker:phase0` (Python 3.12 + `build123d==0.15.0`, sem rede no `podman run`).
+Reexecutar um projeto concluído reaproveita todas as tarefas em cache (`task_skipped`). Mudanças de entrada invalidam somente as tarefas afetadas (ex.: mudar o roteiro reexecuta storyboard → assets → TTS → timeline → render; SVG/CAD iguais continuam em cache).
 
-## Entradas do projeto
+## Pipeline durável e tarefas
 
-- `projects/demo-phase0/project.json` — `ProjectSpec` (duas cenas, 240 frames, 8 s);
-- `projects/demo-phase0/cad-spec.json` — `CADSpec` (parâmetros em mm, componentes e exports).
+`orchestrator/run-project.mjs` executa 14 tarefas com `idempotency_key`, `input_hash`, outputs com SHA-256, retry, logs JSONL e transições validadas:
 
-Para criar outro projeto da Fase 0, copie a pasta e ajuste os dois arquivos; rode
-`node orchestrator/run-phase0.mjs --project projects/<nome>` (nesta fase os asset IDs são fixos por projeto; veja Limitações).
+`research_project → draft_script → fact_check_script → create_storyboard → plan_scene_assets → produce_scene_assets → tts_narration → align_timeline → assemble_audio → prepare_remotion_assets → render_scene_previews → render_video → run_quality_checks → package_delivery`
+
+- Checkpoint primário em `projects/<id>/state.json` (escrita atômica).
+- Espelho real em **Pi Durable** (`@earendil-works/pi-durable@1.12.0`, SQLite via `openNodeSqliteStorage`) em `projects/<id>/pi-durable.sqlite`, com snapshot do estado e histórico de eventos por tarefa.
+- Cancelamento via `POST /projects/:id/cancel` ou arquivo `CANCEL`.
+- Aprovação humana para fact-check bloqueado/autonomia `approval_gated` via `POST /projects/:id/approve` (grava `approvals.json` e retoma).
+
+## Componentes
+
+- **Pesquisa**: `workers/research` (implementado em `orchestrator/lib/editorial.mjs`) consulta fontes configuradas ou Wikipedia API com allowlist de domínios, salva snapshot e trechos com licença.
+- **LLM opcional**: provider OpenAI-compatible configurável por `LLM_BASE_URL`/`LLM_API_KEY`/`LLM_MODEL`; sem provider, roteiro determinístico a partir das fontes.
+- **Fact-check**: verificação determinística de sobreposição com as fontes; afirmação crítica sem suporte bloqueia produção (`WAITING_APPROVAL` ou falha).
+- **Asset Router**: pontuação `0.30 clarity + 0.25 technical_fit + 0.15 reusability + 0.15 render_cost + 0.15 production_time` com restrições obrigatórias (geometria dimensional ⇒ CAD/hybrid; fluxo ⇒ SVG/motion).
+- **Anatomy/SVG**: `skills/anatomy` gera o corte isométrico; template SVG para temas genéricos; sanitização + validação XML/viewBox/segurança + preview Chrome.
+- **build123d**: `workers/cad-build123d` em container offline gera STEP/GLB nomeados e relatório geométrico.
+- **Narração**: Boson AI Higgs TTS (`POST /v1/audio/speech`, WAV 24 kHz, retry em 5xx/timeout, custo por caractere), com fallback offline espeak-ng em container `--network none`.
+- **Áudio/legendas**: timestamps por sentença, SRT/VTT, trilha sintética determinística, sidechain ducking, limiter e loudness (`-16 LUFS`).
+- **Remotion**: composição dinâmica `VideoProject` com cenas motion-graphics, SVG, CAD R3F (`@remotion/three`, animação por frame, sem `useFrame`) e legendas sobrepostas.
+- **Asset Registry**: `asset-library/<id>/{source,exports,metadata}` com status `APPROVED`/`PENDING`/`QUARANTINED`, reuso por lineage + hash de parâmetros, quarentena de licença desconhecida.
+- **Custos/observabilidade**: `artifacts/metadata/costs.json`, `metrics.json`, `environment.json`, `logs/events.jsonl`; orçamento máximo bloqueia excesso.
+- **API/Dashboard**: `apps/api/server.mjs` (Node HTTP) + `apps/dashboard/index.html`; endpoints §17.1, token opcional `API_TOKEN`, download de vídeo/relatório/previews/legendas.
 
 ## Estrutura
 
 ```text
-apps/remotion/           timeline Remotion, cenas SVG e R3F, fórmula slider_crank
-orchestrator/            runner durável, estado, idempotência, retry, logs
-packages/contracts/      validadores JS + schemas JSON compartilhados
-schemas/                 JSON Schemas (ProjectSpec, SceneSpec, AssetSpec, CADSpec, MotionSpec)
-skills/anatomy/          skill Anatomy (kit isométrico MIT) usada como gerador SVG
-skills/build123d/        guia da integração CAD
-skills/threejs/          guia da cena R3F
-skills/remotion/         guia da composição Remotion
-workers/cad-build123d/   worker Python determinístico (build123d -> STEP/GLB/report)
-workers/anatomy/         adaptador Anatomy, sanitização e validação SVG
-workers/quality/         quality gate determinístico
-templates/visual-themes/ tokens de design da Fase 0
-projects/demo-phase0/    projeto, estado, logs, artefatos e entrega
-docs/                    arquitetura, operação, licenças, quality gates e validação da Fase 0
-tests/unit/              testes de cinemática, SVG, contratos e estado
+apps/api/                API HTTP (projetos, run/cancel/approve/retry, eventos, assets, previews, deliverables)
+apps/dashboard/          dashboard web (criar projeto, timeline, fontes, fact-check, cenas, previews, quality, custos)
+apps/remotion/           composições Phase0Test e VideoProject (dinâmica)
+orchestrator/            create_project, run-project (14 tarefas), run-phase0, libs (state/runner/router/registry/editorial/llm/cost/pi-durable)
+packages/contracts/      validadores + defaultCadSpec
+workers/                 anatomy, svg, cad-build123d, tts (boson + espeak), audio, quality
+skills/                  anatomy (kit MIT), build123d, threejs, remotion, direction, research, scripting, fact-check, storyboard, audio, quality
+schemas/                 JSON Schemas dos contratos
+templates/               design tokens e templates
+projects/demo-phase0/    entrega Fase 0
+projects/demo-full/      entrega completa (editorial + Boson TTS + legendas + registry)
+asset-library/           registry local de assets aprovados
+infra/docker/            Dockerfiles (cad-worker, tts-worker, api)
+infra/compose/           compose opcional (postgres, minio, redis, api)
+infra/migrations/        schema SQL inicial
+tests/                   unit (29), integration, golden-renders
+docs/                    arquitetura, operação, licenças, quality gates, validações
 ```
 
-## Gráficos de exemplo
+## Limitações atuais
 
-- `projects/demo-phase0/artifacts/previews/scene_001.png`
-- `projects/demo-phase0/artifacts/previews/scene_002.png`
-- `projects/demo-phase0/artifacts/delivery/report.md`
-- `projects/demo-phase0/artifacts/delivery/package-manifest.json`
-- `projects/demo-phase0/artifacts/delivery/quality-report.json`
-
-## Escopo e limitações (Fase 0)
-
-Esta entrega prova o caminho técnico ponta a ponta e entrega um MP4 de teste, conforme §27 da SPEC.
-Ainda **não** incluem: pesquisa/roteiro/fact-check/storyboard por LLM, narração TTS, legendas,
-asset registry com banco/S3, Dashboard/API, Pi Durable como harness nativo, filas distribuídas e
-render distribuído. O estado durável desta fase é o checkpoint JSON do orquestrador. Detalhes em
-`docs/phase0-validation.md`.
+- Backend padrão de persistência/storage é o filesystem do projeto (`state.json`, `asset-library/`); o compose e as migrations Postgres/MinIO/Redis estão presentes e documentados, mas o runtime local validado não os exige nem os exercita.
+- Filas/render distribuídos e workers horizontalmente escaláveis ficam para deployment futuro; render local usa Chromium `--gl=angle` (≈110 ms/frame em 1080×1920).
+- Revisão visual do quality gate é determinística (luminância, safe-area de borda, não-vazio); julgamento estético/semântico fica fora do gate automático.
+- Pesquisa ao vivo depende de rede (Wikipedia API/URLs na allowlist) ou de fontes fornecidas no `input.json`; o pipeline LLM é opcional e não faz parte do caminho offline padrão.
+- O primeiro tema mecanismo suporta geração CAD/SVG Anatomy dedicados; temas genéricos usam SVG template + motion graphics.

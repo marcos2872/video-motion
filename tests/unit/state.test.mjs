@@ -9,8 +9,10 @@ test("state transitions are validated against the allowed graph", () => {
   assert.equal(canTransition("CREATED", "ASSET_PRODUCTION"), true);
   assert.equal(canTransition("ASSET_PRODUCTION", "SCENE_RENDERING"), true);
   assert.equal(canTransition("CREATED", "COMPLETED"), false);
-  assert.equal(canTransition("COMPLETED", "RESEARCHING"), false);
+  assert.equal(canTransition("CREATED", "COMPLETED"), false);
+  assert.equal(canTransition("COMPLETED", "CREATED"), false);
   assert.equal(canTransition("COMPLETED", "ASSET_PRODUCTION"), true);
+  assert.equal(canTransition("EDITING", "STORYBOARDING"), true);
 });
 
 test("ProjectState persists, validates transitions and caches outputs by hash", () => {

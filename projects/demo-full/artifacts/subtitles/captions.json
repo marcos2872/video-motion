@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "language": "pt-BR",
+  "total_seconds": 45.5333,
+  "captions": [
+    {
+      "index": 0,
+      "scene_id": "scene_001",
+      "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "start_seconds": 0.45,
+      "end_seconds": 5.09
+    },
+    {
+      "index": 1,
+      "scene_id": "scene_002",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "start_seconds": 6.1167,
+      "end_seconds": 14.3167
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_003",
+      "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+      "start_seconds": 15.35,
+      "end_seconds": 25.11
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_003",
+      "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "start_seconds": 25.27,
+      "end_seconds": 35.71
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_004",
+      "text": "Agora você já pode explicar o princípio por trás do tema.",
+      "start_seconds": 36.7167,
+      "end_seconds": 40.6767
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_004",
+      "text": "Revise os pontos principais e note como cada etapa se conecta.",
+      "start_seconds": 40.8367,
+      "end_seconds": 44.9567
+    }
+  ]
+}

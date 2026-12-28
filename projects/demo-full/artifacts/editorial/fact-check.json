@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "script_id": "demo-full_script_v1",
+  "verified_by": "deterministic-source-overlap-v1",
+  "blocked": false,
+  "blocking_claim_ids": [],
+  "summary": {
+    "total": 3,
+    "supported": 3,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

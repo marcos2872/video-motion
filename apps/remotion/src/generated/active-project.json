@@ -1,0 +1,351 @@
+{
+  "project_id": "demo-full",
+  "topic": "Como funciona um motor a combustão",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "total_frames": 1366,
+  "total_seconds": 45.5333,
+  "audio": "assets/demo-full/audio/mix.wav",
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "narration_segment_id": "voice_001",
+      "narration_text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "narration_sentences": [
+        "Vamos entender como funciona um motor a combustão em etapas simples."
+      ],
+      "duration_frames": 170,
+      "learning_objective": "Apresentar o tema: Como funciona um motor a combustão",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "hook"
+      },
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Como funciona um motor a combustão"
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "narration_start_seconds": 0.45,
+      "narration_end_seconds": 5.09,
+      "narration_sentences_timed": [
+        {
+          "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+          "start_seconds": 0.45,
+          "end_seconds": 5.09
+        }
+      ],
+      "start_frame": 0
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "O princípio",
+      "narration_segment_id": "voice_002",
+      "narration_text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "narration_sentences": [
+        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica."
+      ],
+      "duration_frames": 277,
+      "learning_objective": "Explicar: Os fundamentos",
+      "visual_strategy": "anatomy_isometric",
+      "assets": [
+        "asset_piston_svg"
+      ],
+      "asset_plan": {
+        "kind": "anatomy",
+        "generator": "piston_rig",
+        "asset_id": "asset_piston_svg"
+      },
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Os fundamentos"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Energia",
+            "Proveniente",
+            "Transforma"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor de combustão interna · Pistão"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "anatomy_isometric",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      },
+      "narration_start_seconds": 6.117,
+      "narration_end_seconds": 14.317,
+      "narration_sentences_timed": [
+        {
+          "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+          "start_seconds": 6.1167,
+          "end_seconds": 14.3167
+        }
+      ],
+      "svgAsset": "assets/demo-full/svg/piston_rig.svg",
+      "start_frame": 170
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "Como as partes trabalham",
+      "narration_segment_id": "voice_003",
+      "narration_text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases. A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "narration_sentences": [
+        "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+        "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura."
+      ],
+      "duration_frames": 641,
+      "learning_objective": "Explicar: Na prática",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_piston_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "piston_rig",
+        "asset_id": "asset_piston_rig"
+      },
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "piston-cycle-v1",
+        "duration_frames": 641,
+        "fps": 30,
+        "components": {
+          "crankshaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 720
+          },
+          "piston": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          },
+          "connecting_rod": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.4,
+            0.55
+          ],
+          "end": [
+            0.5,
+            0.38,
+            0.65
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Na prática"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Processo",
+            "Termodinâmicos",
+            "Temperatura"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor de combustão interna · Pistão"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_002",
+        "claim_003"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "narration_start_seconds": 15.35,
+      "narration_end_seconds": 35.71,
+      "narration_sentences_timed": [
+        {
+          "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+          "start_seconds": 15.35,
+          "end_seconds": 25.11
+        },
+        {
+          "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+          "start_seconds": 25.27,
+          "end_seconds": 35.71
+        }
+      ],
+      "cadAsset": "assets/demo-full/cad/piston_rig.glb",
+      "start_frame": 447
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "Resumo",
+      "narration_segment_id": "voice_004",
+      "narration_text": "Agora você já pode explicar o princípio por trás do tema. Revise os pontos principais e note como cada etapa se conecta.",
+      "narration_sentences": [
+        "Agora você já pode explicar o princípio por trás do tema.",
+        "Revise os pontos principais e note como cada etapa se conecta."
+      ],
+      "duration_frames": 278,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "outro"
+      },
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Pontos principais"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Processo",
+            "Energia",
+            "Termodinâmicos"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "narration_start_seconds": 36.717,
+      "narration_end_seconds": 44.957,
+      "narration_sentences_timed": [
+        {
+          "text": "Agora você já pode explicar o princípio por trás do tema.",
+          "start_seconds": 36.7167,
+          "end_seconds": 40.6767
+        },
+        {
+          "text": "Revise os pontos principais e note como cada etapa se conecta.",
+          "start_seconds": 40.8367,
+          "end_seconds": 44.9567
+        }
+      ],
+      "start_frame": 1088
+    }
+  ],
+  "captions": [
+    {
+      "index": 0,
+      "scene_id": "scene_001",
+      "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "start_seconds": 0.45,
+      "end_seconds": 5.09
+    },
+    {
+      "index": 1,
+      "scene_id": "scene_002",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "start_seconds": 6.1167,
+      "end_seconds": 14.3167
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_003",
+      "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+      "start_seconds": 15.35,
+      "end_seconds": 25.11
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_003",
+      "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "start_seconds": 25.27,
+      "end_seconds": 35.71
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_004",
+      "text": "Agora você já pode explicar o princípio por trás do tema.",
+      "start_seconds": 36.7167,
+      "end_seconds": 40.6767
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_004",
+      "text": "Revise os pontos principais e note como cada etapa se conecta.",
+      "start_seconds": 40.8367,
+      "end_seconds": 44.9567
+    }
+  ]
+}

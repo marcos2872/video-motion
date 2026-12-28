@@ -1,55 +1,69 @@
-# Validação da Fase 0 (prova de compatibilidade)
+# Validações executadas (ambiente real)
 
-Execução validada em 2026-12-28 neste ambiente.
+Ambiente: Linux, Node v22.24.0, npm 10.9.9, Google Chrome 159.0.8154.112 headless, FFmpeg
+7.0.2-static (sem ffprobe), Podman 6.2.1 rootless, Python 3.12 em containers.
 
-## Versões efetivas
+## Versões fixadas
 
-| Componente | Versão / configuração |
+| Componente | Versão |
 |---|---|
-| Node.js | v22.24.0 |
-| npm | 10.9.9 |
-| Remotion / `@remotion/cli` / `@remotion/three` | 4.0.552 (alinhados) |
+| Remotion / `@remotion/cli` / `@remotion/three` | 4.0.552 |
 | React / React DOM | 19.3.1 |
 | `@react-three/fiber` | 9.8.2 |
 | Three.js | 0.188.0 |
-| build123d | 0.15.0 (Python 3.12, imagem `python:3.12-slim`) |
-| OpenCascade | via wheels do `build123d` 0.15.0 |
-| Podman | 6.2.1 (rootless; `--network none`) |
-| FFmpeg | 7.0.2-static (sem `ffprobe`) |
-| Google Chrome | 159.0.8154.112 (headless) |
-| Anatomy | skill `wheresryan22/anatomy` (MIT) — `kit/iso-kit.mjs` + `kit/lathe.mjs` |
-| Pi Durable | não disponível no ambiente; checkpoint durável próprio em JSON |
+| build123d | 0.15.0 (imagem `python:3.12-slim`) |
+| `@earendil-works/pi-durable` / `pi-ai` / `chord` | 1.12.0 |
+| espeak-ng (fallback) | 1.52.0 |
+| Anatomy skill | kit MIT (`wheresryan22/anatomy`) |
 
-## Integrações comprovadas
+## Fase 0 — `projects/demo-phase0`
 
-1. **Anatomy como skill**: `workers/anatomy/build_svg.mjs` importa o kit da skill, gera SVG
-   standalone 1000×1000 (≈98 KB) com tokens de design, é sanitizado e validado (XML, viewBox,
-   ausência de scripts/refs externas) e capturado em PNG pelo Chrome.
-2. **build123d**: gera assembly com 7 componentes (base, parafusos, mancal, virabrequim, biela,
-   pistão, bloco com janela de corte), exporta STEP (≈360 KB) e GLB binário (≈574 KB) com nós
-   nomeados preservados e materiais por cor. Execução 100% offline no container.
-3. **GLB no Three.js/R3F**: GLTFLoader carrega o GLB no Chrome headless; os nós animados são
-   localizados por nome e reposicionados por frame. O exporter glTF converte mm → m e aplica
-   rotação Z-up → Y-up no nó raiz; os transforms dos filhos são sobrescritos no frame local Z-up.
-4. **Remotion + `@remotion/three`**: `<ThreeCanvas>` sincronizado por `useCurrentFrame()`;
-   render com `--gl=swangle` e `preserveDrawingBuffer: true` funcionou em Chrome headless sem GPU.
-   Nenhuma animação usa `useFrame()`.
-5. **FFmpeg**: trilha sintética determinística, remux com `-movflags +faststart`, checagens de
-   decodificação, stream e `volumedetect`.
-6. **Durabilidade**: retomada via `state.json`; reexecução sem mudanças pulou todas as tarefas;
-   mudança no gerador de áudio invalidou somente áudio → assets → previews → vídeo → quality →
-   pacote; SVG e CAD permaneceram em cache.
-7. **Quality gate**: 100/100, MP4 1080×1920 30 fps 8 s com H.264/AAC, áudio em −33,8 dB médios.
+- SVG Anatomy sanitizado (`piston_rig.svg`, viewBox 1000×1000) + preview PNG.
+- CAD piston-biela-virabrequim com 7 componentes separados; STEP + GLB (níveis `crankshaft`,
+  `connecting_rod`, `piston`).
+- Remotion `Phase0Test` com cena 2D SVG, cena 3D R3F com `slider_crank` por frame, áudio sintético.
+- MP4 1080×1920, 30 fps, 8 s, H.264/AAC; quality gate 100/100.
+- Reexecução: todas as 8 tarefas em cache.
 
-## Divergências e decisões registradas
+## Pipeline completo — `projects/demo-full`
 
-- SPEC §4.1 sugere PostgreSQL/Redis/S3 e Pi Durable; a Fase 0 usa filesystem + checkpoint JSON e
-  container local por ser a prova técnica mínima executável. Interfaces foram mantidas simples e
-  isoladas para evoluir para esses serviços nas fases 1+.
-- Sem `ffprobe` no ambiente, o quality gate faz parsing da saída do `ffmpeg`.
-- Sem `pip` no Python do host, `build123d` roda em container `python:3.12-slim` com
-  `libgl1`/`libglib2.0-0` (necessários para carregar as extensões OCP/nanocct).
-- O áudio é uma trilha senoidal de teste, não narração TTS; os providers de voz ficam para a Fase 4.
-- O projeto demo usa 8 s (2 cenas de 4 s) em vez de 45–60 s para manter o render de prova rápido.
-- O adaptador Anatomy e o pipeline usam hoje caminhos do projeto demo; para múltiplos projetos
-  será necessário parametrizar os caminhos de saída/asset IDs (Fase 1+).
+Tema `Como funciona um motor a combustão`, alvo 45 s.
+
+- **Pesquisa real**: Wikipedia API (pt), 2 fontes (`Motor de combustão interna`, `Pistão`), snapshot
+  e licença CC BY-SA 4.0.
+- **Roteiro**: 4 seções (hook + 2 explicações + conclusão), 3 claims; provider LLM opcional não
+  configurado ⇒ template determinístico sobre as fontes.
+- **Fact-check**: 3/3 claims `supported`, confiança ≥ 0,9, bloqueio falso.
+- **Asset Router**: hook `motion_graphics` (0,879), explicação 1 `anatomy_isometric` (0,838),
+  explicação 2 `cad_3d` (0,751, restrição obrigatória de geometria), conclusão `motion_graphics`.
+- **Registry**: SVG Anatomy e CAD registrados e aprovados; segunda execução reaproveitou CAD;
+  mudança de tokens do tema gerou `asset_piston_svg_v2` (invalidação de cache por parâmetro),
+  mantendo o CAD reaproveitado.
+- **Narração**: Boson AI Higgs TTS (`higgs-tts-3.1`, voz `louise`, `language=por`) — 6 sentenças,
+  41,12 s de áudio; retry automático em 500 transitório (CUDA OOM do provedor) validado; fallback
+  espeak-ng testado quando o erro persiste. Custo registrado em USD (`$14/1M chars`): ~$0,0086 por
+  rodada de narração (ledger acumulado `$0,017164` em duas rodadas).
+- **Legendas**: 6 sentenças SRT/VTT com timestamps reais por sentença; cobertura 6/6.
+- **Áudio**: narração alinhada + trilha sintética com `sidechaincompress` (ducking), `alimiter`,
+  `loudnorm` (−16 LUFS), duração 45,47 s; mix `mean −19,3 dB`, `peak −1,5 dB`, sem clipping.
+- **Vídeo final**: 1080×1920, 30 fps, 1366 frames (45,53 s), H.264/AAC, 5,4 MB; render local com
+  `--gl=angle` em ~156 s (≈114 ms/frame). `ffmpeg` decodifica sem erros.
+- **Quality gate**: 24/24 checks, score 100/100, zero falhas críticas.
+- **Pi Durable**: espelho SQLite real (`Harness`/`defineDoc`/`openNodeSqliteStorage`) grava snapshot
+  e eventos de tarefa por projeto; reabertura testada.
+- **API/Dashboard**: validados em navegador (página de `demo-full`, fontes, claims, timeline,
+  quality, previews, entrega) e por teste de integração HTTP.
+- **Testes**: 29 unit + 8 integration (incluindo retomada com falha simulada, cancelamento,
+  Pi Durable, API, entregas) + golden SSIM 1,0.
+
+## Decisões e limitações registradas
+
+- O tempo de render levou à troca de `swangle` por `angle` (≈3× mais rápido) e `concurrency=4`.
+- Sem `ffprobe`, quality usa parsing do cabeçalho `ffmpeg` + `signalstats`/`volumedetect`/`astats`.
+- Pesquisa/roteiro via LLM são opcionais e configuráveis; o caminho padrão é determinístico sobre
+  fontes reais. O pipeline LLM foi testado com mock HTTP (sucesso e fallback).
+- Backend de storage padrão é filesystem; Postgres/MinIO/Redis têm compose + migration inicial
+  prontos para deployment, mas o runtime validado não depende deles nem os exercita.
+- Render distribuído e filas escaláveis não foram implementados; execução é local/sequencial.
+- Temas fora do domínio mecânico usam SVG template + motion graphics; CAD/Anatomy dedicados
+  existem para o conjunto pistão-biela-virabrequim.

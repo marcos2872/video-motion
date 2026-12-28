@@ -4,6 +4,38 @@ import { fileURLToPath } from "node:url";
 
 const SCHEMA_DIR = join(dirname(fileURLToPath(import.meta.url)), "../../schemas");
 
+export function defaultCadSpec(projectId) {
+  return {
+    schema_version: "1.0",
+    cad_id: `${projectId}_cad_piston_rig_v1`,
+    units: "mm",
+    model_type: "assembly",
+    parameters: {
+      crank_radius_mm: 40,
+      rod_length_mm: 140,
+      bore_diameter_mm: 44,
+      piston_length_mm: 44,
+      mechanism_plane_z_mm: 60,
+    },
+    components: [
+      { component_id: "base_plate", part_type: "base" },
+      { component_id: "base_bolts", part_type: "fasteners" },
+      { component_id: "crank_stand", part_type: "support" },
+      { component_id: "crankshaft", part_type: "crankshaft", parameters: { crank_radius_mm: 40 } },
+      { component_id: "connecting_rod", part_type: "connecting_rod", parameters: { rod_length_mm: 140 } },
+      { component_id: "piston", part_type: "piston", parameters: { bore_diameter_mm: 44, piston_length_mm: 44 } },
+      { component_id: "cylinder_block", part_type: "housing" },
+    ],
+    constraints: [
+      "piston must translate along +Y inside cylinder bore",
+      "connecting rod joins crank pin to piston pin",
+      "crankshaft rotates about Z",
+    ],
+    exports: ["step", "glb"],
+    validation_profile: "mechanical_educational",
+  };
+}
+
 export const VISUAL_STRATEGIES = [
   "svg_diagram",
   "anatomy_isometric",
@@ -44,7 +76,7 @@ export function validateProjectSpec(spec) {
   for (const field of ["width", "height", "fps", "codec", "container"]) {
     if (video[field] === undefined) errors.push(`ProjectSpec.video: missing ${field}`);
   }
-  if (!Array.isArray(spec.scenes) || spec.scenes.length === 0) errors.push("ProjectSpec: scenes must be a non-empty array");
+  if (!Array.isArray(spec.scenes)) errors.push("ProjectSpec: scenes must be an array");
   else spec.scenes.forEach((scene, i) => errors.push(...validateSceneSpec(scene, `scenes[${i}]`)));
   return errors;
 }

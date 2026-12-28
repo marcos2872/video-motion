@@ -2,23 +2,22 @@ import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "
 import { dirname, join } from "node:path";
 import { sha256File } from "./hash.mjs";
 
+const PRODUCTIVE_STATES = [
+  "RESEARCHING", "SCRIPTING", "FACT_CHECKING", "STORYBOARDING", "ASSET_PLANNING",
+  "ASSET_PRODUCTION", "SCENE_RENDERING", "EDITING", "QUALITY_CHECK", "PACKAGING",
+];
+
+const allProductive = () => [...PRODUCTIVE_STATES, "FAILED", "CANCELLED", "WAITING_APPROVAL", "BLOCKED", "RETRYING"];
+
 export const ALLOWED_TRANSITIONS = {
-  CREATED: ["RESEARCHING", "SCRIPTING", "FACT_CHECKING", "STORYBOARDING", "ASSET_PLANNING", "ASSET_PRODUCTION", "FAILED", "CANCELLED"],
-  RESEARCHING: ["SCRIPTING", "FAILED", "CANCELLED", "RETRYING"],
-  SCRIPTING: ["FACT_CHECKING", "FAILED", "CANCELLED", "RETRYING"],
-  FACT_CHECKING: ["STORYBOARDING", "WAITING_APPROVAL", "FAILED", "CANCELLED", "RETRYING"],
-  STORYBOARDING: ["ASSET_PLANNING", "FAILED", "CANCELLED", "RETRYING"],
-  ASSET_PLANNING: ["ASSET_PRODUCTION", "FAILED", "CANCELLED", "RETRYING"],
-  ASSET_PRODUCTION: ["SCENE_RENDERING", "WAITING_APPROVAL", "FAILED", "CANCELLED", "RETRYING"],
-  SCENE_RENDERING: ["EDITING", "FAILED", "CANCELLED", "RETRYING"],
-  EDITING: ["QUALITY_CHECK", "FAILED", "CANCELLED", "RETRYING"],
-  QUALITY_CHECK: ["PACKAGING", "BLOCKED", "FAILED", "RETRYING"],
-  PACKAGING: ["COMPLETED", "FAILED", "CANCELLED"],
-  WAITING_APPROVAL: ["ASSET_PRODUCTION", "SCENE_RENDERING", "FAILED", "CANCELLED"],
-  RETRYING: ["ASSET_PRODUCTION", "SCENE_RENDERING", "EDITING", "QUALITY_CHECK", "PACKAGING", "FAILED", "CANCELLED"],
-  BLOCKED: ["RETRYING", "FAILED", "CANCELLED"],
-  FAILED: ["RETRYING", "ASSET_PRODUCTION", "SCENE_RENDERING", "EDITING", "QUALITY_CHECK", "PACKAGING", "CANCELLED"],
-  COMPLETED: ["ASSET_PRODUCTION", "SCENE_RENDERING", "EDITING", "QUALITY_CHECK", "PACKAGING", "CANCELLED"],
+  CREATED: [...PRODUCTIVE_STATES, "FAILED", "CANCELLED", "WAITING_APPROVAL"],
+  ...Object.fromEntries(PRODUCTIVE_STATES.filter((state) => state !== "PACKAGING").map((state) => [state, allProductive()])),
+  PACKAGING: [...allProductive(), "COMPLETED"],
+  WAITING_APPROVAL: [...PRODUCTIVE_STATES, "FAILED", "CANCELLED"],
+  RETRYING: [...PRODUCTIVE_STATES, "FAILED", "CANCELLED"],
+  BLOCKED: [...PRODUCTIVE_STATES, "FAILED", "CANCELLED"],
+  FAILED: [...PRODUCTIVE_STATES, "CANCELLED"],
+  COMPLETED: [...PRODUCTIVE_STATES, "CANCELLED"],
   CANCELLED: [],
 };
 
@@ -96,7 +95,7 @@ export class ProjectState {
     return task;
   }
 
-  completeTask(name, outputs) {
+  completeTask(name, outputs, meta = {}) {
     const task = this.state.tasks[name];
     const outputsWithHashes = outputs.map((relPath) => {
       const abs = join(this.rootDir, relPath);
@@ -108,6 +107,9 @@ export class ProjectState {
     task.finished_at = new Date().toISOString();
     task.outputs = outputsWithHashes;
     task.error = null;
+    if (meta.duration_ms !== undefined) task.duration_ms = meta.duration_ms;
+    if (meta.cost !== undefined) task.cost = meta.cost;
+    if (meta.metrics !== undefined) task.metrics = meta.metrics;
     task.history.push({ event: "completed", at: task.finished_at });
     this.save();
     return task;

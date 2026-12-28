@@ -1,40 +1,50 @@
-# Quality gates (Fase 0)
+# Quality gates
 
-Implementação determinística em `workers/quality/check_quality.mjs`. O resultado vai para
-`artifacts/delivery/quality-report.json`.
+Implementação principal: `workers/quality/check_quality_full.mjs` (pipeline editorial) e
+`workers/quality/check_quality.mjs` (Fase 0). Resultado em
+`projects/<id>/artifacts/delivery/quality-report.json`.
 
-## Pesos
+## Pesos (SPEC §15.5)
 
-| Dimensão | Peso | Regra Fase 0 |
+| Dimensão | Peso | Checks (pipeline completo) |
 |---|---:|---|
-| Factual | 30 | Fixture sem claims externos; nenhum claim crítico sem suporte |
-| Clareza didática | 20 | SVG estruturalmente válido + preview existe |
-| Qualidade visual | 20 | SVG/preview e frames amostrados do vídeo (2 s e 6 s) não estão em branco |
-| Áudio | 10 | Stream AAC presente e `mean_volume > -55 dB` |
-| Integridade dos assets | 15 | CAD válido, STEP/GLB válidos, licença conhecida, hashes conferem |
-| Conformidade de formato | 5 | MP4 existe, decodifica, H.264 1080×1920@30, AAC, duração 8 s ±0,35 s |
+| Factual | 30 | `fact_check_passed`, `sources_traceable`, `no_placeholder_sources` |
+| Clareza didática | 20 | `script_sections_valid`, `subtitles_valid`, `captions_cover_narration` |
+| Qualidade visual | 20 | `previews_not_blank`, `video_frames_not_blank`, `video_no_brightness_flashes`, `safe_area_clear` |
+| Áudio | 10 | `audio_not_silent`, `audio_no_clipping`, `audio_sync` |
+| Integridade dos assets | 15 | `svg_assets_valid`, `cad_assets_valid`, `asset_licenses_known`, `asset_hashes_match`, `registry_approved` |
+| Conformidade de formato | 5 | `video_exists`, `video_decodes`, `video_format_matches_spec`, `video_duration_matches_timeline`, `video_duration_in_target_tolerance` |
 
-Aprovação: `score >= 80` **e** nenhuma falha crítica. Falhas críticas reprovam independentemente
-do score: SVG inválido, preview ausente, CAD/STEP/GLB inválido, licença desconhecida, vídeo ausente/
-inválido/fora do formato, áudio ausente/silencioso.
+Aprovação: `score >= 80` **e** nenhuma falha crítica. Falhas críticas reprovam independentemente do
+score: fact-check bloqueado, fonte placeholder, SVG inválido, CAD inválido, licença desconhecida,
+asset fora do registry aprovado, legendas inválidas, áudio silencioso/clipping/dessincronizado,
+vídeo ausente/indecodificável/formato errado/duração fora da timeline.
 
-## Checks executados
+## O que cada verificação faz
 
-- SVG: parse XML via Python ElementTree; `viewBox` válido; sem `<script>`, `foreignObject`,
-  atributos `on*`, `javascript:` ou URLs externas; presença de paths; preview PNG > 5 KB e com
-  brilho não nulo (`signalstats`).
-- CAD: `report.json` válido; flags de validação verdadeiras; `crankshaft`, `connecting_rod` e
-  `piston` separados; STEP com header `ISO-10303-21`; GLB com magic `glTF` e nós esperados.
-- Proventiência: `asset_*.json` com licença comercial permitida e hash igual ao arquivo real.
-- Vídeo: `ffmpeg -f null -` decodifica sem erro; header de stream confere com `project.json`;
-  duração dentro da tolerância; frames em 2 s e 6 s não vazios; `volumedetect` acima do piso.
-- Previews de cena: arquivos PNG dos frames 60 e 180 existem.
+- **Factual**: lê `fact-check.json`; bloqueia se houver claim crítica `unsupported`/`disputed` sem
+  aprovação registrada em `approvals.json`; valida fontes com título/URL/data/trecho e bloqueia
+  domínios placeholder (`example.org`).
+- **Clareza/legendas**: roteiro com ≥2 seções não vazias; SRT e VTT parseáveis; timestamps
+  crescentes, sem sobreposição, dentro da duração total; cobertura = sentenças sintetizadas.
+- **SVG**: parse XML via Python ElementTree, `viewBox`, `validateSvg` (sem script/foreignObject/
+  handlers/URLs externas), preview PNG > 5 KB; verifica todos os SVGs de `artifacts/svg`.
+- **CAD**: se houver cena `cad`, exige `report.json`, STEP `ISO-10303-21`, GLB magic `glTF` com nós
+  `crankshaft`, `connecting_rod`, `piston` e flags de validação; sem cena CAD marca `n/a`.
+- **Assets/registry**: metadados `asset_*.json` com licença comercial permitida, hash igual a algum
+  arquivo listado e presença `APPROVED` no `asset-library/index.json`.
+- **Áudio**: `volumedetect` + `astats` no `mix.wav` (não silencioso, sem clipping, `flat_factor`),
+  duração do mix vs timeline ±0,25 s.
+- **Vídeo**: `ffmpeg` decodifica sem erros; H.264 + AAC, resolução/fps do `ProjectSpec`;
+  duração vs timeline ±0,4 s e vs alvo ±25% (mín. 4 s); amostragem a 1 fps via `signalstats` para
+  frames não vazios e sem saltos bruscos de luminância (`ΔYAvg ≤ 80`); bordas de 40 px dos previews
+  com `YMAX < 120` para safe area.
+- **Golden renders**: `scripts/check-golden.mjs` compara previews atuais às referências em
+  `tests/golden-renders/` por SSIM (≥ 0,97) e valida metadados/score do vídeo final.
 
-## Limitações
+## Explicabilidade e limites
 
-O quality gate da Fase 0 não avalia:
-- correção científica/factual de afirmações (não há claims nesta fixture);
-- revisão visual semântica automatizada (há apenas checagens de existência/brilho);
-- sincronização fina de legendas, safe areas por heurística de layout, flashes de transição;
-- clipping de áudio por amostra além de `volumedetect`;
-- golden renders com comparação perceptual (Fase 2+).
+O score é calculado por critérios determinísticos e cada check traz detalhe reproduzível. Não há
+avaliação estética/semântica automática (ex.: correção visual fina de rótulos ou julgamento
+científico além das fontes/claims); revisão humana continua recomendada para temas sensíveis ou
+high-risk (`autonomy: approval_gated`).

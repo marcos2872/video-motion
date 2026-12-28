@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Video Motion Factory — Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0f17'/%3E%3Cpath d='M9 23V9l11 7-11 7z' fill='%23ffb454'/%3E%3C/svg%3E" />
+<style>
+  :root {
+    --bg: #0b0f17; --card: #111722; --card2: #0e141e; --line: #263247; --ink: #f2ede3;
+    --mid: #9ba9bc; --dim: #6b7a90; --accent: #ffb454; --good: #6be0a0; --bad: #ff6b6b; --warn: #ffd166;
+    --mono: ui-monospace, Menlo, Consolas, monospace;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  .topbar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 18px; padding: 16px 24px; background: rgba(11,15,23,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: baseline; gap: 12px; }
+  .brand b { font-family: var(--serif); font-size: 22px; letter-spacing: -.2px; }
+  .brand span { font-family: var(--mono); font-size: 11px; letter-spacing: 2px; color: var(--accent); }
+  .topbar .spacer { flex: 1; }
+  .token-input { width: 190px; padding: 8px 10px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; font-family: var(--mono); font-size: 12px; }
+  .layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 22px; padding: 22px 24px 60px; max-width: 1600px; margin: 0 auto; }
+  @media (max-width: 1020px) { .layout { grid-template-columns: 1fr; } }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+  .panel h2 { margin: 0 0 14px; font-size: 14px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--mid); font-weight: 650; font-family: var(--mono); }
+  .panel h3 { margin: 20px 0 10px; font-family: var(--serif); font-size: 22px; font-weight: 700; }
+  .project-list { display: flex; flex-direction: column; gap: 8px; }
+  .project-item { width: 100%; text-align: left; background: var(--card2); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; display: flex; flex-direction: column; gap: 5px; }
+  .project-item:hover, .project-item.active { border-color: var(--accent); background: #162030; }
+  .project-item .topic { font-size: 13px; color: var(--ink); font-weight: 600; line-height: 1.3; }
+  .project-item .meta { font-family: var(--mono); font-size: 11px; color: var(--dim); display: flex; justify-content: space-between; gap: 8px; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 999px; font-family: var(--mono); font-size: 10px; letter-spacing: .6px; border: 1px solid var(--line); color: var(--mid); white-space: nowrap; }
+  .pill.good { color: var(--good); border-color: #2b5f48; }
+  .pill.bad { color: var(--bad); border-color: #6b2b2b; }
+  .pill.warn { color: var(--warn); border-color: #6b5a2b; }
+  .pill.accent { color: var(--accent); border-color: #6b502b; }
+  form.create { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 11px; letter-spacing: .8px; text-transform: uppercase; color: var(--dim); font-family: var(--mono); }
+  input[type=text], input[type=number], input[type=password], select, textarea { background: var(--card2); border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; color: var(--ink); font-size: 14px; }
+  textarea { resize: vertical; min-height: 64px; }
+  input:focus, select:focus, textarea:focus { outline: 2px solid #6b502b; border-color: var(--accent); }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .btn { border: 1px solid var(--line); background: var(--card2); color: var(--ink); border-radius: 10px; padding: 9px 14px; font-size: 13px; font-weight: 600; }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary { background: var(--accent); color: #19130a; border-color: var(--accent); }
+  .btn.primary:hover { filter: brightness(1.06); }
+  .btn.danger { color: var(--bad); border-color: #6b2b2b; }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .hero { display: flex; flex-direction: column; gap: 10px; }
+  .hero h1 { margin: 0; font-family: var(--serif); font-size: 32px; line-height: 1.08; letter-spacing: -.4px; }
+  .hero .sub { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--mid); font-size: 13px; }
+  .progress { height: 8px; border-radius: 99px; background: var(--card2); border: 1px solid var(--line); overflow: hidden; margin-top: 12px; }
+  .progress > div { height: 100%; background: linear-gradient(90deg, #c97b22, var(--accent)); transition: width .4s ease; }
+  .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; margin-top: 16px; }
+  .col-12 { grid-column: span 12; } .col-8 { grid-column: span 8; } .col-6 { grid-column: span 6; } .col-4 { grid-column: span 4; }
+  @media (max-width: 1100px) { .col-8, .col-6, .col-4 { grid-column: span 12; } }
+  .timeline { display: flex; flex-direction: column; gap: 4px; }
+  .task { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 8px; font-family: var(--mono); font-size: 12px; }
+  .task:hover { background: var(--card2); }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+  .dot.completed { background: var(--good); } .dot.running { background: var(--accent); box-shadow: 0 0 0 4px rgba(255,180,84,.15); }
+  .dot.failed { background: var(--bad); } .dot.skipped { background: var(--dim); }
+  .task .dur { color: var(--dim); font-size: 11px; }
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-family: var(--mono); font-size: 12px; }
+  .kv dt { color: var(--dim); } .kv dd { margin: 0; color: var(--ink); word-break: break-word; }
+  .scene-card { background: var(--card2); border: 1px solid var(--line); border-radius: 12px; padding: 12px; margin-bottom: 8px; }
+  .scene-card .t { font-weight: 650; font-size: 14px; display: flex; justify-content: space-between; gap: 8px; }
+  .scene-card .d { color: var(--mid); font-size: 12px; margin-top: 5px; }
+  .preview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+  .preview-grid img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); background: #000; display: block; }
+  .preview-grid a { display: block; }
+  .check { display: flex; gap: 8px; align-items: flex-start; padding: 5px 0; border-bottom: 1px dashed #1e293a; font-size: 12px; }
+  .check:last-child { border-bottom: 0; }
+  .check .ok { color: var(--good); font-family: var(--mono); } .check .fail { color: var(--bad); font-family: var(--mono); }
+  .check code { color: var(--mid); font-family: var(--mono); font-size: 11px; word-break: break-word; }
+  .bar-row { display: grid; grid-template-columns: 90px 1fr 42px; gap: 10px; align-items: center; font-family: var(--mono); font-size: 11px; margin: 6px 0; }
+  .bar { height: 6px; background: var(--card2); border-radius: 99px; overflow: hidden; border: 1px solid var(--line); }
+  .bar > div { height: 100%; background: var(--accent); }
+  .score { font-family: var(--serif); font-size: 46px; line-height: 1; }
+  .score.good { color: var(--good); } .score.bad { color: var(--bad); }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th, td { text-align: left; padding: 8px 9px; border-bottom: 1px solid #1e293a; vertical-align: top; }
+  th { color: var(--dim); font-family: var(--mono); font-weight: 500; font-size: 10px; letter-spacing: .8px; text-transform: uppercase; }
+  td code { font-family: var(--mono); font-size: 11px; color: var(--mid); }
+  .source { padding: 10px 0; border-bottom: 1px solid #1e293a; }
+  .source:last-child { border-bottom: 0; }
+  .source .st { font-weight: 600; font-size: 13px; }
+  .source .se { color: var(--mid); font-size: 12px; margin-top: 4px; }
+  .claim { padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 7px; background: var(--card2); font-size: 12px; }
+  .claim .ct { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 4px; font-family: var(--mono); font-size: 10px; color: var(--dim); }
+  pre.events { max-height: 300px; overflow: auto; background: #080c12; border: 1px solid var(--line); border-radius: 10px; padding: 10px; font: 11px/1.5 var(--mono); color: var(--mid); margin: 0; }
+  .empty { color: var(--dim); font-size: 13px; padding: 10px 0; }
+  .notice { padding: 10px 12px; border-radius: 10px; border: 1px solid #6b502b; background: #20180c; color: var(--accent); font-size: 12px; margin-bottom: 12px; display: none; }
+  .toast { position: fixed; bottom: 20px; right: 20px; z-index: 30; background: var(--card); border: 1px solid var(--accent); color: var(--ink); padding: 12px 16px; border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,.5); font-size: 13px; max-width: 420px; display: none; }
+  .mono { font-family: var(--mono); font-size: 12px; color: var(--mid); }
+  dialog { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 16px; max-width: min(920px, 92vw); padding: 16px; }
+  dialog::backdrop { background: rgba(0,0,0,.72); }
+  dialog video { width: 100%; max-height: 82vh; border-radius: 10px; background: #000; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><b>Video Motion Factory</b><span>DASHBOARD</span></div>
+  <div class="spacer"></div>
+  <input id="token" class="token-input" type="password" placeholder="API_TOKEN (opcional)" autocomplete="off" />
+  <span id="api-status" class="pill">API</span>
+</header>
+<div class="layout">
+  <aside>
+    <section class="panel">
+      <h2>Projetos</h2>
+      <div id="project-list" class="project-list"><div class="empty">Carregando…</div></div>
+      <form id="create-form" class="create">
+        <h2 style="margin:0">Novo projeto</h2>
+        <label>Tema<input name="topic" type="text" required placeholder="Como funciona um motor a combustão" /></label>
+        <div class="row2">
+          <label>Duração (s)<input name="target_duration_seconds" type="number" min="8" max="180" value="48" /></label>
+          <label>FPS<input name="fps" type="number" min="15" max="60" value="30" /></label>
+        </div>
+        <div class="row2">
+          <label>Resolução<select name="resolution"><option value="1080x1920">1080×1920 (9:16)</option><option value="1920x1080">1920×1080 (16:9)</option></select></label>
+          <label>Autonomia<select name="autonomy"><option value="automatic">automática</option><option value="approval_gated">com aprovação</option></select></label>
+        </div>
+        <div class="row2">
+          <label>Público<input name="audience" type="text" value="público geral" /></label>
+          <label>Orçamento máx. (opcional)<input name="budget_limit" type="number" min="0" step="0.01" placeholder="livre" /></label>
+        </div>
+        <label>Tom<input name="tone" type="text" value="educativo e direto" /></label>
+        <label>Fontes (uma URL por linha, opcional)<textarea name="sources" placeholder="https://pt.wikipedia.org/wiki/..."></textarea></label>
+        <label style="flex-direction:row; align-items:center; gap:8px; text-transform:none; font-family:var(--sans); font-size:13px; color:var(--mid)">
+          <input name="autorun" type="checkbox" checked /> Iniciar produção ao criar
+        </label>
+        <button class="btn primary" type="submit">Criar projeto</button>
+      </form>
+    </section>
+  </aside>
+  <main>
+    <div id="notice" class="notice"></div>
+    <div id="detail"><div class="panel"><div class="empty">Selecione ou crie um projeto.</div></div></div>
+  </main>
+</div>
+<dialog id="video-dialog"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><b id="dialog-title">Vídeo</b><button class="btn" id="dialog-close">Fechar</button></div><video id="dialog-video" controls></video></dialog>
+<div id="toast" class="toast"></div>
+<script>
+const state = { projects: [], selected: null, detail: null, timer: null, token: localStorage.getItem('vmf_token') || '' };
+const $ = (s, el = document) => el.querySelector(s);
+const tokenInput = $('#token');
+tokenInput.value = state.token;
+tokenInput.addEventListener('change', () => { state.token = tokenInput.value.trim(); localStorage.setItem('vmf_token', state.token); loadProjects(); });
+
+function esc(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function withToken(url) { return state.token ? url + (url.includes('?') ? '&' : '?') + 'token=' + encodeURIComponent(state.token) : url; }
+function toast(msg) { const el = $('#toast'); el.textContent = msg; el.style.display = 'block'; clearTimeout(window.__toast); window.__toast = setTimeout(() => el.style.display = 'none', 3600); }
+function showNotice(msg) { const el = $('#notice'); if (!msg) { el.style.display = 'none'; return; } el.textContent = msg; el.style.display = 'block'; }
+
+async function api(path, options = {}) {
+  const headers = { ...(options.headers || {}) };
+  if (options.body) headers['content-type'] = 'application/json';
+  if (state.token) headers.authorization = 'Bearer ' + state.token;
+  const res = await fetch(path, { ...options, headers, body: options.body ? JSON.stringify(options.body) : undefined });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || ('HTTP ' + res.status));
+  return data;
+}
+
+function statusPill(status) {
+  const s = String(status || 'CREATED');
+  let cls = 'pill';
+  if (['COMPLETED'].includes(s)) cls += ' good';
+  else if (['FAILED', 'BLOCKED', 'CANCELLED'].includes(s)) cls += ' bad';
+  else if (['WAITING_APPROVAL', 'RETRYING'].includes(s)) cls += ' warn';
+  else cls += ' accent';
+  return `<span class="${cls}">${esc(s)}</span>`;
+}
+
+function formatBytes(n) {
+  if (!n && n !== 0) return '—';
+  if (n < 1024) return n + ' B';
+  if (n < 1024 * 1024) return (n / 1024).toFixed(1) + ' KB';
+  return (n / 1024 / 1024).toFixed(2) + ' MB';
+}
+function formatMs(ms) { if (ms == null) return ''; return ms >= 1000 ? (ms / 1000).toFixed(1) + 's' : ms + 'ms'; }
+
+async function loadProjects() {
+  try {
+    const data = await api('/projects');
+    state.projects = data.projects || [];
+    const status = $('#api-status');
+    status.textContent = 'API OK'; status.className = 'pill good';
+    renderProjectList();
+    if (!state.selected && state.projects.length) {
+      const q = new URLSearchParams(location.search).get('project');
+      state.selected = (q && state.projects.some((p) => p.id === q)) ? q : state.projects[0].id;
+    }
+    if (state.selected) await selectProject(state.selected, false);
+  } catch (error) {
+    const status = $('#api-status'); status.textContent = 'API OFF'; status.className = 'pill bad';
+    showNotice('Falha ao carregar projetos: ' + error.message + (error.message.includes('unauthorized') ? ' — informe o API_TOKEN.' : ''));
+  }
+}
+
+function renderProjectList() {
+  const el = $('#project-list');
+  if (!state.projects.length) { el.innerHTML = '<div class="empty">Nenhum projeto ainda. Crie um ao lado.</div>'; return; }
+  el.innerHTML = state.projects.map((p) => `
+    <button class="project-item ${p.id === state.selected ? 'active' : ''}" data-id="${esc(p.id)}">
+      <span class="topic">${esc(p.topic || p.id)}</span>
+      <span class="meta"><span>${p.quality ? 'score ' + p.quality.score : (p.progress + '/' + p.total_tasks + ' tarefas')}</span>${statusPill(p.status)}</span>
+    </button>`).join('');
+  el.querySelectorAll('.project-item').forEach((btn) => btn.addEventListener('click', () => selectProject(btn.dataset.id, true)));
+}
+
+async function selectProject(id, pushUrl = true) {
+  state.selected = id;
+  if (pushUrl) history.replaceState(null, '', '?project=' + encodeURIComponent(id));
+  renderProjectList();
+  try {
+    const detail = await api('/projects/' + encodeURIComponent(id));
+    state.detail = detail;
+    renderDetail(detail);
+    schedulePoll(detail);
+  } catch (error) {
+    showNotice('Erro ao carregar projeto: ' + error.message);
+  }
+}
+
+function schedulePoll(detail) {
+  clearTimeout(state.timer);
+  const status = detail?.state?.current_state;
+  const active = ['CREATED', 'RESEARCHING', 'SCRIPTING', 'FACT_CHECKING', 'STORYBOARDING', 'ASSET_PLANNING', 'ASSET_PRODUCTION', 'SCENE_RENDERING', 'EDITING', 'QUALITY_CHECK', 'PACKAGING', 'RETRYING', 'WAITING_APPROVAL'].includes(status);
+  if (active || detail?.state?.tasks && Object.values(detail.state.tasks).some((t) => t.status === 'running')) {
+    state.timer = setTimeout(async () => {
+      if (!state.selected) return;
+      try {
+        const d = await api('/projects/' + encodeURIComponent(state.selected));
+        state.detail = d;
+        renderDetail(d);
+        schedulePoll(d);
+        const list = await api('/projects');
+        state.projects = list.projects || [];
+        renderProjectList();
+      } catch { schedulePoll(detail); }
+    }, 2500);
+  }
+}
+
+function renderSources(sources) {
+  if (!sources.length) return '<div class="empty">Nenhuma fonte registrada.</div>';
+  return sources.map((s) => `
+    <div class="source">
+      <div class="st"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></div>
+      <div class="mono">${esc(s.author_or_org || '')} · ${esc(s.accessed_at || '')} · ${esc(s.license?.type || 'licença n/d')}${s.license?.attribution_required ? ' · atribuição obrigatória' : ''}</div>
+      <div class="se">${esc(String(s.excerpt || '').slice(0, 260))}${(s.excerpt || '').length > 260 ? '…' : ''}</div>
+    </div>`).join('');
+}
+
+function renderClaims(factCheck) {
+  if (!factCheck) return '<div class="empty">Fact-check ainda não executado.</div>';
+  const s = factCheck.summary || {};
+  const chip = factCheck.blocked ? '<span class="pill bad">BLOQUEADO</span>' : '<span class="pill good">OK</span>';
+  return `<div class="sub" style="margin-bottom:10px;color:var(--mid);font-size:12px">${chip} ${s.total || 0} afirmações · ${s.supported || 0} apoiadas · ${s.partially_supported || 0} parciais · ${s.unsupported || 0} sem suporte · ${s.disputed || 0} disputadas</div>` +
+    (factCheck.claims || []).map((c) => `
+      <div class="claim">
+        <div class="ct"><span>${esc(c.claim_id)}</span><span class="pill ${c.status === 'supported' ? 'good' : c.status === 'partially_supported' ? 'warn' : 'bad'}">${esc(c.status)}</span><span>conf. ${esc(String(c.confidence))}</span>${c.critical ? '<span class="pill">crítica</span>' : ''}</div>
+        <div>${esc(c.text)}</div>
+        <div class="mono" style="margin-top:4px">${esc((c.sources || []).map((x) => x.title).join(' · '))}</div>
+      </div>`).join('');
+}
+
+function renderQuality(q) {
+  if (!q) return '<div class="empty">Quality gate ainda não executado.</div>';
+  const breakdown = Object.entries(q.breakdown || {}).map(([k, v]) => `
+    <div class="bar-row"><span>${esc(k)}</span><div class="bar"><div style="width:${Math.round((v.score / v.max) * 100)}%"></div></div><span style="text-align:right">${esc(v.score)}/${esc(v.max)}</span></div>`).join('');
+  const checks = (q.checks || []).map((c) => `<div class="check"><span class="${c.ok ? 'ok' : 'fail'}">${c.ok ? 'PASS' : 'FAIL'}</span><div><code>${esc(c.id)}</code> ${c.critical ? '<span class="pill bad">crítica</span>' : ''}<div class="mono" style="margin-top:2px">${esc(c.detail)}</div></div></div>`).join('');
+  return `<div style="display:flex;gap:18px;align-items:baseline"><div class="score ${q.passed ? 'good' : 'bad'}">${esc(q.score)}</div><div><div class="mono">/100 · ${q.passed ? 'APROVADO' : 'REPROVADO'}</div><div class="mono">limiar 80 · ${(q.critical_failures || []).length} falhas críticas</div></div></div>
+    <div style="margin-top:14px">${breakdown}</div><details style="margin-top:12px"><summary style="cursor:pointer;color:var(--accent);font-size:12px">${(q.checks || []).length} checagens detalhadas</summary><div style="margin-top:10px">${checks}</div></details>`;
+}
+
+function renderScenes(d) {
+  const scenes = d.project?.scenes || [];
+  if (!scenes.length) return '<div class="empty">Storyboard ainda não gerado.</div>';
+  return scenes.map((s) => `
+    <div class="scene-card">
+      <div class="t"><span>${esc(s.scene_id)} — ${esc(s.title)}</span><span class="pill accent">${esc(s.visual_strategy)}</span></div>
+      <div class="d">${esc(s.duration_frames)} frames · ${s.router_decision ? 'router ' + esc(s.router_decision.score) + (s.router_decision.constraint ? ' · ' + esc(s.router_decision.constraint) : '') : 'sem roteamento'}${s.motion?.motion_id ? ' · ' + esc(s.motion.motion_id) : ''}</div>
+      <div class="d">${esc(s.learning_objective || '')}</div>
+    </div>`).join('');
+}
+
+function renderAssets(assets) {
+  if (!assets.length) return '<div class="empty">Nenhum asset produzido ainda.</div>';
+  return `<div style="overflow:auto"><table><thead><tr><th>Asset</th><th>Tipo</th><th>Licença</th><th>Comercial</th><th>Atribuição</th><th>Validação</th><th>Hash</th></tr></thead><tbody>` +
+    assets.map((a) => `<tr>
+      <td><b>${esc(a.asset_id)}</b><div class="mono">${esc(a.software || '')} ${esc(a.software_version || '')}</div></td>
+      <td>${esc(a.asset_type)}</td><td>${esc(a.license?.type || 'desconhecida')}</td>
+      <td>${a.license?.commercial_use_allowed ? '<span class="pill good">sim</span>' : '<span class="pill bad">não</span>'}</td>
+      <td>${a.license?.attribution_required ? 'sim' : 'não'}</td>
+      <td>${esc(a.validation?.visual_review || (a.validation?.svg_valid ? 'svg ok' : a.validation?.glb_valid ? 'cad ok' : '—'))}</td>
+      <td><code>${esc(String(a.hash || '').slice(0, 19))}…</code></td>
+    </tr>`).join('') + '</tbody></table></div>';
+}
+
+function renderDetail(d) {
+  const p = d.project || {};
+  const status = d.state?.current_state || 'CREATED';
+  const tasks = d.state?.tasks || {};
+  const taskEntries = Object.entries(tasks);
+  const completed = taskEntries.filter(([, t]) => t.status === 'completed').length;
+  const pct = taskEntries.length ? Math.round((completed / taskEntries.length) * 100) : 0;
+  const video = d.deliverables?.find((x) => x.file === 'video.mp4') || d.manifest?.deliverables?.find((x) => x.id === 'video');
+  const running = taskEntries.some(([, t]) => t.status === 'running');
+  const states = ['CREATED', 'RESEARCHING', 'SCRIPTING', 'FACT_CHECKING', 'STORYBOARDING', 'ASSET_PLANNING', 'ASSET_PRODUCTION', 'SCENE_RENDERING', 'EDITING', 'QUALITY_CHECK', 'PACKAGING', 'COMPLETED'];
+  const currentIdx = states.indexOf(status);
+  const stages = states.map((s, i) => `<span class="pill ${i < currentIdx ? 'good' : i === currentIdx ? 'accent' : ''}">${esc(s)}</span>`).join(' <span style="color:var(--dim)">→</span> ');
+  const previews = (d.previews || []).map((x) => `<a href="${withToken(x.url)}" target="_blank" rel="noopener" title="${esc(x.file)}"><img src="${withToken(x.url)}" alt="${esc(x.file)}" loading="lazy" /></a>`).join('');
+  const deliverables = (d.deliverables || []).map((x) => `<tr><td><a href="${withToken(x.url)}">${esc(x.file)}</a></td><td class="mono">${formatBytes(x.size)}</td></tr>`).join('');
+  const costs = d.costs || d.manifest?.costs;
+  const costRows = costs ? Object.entries(costs.by_currency || {}).map(([cur, val]) => `<dt>${esc(cur)}</dt><dd>${esc(val)}</dd>`).join('') : '';
+  const events = d.events || [];
+  const quality = d.quality;
+
+  $('#detail').innerHTML = `
+    <section class="panel">
+      <div class="hero">
+        <div class="sub"><span class="mono">${esc(p.project_id || d.id)}</span> ${statusPill(status)} <span>${esc(p.language || '')}</span> <span>${esc(p.video?.width)}×${esc(p.video?.height)} · ${esc(p.video?.fps)} fps</span></div>
+        <h1>${esc(p.topic || d.id)}</h1>
+        <div class="sub">${esc(p.audience || '')} · ${esc(p.tone || '')} · alvo ${esc(p.target_duration_seconds || '—')}s${d.timeline ? ' · final ' + esc(d.timeline.total_seconds) + 's (' + esc(d.timeline.total_frames) + ' frames)' : ''}</div>
+        <div style="overflow:auto; white-space:nowrap; padding:2px 0">${stages}</div>
+        <div class="progress" title="${completed}/${taskEntries.length} tarefas concluídas"><div style="width:${pct}%"></div></div>
+        <div class="actions">
+          <button class="btn primary" id="btn-run" ${running ? 'disabled' : ''}>${running || ['RESEARCHING','SCRIPTING','FACT_CHECKING','STORYBOARDING','ASSET_PLANNING','ASSET_PRODUCTION','SCENE_RENDERING','EDITING','QUALITY_CHECK','PACKAGING'].includes(status) ? 'Em execução…' : 'Executar'}</button>
+          <button class="btn" id="btn-retry">Reexecutar / Retry</button>
+          <button class="btn danger" id="btn-cancel">Cancelar</button>
+          ${status === 'WAITING_APPROVAL' ? '<button class="btn primary" id="btn-approve">Aprovar fact-check</button>' : ''}
+          ${video ? `<button class="btn primary" id="btn-watch">Ver vídeo</button>` : ''}
+        </div>
+      </div>
+    </section>
+    ${d.manifest ? `<section class="panel" style="margin-top:16px"><h2>Entrega</h2>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:baseline">
+        <div><span class="pill good">COMPLETED</span></div>
+        <div class="mono">Vídeo ${esc(d.manifest.video?.width)}×${esc(d.manifest.video?.height)} · ${esc(d.manifest.video?.fps)} fps · ${esc(d.manifest.video?.duration_seconds)}s · ${esc(d.manifest.video?.codec)}/${esc(d.manifest.video?.container)}</div>
+        <div><a href="${withToken('/projects/' + encodeURIComponent(d.id) + '/deliverables/report.md')}" target="_blank">Relatório (.md)</a> · <a href="${withToken('/projects/' + encodeURIComponent(d.id) + '/deliverables/quality-report.json')}" target="_blank">Quality JSON</a> · <a href="${withToken('/projects/' + encodeURIComponent(d.id) + '/deliverables/package-manifest.json')}" target="_blank">Manifesto</a></div>
+      </div>
+      ${deliverables.length ? `<div style="overflow:auto;margin-top:12px"><table><thead><tr><th>Arquivo</th><th>Tamanho</th></tr></thead><tbody>${deliverables}</tbody></table></div>` : ''}
+    </section>` : ''}
+    <div class="grid">
+      <section class="panel col-8"><h2>Timeline de etapas</h2>
+        <div class="timeline">${taskEntries.length ? taskEntries.map(([name, t]) => `<div class="task"><span class="dot ${esc(t.status)}"></span><span>${esc(name)}${t.error ? ' — ' + esc(t.error.message || '') : ''}</span><span class="dur">${esc(t.status)} · ${esc(formatMs(t.duration_ms))}${t.attempts > 1 ? ' · ' + t.attempts + ' tentativas' : ''}</span></div>`).join('') : '<div class="empty">Sem tarefas ainda.</div>'}</div>
+      </section>
+      <section class="panel col-4"><h2>Quality gate</h2>${renderQuality(quality)}</section>
+      <section class="panel col-6"><h2>Fontes</h2>${renderSources(d.sources || [])}</section>
+      <section class="panel col-6"><h2>Fact-check</h2>${renderClaims(d.fact_check)}</section>
+      <section class="panel col-8"><h2>Roteiro e cenas</h2>
+        ${d.script?.sections?.length ? d.script.sections.map((s, i) => `<div class="claim"><div class="ct"><span>${String(i + 1).padStart(2, '0')} · ${esc(s.title)}</span><span class="pill">${esc(s.role)}</span></div><div>${esc(s.narration)}</div></div>`).join('') : '<div class="empty">Roteiro ainda não gerado.</div>'}
+        <div style="margin-top:14px">${renderScenes(d)}</div>
+      </section>
+      <section class="panel col-4"><h2>Previews</h2>${previews ? `<div class="preview-grid">${previews}</div>` : '<div class="empty">Previews ainda não renderizados.</div>'}
+        <h3 style="font-size:17px">Narração e legendas</h3>
+        ${d.narration ? `<dl class="kv"><dt>provider</dt><dd>${esc(d.narration.provider)}</dd><dt>voz</dt><dd>${esc(d.narration.voice)}</dd><dt>modelo</dt><dd>${esc(d.narration.engine)}</dd><dt>frases</dt><dd>${esc(d.narration.total_sentences)}</dd><dt>duração</dt><dd>${esc(d.narration.total_duration_seconds)}s</dd>${d.narration.fallback_reason ? `<dt>fallback</dt><dd>${esc(d.narration.fallback_reason)}</dd>` : ''}</dl>` : '<div class="empty">Narração ainda não gerada.</div>'}
+        ${d.subtitles ? `<div class="mono" style="margin-top:8px">Legendas: ${esc(d.subtitles.count)} sentenças · <a href="${withToken(d.subtitles.vtt_url)}" target="_blank">VTT</a> · <a href="${withToken(d.subtitles.srt_url)}" target="_blank">SRT</a></div>` : ''}
+        ${d.audio ? `<div class="mono" style="margin-top:8px">Mix: mean ${esc(d.audio.stats?.mean_volume_db)} dB · peak ${esc(d.audio.stats?.peak_level_db)} dB · ducking ${d.audio.ducking ? 'sim' : 'não'}</div>` : ''}
+      </section>
+      <section class="panel col-12"><h2>Assets e licenças</h2>${renderAssets(d.assets || [])}</section>
+      <section class="panel col-6"><h2>Custos e métricas</h2>
+        ${costs ? `<dl class="kv">${costRows}<dt>total</dt><dd>${esc(costs.total)}</dd><dt>categorias</dt><dd>${esc(JSON.stringify(costs.by_category || {}))}</dd></dl>` : '<div class="empty">Sem custos registrados.</div>'}
+        ${d.manifest?.costs ? `<div class="mono" style="margin-top:10px">Custo total: ${esc(d.manifest.costs.total)} ${esc(Object.keys(d.manifest.costs.by_currency || {}).join(', '))}</div>` : ''}
+      </section>
+      <section class="panel col-6"><h2>Eventos</h2><pre class="events" id="events-box">Carregando…</pre></section>
+    </div>`;
+
+  bindDetailActions(d, video);
+  loadEvents(d.id);
+}
+
+async function loadEvents(id) {
+  try {
+    const data = await api('/projects/' + encodeURIComponent(id) + '/events?limit=80');
+    const box = $('#events-box');
+    if (box) box.textContent = (data.events || []).map((e) => `[${e.ts || ''}] ${e.level || ''} ${e.event || ''}: ${e.message || ''}`).join('\n') || 'Sem eventos.';
+  } catch { /* ignore */ }
+}
+
+function bindDetailActions(d, video) {
+  const id = d.id;
+  const bind = (sel, fn) => { const el = $(sel); if (el) el.addEventListener('click', fn); };
+  bind('#btn-run', async () => {
+    try { await api('/projects/' + encodeURIComponent(id) + '/run', { method: 'POST' }); toast('Execução iniciada'); await selectProject(id, false); }
+    catch (error) { toast('Erro: ' + error.message); }
+  });
+  bind('#btn-retry', async () => {
+    try { await api('/projects/' + encodeURIComponent(id) + '/retry', { method: 'POST' }); toast('Retry iniciado'); await selectProject(id, false); }
+    catch (error) { toast('Erro: ' + error.message); }
+  });
+  bind('#btn-cancel', async () => {
+    try { await api('/projects/' + encodeURIComponent(id) + '/cancel', { method: 'POST' }); toast('Cancelamento solicitado'); await selectProject(id, false); }
+    catch (error) { toast('Erro: ' + error.message); }
+  });
+  bind('#btn-approve', async () => {
+    try { await api('/projects/' + encodeURIComponent(id) + '/approve', { method: 'POST', body: { step: 'fact_check', note: 'aprovado no dashboard' } }); toast('Fact-check aprovado'); await selectProject(id, false); }
+    catch (error) { toast('Erro: ' + error.message); }
+  });
+  bind('#btn-watch', () => {
+    const dialog = $('#video-dialog');
+    $('#dialog-title').textContent = 'Vídeo final — ' + (d.project?.topic || id);
+    const videoEl = $('#dialog-video');
+    videoEl.src = withToken('/projects/' + encodeURIComponent(id) + '/deliverables/video.mp4');
+    dialog.showModal();
+    videoEl.play().catch(() => {});
+  });
+}
+
+$('#dialog-close').addEventListener('click', () => { const dlg = $('#video-dialog'); $('#dialog-video').pause(); dlg.close(); });
+
+$('#create-form').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const form = new FormData(event.currentTarget);
+  const payload = {
+    topic: form.get('topic'),
+    target_duration_seconds: Number(form.get('target_duration_seconds')),
+    fps: Number(form.get('fps')),
+    resolution: form.get('resolution'),
+    autonomy: form.get('autonomy'),
+    audience: form.get('audience'),
+    tone: form.get('tone'),
+  };
+  if (form.get('budget_limit')) payload.budget_limit = Number(form.get('budget_limit'));
+  const urls = String(form.get('sources') || '').split(/\n+/).map((x) => x.trim()).filter(Boolean);
+  if (urls.length) payload.research = { sources: urls.map((url) => ({ url })) };
+  try {
+    const created = await api('/projects', { method: 'POST', body: payload });
+    toast('Projeto criado: ' + created.project_id);
+    event.currentTarget.reset();
+    state.selected = created.project_id;
+    await loadProjects();
+    if (form.get('autorun')) {
+      await api('/projects/' + encodeURIComponent(created.project_id) + '/run', { method: 'POST' });
+      toast('Produção iniciada');
+      await selectProject(created.project_id, false);
+    }
+  } catch (error) {
+    toast('Erro ao criar: ' + error.message);
+  }
+});
+
+loadProjects();
+</script>
+</body>
+</html>

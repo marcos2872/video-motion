@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "composition": "VideoProject",
+  "project_id": "demo-full",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_frames": 1366,
+  "duration_seconds": 45.5333,
+  "renderer": "Remotion",
+  "remotion_version": "4.0.552",
+  "three_version": "0.188.0",
+  "chromium": "/usr/bin/google-chrome",
+  "gl": "angle",
+  "codec": "h264",
+  "audio_codec": "aac",
+  "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
+  "render_ms": 156483,
+  "ms_per_frame": 114.56,
+  "raw": {
+    "path": "projects/demo-full/artifacts/renders/project_raw.mp4",
+    "sha256": "151171fa819bdd21272897436ccce02fc30cec1034dee0847aec92e3f48e44a9"
+  },
+  "final": {
+    "path": "projects/demo-full/artifacts/delivery/video.mp4",
+    "sha256": "07510e3b80e81d1464178ef7c4f13000fd7675015f44953c5233fb613d2d73a0"
+  },
+  "previews": [
+    {
+      "path": "projects/demo-full/artifacts/previews/scene_001.png",
+      "sha256": "2cd706edb5733ecae145eb15c8a5055f2617683e058893f5c4d1a663c8f73730"
+    },
+    {
+      "path": "projects/demo-full/artifacts/previews/scene_002.png",
+      "sha256": "9c40670a30b5f0b7f8182c90d09dbd542a60afc1a2f94baf9d5091f5a9588899"
+    },
+    {
+      "path": "projects/demo-full/artifacts/previews/scene_003.png",
+      "sha256": "fcff16f23af92f5268ebf24ac397f527afe570590bb0564df9b7dea8497abefa"
+    },
+    {
+      "path": "projects/demo-full/artifacts/previews/scene_004.png",
+      "sha256": "627f0f8f4aca160e9eed188dbd469688fa20c06aac6e87cfaafdd141386bd425"
+    }
+  ],
+  "createdAt": "2026-12-28T14:37:56.202Z"
+}

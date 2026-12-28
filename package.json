@@ -3,9 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Fábrica automatizada de vídeos educativos 2D/3D — entrega executável da Fase 0",
+  "description": "F\u00e1brica automatizada de v\u00eddeos educativos 2D/3D \u2014 entrega execut\u00e1vel da Fase 0",
   "scripts": {
     "phase0": "node orchestrator/run-phase0.mjs",
-    "test": "node --test tests/unit/*.test.mjs"
+    "test": "node --test tests/unit/*.test.mjs",
+    "api": "node apps/api/server.mjs",
+    "project": "node orchestrator/run-project.mjs",
+    "create": "node orchestrator/create_project.mjs",
+    "test:integration": "node --test --test-concurrency=1 tests/integration/*.test.mjs",
+    "test:golden": "node scripts/check-golden.mjs",
+    "test:all": "npm test && npm run test:integration && npm run test:golden"
+  },
+  "dependencies": {
+    "@earendil-works/chord": "1.12.0",
+    "@earendil-works/pi-ai": "1.12.0",
+    "@earendil-works/pi-durable": "1.12.0"
   }
 }

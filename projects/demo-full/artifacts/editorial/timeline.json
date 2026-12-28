@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "total_frames": 1366,
+  "total_seconds": 45.5333,
+  "scene_timings": [
+    {
+      "scene_id": "scene_001",
+      "start_frame": 0,
+      "end_frame": 170,
+      "start_seconds": 0,
+      "end_seconds": 5.6667,
+      "duration_frames": 170,
+      "duration_seconds": 5.6667
+    },
+    {
+      "scene_id": "scene_002",
+      "start_frame": 170,
+      "end_frame": 447,
+      "start_seconds": 5.6667,
+      "end_seconds": 14.9,
+      "duration_frames": 277,
+      "duration_seconds": 9.2333
+    },
+    {
+      "scene_id": "scene_003",
+      "start_frame": 447,
+      "end_frame": 1088,
+      "start_seconds": 14.9,
+      "end_seconds": 36.2667,
+      "duration_frames": 641,
+      "duration_seconds": 21.3667
+    },
+    {
+      "scene_id": "scene_004",
+      "start_frame": 1088,
+      "end_frame": 1366,
+      "start_seconds": 36.2667,
+      "end_seconds": 45.5333,
+      "duration_frames": 278,
+      "duration_seconds": 9.2667
+    }
+  ],
+  "captions": [
+    {
+      "index": 0,
+      "scene_id": "scene_001",
+      "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "start_seconds": 0.45,
+      "end_seconds": 5.09
+    },
+    {
+      "index": 1,
+      "scene_id": "scene_002",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "start_seconds": 6.1167,
+      "end_seconds": 14.3167
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_003",
+      "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+      "start_seconds": 15.35,
+      "end_seconds": 25.11
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_003",
+      "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "start_seconds": 25.27,
+      "end_seconds": 35.71
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_004",
+      "text": "Agora você já pode explicar o princípio por trás do tema.",
+      "start_seconds": 36.7167,
+      "end_seconds": 40.6767
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_004",
+      "text": "Revise os pontos principais e note como cada etapa se conecta.",
+      "start_seconds": 40.8367,
+      "end_seconds": 44.9567
+    }
+  ],
+  "sentence_timeline": [
+    {
+      "index": 0,
+      "scene_id": "scene_001",
+      "section_id": "sec_001",
+      "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "file": "sec_001_s01.wav",
+      "start_seconds": 0.45,
+      "end_seconds": 5.09,
+      "duration_seconds": 4.64
+    },
+    {
+      "index": 1,
+      "scene_id": "scene_002",
+      "section_id": "sec_002",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "file": "sec_002_s01.wav",
+      "start_seconds": 6.1167,
+      "end_seconds": 14.3167,
+      "duration_seconds": 8.2
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+      "file": "sec_003_s01.wav",
+      "start_seconds": 15.35,
+      "end_seconds": 25.11,
+      "duration_seconds": 9.76
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "file": "sec_003_s02.wav",
+      "start_seconds": 25.27,
+      "end_seconds": 35.71,
+      "duration_seconds": 10.44
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_004",
+      "section_id": "sec_004",
+      "text": "Agora você já pode explicar o princípio por trás do tema.",
+      "file": "sec_004_s01.wav",
+      "start_seconds": 36.7167,
+      "end_seconds": 40.6767,
+      "duration_seconds": 3.96
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_004",
+      "section_id": "sec_004",
+      "text": "Revise os pontos principais e note como cada etapa se conecta.",
+      "file": "sec_004_s02.wav",
+      "start_seconds": 40.8367,
+      "end_seconds": 44.9567,
+      "duration_seconds": 4.12
+    }
+  ]
+}

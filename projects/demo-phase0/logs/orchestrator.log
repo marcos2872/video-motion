@@ -87,3 +87,84 @@
 [2026-12-28T13:43:02.438Z] INFO quality_gate: score=100 passed=true
 [2026-12-28T13:43:02.449Z] INFO task_skipped: package_delivery cache hit
 [2026-12-28T13:43:02.449Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4
+[2026-12-28T14:42:38.529Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T14:42:38.901Z] INFO task_started: generate_anatomy_svg attempt 2
+[2026-12-28T14:42:40.266Z] INFO task_completed: generate_anatomy_svg
+[2026-12-28T14:42:40.271Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T14:42:40.276Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T14:42:40.296Z] INFO task_skipped: prepare_scene_assets cache hit
+[2026-12-28T14:42:40.353Z] INFO task_started: render_scene_previews attempt 3
+[2026-12-28T14:43:02.112Z] INFO task_completed: render_scene_previews
+[2026-12-28T14:43:02.168Z] INFO task_started: render_video attempt 3
+[2026-12-28T14:43:53.116Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T14:43:53.634Z] INFO task_skipped: generate_anatomy_svg cache hit
+[2026-12-28T14:43:53.641Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T14:43:53.651Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T14:43:53.678Z] INFO task_skipped: prepare_scene_assets cache hit
+[2026-12-28T14:43:53.799Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T14:43:53.884Z] INFO task_started: render_video attempt 4
+[2026-12-28T14:44:54.624Z] INFO task_completed: render_video
+[2026-12-28T14:44:54.662Z] INFO task_started: run_quality_checks attempt 3
+[2026-12-28T14:44:57.779Z] INFO task_completed: run_quality_checks
+[2026-12-28T14:44:57.779Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T14:44:57.801Z] INFO task_started: package_delivery attempt 5
+[2026-12-28T14:44:57.847Z] INFO task_completed: package_delivery
+[2026-12-28T14:44:57.849Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4
+[2026-12-28T14:45:08.167Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T14:45:08.812Z] INFO task_skipped: generate_anatomy_svg cache hit
+[2026-12-28T14:45:08.818Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T14:45:08.828Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T14:45:08.855Z] INFO task_skipped: prepare_scene_assets cache hit
+[2026-12-28T14:45:08.939Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T14:45:09.060Z] INFO task_skipped: render_video cache hit
+[2026-12-28T14:45:09.086Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T14:45:09.086Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T14:45:09.101Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T14:45:09.102Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4
+[2026-12-28T14:49:54.915Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T14:49:55.410Z] INFO task_skipped: generate_anatomy_svg cache hit
+[2026-12-28T14:49:55.415Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T14:49:55.423Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T14:49:55.442Z] INFO task_skipped: prepare_scene_assets cache hit
+[2026-12-28T14:49:55.492Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T14:49:55.555Z] INFO task_started: render_video attempt 5
+[2026-12-28T14:50:36.865Z] INFO task_completed: render_video
+[2026-12-28T14:50:36.883Z] INFO task_started: run_quality_checks attempt 4
+[2026-12-28T14:50:38.562Z] INFO task_completed: run_quality_checks
+[2026-12-28T14:50:38.562Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T14:50:38.574Z] INFO task_started: package_delivery attempt 6
+[2026-12-28T14:50:38.604Z] INFO task_completed: package_delivery
+[2026-12-28T14:50:38.605Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4
+[2026-12-28T14:50:48.524Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T14:50:49.052Z] INFO task_skipped: generate_anatomy_svg cache hit
+[2026-12-28T14:50:49.057Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T14:50:49.064Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T14:50:49.080Z] INFO task_skipped: prepare_scene_assets cache hit
+[2026-12-28T14:50:49.130Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T14:50:49.199Z] INFO task_skipped: render_video cache hit
+[2026-12-28T14:50:49.213Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T14:50:49.213Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T14:50:49.222Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T14:50:49.222Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4
+[2026-12-28T14:51:02.306Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T14:51:02.802Z] INFO task_skipped: generate_anatomy_svg cache hit
+[2026-12-28T14:51:02.806Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T14:51:02.812Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T14:51:02.830Z] INFO task_skipped: prepare_scene_assets cache hit
+[2026-12-28T14:51:02.882Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T14:51:02.958Z] INFO task_skipped: render_video cache hit
+[2026-12-28T14:51:02.973Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T14:51:02.973Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T14:51:02.983Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T14:51:02.983Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4
+[2026-12-28T14:51:27.613Z] INFO run_started: Phase 0 pipeline for projects/demo-phase0
+[2026-12-28T14:51:27.900Z] INFO task_skipped: generate_anatomy_svg cache hit
+[2026-12-28T14:51:27.905Z] INFO task_skipped: build_cad_model cache hit
+[2026-12-28T14:51:27.910Z] INFO task_skipped: generate_audio cache hit
+[2026-12-28T14:51:27.926Z] INFO task_skipped: prepare_scene_assets cache hit
+[2026-12-28T14:51:27.977Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T14:51:28.048Z] INFO task_skipped: render_video cache hit
+[2026-12-28T14:51:28.062Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T14:51:28.063Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T14:51:28.072Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T14:51:28.072Z] INFO run_completed: delivery ready at projects/demo-phase0/artifacts/delivery/phase0-test.mp4

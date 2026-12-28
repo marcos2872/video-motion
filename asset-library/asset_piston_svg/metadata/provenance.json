@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_piston_svg",
+  "source_project": "demo-full",
+  "provenance": {
+    "generator": "skills/anatomy (kit/iso-kit.mjs + kit/lathe.mjs)",
+    "skill": "anatomy",
+    "license": "MIT",
+    "brief": "Ilustração isométrica de corte para o tema: Como funciona um motor a combustão",
+    "input_hash": "ce952fe5e47e9a41e6a0b0ccf7984ff1d094f7dc3b4ddafec82b888bd4fbcb71",
+    "created_at": "2026-12-28T14:09:21.468Z"
+  },
+  "parameters": {
+    "topic": "Como funciona um motor a combustão",
+    "generator_hash": "abfb183d7693541f7697120f70a58cf6a31656fd43b012cf4a5a020c33416a61",
+    "theme_hash": "1a1da42e5187c1d35827b60a9793f11b67a3836b18702aa9a6da97769761053f"
+  },
+  "parameters_hash": "306f0251d93b5c35aa59685d6acf5821df90be3c764a459152569e5fc61814cf",
+  "software": "anatomy-skill",
+  "software_version": "kit-1.0",
+  "created_at": "2026-12-28T14:09:21.472Z"
+}

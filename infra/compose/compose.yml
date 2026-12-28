@@ -1,0 +1,73 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: video_motion
+      POSTGRES_USER: video_motion
+      POSTGRES_PASSWORD: video_motion_local
+    ports: ["5432:5432"]
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./../migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U video_motion"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: video_motion
+      MINIO_ROOT_PASSWORD: video_motion_local
+    ports: ["9000:9000", "9001:9001"]
+    volumes:
+      - minio-data:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  api:
+    build:
+      context: ../..
+      dockerfile: infra/docker/api.Dockerfile
+    environment:
+      PORT: 8787
+      HOST: 0.0.0.0
+      API_TOKEN: ${API_TOKEN:-}
+      BOSON_AI_URL: ${BOSON_AI_URL:-https://api.boson.ai/v1/audio/speech}
+      BOSON_AI_KEY: ${BOSON_AI_KEY:-}
+      BOSON_TTS_MODEL: ${BOSON_TTS_MODEL:-higgs-tts-3.1}
+      BOSON_TTS_VOICE: ${BOSON_TTS_VOICE:-louise}
+      POSTGRES_URL: postgres://video_motion:video_motion_local@postgres:5432/video_motion
+      S3_ENDPOINT: http://minio:9000
+      REDIS_URL: redis://redis:6379
+    ports: ["8787:8787"]
+    volumes:
+      - projects-data:/workspace/projects
+      - assets-data:/workspace/asset-library
+    depends_on:
+      postgres:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+volumes:
+  postgres-data:
+  minio-data:
+  projects-data:
+  assets-data:

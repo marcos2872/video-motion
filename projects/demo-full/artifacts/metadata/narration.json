@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "provider": "boson-higgs-tts",
+  "engine": "higgs-tts-3.1",
+  "voice": "louise",
+  "language": "por",
+  "model": "higgs-tts-3.1",
+  "parameters": {
+    "speed_wpm": null
+  },
+  "fallback_reason": null,
+  "total_chars": 613,
+  "total_sentences": 6,
+  "total_duration_seconds": 41.12,
+  "estimated_cost": 0.008582000000000001,
+  "cost_currency": "USD",
+  "usage": {
+    "requests": 6,
+    "input_chars": 613,
+    "audio_bytes": 1974024
+  },
+  "createdAt": "2026-12-28T14:34:37.928Z"
+}

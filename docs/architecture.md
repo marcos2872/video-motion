@@ -1,68 +1,66 @@
-# Arquitetura implementada (Fase 0)
+# Arquitetura implementada
 
-## Fluxo
+## Fluxo completo (Fases 0–5)
 
 ```text
-ProjectSpec + CADSpec
-        |
-        v
-orchestrator/run-phase0.mjs
-  state.json (checkpoint durável + idempotência por hash de entrada)
-        |
-        +--> generate_anatomy_svg   (workers/anatomy/anatomy_adapter.mjs)
-        |      build_svg.mjs -> SVG -> sanitize -> XML/viewBox/segurança -> preview Chrome
-        |
-        +--> build_cad_model        (podman, --network none)
-        |      build_model.py -> STEP + GLB + report.json + metadados/provenance
-        |
-        +--> generate_audio         (FFmpeg sintético determinístico)
-        |
-        +--> prepare_scene_assets   (copia para apps/remotion/public e src/generated)
-        |
-        +--> render_scene_previews  (Remotion still: frames 60 e 180)
-        |
-        +--> render_video           (Remotion render -> FFmpeg remux/faststart)
-        |
-        +--> run_quality_checks     (workers/quality/check_quality.mjs)
-        |
-        +--> package_delivery       (manifesto + relatório + hashes)
+create_project (tema/parâmetros)
+   |
+   v
+ProjectSpec + input.json + CADSpec default
+   |
+   v
+run-project.mjs  (checkpoint JSON + espelho Pi Durable SQLite)
+   |
+   +-- research_project        fetch/allowlist → fontes + snapshots
+   +-- draft_script            LLM opcional ou template determinístico sobre fontes
+   +-- fact_check_script       claims supported/partially/unsupported; crítico sem suporte bloqueia/aguarda aprovação
+   +-- create_storyboard       seções → cenas + Asset Router (score + restrições obrigatórias)
+   +-- plan_scene_assets       plano por cena + consulta de reuso no Asset Registry
+   +-- produce_scene_assets    Anatomy/SVG template/build123d + registry (reuso/quarentena/hash)
+   +-- tts_narration           Boson AI Higgs TTS (principal) ou espeak-ng (fallback offline)
+   +-- align_timeline          durações reais por sentença → frames/cenas/legendas SRT/VTT
+   +-- assemble_audio          narração alinhada + trilha sintética + ducking + loudness → mix.wav
+   +-- prepare_remotion_assets copia assets para public/ + gera active-project.json
+   +-- render_scene_previews   Remotion still por cena
+   +-- render_video            Remotion render + FFmpeg remux/faststart
+   +-- run_quality_checks      24 checagens ponderadas (factual/clareza/visual/áudio/assets/formato)
+   +-- package_delivery        manifesto + relatório + hashes + custos/métricas
 ```
-
-## Mapeamento com a SPEC
-
-| Componente da SPEC | Implementação Fase 0 |
-|---|---|
-| Contratos | `schemas/*.json` + `packages/contracts/index.mjs` |
-| Orquestração durável | `orchestrator/lib/state.mjs` (checkpoint JSON, transições validadas, retry, cache) |
-| Anatomy Adapter | `workers/anatomy/anatomy_adapter.mjs` + `skills/anatomy/kit` |
-| build123d Worker | `workers/cad-build123d/build_model.py` em `python:3.12-slim`, `--network none` |
-| Visualização 3D | `apps/remotion/src/scenes/ThreeScene.tsx` com GLTFLoader + R3F |
-| MotionSpec / cinemática | `apps/remotion/src/motion/sliderCrank.js`, testado em singletons e ciclo completo |
-| Remotion + `@remotion/three` | `apps/remotion/src/Root.tsx` e `Main.tsx`, `ThreeCanvas`, sem `useFrame()` |
-| FFmpeg | trilha sintética + remux/`faststart` + checks de decodificação/áudio/frames |
-| Quality Controller | `workers/quality/check_quality.mjs` |
-| Asset Registry | metadados JSON versionados em `artifacts/metadata/` (sem DB/S3 nesta fase) |
-| Storage | sistema de arquivos em `projects/<id>/artifacts/` |
-
-## Decisões técnicas
-
-- **Unidades CAD em mm**; o `export_gltf` converte para metros seguindo a especificação glTF e aplica
-  rotação Z-up → Y-up no nó raiz. O R3F sobrescreve apenas transforms dos componentes animados
-  (`crankshaft`, `connecting_rod`, `piston`) no espaço local Z-up do nó raiz.
-- **Animação determinística**: transforms são funções puras de `useCurrentFrame()`; `slider_crank` é
-  implementada em código próprio (não há avaliação de fórmula arbitrária vinda do LLM).
-- **Pi Durable**: o ambiente desta Fase 0 não fornece o runtime Pi Durable; o orquestrador implementa
-  o subconjunto necessário do contrato durável (tarefas nomeadas, `task_id`, `idempotency_key`,
-  inputs por hash, outputs com SHA-256, retry, logs e transições de estado validadas).
-- **Container**: imagem camada única fixada (`build123d==0.15.0`) e execução sem rede.
-- **Design tokens**: `templates/visual-themes/phase0.json` alimenta o SVG Anatomy; a mesma paleta está
-  replicada nas cenas Remotion.
 
 ## Estados
 
-`CREATED → ASSET_PRODUCTION → SCENE_RENDERING → EDITING → QUALITY_CHECK → PACKAGING → COMPLETED`
+`CREATED → RESEARCHING → SCRIPTING → FACT_CHECKING → STORYBOARDING → ASSET_PLANNING → ASSET_PRODUCTION → SCENE_RENDERING → EDITING → QUALITY_CHECK → PACKAGING → COMPLETED`
 
-Estados alternativos suportados: `FAILED`, `BLOCKED`, `RETRYING`, `WAITING_APPROVAL`, `CANCELLED`.
-A grafia completa de transições permitidas está em `orchestrator/lib/state.mjs`. `COMPLETED` pode
-voltar a estados ativos para re-render/reprocessamento quando uma entrada muda; tarefas cujo hash de
-entrada não mudou continuam em cache.
+Alternativos: `WAITING_APPROVAL`, `RETRYING`, `BLOCKED`, `FAILED`, `CANCELLED`. Transições são validadas em `orchestrator/lib/state.mjs`; reprocessamento de estados ativos é permitido para invalidar/regerar etapas sem perder cache das tarefas cujo hash de entrada não mudou.
+
+## Mapeamento com a SPEC
+
+| Componente da SPEC | Implementação |
+|---|---|
+| Orquestração durável | `orchestrator/lib/runner.mjs` + `state.mjs` (tasks, retry, idempotência, outputs SHA-256) |
+| Pi Durable | `orchestrator/lib/pi_durable_store.mjs` usando `@earendil-works/pi-durable@1.12.0` (`Harness`, `defineDoc`, `openNodeSqliteStorage`, `BACKGROUND_CONTEXT`) como espelho durável de estado/eventos em `pi-durable.sqlite` |
+| Agente diretor / LLM | provider OpenAI-compatible em `lib/llm.mjs`; roteiro offline determinístico como fallback |
+| Research | `lib/editorial.mjs` (Wikipedia API + URLs configuradas, allowlist, snapshot, licença) |
+| Script / Fact-check / Storyboard | `lib/editorial.mjs` + JSON Schemas/Section/Claims |
+| Asset Router | `lib/asset_router.mjs` (fórmula pontuada + constraints obrigatórias + fallback) |
+| Anatomy Adapter | `workers/anatomy/` + `skills/anatomy/kit` (SVG isométrico), sanitização e preview |
+| SVG template | `workers/svg/` para temas sem figura Anatomy dedicada |
+| build123d Worker | `workers/cad-build123d/build_model.py` em container offline; STEP/GLB + relatório |
+| Asset Registry | `orchestrator/lib/asset_registry.mjs` + `asset-library/` (source/exports/metadata, reuso, quarentena) |
+| TTS/Audio | `workers/tts/boson_tts.mjs` (Higgs TTS, WAV 24kHz, retry), `workers/tts/synthesize.py` (espeak-ng fallback), `workers/audio/audio_pipeline.mjs` (align, SRT/VTT, mix/ducking/loudnorm) |
+| Remotion | `apps/remotion/src/Root.tsx` (`Phase0Test` + `VideoProject`), `full/FullProject.tsx` (cenas dinâmicas + legendas) |
+| Três/R3F | `ThreeCanvas`, `sliderCrank` determinístico por frame, câmera/luzes declarativas, sem `useFrame` |
+| Quality Controller | `workers/quality/check_quality.mjs` (Fase 0) e `check_quality_full.mjs` (pipeline completo) |
+| API | `apps/api/server.mjs` (Node HTTP, endpoints §17.1, auth opcional por token, downloads seguros) |
+| Dashboard | `apps/dashboard/index.html` (SPA local, polling, criação, timeline, fontes, claims, previews, quality, custos) |
+| Cost Manager | `CostManager` em `lib/runner.mjs`, ledger em `metadata/costs.json`, enforcement de `budget.max_total` |
+| Observabilidade | `logs/events.jsonl`, `logs/orchestrator.log`, `metadata/metrics.json`, `metadata/environment.json` |
+| Storage/DB opcional | filesystem local por padrão; `infra/compose/compose.yml` + `infra/migrations/001_init.sql` para Postgres/MinIO/Redis |
+
+## Decisões
+
+- **Unidades CAD em mm**; `export_gltf` converte para metros e aplica rotação Z-up→Y-up na raiz; o R3F sobrescreve transforms dos componentes animados no espaço local Z-up.
+- **Narração desacoplada do visual**: timestamps por sentença vêm do WAV real de cada sentença (Boson ou espeak), então cenas e legendas são derivadas da duração sintetizada, não de estimativa.
+- **Fronteira de mídia**: Boson é provedor externo pago; falhas transitórias 5xx/timeout têm retry com backoff; se persistir, o pipeline registra `fallback_reason` e usa espeak-ng offline.
+- **Idempotência**: inputs hasheados excluem segredos e arquivos mutáveis por tarefas posteriores; outputs são validados por SHA-256 a cada execução.
+- **Segurança**: sem shell irrestrito no agente; CAD/espeak em containers `--network none`; SVG sanitizado; allowlist de domínios de pesquisa; API valida ids/nomes de arquivo contra path traversal; segredos nunca aparecem em logs/metadados nem em hash de input.

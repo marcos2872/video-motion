@@ -60,6 +60,11 @@ export function generateAnatomyAsset({ rootDir, projectDir, project, inputs }) {
     source_files: ["artifacts/svg/piston_rig.svg"],
     render_files: ["artifacts/svg/piston_rig.svg", "artifacts/svg/piston_rig.preview.png"],
     units: "px",
+    tags: ["svg", "anatomy", "piston", "mechanism"],
+    subject: project.topic,
+    scale: "1px = 1 unidade isométrica",
+    software: "anatomy-skill",
+    software_version: "kit-1.0",
     license: {
       type: "generated",
       source_url: "https://github.com/wheresryan22/anatomy",

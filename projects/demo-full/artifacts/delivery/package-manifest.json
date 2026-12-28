@@ -1,0 +1,736 @@
+{
+  "schema_version": "1.0",
+  "project_id": "demo-full",
+  "topic": "Como funciona um motor a combustão",
+  "status": "COMPLETED",
+  "generated_at": "2026-12-28T14:47:58.926Z",
+  "video": {
+    "path": "projects/demo-full/artifacts/delivery/video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 45.5333,
+    "duration_frames": 1366,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "deliverables": [
+    {
+      "id": "video",
+      "path": "projects/demo-full/artifacts/delivery/video.mp4",
+      "sha256": "07510e3b80e81d1464178ef7c4f13000fd7675015f44953c5233fb613d2d73a0",
+      "size": 5675015
+    },
+    {
+      "id": "audio_mix",
+      "path": "projects/demo-full/artifacts/narration/mix.wav",
+      "sha256": "fde441764052cfd3163f3cf2df6c228881ba72f7d011fb61c08eb6e1be2450e9",
+      "size": 8729662
+    },
+    {
+      "id": "narration",
+      "path": "projects/demo-full/artifacts/narration/narration.wav",
+      "sha256": "0ac6824e1ab883a6e9169c57927da842e0a9109606949cf756018f79a718a713",
+      "size": 8742470
+    },
+    {
+      "id": "subtitles_srt",
+      "path": "projects/demo-full/artifacts/delivery/captions.srt",
+      "sha256": "dc37ed9ac789b736b5f45c7076b8d780f66645a7d75acc8bb1c04db350336860",
+      "size": 847
+    },
+    {
+      "id": "subtitles_vtt",
+      "path": "projects/demo-full/artifacts/delivery/captions.vtt",
+      "sha256": "3cf463ca5c47349fc77e146acb17212f32f2e6b2ba07f310ff6614d8aeabff70",
+      "size": 855
+    },
+    {
+      "id": "quality_report",
+      "path": "projects/demo-full/artifacts/delivery/quality-report.json",
+      "sha256": "66a7c1c0b75c80b65a912fdaffa5f9444d900da453b9b8d56a21dced0299f399",
+      "size": 18467
+    },
+    {
+      "id": "research_brief",
+      "path": "projects/demo-full/artifacts/research/brief.json",
+      "sha256": "96fda658c8b07fab61d55f22e5f185ae0189adc6ad05df05f871f9fbef38e591",
+      "size": 3504
+    },
+    {
+      "id": "script",
+      "path": "projects/demo-full/artifacts/editorial/script.json",
+      "sha256": "7c0e38844d4ccf7b42191962082742f1875102921a13f3614c250f18d02b69df",
+      "size": 5023
+    },
+    {
+      "id": "fact_check",
+      "path": "projects/demo-full/artifacts/editorial/fact-check.json",
+      "sha256": "7fc235b46c56b65cfd23c03e63b7cd9e9fd81c1c1756e4da364f12ad34953b69",
+      "size": 2895
+    },
+    {
+      "id": "storyboard",
+      "path": "projects/demo-full/artifacts/editorial/storyboard.json",
+      "sha256": "308eea5fe5d0fd1b33f9eff6c3b2d504d47f577968dd8d10b07226f6dcab6a46",
+      "size": 9412
+    },
+    {
+      "id": "preview_1",
+      "path": "projects/demo-full/artifacts/previews/scene_001.png",
+      "sha256": "2cd706edb5733ecae145eb15c8a5055f2617683e058893f5c4d1a663c8f73730",
+      "size": 1128536
+    },
+    {
+      "id": "preview_2",
+      "path": "projects/demo-full/artifacts/previews/scene_002.png",
+      "sha256": "9c40670a30b5f0b7f8182c90d09dbd542a60afc1a2f94baf9d5091f5a9588899",
+      "size": 614950
+    },
+    {
+      "id": "preview_3",
+      "path": "projects/demo-full/artifacts/previews/scene_003.png",
+      "sha256": "fcff16f23af92f5268ebf24ac397f527afe570590bb0564df9b7dea8497abefa",
+      "size": 970807
+    },
+    {
+      "id": "preview_4",
+      "path": "projects/demo-full/artifacts/previews/scene_004.png",
+      "sha256": "627f0f8f4aca160e9eed188dbd469688fa20c06aac6e87cfaafdd141386bd425",
+      "size": 935248
+    },
+    {
+      "id": "cad_step",
+      "path": "projects/demo-full/artifacts/cad/piston_rig.step",
+      "sha256": "cb54c9652a7c4de691e003be4cf48afe85fe09a2d8b4b4de3940025df6e948f2",
+      "size": 360250
+    },
+    {
+      "id": "cad_glb",
+      "path": "projects/demo-full/artifacts/cad/piston_rig.glb",
+      "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "size": 574420
+    },
+    {
+      "id": "cad_report",
+      "path": "projects/demo-full/artifacts/cad/report.json",
+      "sha256": "b6d4108932894dc575372e4bedcff2b3e59ea2ad65aa5d72df7bd410146292e1",
+      "size": 3916
+    },
+    {
+      "id": "svg_piston_rig",
+      "path": "projects/demo-full/artifacts/svg/piston_rig.svg",
+      "sha256": "fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
+      "size": 98219
+    },
+    {
+      "id": "svg_piston_preview",
+      "path": "projects/demo-full/artifacts/svg/piston_rig.preview.png",
+      "sha256": "79c61f6c530955e84c0daebcb57658d2c36f8e615034f7bdda246d4547fec957",
+      "size": 107958
+    }
+  ],
+  "assets": [
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_rig",
+      "lineage": "asset_piston_rig",
+      "version": "1",
+      "asset_type": "cad_3d",
+      "subject": "Como funciona um motor a combustão",
+      "tags": [
+        "cad",
+        "3d",
+        "piston",
+        "mechanism"
+      ],
+      "units": "mm",
+      "scale": "1:1",
+      "software": "build123d",
+      "software_version": "0.15.0",
+      "parameters": {
+        "cad_spec_hash": "89314c34192c0b4e73f9dfb060c1174241b3338328cc5034cc360543d96507e9",
+        "worker_script_hash": "f9c83b4e9d793dfb6e585b452af8e9a88159d93f0773bd091ccf36f492fea150",
+        "dockerfile_hash": "ce6dfca6f04d75011bcef8187582b10433f9c1ab0a01f7b3ab695e64b8be4c7e"
+      },
+      "parameters_hash": "29e8b687d51429cf3bc5d45f44edba12b391d39dea71435862de2689131efcff",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "artifacts/cad/piston_rig.step",
+        "artifacts/cad/report.json"
+      ],
+      "render_files": [
+        "artifacts/cad/piston_rig.glb"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://build123d.readthedocs.io/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "geometry_valid": true,
+        "step_valid": true,
+        "glb_valid": true,
+        "expected_components_present": true,
+        "units": "mm",
+        "animatable_components_separated": [
+          "crankshaft",
+          "connecting_rod",
+          "piston"
+        ],
+        "dimensions_checked": true,
+        "visual_review": "pending_preview"
+      },
+      "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T14:09:25.762Z",
+      "updated_at": "2026-12-28T14:09:25.762Z",
+      "library_path": "asset-library/asset_piston_rig"
+    },
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_svg_v2",
+      "lineage": "asset_piston_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Como funciona um motor a combustão",
+      "tags": [
+        "svg",
+        "anatomy",
+        "piston",
+        "mechanism"
+      ],
+      "units": "px",
+      "scale": "1px = 1 unidade isométrica",
+      "software": "anatomy-skill",
+      "software_version": "kit-1.0",
+      "parameters": {
+        "topic": "Como funciona um motor a combustão",
+        "generator_hash": "abfb183d7693541f7697120f70a58cf6a31656fd43b012cf4a5a020c33416a61",
+        "theme_hash": "6a32a44e338a0769513444868a7f9b6a32950d22d8366c51217844d5d899693a"
+      },
+      "parameters_hash": "859cf9c4e039fa33a6c4c89e620f89f0f74257c4e8c359b97da034cd5e14f784",
+      "source_method": "generated",
+      "source_project": "demo-full",
+      "reused_by_projects": [
+        "demo-full"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "artifacts/svg/piston_rig.svg"
+      ],
+      "render_files": [
+        "artifacts/svg/piston_rig.svg",
+        "artifacts/svg/piston_rig.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://github.com/wheresryan22/anatomy",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 107958,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T14:34:31.232Z",
+      "updated_at": "2026-12-28T14:34:31.232Z",
+      "library_path": "asset-library/asset_piston_svg_v2"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-28",
+      "title": "Motor de combustão interna",
+      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases. A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura. No ano de 1860 que surgiu a ideia de construir uma máquina que utilizasse o benzeno como combustível se concretizando apenas em 1866, realizada pelo engenheiro e físico alemão Nicolaus Otto o qual determinou o ciclo teórico sob que trabalha o motor de explosão, conhecido como ciclo Otto.\nSão considerados motores de combustão interna aqueles que utilizam os próprios gases de combustão como fluido de trabalho, ou seja, são estes gases que realizam os processos de compressão, aumento de temperatura (queima), expansão e finalmente exaustão.\nEste tipo de motor distingue-se dos ciclos de combustão externa, nos quais os processos de combustão ocorrem externamente ao motor (motor a vácuo, Stirling, etc.). Neste caso, os gases de combustão transferem calor a um segundo fluído que funciona como fluído de trabalho, como ocorre nos ciclos Rankine. Os motores de combustão externa, teoricamente, seriam mais eficientes.\nMotores de combustão interna também são popularmente chamados motores de explosão. Esta denominação, apesar de frequente, não é tecnicamente correta. De fato, o que ocorre no interior das câmaras de combustão não é uma explosão de gases. O que impulsiona os pistões é o aumento da pressão interna da câmara, decorrente da combustão (queima controlada com frente de chama). O que se pode chamar explosão (queima descontrolada sem frente de chama definid",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-extract"
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-28",
+      "title": "Pistão",
+      "url": "https://pt.wikipedia.org/wiki/Pist%C3%A3o",
+      "author_or_org": "Wikipédia",
+      "excerpt": "O pistão ou êmbolo ou piston(pt-AO) de um motor é uma peça cilíndrica normalmente feita de alumínio ou liga de alumínio, que se move no interior do cilindro dos motores de explosão.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Pist%C3%A3o",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-extract"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "fact_check": {
+    "total": 3,
+    "supported": 3,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "narration": {
+    "schema_version": "1.0",
+    "provider": "boson-higgs-tts",
+    "engine": "higgs-tts-3.1",
+    "voice": "louise",
+    "language": "por",
+    "model": "higgs-tts-3.1",
+    "parameters": {
+      "speed_wpm": null
+    },
+    "fallback_reason": null,
+    "total_chars": 613,
+    "total_sentences": 6,
+    "total_duration_seconds": 41.12,
+    "estimated_cost": 0.008582000000000001,
+    "cost_currency": "USD",
+    "usage": {
+      "requests": 6,
+      "input_chars": 613,
+      "audio_bytes": 1974024
+    },
+    "createdAt": "2026-12-28T14:34:37.928Z"
+  },
+  "audio": {
+    "schema_version": "1.0",
+    "provider": "boson-higgs-tts",
+    "voice": "louise",
+    "model": "higgs-tts-3.1",
+    "ducking": true,
+    "music": {
+      "source": "generated",
+      "license": "generated",
+      "commercial_use_allowed": true
+    },
+    "narration_wav": "projects/demo-full/artifacts/narration/narration.wav",
+    "music_wav": "projects/demo-full/artifacts/narration/music.wav",
+    "mix_wav": "projects/demo-full/artifacts/narration/mix.wav",
+    "stats": {
+      "duration_seconds": 45.47,
+      "mean_volume_db": -19.3,
+      "max_volume_db": -1.5,
+      "peak_level_db": -1.499683,
+      "flat_factor": 0
+    },
+    "narration_stats": {
+      "duration_seconds": 45.53,
+      "mean_volume_db": -27.8,
+      "max_volume_db": -4.3,
+      "peak_level_db": -4.27338,
+      "flat_factor": 0
+    },
+    "target_seconds": 45.5333,
+    "createdAt": "2026-12-28T14:34:43.951Z"
+  },
+  "subtitles": {
+    "srt": "artifacts/subtitles/captions.srt",
+    "vtt": "artifacts/subtitles/captions.vtt",
+    "count": 6
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "duration_frames": 170,
+      "visual_strategy": "motion_graphics",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "assets": []
+    },
+    {
+      "scene_id": "scene_002",
+      "title": "O princípio",
+      "duration_frames": 277,
+      "visual_strategy": "anatomy_isometric",
+      "router_decision": {
+        "strategy": "anatomy_isometric",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      },
+      "assets": [
+        "asset_piston_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "title": "Como as partes trabalham",
+      "duration_frames": 641,
+      "visual_strategy": "cad_3d",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "assets": [
+        "asset_piston_rig"
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "title": "Resumo",
+      "duration_frames": 278,
+      "visual_strategy": "motion_graphics",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "assets": []
+    }
+  ],
+  "quality": {
+    "score": 100,
+    "passed": true,
+    "failures": [],
+    "report": "projects/demo-full/artifacts/delivery/quality-report.json"
+  },
+  "costs": {
+    "schema_version": "1.0",
+    "currency": "BRL",
+    "budget_limit": null,
+    "total": 0.017164,
+    "by_currency": {
+      "USD": 0.017164
+    },
+    "by_category": {
+      "tts_narration": 0.017164
+    },
+    "entries": [
+      {
+        "at": "2026-12-28T14:09:32.069Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "louise",
+          "requests": 6
+        }
+      },
+      {
+        "at": "2026-12-28T14:34:37.929Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 613,
+        "unit": "chars",
+        "cost": 0.008582000000000001,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "louise",
+          "requests": 6
+        }
+      }
+    ]
+  },
+  "metrics": {
+    "schema_version": "1.0",
+    "tasks": {
+      "research_project": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 2383,
+        "last_ms": 1248,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "draft_script": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 38,
+        "last_ms": 26,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "fact_check_script": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 12,
+        "last_ms": 9,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "create_storyboard": {
+        "runs": 3,
+        "failures": 0,
+        "total_ms": 24,
+        "last_ms": 11,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "plan_scene_assets": {
+        "runs": 3,
+        "failures": 0,
+        "total_ms": 5,
+        "last_ms": 3,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "produce_scene_assets": {
+        "runs": 4,
+        "failures": 0,
+        "total_ms": 7082,
+        "last_ms": 4,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "tts_narration": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 12976,
+        "last_ms": 6684,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "align_timeline": {
+        "runs": 3,
+        "failures": 0,
+        "total_ms": 11,
+        "last_ms": 3,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "assemble_audio": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 12310,
+        "last_ms": 5993,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "prepare_remotion_assets": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 48,
+        "last_ms": 3,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "render_scene_previews": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 79452,
+        "last_ms": 35434,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "render_video": {
+        "runs": 3,
+        "failures": 0,
+        "total_ms": 316843,
+        "last_ms": 156550,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "run_quality_checks": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 25683,
+        "last_ms": 12800,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "package_delivery": {
+        "runs": 4,
+        "failures": 0,
+        "total_ms": 375,
+        "last_ms": 125,
+        "last_status": "started",
+        "last_attempt": 1
+      }
+    },
+    "retries": 0,
+    "task_runs": 36,
+    "task_failures": 0,
+    "task_skips": 104,
+    "cache_hits": 104,
+    "cache_misses": 0,
+    "updated_at": "2026-12-28T14:47:58.922Z",
+    "render_ms": 156483,
+    "render_ms_per_frame": 114.56
+  },
+  "environment": {
+    "schema_version": "1.0",
+    "platform": "linux",
+    "versions": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+      "chrome": "Google Chrome 159.0.8154.112",
+      "podman": "podman version 6.2.1",
+      "remotion": "4.0.552",
+      "three": "0.188.0",
+      "build123d": "0.15.0",
+      "python_cad_worker": "3.12 (python:3.12-slim)",
+      "pi_durable": "1.12.0",
+      "durable_backend": "Pi Durable (SQLite mirror) + JSON checkpoint",
+      "tts_provider": "boson-higgs-tts",
+      "boson_model": "higgs-tts-3.1"
+    },
+    "anatomy_skill": {
+      "path": "skills/anatomy",
+      "license": "MIT",
+      "source": "https://github.com/wheresryan22/anatomy",
+      "kit_hash": "191412b65d6d96008eec511b028deeeabe57a39d2a32a45884852634cb8dbd2d"
+    },
+    "limitations": [
+      "Narração usa Boson AI Higgs TTS (ou espeak-ng como fallback offline); faixas de música são sintéticas determinísticas.",
+      "Pesquisa usa allowlist de domínios e Wikipedia API (ou fontes configuradas); pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
+      "Pesquisa/fact-check por LLM é opcional; o verificador padrão é determinístico por sobreposição com as fontes.",
+      "Render local (Chromium/Remotion + FFmpeg); filas distribuídas e render em cluster ficam fora do MVP local."
+    ]
+  },
+  "timeline": {
+    "total_frames": 1366,
+    "total_seconds": 45.5333,
+    "scene_timings": [
+      {
+        "scene_id": "scene_001",
+        "start_frame": 0,
+        "end_frame": 170,
+        "start_seconds": 0,
+        "end_seconds": 5.6667,
+        "duration_frames": 170,
+        "duration_seconds": 5.6667
+      },
+      {
+        "scene_id": "scene_002",
+        "start_frame": 170,
+        "end_frame": 447,
+        "start_seconds": 5.6667,
+        "end_seconds": 14.9,
+        "duration_frames": 277,
+        "duration_seconds": 9.2333
+      },
+      {
+        "scene_id": "scene_003",
+        "start_frame": 447,
+        "end_frame": 1088,
+        "start_seconds": 14.9,
+        "end_seconds": 36.2667,
+        "duration_frames": 641,
+        "duration_seconds": 21.3667
+      },
+      {
+        "scene_id": "scene_004",
+        "start_frame": 1088,
+        "end_frame": 1366,
+        "start_seconds": 36.2667,
+        "end_seconds": 45.5333,
+        "duration_frames": 278,
+        "duration_seconds": 9.2667
+      }
+    ]
+  }
+}

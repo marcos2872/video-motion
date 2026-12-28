@@ -12,6 +12,16 @@
     "artifacts/svg/piston_rig.preview.png"
   ],
   "units": "px",
+  "tags": [
+    "svg",
+    "anatomy",
+    "piston",
+    "mechanism"
+  ],
+  "subject": "Como funciona um pistão e virabrequim",
+  "scale": "1px = 1 unidade isométrica",
+  "software": "anatomy-skill",
+  "software_version": "kit-1.0",
   "license": {
     "type": "generated",
     "source_url": "https://github.com/wheresryan22/anatomy",
@@ -41,8 +51,8 @@
     "skill": "anatomy",
     "license": "MIT",
     "brief": "Ilustração isométrica de corte para o tema: Como funciona um pistão e virabrequim",
-    "input_hash": "4f2f7a6ba8965e981b7090570d3da3d67ed8ae5349b93b63a4964e09899f3082",
-    "created_at": "2026-12-28T13:29:35.601Z"
+    "input_hash": "b513e9605922ea376173fb4a17d0b70fcf7383d39ff2fdbce43742eb479712cb",
+    "created_at": "2026-12-28T14:42:40.263Z"
   },
   "hash": "sha256:fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1"
 }

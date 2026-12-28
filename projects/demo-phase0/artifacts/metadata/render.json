@@ -10,17 +10,17 @@
   "remotion_version": "4.0.552",
   "three_version": "0.188.0",
   "chromium": "/usr/bin/google-chrome",
-  "gl": "swangle",
+  "gl": "angle",
   "codec": "h264",
   "audio_codec": "aac",
   "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
   "raw": {
     "path": "projects/demo-phase0/artifacts/renders/phase0_raw.mp4",
-    "sha256": "e0cc95938aa2cd88f71cafe8a17c491a79516243aac819cfad0709e974128315"
+    "sha256": "1e0fcabcc1a95136895c0adb8f19b879e7b9039db127c3e7fcb8b5963b8a2e2a"
   },
   "final": {
     "path": "projects/demo-phase0/artifacts/delivery/phase0-test.mp4",
-    "sha256": "9c055d62caa19c9772159ce6c56f278eb614cbda6e2860362de996227baca910"
+    "sha256": "a471b9c5e10c4f9c4d5d613d957081fae2be4cf6751994535ff852a1d1903f2a"
   },
   "previews": [
     {
@@ -32,5 +32,5 @@
       "sha256": "a825f96b09678c1433d55f2b8502628e780cf6db8ccb832436ef67dd6135b26c"
     }
   ],
-  "created_at": "2026-12-28T13:41:17.849Z"
+  "created_at": "2026-12-28T14:50:36.846Z"
 }

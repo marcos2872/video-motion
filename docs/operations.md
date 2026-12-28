@@ -3,65 +3,104 @@
 ## Comandos
 
 ```bash
-# Pipeline completo do projeto demo
+# Criar projeto a partir de tema/parâmetros
+node orchestrator/create_project.mjs --project-id meu-video --topic "Como funciona uma fotossíntese" --duration 48
+
+# Rodar pipeline completo (retoma do checkpoint; pula tarefas em cache)
+node orchestrator/run-project.mjs --project projects/meu-video
+
+# Fase 0
 node orchestrator/run-phase0.mjs
 
-# Outro projeto Fase 0
-node orchestrator/run-phase0.mjs --project projects/meu-projeto
+# API + Dashboard
+npm run api                 # http://127.0.0.1:8787
+PORT=8787 API_TOKEN=segredo npm run api
 
 # Testes
 npm test
+npm run test:integration
+npm run test:golden
+npm run test:all
 ```
 
-## O que acontece na primeira execução
+## Primeira execução de um projeto
 
-1. Valida `project.json`, `cad-spec.json` e `MotionSpec` contra `packages/contracts`.
-2. Gera o SVG com o kit Anatomy, sanitiza e valida XML/viewBox/ausência de scripts/refs externas,
-   e captura um preview via Chrome headless.
-3. Verifica se `video-motion/cad-worker:phase0` existe; se não, executa
-   `podman build -t video-motion/cad-worker:phase0 -f infra/docker/cad-worker.Dockerfile .`.
-4. Executa o worker com `podman run --rm --network none -v <projeto>:/work:Z ...`.
-5. Gera `bed.wav` sintético com FFmpeg.
-6. Copia assets para `apps/remotion/public/assets` e `project.json` para `src/generated`.
-7. Renderiza stills dos frames 60 e 180 com Remotion (`--gl=swangle`).
-8. Renderiza o MP4 bruto com Remotion e finaliza com FFmpeg (`faststart`, AAC 192k).
-9. Roda o quality gate; somente `passed: true` libera o empacotamento.
-10. Escreve `package-manifest.json` e `report.md`.
+1. Valida `project.json` e `cad-spec.json` contra os contratos.
+2. Pesquisa fontes (fontes configuradas em `input.json` ou Wikipedia API) respeitando allowlist; grava snapshot em `artifacts/research/sources/`.
+3. Gera roteiro (LLM se configurado; senão template determinístico sobre as frases das fontes).
+4. Fact-check por sobreposição com fontes; claims críticas sem suporte bloqueiam (`WAITING_APPROVAL` ou erro).
+5. Storyboard + Asset Router; planejamento de assets consulta o registry.
+6. Produção de assets: gera ou reutiliza SVG Anatomy/template e CAD (container offline `video-motion/cad-worker:phase0`); registra em `asset-library/`.
+7. TTS: Boson AI Higgs TTS via `BOSON_AI_URL`/`BOSON_AI_KEY` (retry 5xx/timeout); fallback espeak-ng em `video-motion/tts-worker:phase1` (`--network none`).
+8. Alinha timelines por duração real das sentenças, gera SRT/VTT e `active-project.json`.
+9. Monta narração alinhada + trilha sintética com sidechain ducking/loudnorm.
+10. Renderiza previews e vídeo (Remotion `--gl=angle`, concurrency 4); FFmpeg faz remux `+faststart`.
+11. Quality gate de 24 checks; apenas `passed: true` libera o pacote.
+12. Escreve manifesto, relatório Markdown, custos, métricas e snapshot espelhado no Pi Durable.
 
-## Retomada e idempotência
+## Serviços e containers
 
-- Cada tarefa tem `idempotency_key` (`<project>:<task>:<hash16>`) e `input_hash`.
-- Em uma nova execução, a tarefa só é pulada se o hash de entrada é igual **e** todos os arquivos
-  de saída existem com o SHA-256 registrado.
-- Se o processo cair no meio, tarefas concluídas permanecem válidas; a execução retoma na primeira
-  pendente.
-- Falha de tarefa: `status: failed`, erro tipado com mensagem, retry automático (2 tentativas para
-  tarefas recuperáveis; 1 para CAD/render/quality), estado do projeto `FAILED`.
-- Mudança de uma entrada invalida apenas as tarefas afetadas e as seguintes. Exemplo real validado:
-  mudar o gerador de áudio reexecutou áudio → assets → previews → vídeo → quality → pacote,
-  mantendo SVG e CAD em cache.
-- Quality gate reprovado leva o projeto a `BLOCKED` e sai com código 1, sem empacotar.
-
-## Logs e observabilidade
-
-- `projects/<id>/logs/orchestrator.log` — log legível com timestamp.
-- `projects/<id>/logs/events.jsonl` — eventos estruturados (task_started, task_completed,
-  task_skipped, task_failed, quality_gate, run_completed).
-- `projects/<id>/state.json` — estado durável, histórico de transições, tentativas e hashes.
-- `projects/<id>/artifacts/metadata/environment.json` — versões (Node, npm, FFmpeg, Chrome, podman,
-  Remotion, Three.js, build123d, imagem do worker) e hash do kit Anatomy.
+- `video-motion/cad-worker:phase0`: Python 3.12 + `build123d==0.15.0`; executado com `--network none`.
+- `video-motion/tts-worker:phase1`: Python 3.12 + `espeak-ng 1.52.0`; fallback offline.
+- Boson AI: chamada HTTPS direta ao endpoint em `BOSON_AI_URL` (padrão `https://api.boson.ai/v1/audio/speech`).
+- `infra/compose/compose.yml`: opcional para Postgres/MinIO/Redis + API; migrations em `infra/migrations/001_init.sql`.
 
 ## Variáveis de ambiente
 
-- `CHROME_BIN` — caminho do Chrome/Chromium (padrão `/usr/bin/google-chrome`).
-- `--project <dir>` — diretório do projeto relativo à raiz (padrão `projects/demo-phase0`).
+Todas podem vir do `.env` (ignorado pelo git) ou do ambiente do processo; valores existentes no ambiente não são sobrescritos.
+
+| Variável | Uso |
+|---|---|
+| `CHROME_BIN` | Chrome/Chromium para previews e Remotion (padrão `/usr/bin/google-chrome`) |
+| `BOSON_AI_URL` / `BOSON_AI_KEY` | endpoint e chave Higgs TTS |
+| `BOSON_TTS_MODEL` / `BOSON_TTS_VOICE` / `BOSON_TTS_LANGUAGE` | padrões `higgs-tts-3.1` / `louise` / `por` |
+| `BOSON_TTS_CONCURRENCY` / `BOSON_TTS_MAX_ATTEMPTS` | padrões 2 / 4 |
+| `BOSON_TTS_PRICE_PER_M_CHARS` | custo para o Cost Manager (padrão 14 USD/1M chars) |
+| `TTS_PROVIDER` / `TTS_ALLOW_FALLBACK` | `auto`\|`boson`\|`espeak`; fallback padrão permitido |
+| `LLM_BASE_URL` / `LLM_API_KEY` / `LLM_MODEL` | provider LLM opcional OpenAI-compatible |
+| `API_TOKEN` | exigir Bearer token na API (dashboard envia em header; arquivos aceitam `?token=`) |
+| `PORT` / `HOST` | API (padrão 8787 / 127.0.0.1) |
+| `PROJECTS_DIR` | diretório alternativo de projetos |
+| `PI_DURABLE_ENABLED=0` | desativa o espelho Pi Durable (JSON checkpoint continua) |
+
+Segredos não são escritos em logs, relatórios, metadados ou hashes de idempotência.
+
+## API (endpoints)
+
+- `POST /projects` — cria projeto (tema + parâmetros)
+- `GET /projects` / `GET /projects/:id` — lista / detalhe (estado, tarefas, fontes, claims, cenas, assets, previews, quality, custos)
+- `POST /projects/:id/run` — inicia/reinicia execução em background
+- `POST /projects/:id/cancel` — grava flag `CANCEL` e encerra processo
+- `POST /projects/:id/retry` — reexecuta após falha/bloqueio
+- `POST /projects/:id/approve` — aprova etapa (`{"step":"fact_check"}`) e retoma `WAITING_APPROVAL`
+- `GET /projects/:id/events` — eventos JSONL
+- `GET /projects/:id/assets` — metadados de assets/licenças
+- `GET /projects/:id/previews` — previews; arquivos em `/projects/:id/previews/:file`
+- `GET /projects/:id/deliverables` — entregáveis; arquivos em `/projects/:id/deliverables/:file`
+- `GET /projects/:id/subtitles/:file` — SRT/VTT
+- `GET /health`
+
+Dashboard em `/` permite criar projeto, acompanhar timeline, ver fontes/fact-check/cenas/previews, quality gate, custos, eventos, aprovar, cancelar, fazer retry e assistir/baixar o vídeo.
+
+## Retomada e idempotência
+
+- `state.json` é a fonte de verdade de idempotência; `pi-durable.sqlite` espelha o snapshot e eventos via runtime Pi Durable.
+- Cache hit exige mesmo `input_hash` e outputs existentes com SHA-256 conferindo.
+- Mudanças de uma entrada invalidam apenas tarefas dependentes. Exemplo validado: mudança no gerador de áudio invalidou áudio → assets → previews → vídeo → quality → pacote, mantendo SVG/CAD em cache; mudança no tema SVG gerou nova versão `asset_piston_svg_v2` no registry reaproveitando o CAD.
+- Falha de tarefa: `failed` com erro tipado, retry automático quando aplicável, estado `FAILED`; quality reprovado leva a `BLOCKED`; cancelamento leva a `CANCELLED`.
+
+## Logs e artefatos
+
+- `logs/orchestrator.log`, `logs/events.jsonl`
+- `state.json`, `pi-durable.sqlite`
+- `artifacts/research/`, `artifacts/editorial/`, `artifacts/svg/`, `artifacts/cad/`, `artifacts/narration/`, `artifacts/subtitles/`, `artifacts/previews/`, `artifacts/delivery/`
+- `artifacts/metadata/{environment,costs,metrics,narration,audio_mix,render,asset_*,provenance_cad}.json`
 
 ## Problemas comuns
 
-- **Chrome não encontrado**: defina `CHROME_BIN`.
-- **WebGL/Swangle**: o pipeline usa Remotion com `--gl=swangle` e `preserveDrawingBuffer` (validado
-  em Chrome headless sem GPU). Se o ambiente exigir outra configuração, ajuste as flags no
-  orquestrador e em `apps/remotion/remotion.config.ts`.
-- **Podman rootless**: o bind mount usa `:Z`; em sistemas sem SELinux o sufixo é aceito pelo podman.
-- **Sem `ffprobe`**: o quality gate usa apenas `ffmpeg` e faz parsing do cabeçalho/streams +
-  `volumedetect` + `signalstats`.
+- **Boson 500/CUDA OOM transitório**: retries com backoff (4 tentativas); se persistir, fallback espeak com registro em `narration.fallback_reason`.
+- **Sem `.env`**: narração usa espeak-ng offline; LLM usa template determinístico.
+- **Pesquisa sem rede**: forneça `research.sources` com `{url, title, excerpt}` no `input.json` (URLs ainda precisam estar na allowlist).
+- **Render lento**: garanta `--gl=angle` (padrão do runner); `swangle` é ~3x mais lento. Não existe `ffprobe` neste ambiente; o quality gate usa `ffmpeg`.
+- **Container**: primeira execução compila `cad-worker` e `tts-worker`; depois ficam em cache no podman.
+- **SQLite experimental**: o runtime Pi Durable emite `ExperimentalWarning: SQLite` no Node 22; é apenas aviso.

@@ -1,0 +1,17 @@
+{
+  "topic": "Como funciona um motor a combustão",
+  "language": "pt-BR",
+  "audience": "público geral",
+  "tone": "educativo e direto",
+  "target_duration_seconds": 45,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "autonomy": "automatic",
+  "quality_profile": "standard",
+  "research": {
+    "sources": [
+      { "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna", "title": "Motor de combustão interna" },
+      { "url": "https://pt.wikipedia.org/wiki/Pist%C3%A3o", "title": "Pistão" }
+    ]
+  }
+}

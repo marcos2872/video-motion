@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_piston_rig",
+  "lineage": "asset_piston_rig",
+  "version": "1",
+  "asset_type": "cad_3d",
+  "subject": "Como funciona um motor a combustão",
+  "tags": [
+    "cad",
+    "3d",
+    "piston",
+    "mechanism"
+  ],
+  "units": "mm",
+  "scale": "1:1",
+  "software": "build123d",
+  "software_version": "0.15.0",
+  "parameters": {
+    "cad_spec_hash": "89314c34192c0b4e73f9dfb060c1174241b3338328cc5034cc360543d96507e9",
+    "worker_script_hash": "f9c83b4e9d793dfb6e585b452af8e9a88159d93f0773bd091ccf36f492fea150",
+    "dockerfile_hash": "ce6dfca6f04d75011bcef8187582b10433f9c1ab0a01f7b3ab695e64b8be4c7e"
+  },
+  "parameters_hash": "29e8b687d51429cf3bc5d45f44edba12b391d39dea71435862de2689131efcff",
+  "source_method": "generated",
+  "source_project": "demo-full",
+  "reused_by_projects": [
+    "demo-full"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "artifacts/cad/piston_rig.step",
+    "artifacts/cad/report.json"
+  ],
+  "render_files": [
+    "artifacts/cad/piston_rig.glb"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://build123d.readthedocs.io/",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "geometry_valid": true,
+    "step_valid": true,
+    "glb_valid": true,
+    "expected_components_present": true,
+    "units": "mm",
+    "animatable_components_separated": [
+      "crankshaft",
+      "connecting_rod",
+      "piston"
+    ],
+    "dimensions_checked": true,
+    "visual_review": "pending_preview"
+  },
+  "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T14:09:25.762Z",
+  "updated_at": "2026-12-28T14:09:25.762Z",
+  "library_path": "asset-library/asset_piston_rig"
+}

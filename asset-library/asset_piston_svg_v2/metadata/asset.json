@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_piston_svg_v2",
+  "lineage": "asset_piston_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como funciona um motor a combustão",
+  "tags": [
+    "svg",
+    "anatomy",
+    "piston",
+    "mechanism"
+  ],
+  "units": "px",
+  "scale": "1px = 1 unidade isométrica",
+  "software": "anatomy-skill",
+  "software_version": "kit-1.0",
+  "parameters": {
+    "topic": "Como funciona um motor a combustão",
+    "generator_hash": "abfb183d7693541f7697120f70a58cf6a31656fd43b012cf4a5a020c33416a61",
+    "theme_hash": "6a32a44e338a0769513444868a7f9b6a32950d22d8366c51217844d5d899693a"
+  },
+  "parameters_hash": "859cf9c4e039fa33a6c4c89e620f89f0f74257c4e8c359b97da034cd5e14f784",
+  "source_method": "generated",
+  "source_project": "demo-full",
+  "reused_by_projects": [
+    "demo-full"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/piston_rig.svg"
+  ],
+  "render_files": [
+    "exports/piston_rig.svg",
+    "exports/piston_rig.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://github.com/wheresryan22/anatomy",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 107958,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:fef307c98c11604c1bc918eb1782149e6aa56ec67bbad22910c8a6ed82a43ea1",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T14:34:31.232Z",
+  "updated_at": "2026-12-28T14:34:31.232Z"
+}
