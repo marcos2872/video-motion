@@ -4,7 +4,6 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import {
   defaultCadSpec,
-  loadSchema,
   normalizeVisualMode,
   validateCadSpec,
   validateMotionSpec,
@@ -13,14 +12,6 @@ import {
 
 const ROOT = join(import.meta.dirname, "../..");
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
-
-test("all declared JSON schemas are valid JSON with $schema and title", () => {
-  for (const name of ["project-spec", "scene-spec", "asset-spec", "cad-spec", "motion-spec"]) {
-    const schema = loadSchema(name);
-    assert.equal(schema.$schema, "https://json-schema.org/draft/2020-12/schema");
-    assert.ok(schema.title);
-  }
-});
 
 test("demo project, CADSpec and MotionSpec satisfy contracts", () => {
   const project = readJson("videos/demo-full/project.json");

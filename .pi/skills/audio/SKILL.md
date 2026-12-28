@@ -14,7 +14,7 @@ Após roteiro e antes/durante alinhamento da timeline.
 WAV por sentença, `timings.json`, `narration.wav`, `music.wav`, `mix.wav` (ducking + limiter + loudnorm), `captions.srt/.vtt/.json`.
 
 ## Ferramentas permitidas
-Boson AI Higgs TTS (`POST /v1/audio/speech`, `response_format: wav`, `language: por`, retry 5xx/timeout); container offline espeak-ng como fallback; FFmpeg (alinhamento, sidechaincompress, loudnorm); container `--network none` no espeak.
+Boson AI Higgs TTS (`POST /v1/audio/speech`, `response_format: wav`, `language: por`, retry 5xx/timeout) usando `BOSON_AI_URL`/`BOSON_AI_KEY` do `.env` e a voz/ref clonada configurada; sem fallback (se falhar, pare e informe o erro). FFmpeg para alinhamento, sidechaincompress e loudnorm.
 
 ## Processo recomendado
 1. Sintetizar por sentença e medir duração do WAV real; 2. alinhar cenas/frames por duração real + lead/gap/tail; 3. gerar SRT/VTT; 4. montar narração atrasada por `adelay`; 5. sintetizar música; 6. ducking + limiter + loudnorm; 7. validar volume/duração/clipping.
@@ -29,4 +29,4 @@ Não refazer timestamps ao alterar narração, não aplicar ducking, usar provid
 `videos/demo-full/artifacts/subtitles/captions.vtt` e `artifacts/narration/mix.wav` (Boson Higgs TTS, voz `louise`).
 
 ## Limitações
-Alinhamento é por sentença (não word-level); provider depende de créditos/rede — fallback espeak é robótico.
+Alinhamento é por sentença (não word-level); provider Boson depende de créditos/rede; não trocar de voz ou cair em fallback silenciosamente.

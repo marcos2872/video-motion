@@ -3,7 +3,7 @@
 ## Comandos principais
 
 ```bash
-./pi                                              # Pi isolado só com harness local
+./pi                                              # harness local + plugins globais do Pi, skills só do projeto
 ./pi "faça um vídeo de 60s sobre X em modo 2d_animated"
 ./pi -p --no-session "use video_list"             # headless/smoke
 
@@ -21,19 +21,21 @@ node scripts/video.mjs list | status <id> | search "consulta"
 - `script`: gera `meta/script.json` e `script.md` só com frases das fontes; preenche duração alvo (~1,95 palavra/s) e cria mais seções de explicação.
 - `fact-check`: verifica claims contra as fontes; claim crítica sem suporte bloqueia.
 - `storyboard`/`assets`: decide estratégia (`svg_template`, `anatomy`, `cad`, `procedural_3d`), gera assets e animação funcional (`data-anim`, `MotionSpec`).
-- `audio`: TTS Boson Higgs (voz pt-BR nativa clonada + `pitch_low` + `atempo`, fallback espeak-ng), timeline, legendas SRT/VTT e mix com ducking/loudnorm.
+- `audio`: TTS Boson Higgs (voz pt-BR nativa clonada + `pitch_low` + `atempo`; sempre Boson, sem fallback: se falhar, para e informa o erro), timeline, legendas SRT/VTT e mix com ducking/loudnorm.
 - `previews`/`render`: stills em `frames/`, vídeo final em `video.mp4` (Remotion `--gl=angle` + FFmpeg).
 - `quality`: 25 checks ponderados (factual/clareza/visual-animação/áudio/assets/formato) → `quality.md` + `meta/quality-report.json`.
 - `package`: `meta/manifest.json`, `README.md`, `videos/INDEX.md`.
 
 Cancelamento: crie `videos/<id>/CANCEL` (o próximo `runTask` para). Aprovação humana: `meta/approvals.json` com `{ "fact_check": {...} }`.
 
-## Isolamento do Pi
+## Plugins globais e skills do projeto
 
-- `.pi/pi-isolated/` é criado por `./pi` com `chmod 700`; `auth.json` copiado com `0600`.
-- O launcher aceita `PI_GLOBAL_AGENT_DIR`, `PI_PROVIDER`, `PI_MODEL`, `PI_THINKING`, `PI_BIN`.
-- `.pi/pi-isolated/`, `.pi/sessions/` e `.env` são gitignored.
-- Subagentes rodam `pi --print --no-session --approve --agent-dir <isolated> --no-skills --skill .pi/skills --tools ...` com o perfil de `.pi/agents/`.
+- `./pi` usa a configuração global do Pi (auth/modelos/pacotes/plugins/MCPs — subagentes do `pi-code-harness`, web do `pi-web-access`, etc.) e aceita o projeto (`--approve`).
+- As skills globais não são carregadas: `--no-skills --skill .pi/skills` deixa apenas as skills deste projeto (sem ponytail etc.).
+- O shim `.pi/bin/pi` entra no `PATH` para que subagentes/processos filhos também carreguem só as skills do projeto.
+- Pode sobrescrever o binário com `PI_BIN=...`.
+- CAD roda nativo com `python3 -m venv .venv` + `pip install -r workers/cad-build123d/requirements.txt` (auto na primeira execução); sem Docker/Podman.
+- Áudio sempre via Boson TTS com `BOSON_AI_URL`/`BOSON_AI_KEY` do `.env`; sem fallback.
 
 ## Variáveis de ambiente
 
@@ -42,7 +44,7 @@ Cancelamento: crie `videos/<id>/CANCEL` (o próximo `runTask` para). Aprovação
 | `BOSON_AI_URL`, `BOSON_AI_KEY` | Boson AI Higgs TTS (`POST /v1/audio/speech`); voz nativa pt-BR via referência local |
 | `BOSON_TTS_PERSONA` / `BOSON_TTS_PROSODY` / `BOSON_TTS_TEMPO` | padrões `masculina` / `pitch_low` / `1.22` |
 | `BOSON_TTS_REF_AUDIO`, `BOSON_TTS_REF_TEXT` | clonar outra voz (5–30 s, só voz autorizada) |
-| `TTS_PROVIDER` | `auto`/`boson`/`espeak` |
+
 | `CHROME_BIN` | Chrome/Chromium para previews/Remotion/SVG |
 | `RESEARCH_WEB_SEARCH`, `RESEARCH_SEARCH_PROVIDER`, `PI_WEB_ACCESS_MCP` | agente web (padrão ligado; provedor `auto`) |
 | `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | roteiro LLM opcional (sem ele, roteiro determinístico grounded) |
@@ -52,6 +54,7 @@ Cancelamento: crie `videos/<id>/CANCEL` (o próximo `runTask` para). Aprovação
 ## Diagnóstico
 
 - Isolado não carrega projeto? use `./pi --approve` (já incluído) e verifique permissão de `.pi/`.
-- MCP web: teste direto `printf '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"t","version":"1"}}}\n' | node scripts/web-mcp.mjs`.
+- Web/MCP: `./pi` usa o plugin global `pi-web-access` (`web_search`/`fetch_content`); `./pi mcp list` mostra os MCPs globais.
 - Cache de tarefa: fica em `videos/<id>/meta/state.json`; apagar uma entrada ou mudar a entrada reexecuta só o necessário. `--until` para em qualquer tarefa.
-- Render lento: use `--gl=angle` (padrão) e confira Podman/Chrome/FFmpeg instalados.
+- CAD: primeira execução cria `.venv` e instala `workers/cad-build123d/requirements.txt`; depois roda nativo sem Docker.
+- Render lento: use `--gl=angle` (padrão) e confira Chrome/FFmpeg instalados.

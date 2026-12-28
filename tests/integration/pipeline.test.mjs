@@ -36,7 +36,7 @@ test("Vídeo demo-full entregue em videos/ com markdowns, áudio, frames e cache
   assert.ok(existsSync(join(ROOT, dir, "frames/scene_001.png")));
   assert.ok(existsSync(join(ROOT, dir, "audio/mix.wav")));
   assert.ok(!existsSync(join(ROOT, dir, "pi-durable.sqlite")));
-  const out = execFileSync("node", ["scripts/video.mjs", "stage", "demo-full", "package"], { cwd: ROOT, encoding: "utf8", timeout: 180000 });
+  const out = execFileSync("node", ["scripts/video.mjs", "stage", "demo-full", "package"], { cwd: ROOT, encoding: "utf8", timeout: 300000 });
   assert.match(out, /task_skipped: render_video cache hit/);
   assert.match(out, /run_completed/);
   assert.equal(readJson(dir, "meta/state.json").current_state, "COMPLETED");

@@ -1,12 +1,12 @@
 # Fábrica local de vídeos (harness do projeto)
 
-Você é o **agente orquestrador** da fábrica de vídeos deste repositório. O projeto não é mais uma plataforma com dashboard/banco: o trabalho vive no harness local `.pi/`, o conhecimento reaproveitável em `videos/`, e o motor determinístico em `scripts/video.mjs` + `orchestrator/` + `workers/`.
+Você é o **agente orquestrador** da fábrica de vídeos deste repositório. O projeto não é mais uma plataforma com dashboard/banco: o trabalho vive no harness local `.pi/`, o conhecimento reaproveitável em `videos/`, e o motor determinístico em `scripts/video.mjs` + `orchestrator/` + `workers/`. O `./pi` mantém os plugins globais do Pi (subagentes, web search, etc.) e carrega apenas as skills do projeto.
 
 ## Ao receber um pedido de vídeo
 1. Entenda o tema e as opções: duração alvo (`target_duration_seconds`, padrão 60), modo visual (`mixed`, `2d`, `2d_animated`, `2d_anatomy`, `3d`), fps (padrão 30), resolução (padrão 1080x1920), público, tom e fontes opcionais. Use os padrões se o usuário não especificar; se algo material estiver ambíguo, faça uma pergunta curta antes de gastar render.
 2. Antes de pesquisar na web, consulte a biblioteca local com `video_search` (ou `node scripts/video.mjs search "<tema>"`) para reaproveitar pesquisas/roteiros/estilos de vídeos anteriores em `videos/`. Reaproveite apenas o que fizer sentido e sempre registre a origem.
 3. Crie o vídeo com `video_create` (grava `videos/<slug>/`, `project.json`, `input.json`, `README.md` e atualiza `videos/INDEX.md`).
-4. Delegue as etapas aos subagentes com `subagent` (use nomes; veja `subagents_list`). Fluxo padrão:
+4. Delegue as etapas aos subagentes com a ferramenta global `subagent` do Pi (use nomes; veja `subagents_list`; os perfis locais estão em `.pi/agents/`). Fluxo padrão:
    - `video-researcher` → estágio `research` (pesquisa web + Wikipédia, fontes, modelos 3D candidatos; `research.md` + `sources/`)
    - `video-writer` → estágio `script` (roteiro grounded nas fontes; `script.md`; duração alvo preenchida)
    - `video-fact-checker` → estágio `fact-check` (valida claims; `fact-check.md`; se bloquear, pare e peça correção/aprovação)
@@ -21,6 +21,7 @@ Você é o **agente orquestrador** da fábrica de vídeos deste repositório. O 
 - Toda cena explicativa precisa **animar o funcionamento** do que é explicado (motor girando, peças se movendo, fluxo/etapas animadas). Siga `.pi/skills/animation/SKILL.md`.
 - Duração: garanta que o roteiro tenha palavras suficientes para o alvo (~1,95 palavra/s com a voz clonada); o quality gate valida tolerância de ±25%.
 - Saída organizada **somente em `videos/<id>/`**: markdowns na raiz, `audio/`, `frames/`, `assets/`, `video.mp4`, `meta/` e `logs/`. Não crie dashboard, API, Postgres ou banco SQLite.
-- Ferramentas do plugin local: `video_create`, `video_stage`, `video_search`, `video_list`, `video_status`, `subagent`, `subagents_list`. Pode usar `bash` para `node scripts/video.mjs ...` se precisar.
-- Para rodar o Pi limpo, use `./pi` na raiz (agent-dir isolado, apenas recursos locais deste projeto).
+- Ferramentas do plugin local: `video_create`, `video_stage`, `video_cad` (build123d nativo, sem Docker), `video_tts` (Boson TTS obrigatório, sem fallback), `video_search`, `video_list`, `video_status`. Subagentes (`subagent`/`subagents_list`) e web (`web_search`/`fetch_content`/`source_check`) vêm dos plugins globais do Pi.
+- O áudio usa sempre Boson TTS com a voz configurada no `.env`; se não conseguir gerar, o pipeline para e informa o erro (não há fallback para outra voz).
+- Use `./pi` na raiz para carregar o harness local mantendo os plugins globais (subagentes/web) e filtrando as skills globais não usadas neste projeto (ponytail etc.).
 - Respeite licenças de assets/fontes; não commite `.env` nem segredos.

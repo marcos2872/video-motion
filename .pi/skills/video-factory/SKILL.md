@@ -8,8 +8,10 @@ description: Orquestra a fábrica local de vídeos em Pi — criação em videos
 - `video_create`: cria `videos/<slug>/` (tema, duração, modo visual, fps, resolução, fontes).
 - `video_stage(video_id, stage)`: executa o pipeline até o estágio:
   `research`, `script`, `fact-check`, `storyboard`, `assets`, `audio`, `previews`, `render`, `quality`, `package`, `all`.
+- `video_cad(video_id)`: executa build123d nativo (venv local `.venv`, sem Docker) para gerar `assets/cad/`.
+- `video_tts(video_id)`: gera narração/áudio com Boson TTS (voz + chave do `.env`; sem fallback, falha explicitamente).
 - `video_search` / `video_list` / `video_status`: biblioteca local em `videos/`.
-- `subagent(agent, task)` / `subagents_list`: delega para perfis em `.pi/agents/`.
+- `subagent(agent, task)` / `subagents_list`: ferramentas globais do Pi (plugin de subagentes); perfis do projeto em `.pi/agents/`. Web search/fetch também são plugins globais do Pi.
 
 ## CLI equivalente
 ```bash
@@ -26,4 +28,4 @@ node scripts/video.mjs search "consulta"
 - Conteúdo sempre grounded na pesquisa (`research.md`/`sources/`); fact-check bloqueante não deve ser burlado.
 - Toda cena explicativa anima o funcionamento (ver `animation`).
 - Duração alvo controla pesquisa/roteiro/cenas; valide no quality gate.
-- Sem banco de dados/dashboard: tudo em arquivos na pasta do vídeo.
+- Sem banco de dados/dashboard/Docker: tudo em arquivos na pasta do vídeo; CAD nativo em `.venv`, áudio sempre Boson TTS.

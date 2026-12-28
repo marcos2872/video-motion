@@ -7,6 +7,7 @@ import { generateAnatomyAsset } from "../workers/anatomy/anatomy_adapter.mjs";
 import { alignTimeline, assembleAudio, audioStats, runTts, writeSubtitles } from "../workers/audio/audio_pipeline.mjs";
 import { runFullQualityChecks } from "../workers/quality/check_quality_full.mjs";
 import { generateDiagramAsset } from "../workers/svg/svg_adapter.mjs";
+import { buildCadModel } from "../workers/cad-build123d/run_cad.mjs";
 import { routeAsset } from "./lib/asset_router.mjs";
 import { AssetRegistry } from "./lib/asset_registry.mjs";
 import { factCheckScript, generateScript, planStoryboard, researchTopic } from "./lib/editorial.mjs";
@@ -32,7 +33,6 @@ const untilIndex = process.argv.indexOf("--until");
 const UNTIL = untilIndex >= 0 ? process.argv[untilIndex + 1] : null;
 const STAGE_STOP = new Error("__STAGE_STOP__");
 const PROJECT_DIR = resolve(ROOT, PROJECT_REL);
-const CAD_IMAGE = "video-motion/cad-worker:phase0";
 const CHROME = process.env.CHROME_BIN || "/usr/bin/google-chrome";
 
 function relRoot(path) {
@@ -70,13 +70,12 @@ function collectEnvironment(projectDir) {
       npm: cmd("npm", ["--version"]),
       ffmpeg: cmd("ffmpeg", ["-version"]),
       chrome: cmd(CHROME, ["--version"]),
-      podman: cmd("podman", ["--version"]),
+      python: cmd("python3", ["--version"]),
       remotion: pkg("remotion"),
       three: pkg("three"),
-      build123d: "0.15.0",
-      python_cad_worker: "3.12 (python:3.12-slim)",
+      build123d: "0.15.0 (venv local .venv)",
       harness: ".pi local harness + launcher ./pi (isolated agent dir)",
-      tts_provider: process.env.BOSON_AI_KEY || process.env.BOSON_API_KEY ? "boson-higgs-tts" : "espeak-ng-container",
+      tts_provider: "boson-higgs-tts",
       boson_model: process.env.BOSON_TTS_MODEL || "higgs-tts-3.1",
       boson_voice: process.env.BOSON_TTS_VOICE || (process.env.BOSON_TTS_REF_AUDIO ? "custom-reference" : "persona:masculina (pt-BR nativo)"),
       boson_prosody: process.env.BOSON_TTS_PROSODY ?? "pitch_low",
@@ -88,10 +87,10 @@ function collectEnvironment(projectDir) {
       kit_hash: hashDirectory(join(ROOT, ".pi/skills/anatomy/kit")).hash,
     },
     limitations: [
-      "Narração usa Boson AI Higgs TTS (ou espeak-ng como fallback offline); faixas de música são sintéticas determinísticas.",
+      "Narração usa sempre Boson AI Higgs TTS (voz pt-BR nativa; sem fallback: falha explícita se o áudio não puder ser gerado); faixas de música são sintéticas determinísticas.",
       "Pesquisa usa agente web via pi-web-access MCP (Exa/degoog/DuckDuckGo conforme disponível) + múltiplas páginas da Wikipédia + busca de candidatos 3D no Sketchfab; allowlist permanece para fontes configuradas; pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
       "Pesquisa/fact-check por LLM é opcional; o verificador padrão é determinístico por sobreposição com as fontes.",
-      "Render local (Chromium/Remotion + FFmpeg); sem banco de dados nem dashboard; saída organizada em videos/<id>/.",
+      "CAD usa build123d nativo em venv local .venv (sem Docker/Podman); render local (Chromium/Remotion + FFmpeg); sem banco de dados nem dashboard; saída organizada em videos/<id>/.",
       "Subagentes/skills/plugins ficam no harness local .pi/ e são carregados pelo Pi via ./pi ou pi --approve.",
     ],
   };
@@ -138,7 +137,7 @@ async function main() {
     writeJson(cadSpecPath, defaultCadSpec(project.project_id, project.topic));
   }
   costManager = new CostManager({ projectDir: PROJECT_DIR, budget: project.budget || {}, log: logger });
-  logger.info("run_started", `Full pipeline for ${PROJECT_REL}`, { topic: project.topic, provider: process.env.BOSON_AI_KEY ? "boson" : "espeak" });
+  logger.info("run_started", `Full pipeline for ${PROJECT_REL}`, { topic: project.topic, provider: "boson" });
 
   const executeTask = async (opts) => {
     const result = await runTask(state, logger, metrics, opts);
@@ -351,7 +350,8 @@ async function main() {
         svg_template: sha256File(join(ROOT, "workers/svg/template_svg.mjs")),
         svg_adapter: sha256File(join(ROOT, "workers/svg/svg_adapter.mjs")),
         cad: sha256File(join(ROOT, "workers/cad-build123d/build_model.py")),
-        dockerfile: sha256File(join(ROOT, "infra/docker/cad-worker.Dockerfile")),
+        cad_runner: sha256File(join(ROOT, "workers/cad-build123d/run_cad.mjs")),
+        cad_requirements: sha256File(join(ROOT, "workers/cad-build123d/requirements.txt")),
         theme: sha256File(join(ROOT, "templates/visual-themes/phase0.json")),
         full_project: sha256File(join(ROOT, "apps/remotion/src/full/FullProject.tsx")),
       },
@@ -570,7 +570,8 @@ async function main() {
           const params = {
             cad_spec_hash: sha256File(join(PROJECT_DIR, "cad-spec.json")),
             worker_script_hash: sha256File(join(ROOT, "workers/cad-build123d/build_model.py")),
-            dockerfile_hash: sha256File(join(ROOT, "infra/docker/cad-worker.Dockerfile")),
+            runner_hash: sha256File(join(ROOT, "workers/cad-build123d/run_cad.mjs")),
+            requirements_hash: sha256File(join(ROOT, "workers/cad-build123d/requirements.txt")),
           };
           const parametersHash = hashInput({ asset_type: "cad_3d", software: "build123d", software_version: "0.15.0", parameters: params });
           const existing = registry.findReusable({ lineage: cadAssetId, asset_type: "cad_3d", parametersHash, subject: project.topic });
@@ -590,15 +591,13 @@ async function main() {
             writeJson(provenancePath, {
               schema_version: "1.0", cad_id: cadSpec.cad_id, parameters: cadSpec.parameters,
               components: cadSpec.components.map((c) => c.component_id), tool: localReport.tool,
-              worker_image: CAD_IMAGE, exports: localReport.files, validation: localReport.validation,
+              runtime: "build123d nativo (venv .venv)", exports: localReport.files, validation: localReport.validation,
             });
             outputs.push(relRoot(stepPath), relRoot(glbPath), relRoot(reportPath), relRoot(metaPath), relRoot(provenancePath));
             logger.info("asset_reused", `${cadAssetId} reutilizado (${existing.asset_id})`);
           } else {
-            logger.info("cad_image_build", `ensuring ${CAD_IMAGE}`);
-            runChecked("podman", ["build", "-t", CAD_IMAGE, "-f", "infra/docker/cad-worker.Dockerfile", "."], { cwd: ROOT });
-            runChecked("podman", ["run", "--rm", "--network", "none", "-v", `${PROJECT_DIR}:/work:Z`, CAD_IMAGE, "/work/cad-spec.json", "/work"], { cwd: ROOT });
-            const report = JSON.parse(readFileSync(reportPath, "utf8"));
+            logger.info("cad_build_native", "executando build123d nativo (sem Docker)");
+            const report = buildCadModel({ projectDir: PROJECT_DIR, logger });
             report.files.step.sha256 = sha256File(stepPath);
             report.files.glb.sha256 = sha256File(glbPath);
             writeJson(reportPath, report);
@@ -623,7 +622,7 @@ async function main() {
                 attribution_required: false,
               },
               validation: report.validation,
-              provenance: { cad_id: cadSpec.cad_id, tool: report.tool, worker_image: CAD_IMAGE, parameters: cadSpec.parameters, created_at: report.generated_at },
+              provenance: { cad_id: cadSpec.cad_id, tool: report.tool, runtime: "build123d nativo (venv .venv)", parameters: cadSpec.parameters, created_at: report.generated_at },
               hash: `sha256:${sha256File(glbPath)}`,
               source_hash: `sha256:${sha256File(stepPath)}`,
             };
@@ -631,7 +630,7 @@ async function main() {
             writeJson(provenancePath, {
               schema_version: "1.0", cad_id: cadSpec.cad_id, parameters: cadSpec.parameters,
               components: cadSpec.components.map((c) => c.component_id), tool: report.tool,
-              worker_image: CAD_IMAGE, exports: report.files, validation: report.validation,
+              runtime: "build123d nativo (venv .venv)", exports: report.files, validation: report.validation,
             });
             const registered = registry.register({
               asset_id: cadAssetId,
@@ -686,11 +685,10 @@ async function main() {
   })();
   const ttsInputs = {
     script: sha256File(scriptPath),
-    provider: process.env.TTS_PROVIDER || "auto",
     boson_configured: Boolean(process.env.BOSON_AI_KEY || process.env.BOSON_API_KEY),
     boson: bosonSafeConfig,
     tts_worker: sha256File(join(ROOT, "workers/tts/boson_tts.mjs")),
-    synthesize_py: sha256File(join(ROOT, "workers/tts/synthesize.py")),
+    audio_pipeline: sha256File(join(ROOT, "workers/audio/audio_pipeline.mjs")),
     reference_audio: process.env.BOSON_TTS_REF_AUDIO && existsSync(process.env.BOSON_TTS_REF_AUDIO) ? sha256File(process.env.BOSON_TTS_REF_AUDIO) : null,
   };
   await executeTask({

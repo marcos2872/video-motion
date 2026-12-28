@@ -12,21 +12,20 @@ comparação dimensional em 3D — normalmente `visual_strategy: cad_3d` ou `hyb
 
 ## Entradas obrigatórias
 
-- `CADSpec` (`schemas/cad-spec.schema.json`) com `units: "mm"`, `parameters`, `components` e
-  `exports` (`step`, `glb`).
+- `CADSpec` (`cad_id`, `units: "mm"`, `parameters`, `components` e `exports` `step`/`glb`).
 - Parâmetros geométricos explícitos (raio da manivela, comprimento da biela, diâmetro do cilindro,
   etc.).
 
 ## Saídas esperadas
 
-- `piston_rig.step` (ISO-10303-21) e `piston_rig.glb` (glTF 2.0 binário) em `artifacts/cad/`.
+- `piston_rig.step` (ISO-10303-21) e `piston_rig.glb` (glTF 2.0 binário) em `assets/cad/`.
 - `report.json` com bounding boxes, volumes, áreas, nós do GLB, parâmetros e flags de validação.
 - Componentes animáveis separados e nomeados de forma estável (`crankshaft`, `connecting_rod`,
   `piston`).
 
 ## Ferramentas permitidas
 
-- Execução do container `video-motion/cad-worker:phase0` (`--network none`) via podman.
+- Execução nativa de `workers/cad-build123d/build_model.py` via venv local `.venv` (criado/instalado automaticamente por `workers/cad-build123d/run_cad.mjs` com `requirements.txt`: `build123d==0.15.0`). Sem Docker/Podman.
 - `workers/cad-build123d/build_model.py` e biblioteca `build123d==0.15.0`.
 - Sem shell irrestrito para o agente e sem rede no worker.
 

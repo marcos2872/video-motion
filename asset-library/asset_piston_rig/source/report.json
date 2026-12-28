@@ -206,14 +206,14 @@
   "files": {
     "step": {
       "path": "piston_rig.step",
-      "sha256": "86a5d88212313ee56cf2ed90a1c0badf7044d269837cd74bdb51ea4f5c593bde"
+      "sha256": "1b9e1e455fd96916ad6f04c550df5669c46d53d6bf73aa5ec033b22255560550"
     },
     "glb": {
       "path": "piston_rig.glb",
       "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9"
     }
   },
-  "generated_at": "2026-12-28T16:34:03+00:00",
+  "generated_at": "2026-12-28T18:49:26+00:00",
   "tool": {
     "library": "build123d",
     "version": "0.15.0",

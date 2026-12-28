@@ -12,8 +12,9 @@ test("harness local .pi contém orquestrador, subagentes, skills, prompts, MCP e
   assert.match(readFileSync(join(ROOT, ".pi/APPEND_SYSTEM.md"), "utf8"), /agente orquestrador/);
   const settings = JSON.parse(readFileSync(join(ROOT, ".pi/settings.json"), "utf8"));
   assert.equal(settings.sessionDir, ".pi/sessions");
-  const mcp = JSON.parse(readFileSync(join(ROOT, ".pi/mcp.json"), "utf8"));
-  assert.ok(mcp.mcpServers.web);
+  assert.ok(!existsSync(join(ROOT, ".pi/mcp.json")), "web/MCP vem dos plugins globais do Pi");
+  assert.ok(existsSync(join(ROOT, ".pi/bin/pi")));
+  assert.ok((statSync(join(ROOT, ".pi/bin/pi")).mode & 0o111) !== 0);
   const agents = readdirSync(join(ROOT, ".pi/agents")).filter((f) => f.endsWith(".md")).sort();
   assert.ok(agents.length >= 5);
   for (const file of agents) {
@@ -31,21 +32,21 @@ test("harness local .pi contém orquestrador, subagentes, skills, prompts, MCP e
   assert.ok(!existsSync(join(ROOT, "apps/dashboard")), "dashboard removido");
 });
 
-test("launcher ./pi cria agent-dir isolado sem packages/skills globais e CLI de vídeos lista a biblioteca", () => {
+test("launcher ./pi mantém plugins globais e restringe skills ao projeto; CLI de vídeos lista a biblioteca", () => {
   const piPath = join(ROOT, "pi");
   assert.ok((statSync(piPath).mode & 0o111) !== 0, "./pi deve ser executável");
+  const launcher = readFileSync(piPath, "utf8");
+  assert.match(launcher, /--approve/);
+  assert.match(launcher, /--no-skills/);
+  assert.match(launcher, /--skill "\$ROOT\/\.pi\/skills"/);
+  assert.doesNotMatch(launcher, /pi-isolated/);
+  assert.match(launcher, /PONYTAIL_DEFAULT_MODE=off/);
+  assert.ok(!existsSync(join(ROOT, ".pi/pi-isolated")));
+  const shim = readFileSync(join(ROOT, ".pi/bin/pi"), "utf8");
+  assert.match(shim, /--no-skills --skill/);
   const version = spawnSync(piPath, ["--version"], { cwd: ROOT, encoding: "utf8", timeout: 30000 });
   assert.equal(version.status, 0, version.stderr);
   assert.match(version.stdout, /1\.\d+\.\d+/);
-  const iso = join(ROOT, ".pi/pi-isolated");
-  assert.ok(existsSync(join(iso, "settings.json")));
-  const isoSettings = JSON.parse(readFileSync(join(iso, "settings.json"), "utf8"));
-  assert.equal(isoSettings.defaultProjectTrust, "always");
-  assert.equal(isoSettings.packages, undefined);
-  assert.equal(isoSettings.extensions, undefined);
-  assert.equal(isoSettings.skills, undefined);
-  assert.ok(existsSync(join(iso, "auth.json")));
-  assert.equal(statSync(join(iso, "auth.json")).mode & 0o777, 0o600);
   const listed = JSON.parse(execFileSync("node", ["scripts/video.mjs", "list", "--json"], { cwd: ROOT, encoding: "utf8" }));
   assert.ok(listed.videos.some((v) => v.id === "demo-full"));
   assert.ok(listVideos(ROOT).length >= 1);

@@ -5,8 +5,6 @@ import { splitSentences } from "../../orchestrator/lib/editorial.mjs";
 import { loadDotEnv } from "../../orchestrator/lib/env.mjs";
 import { getBosonConfig, synthesizeWithBoson } from "../tts/boson_tts.mjs";
 
-const TTS_IMAGE = "video-motion/tts-worker:phase1";
-
 function run(bin, args, opts = {}) {
   const res = spawnSync(bin, args, { encoding: "utf8", timeout: 10 * 60 * 1000, maxBuffer: 64 * 1024 * 1024, ...opts });
   if (res.error) throw res.error;
@@ -16,64 +14,27 @@ function run(bin, args, opts = {}) {
   return res;
 }
 
-export async function runTts({ rootDir, projectDir, script, voice = undefined, speed = 150, provider = undefined, logger = { info: () => {}, warn: () => {} } }) {
+export async function runTts({ rootDir, projectDir, script, voice = undefined, logger = { info: () => {}, warn: () => {} } }) {
   loadDotEnv(rootDir);
-  const chosen = provider || process.env.TTS_PROVIDER || "auto";
   const narDir = join(projectDir, "audio");
   const sentencesDir = join(narDir, "sentences");
   mkdirSync(narDir, { recursive: true });
   rmSync(sentencesDir, { recursive: true, force: true });
   mkdirSync(sentencesDir, { recursive: true });
 
-  let fallbackReason = null;
   const bosonConfig = getBosonConfig(process.env);
-  if (chosen === "auto" || chosen === "boson") {
-    if (!bosonConfig) {
-      if (chosen === "boson") throw new Error("Boson TTS não configurado: defina BOSON_AI_URL/BOSON_AI_KEY no .env");
-    } else {
-      try {
-        const config = { ...bosonConfig, voice: voice || bosonConfig.voice };
-        const { timings, cost } = await synthesizeWithBoson({ script, outDir: sentencesDir, config, logger });
-        timings.fallback_reason = null;
-        writeFileSync(join(sentencesDir, "timings.json"), JSON.stringify(timings, null, 2) + "\n");
-        return { jobPath: null, timings, cost, costCurrency: "USD", provider: "boson-higgs-tts", fallbackReason: null, sentencesDir };
-      } catch (error) {
-        if (chosen === "boson" && process.env.TTS_ALLOW_FALLBACK === "false") throw error;
-        fallbackReason = error.message;
-        logger.warn?.("tts_boson_fallback", `Boson TTS falhou; usando espeak-ng offline: ${error.message}`);
-        rmSync(sentencesDir, { recursive: true, force: true });
-        mkdirSync(sentencesDir, { recursive: true });
-      }
-    }
+  if (!bosonConfig) {
+    throw new Error("Não foi possível gerar o áudio: Boson TTS não configurado (defina BOSON_AI_URL e BOSON_AI_KEY no .env).");
   }
-
-  const jobPath = join(narDir, "tts-job.json");
-  const job = {
-    schema_version: "1.0",
-    language: script.language || "pt-BR",
-    voice: voice || "pt-br",
-    speed,
-    sections: script.sections.map((section) => ({
-      section_id: section.id,
-      sentences: splitSentences(section.narration).map((text) => ({ text })),
-    })),
-  };
-  writeFileSync(jobPath, JSON.stringify(job, null, 2) + "\n");
-  if (spawnSync("podman", ["image", "exists", TTS_IMAGE]).status !== 0) {
-    logger.info?.("tts_image_build", `building ${TTS_IMAGE}`);
-    run("podman", ["build", "-t", TTS_IMAGE, "-f", "infra/docker/tts-worker.Dockerfile", "."], { cwd: rootDir });
+  try {
+    const config = { ...bosonConfig, voice: voice || bosonConfig.voice };
+    const { timings, cost } = await synthesizeWithBoson({ script, outDir: sentencesDir, config, logger });
+    timings.fallback_reason = null;
+    writeFileSync(join(sentencesDir, "timings.json"), JSON.stringify(timings, null, 2) + "\n");
+    return { jobPath: null, timings, cost, costCurrency: "USD", provider: "boson-higgs-tts", fallbackReason: null, sentencesDir };
+  } catch (error) {
+    throw new Error(`Não foi possível gerar o áudio com Boson TTS (voz configurada): ${error.message}`);
   }
-  run("podman", [
-    "run", "--rm", "--network", "none",
-    "-v", `${projectDir}:/work:Z`,
-    TTS_IMAGE,
-    "/work/audio/tts-job.json",
-    "/work/audio/sentences",
-  ], { cwd: rootDir });
-  const timings = JSON.parse(readFileSync(join(sentencesDir, "timings.json"), "utf8"));
-  timings.fallback_reason = fallbackReason;
-  writeFileSync(join(sentencesDir, "timings.json"), JSON.stringify(timings, null, 2) + "\n");
-  return { jobPath, timings, cost: 0, costCurrency: "USD", provider: "espeak-ng-container", fallbackReason, sentencesDir };
 }
 
 export function alignTimeline({ project, script, tts }) {

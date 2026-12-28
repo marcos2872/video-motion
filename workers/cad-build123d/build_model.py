@@ -385,7 +385,7 @@ def main() -> int:
         return 2
     spec_path, out_path = Path(sys.argv[1]), Path(sys.argv[2])
     spec = json.loads(spec_path.read_text())
-    out_dir = out_path / "artifacts" / "cad"
+    out_dir = out_path / "assets" / "cad"
     report = build(spec, out_dir)
     print(f"built {spec['cad_id']} -> {out_dir} ({len(report['glb_nodes'])} glb nodes)")
     return 0

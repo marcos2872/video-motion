@@ -1,7 +1,7 @@
 ---
 name: video-qa
 description: Renderiza o vídeo final, executa o quality gate (factual, clareza, visual/animação, áudio, assets, formato) e empacota a entrega em videos/<id>/.
-tools: read, write, edit, bash, grep, find, ls, video_stage, video_status
+tools: read, write, edit, bash, grep, find, ls
 skills: quality, direction, remotion, animation, video-library
 system-prompt: append
 auto-exit: true

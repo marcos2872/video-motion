@@ -1,8 +1,3 @@
-import { readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-
-const SCHEMA_DIR = join(dirname(fileURLToPath(import.meta.url)), "../../schemas");
 
 export const VISUAL_MODES = ["mixed", "2d", "2d_animated", "2d_anatomy", "3d"];
 
@@ -108,10 +103,6 @@ export const PROJECT_STATES = [
   "QUALITY_CHECK", "PACKAGING", "COMPLETED", "WAITING_APPROVAL", "RETRYING",
   "BLOCKED", "FAILED", "CANCELLED",
 ];
-
-export function loadSchema(name) {
-  return JSON.parse(readFileSync(join(SCHEMA_DIR, `${name}.schema.json`), "utf8"));
-}
 
 function requireFields(obj, fields, label, errors) {
   if (!obj || typeof obj !== "object") {

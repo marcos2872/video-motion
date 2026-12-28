@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "currency": "BRL",
   "budget_limit": null,
-  "total": 0.05915,
+  "total": 0.067186,
   "by_currency": {
-    "USD": 0.05915
+    "USD": 0.067186
   },
   "by_category": {
-    "tts_narration": 0.05915
+    "tts_narration": 0.067186
   },
   "entries": [
     {
@@ -101,6 +101,20 @@
       "units": 556,
       "unit": "chars",
       "cost": 0.007783999999999999,
+      "currency": "USD",
+      "meta": {
+        "model": "higgs-tts-3.1",
+        "voice": "persona:masculina",
+        "requests": 6
+      }
+    },
+    {
+      "at": "2026-12-28T18:49:37.222Z",
+      "category": "tts_narration",
+      "provider": "boson-higgs-tts",
+      "units": 574,
+      "unit": "chars",
+      "cost": 0.008036,
       "currency": "USD",
       "meta": {
         "model": "higgs-tts-3.1",

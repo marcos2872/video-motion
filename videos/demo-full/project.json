@@ -31,7 +31,7 @@
       "narration_sentences": [
         "Vamos entender como funciona um motor a combustão em etapas simples."
       ],
-      "duration_frames": 182,
+      "duration_frames": 195,
       "learning_objective": "Apresentar o tema: Como funciona um motor a combustão",
       "visual_strategy": "motion_graphics",
       "assets": [],
@@ -58,12 +58,12 @@
         "constraint": "flow_preferred"
       },
       "narration_start_seconds": 0.45,
-      "narration_end_seconds": 5.502,
+      "narration_end_seconds": 5.934,
       "narration_sentences_timed": [
         {
           "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
           "start_seconds": 0.45,
-          "end_seconds": 5.5019
+          "end_seconds": 5.9343
         }
       ]
     },
@@ -76,7 +76,7 @@
       "narration_sentences": [
         "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica."
       ],
-      "duration_frames": 309,
+      "duration_frames": 316,
       "learning_objective": "Explicar: Os fundamentos",
       "visual_strategy": "anatomy_isometric",
       "assets": [
@@ -119,13 +119,13 @@
         "score": 0.838,
         "constraint": "components_preferred"
       },
-      "narration_start_seconds": 6.517,
-      "narration_end_seconds": 15.802,
+      "narration_start_seconds": 6.95,
+      "narration_end_seconds": 16.471,
       "narration_sentences_timed": [
         {
           "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
-          "start_seconds": 6.5167,
-          "end_seconds": 15.8015
+          "start_seconds": 6.95,
+          "end_seconds": 16.4707
         }
       ]
     },
@@ -134,12 +134,12 @@
       "scene_id": "scene_003",
       "title": "Como as partes trabalham",
       "narration_segment_id": "voice_003",
-      "narration_text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+      "narration_text": "Motores de combustão interna também são popularmente chamados motores de explosão. O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
       "narration_sentences": [
-        "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
-        "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor)."
+        "Motores de combustão interna também são popularmente chamados motores de explosão.",
+        "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos."
       ],
-      "duration_frames": 583,
+      "duration_frames": 591,
       "learning_objective": "Explicar: Na prática",
       "visual_strategy": "cad_3d",
       "assets": [
@@ -167,7 +167,7 @@
       "motion": {
         "schema_version": "1.0",
         "motion_id": "piston-cycle-v1",
-        "duration_frames": 583,
+        "duration_frames": 591,
         "fps": 30,
         "components": {
           "crankshaft": {
@@ -219,9 +219,9 @@
         {
           "type": "bullets",
           "items": [
-            "Combustão",
-            "Externa",
-            "Motor"
+            "Motor",
+            "Explosão",
+            "Interna"
           ]
         },
         {
@@ -241,18 +241,18 @@
         "score": 0.751,
         "constraint": "mandatory_geometry"
       },
-      "narration_start_seconds": 16.817,
-      "narration_end_seconds": 35.225,
+      "narration_start_seconds": 17.483,
+      "narration_end_seconds": 36.173,
       "narration_sentences_timed": [
         {
-          "text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
-          "start_seconds": 16.8167,
-          "end_seconds": 24.0685
+          "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
+          "start_seconds": 17.4833,
+          "end_seconds": 23.8151
         },
         {
-          "text": "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
-          "start_seconds": 24.2285,
-          "end_seconds": 35.2253
+          "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+          "start_seconds": 23.9751,
+          "end_seconds": 36.1729
         }
       ]
     },
@@ -266,7 +266,7 @@
         "Agora você já pode explicar o princípio por trás do tema.",
         "Revise os pontos principais e note como cada etapa se conecta."
       ],
-      "duration_frames": 319,
+      "duration_frames": 327,
       "learning_objective": "Consolidar os pontos principais",
       "visual_strategy": "motion_graphics",
       "assets": [],
@@ -285,9 +285,9 @@
         {
           "type": "bullets",
           "items": [
-            "Combustão",
             "Motor",
-            "Energia"
+            "Interna",
+            "Combustão"
           ]
         }
       ],
@@ -300,18 +300,18 @@
         "score": 0.879,
         "constraint": "flow_preferred"
       },
-      "narration_start_seconds": 36.25,
-      "narration_end_seconds": 45.871,
+      "narration_start_seconds": 37.183,
+      "narration_end_seconds": 47.061,
       "narration_sentences_timed": [
         {
           "text": "Agora você já pode explicar o princípio por trás do tema.",
-          "start_seconds": 36.25,
-          "end_seconds": 40.6132
+          "start_seconds": 37.1833,
+          "end_seconds": 42.0143
         },
         {
           "text": "Revise os pontos principais e note como cada etapa se conecta.",
-          "start_seconds": 40.7732,
-          "end_seconds": 45.871
+          "start_seconds": 42.1743,
+          "end_seconds": 47.0611
         }
       ]
     }
@@ -345,19 +345,6 @@
     },
     {
       "source_id": "src_003",
-      "title": "motores4t etapas",
-      "url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
-      "author_or_org": "www.if.ufrgs.br",
-      "accessed_at": "2026-12-28",
-      "license": {
-        "type": "reference",
-        "source_url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
-        "commercial_use_allowed": false,
-        "attribution_required": true
-      }
-    },
-    {
-      "source_id": "src_004",
       "title": "funcionamento motor combustao",
       "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
       "author_or_org": "brasilescola.uol.com.br",
@@ -365,6 +352,19 @@
       "license": {
         "type": "reference",
         "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_004",
+      "title": "funcionamento motor combustao interna",
+      "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+      "author_or_org": "mundoeducacao.uol.com.br",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "reference",
+        "source_url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
         "commercial_use_allowed": false,
         "attribution_required": true
       }
@@ -403,83 +403,83 @@
       "scene_id": "scene_001",
       "text": "Vamos entender como funciona um motor a combustão em etapas simples.",
       "start_seconds": 0.45,
-      "end_seconds": 5.5019
+      "end_seconds": 5.9343
     },
     {
       "index": 1,
       "scene_id": "scene_002",
       "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
-      "start_seconds": 6.5167,
-      "end_seconds": 15.8015
+      "start_seconds": 6.95,
+      "end_seconds": 16.4707
     },
     {
       "index": 2,
       "scene_id": "scene_003",
-      "text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
-      "start_seconds": 16.8167,
-      "end_seconds": 24.0685
+      "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
+      "start_seconds": 17.4833,
+      "end_seconds": 23.8151
     },
     {
       "index": 3,
       "scene_id": "scene_003",
-      "text": "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
-      "start_seconds": 24.2285,
-      "end_seconds": 35.2253
+      "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+      "start_seconds": 23.9751,
+      "end_seconds": 36.1729
     },
     {
       "index": 4,
       "scene_id": "scene_004",
       "text": "Agora você já pode explicar o princípio por trás do tema.",
-      "start_seconds": 36.25,
-      "end_seconds": 40.6132
+      "start_seconds": 37.1833,
+      "end_seconds": 42.0143
     },
     {
       "index": 5,
       "scene_id": "scene_004",
       "text": "Revise os pontos principais e note como cada etapa se conecta.",
-      "start_seconds": 40.7732,
-      "end_seconds": 45.871
+      "start_seconds": 42.1743,
+      "end_seconds": 47.0611
     }
   ],
   "timeline": {
-    "total_frames": 1393,
-    "total_seconds": 46.4333,
+    "total_frames": 1429,
+    "total_seconds": 47.6333,
     "scene_timings": [
       {
         "scene_id": "scene_001",
         "start_frame": 0,
-        "end_frame": 182,
+        "end_frame": 195,
         "start_seconds": 0,
-        "end_seconds": 6.0667,
-        "duration_frames": 182,
-        "duration_seconds": 6.0667
+        "end_seconds": 6.5,
+        "duration_frames": 195,
+        "duration_seconds": 6.5
       },
       {
         "scene_id": "scene_002",
-        "start_frame": 182,
-        "end_frame": 491,
-        "start_seconds": 6.0667,
-        "end_seconds": 16.3667,
-        "duration_frames": 309,
-        "duration_seconds": 10.3
+        "start_frame": 195,
+        "end_frame": 511,
+        "start_seconds": 6.5,
+        "end_seconds": 17.0333,
+        "duration_frames": 316,
+        "duration_seconds": 10.5333
       },
       {
         "scene_id": "scene_003",
-        "start_frame": 491,
-        "end_frame": 1074,
-        "start_seconds": 16.3667,
-        "end_seconds": 35.8,
-        "duration_frames": 583,
-        "duration_seconds": 19.4333
+        "start_frame": 511,
+        "end_frame": 1102,
+        "start_seconds": 17.0333,
+        "end_seconds": 36.7333,
+        "duration_frames": 591,
+        "duration_seconds": 19.7
       },
       {
         "scene_id": "scene_004",
-        "start_frame": 1074,
-        "end_frame": 1393,
-        "start_seconds": 35.8,
-        "end_seconds": 46.4333,
-        "duration_frames": 319,
-        "duration_seconds": 10.6333
+        "start_frame": 1102,
+        "end_frame": 1429,
+        "start_seconds": 36.7333,
+        "end_seconds": 47.6333,
+        "duration_frames": 327,
+        "duration_seconds": 10.9
       }
     ]
   },
@@ -487,6 +487,6 @@
     "provider": "boson-higgs-tts",
     "voice": "persona:masculina",
     "engine": "higgs-tts-3.1",
-    "total_seconds": 42.046
+    "total_seconds": 43.252
   }
 }

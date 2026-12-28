@@ -1,58 +1,17 @@
 import { spawn } from "node:child_process";
-import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { basename, dirname, join, resolve } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Type } from "typebox";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
-const AGENTS_DIR = join(ROOT, ".pi/agents");
-const SKILLS_DIR = join(ROOT, ".pi/skills");
 const CLI = join(ROOT, "scripts/video.mjs");
-
-function parseFrontmatter(text) {
-  const match = String(text || "").match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
-  if (!match) return { data: {}, body: String(text || "").trim() };
-  const data = {};
-  for (const line of match[1].split(/\r?\n/)) {
-    const idx = line.indexOf(":");
-    if (idx <= 0) continue;
-    const key = line.slice(0, idx).trim();
-    const raw = line.slice(idx + 1).trim().replace(/^["']|["']$/g, "");
-    if (key === "tools" || key === "skills" || key === "subagent_agents") {
-      data[key] = raw.split(",").map((s) => s.trim()).filter(Boolean);
-    } else data[key] = raw;
-  }
-  return { data, body: match[2].trim() };
-}
-
-function listAgents() {
-  if (!existsSync(AGENTS_DIR)) return [];
-  return readdirSync(AGENTS_DIR)
-    .filter((f) => f.endsWith(".md"))
-    .sort()
-    .map((file) => {
-      const path = join(AGENTS_DIR, file);
-      const parsed = parseFrontmatter(readFileSync(path, "utf8"));
-      return {
-        name: parsed.data.name || basename(file, ".md"),
-        description: parsed.data.description || "",
-        tools: Array.isArray(parsed.data.tools) ? parsed.data.tools : null,
-        skills: Array.isArray(parsed.data.skills) ? parsed.data.skills : [],
-        model: parsed.data.model || null,
-        thinking: parsed.data.thinking || null,
-        file,
-        path,
-        systemPrompt: parsed.body,
-      };
-    });
-}
 
 function appendTail(buffer, chunk, max = 80_000) {
   buffer.value += chunk.toString();
   if (buffer.value.length > max) buffer.value = buffer.value.slice(-max);
 }
 
-function spawnCollect(bin, args, { cwd = ROOT, env = process.env, signal, onUpdate, onChunk } = {}) {
+function spawnCollect(bin, args, { cwd = ROOT, env = process.env, signal, onUpdate } = {}) {
   return new Promise((resolvePromise) => {
     const child = spawn(bin, args, { cwd, env, stdio: ["ignore", "pipe", "pipe"] });
     const stdout = { value: "" };
@@ -63,8 +22,8 @@ function spawnCollect(bin, args, { cwd = ROOT, env = process.env, signal, onUpda
       if (signal.aborted) abort();
       else signal.addEventListener("abort", abort, { once: true });
     }
-    child.stdout.on("data", (chunk) => { appendTail(stdout, chunk); onChunk?.(chunk, "stdout"); onUpdate?.(chunk.toString()); });
-    child.stderr.on("data", (chunk) => { appendTail(stderr, chunk); onChunk?.(chunk, "stderr"); });
+    child.stdout.on("data", (chunk) => { appendTail(stdout, chunk); onUpdate?.(chunk.toString()); });
+    child.stderr.on("data", (chunk) => { appendTail(stderr, chunk); });
     child.on("error", (error) => resolvePromise({ status: 1, stdout: stdout.value, stderr: `${stderr.value}\n${error.message}`, aborted }));
     child.on("close", (code) => {
       if (signal) signal.removeEventListener("abort", abort);
@@ -88,30 +47,6 @@ async function runStage(videoId, stage, options = {}) {
   return { ...res, tail };
 }
 
-async function runSubagent(profile, task, options = {}) {
-  const agentDir = process.env.VIDEO_PI_AGENT_DIR || process.env.PI_CODING_AGENT_DIR || null;
-  const piBin = process.env.PI_BIN || "pi";
-  const args = ["--print", "--no-session", "--approve"];
-  if (agentDir) args.push("--agent-dir", agentDir);
-  if (existsSync(SKILLS_DIR)) args.push("--no-skills", "--skill", SKILLS_DIR);
-  if (profile.model) args.push("--model", profile.model);
-  if (profile.thinking) args.push("--thinking", profile.thinking);
-  if (profile.tools?.length) args.push("--tools", profile.tools.join(","));
-  args.push("--append-system-prompt", profile.systemPrompt);
-  const skillHint = profile.skills?.length
-    ? `Leia e siga as skills do projeto antes de agir: ${profile.skills.map((s) => `.pi/skills/${s}/SKILL.md`).join(", ")}.\n\n`
-    : "";
-  args.push("--", `${skillHint}Tarefa do orquestrador (seja autossuficiente e responda com o resultado final):\n\n${task}`);
-  const env = {
-    ...process.env,
-    AI_AGENT: "pi",
-    PI_CODING_AGENT: "true",
-    PI_VIDEO_SUBAGENT_CHILD: "1",
-  };
-  if (agentDir) env.VIDEO_PI_AGENT_DIR = agentDir;
-  return spawnCollect(piBin, args, { cwd: ROOT, env, ...options });
-}
-
 function ok(text, details = {}) {
   return { content: [{ type: "text", text }], details };
 }
@@ -121,15 +56,13 @@ function fail(text, details = {}) {
 }
 
 export default function videoFactoryExtension(pi) {
-  const isSubagentChild = process.env.PI_VIDEO_SUBAGENT_CHILD === "1";
-
   pi.registerTool({
     name: "video_create",
     label: "Criar vídeo",
     description: "Cria um novo vídeo educativo em videos/<slug>/ com especificação (tema, duração alvo, modo visual, fps, resolução, fontes).",
     parameters: Type.Object({
       topic: Type.String({ description: "Tema do vídeo educativo" }),
-      target_duration_seconds: Type.Optional(Type.Number({ description: "Duração alvo em segundos (padrão 60; use 120 se pedido)" })),
+      target_duration_seconds: Type.Optional(Type.Number({ description: "Duração alvo em segundos (padrão 60)" })),
       visual_mode: Type.Optional(Type.String({ description: "mixed | 2d | 2d_animated | 2d_anatomy | 3d" })),
       fps: Type.Optional(Type.Number({ description: "FPS (padrão 30)" })),
       resolution: Type.Optional(Type.String({ description: "Resolução WxH (padrão 1080x1920)" })),
@@ -147,8 +80,7 @@ export default function videoFactoryExtension(pi) {
       if (params.tone) args.push("--tone", params.tone);
       for (const url of params.sources || []) args.push("--source", url);
       try {
-        const out = await runVideoCli(args);
-        const data = JSON.parse(out);
+        const data = JSON.parse(await runVideoCli(args));
         return ok(`Vídeo criado: ${data.video_id}\nPasta: ${data.dir}\nAlvo: ${data.target_duration_seconds}s · modo ${data.visual_mode} · ${data.fps}fps ${data.resolution}\nPróximo passo: delegar pesquisa ao subagente video-researcher ou executar video_stage(${data.video_id}, "research").`, data);
       } catch (error) {
         return fail(error.message);
@@ -171,13 +103,46 @@ export default function videoFactoryExtension(pi) {
         if (res.status !== 0) return fail(`Estágio ${params.stage} falhou (exit ${res.status}).\n${res.tail}`, { video_id: params.video_id, stage: params.stage });
         let extra = "";
         try {
-          const statusRaw = await runVideoCli(["status", params.video_id, "--json"]);
-          const status = JSON.parse(statusRaw);
+          const status = JSON.parse(await runVideoCli(["status", params.video_id, "--json"]));
           extra = `\nStatus: ${status.status} · arquivos: ${JSON.stringify(status.files)}`;
         } catch { /* optional */ }
         return ok(`Estágio ${params.stage} concluído para ${params.video_id}.${extra}\n\nÚltimas linhas:\n${res.tail}`, { video_id: params.video_id, stage: params.stage });
       } catch (error) {
         return fail(error.message);
+      }
+    },
+  });
+
+  pi.registerTool({
+    name: "video_cad",
+    label: "Gerar CAD nativo (build123d)",
+    description: "Executa o build123d nativo (venv local .venv, sem Docker/Podman) sobre videos/<video_id>/cad-spec.json e gera assets/cad (STEP/GLB/report).",
+    parameters: Type.Object({ video_id: Type.String({ description: "ID do vídeo em videos/" }) }),
+    async execute(_id, params, signal, onUpdate) {
+      try {
+        const res = await spawnCollect(process.execPath, [CLI, "cad", params.video_id, "--json"], { signal, onUpdate });
+        if (res.status !== 0) return fail(`Geração CAD falhou (exit ${res.status}).\n${(res.stderr || res.stdout || "").slice(-4000)}`);
+        const data = JSON.parse(res.stdout);
+        return ok(`CAD nativo gerado para ${data.video_id}: ${data.cad_id}\nComponentes: ${(data.components || []).join(", ")}\nArquivos: ${data.glb_path} · ${data.step_path}\nValidação: ${JSON.stringify(data.validation)}`, data);
+      } catch (error) {
+        return fail(error.message);
+      }
+    },
+  });
+
+  pi.registerTool({
+    name: "video_tts",
+    label: "Gerar áudio (Boson TTS)",
+    description: "Gera a narração e o áudio do vídeo com Boson TTS usando a voz e a chave do .env (sem Docker e sem fallback; falha explicitamente se não conseguir gerar).",
+    parameters: Type.Object({ video_id: Type.String({ description: "ID do vídeo em videos/" }) }),
+    async execute(_id, params, signal, onUpdate) {
+      try {
+        const res = await runStage(params.video_id, "audio", { signal, onUpdate });
+        if (res.aborted) return fail("Geração de áudio interrompida.");
+        if (res.status !== 0) return fail(`Não foi possível gerar o áudio (Boson TTS):\n${res.tail}`, { video_id: params.video_id, stage: "audio" });
+        return ok(`Áudio gerado para ${params.video_id} (Boson TTS, sem fallback).\n\n${res.tail}`, { video_id: params.video_id, stage: "audio" });
+      } catch (error) {
+        return fail(`Não foi possível gerar o áudio: ${error.message}`);
       }
     },
   });
@@ -192,8 +157,7 @@ export default function videoFactoryExtension(pi) {
     }),
     async execute(_id, params) {
       try {
-        const out = await runVideoCli(["search", params.query, "--limit", String(params.limit || 8), "--json"]);
-        const data = JSON.parse(out);
+        const data = JSON.parse(await runVideoCli(["search", params.query, "--limit", String(params.limit || 8), "--json"]));
         if (!data.results.length) return ok(`Nenhum resultado na biblioteca local para: ${params.query}`, data);
         const text = data.results.map((r) => `- [${r.score}] ${r.path} (${r.video_id}: ${r.topic})\n  ${r.snippet.slice(0, 280)}`).join("\n");
         return ok(`Resultados na biblioteca local para "${params.query}":\n${text}`, data);
@@ -210,8 +174,7 @@ export default function videoFactoryExtension(pi) {
     parameters: Type.Object({}),
     async execute() {
       try {
-        const out = await runVideoCli(["list", "--json"]);
-        const data = JSON.parse(out);
+        const data = JSON.parse(await runVideoCli(["list", "--json"]));
         if (!data.videos.length) return ok("Nenhum vídeo em videos/ ainda.", data);
         const text = data.videos.map((v) => `- ${v.id} — ${v.topic} · ${v.status} · ${v.duration_seconds ?? "?"}s/${v.target_duration_seconds ?? "?"}s · modo ${v.visual_mode}${v.quality_score !== null ? ` · quality ${v.quality_score}` : ""}`).join("\n");
         return ok(text, data);
@@ -228,53 +191,11 @@ export default function videoFactoryExtension(pi) {
     parameters: Type.Object({ video_id: Type.String({ description: "ID do vídeo" }) }),
     async execute(_id, params) {
       try {
-        const out = await runVideoCli(["status", params.video_id, "--json"]);
-        const data = JSON.parse(out);
+        const data = JSON.parse(await runVideoCli(["status", params.video_id, "--json"]));
         return ok(`Vídeo ${data.id} — ${data.topic}\nStatus: ${data.status} · modo ${data.visual_mode} · duração ${data.duration_seconds ?? "?"}s / alvo ${data.target_duration_seconds ?? "?"}s\nArquivos: ${JSON.stringify(data.files)}\nTarefas: ${JSON.stringify(data.tasks)}`, data);
       } catch (error) {
         return fail(error.message);
       }
     },
   });
-
-  if (!isSubagentChild) {
-    pi.registerTool({
-      name: "subagents_list",
-      label: "Listar subagentes",
-      description: "Lista os perfis de subagente locais em .pi/agents/ (nome, descrição, skills).",
-      parameters: Type.Object({}),
-      async execute() {
-        const agents = listAgents();
-        const text = agents.map((a) => `- ${a.name}: ${a.description}${a.skills?.length ? ` [skills: ${a.skills.join(", ")}]` : ""}`).join("\n");
-        return ok(text || "Nenhum subagente em .pi/agents/.", { agents: agents.map(({ systemPrompt, path, ...rest }) => rest) });
-      },
-    });
-
-    pi.registerTool({
-      name: "subagent",
-      label: "Delegar para subagente",
-      description: "Executa um subagente local (.pi/agents/<agent>.md) com contexto isolado e retorna o resultado final. Use para pesquisa, roteiro, fact-check, visual, áudio e QA.",
-      parameters: Type.Object({
-        agent: Type.String({ description: "Nome do perfil (ex.: video-researcher, video-writer, video-fact-checker, video-visual, video-audio, video-qa)" }),
-        task: Type.String({ description: "Tarefa autossuficiente com video_id, objetivo e critérios de validação" }),
-        name: Type.Optional(Type.String({ description: "Rótulo opcional da execução" })),
-      }),
-      async execute(_id, params, signal, onUpdate) {
-        const agents = listAgents();
-        const profile = agents.find((a) => a.name === params.agent);
-        if (!profile) return fail(`Subagente desconhecido: ${params.agent}. Disponíveis: ${agents.map((a) => a.name).join(", ")}`);
-        const started = Date.now();
-        try {
-          const res = await runSubagent(profile, params.task, { signal, onUpdate });
-          const duration = Date.now() - started;
-          const output = (res.stdout || res.stderr || "").trim();
-          if (res.aborted) return fail(`Subagente ${profile.name} interrompido.`, { agent: profile.name, duration_ms: duration });
-          if (res.status !== 0) return fail(`Subagente ${profile.name} falhou (exit ${res.status}).\n\n${output.slice(-6000)}`, { agent: profile.name, duration_ms: duration, status: res.status });
-          return ok(`Subagente ${profile.name}${params.name ? ` (${params.name})` : ""} concluiu em ${Math.round(duration / 1000)}s:\n\n${output}`, { agent: profile.name, name: params.name || null, duration_ms: duration });
-        } catch (error) {
-          return fail(`Erro ao executar subagente ${profile.name}: ${error.message}`);
-        }
-      },
-    });
-  }
 }

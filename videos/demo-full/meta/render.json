@@ -5,8 +5,8 @@
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "duration_frames": 1393,
-  "duration_seconds": 46.4333,
+  "duration_frames": 1429,
+  "duration_seconds": 47.6333,
   "renderer": "Remotion",
   "remotion_version": "4.0.552",
   "three_version": "0.188.0",
@@ -15,33 +15,33 @@
   "codec": "h264",
   "audio_codec": "aac",
   "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
-  "render_ms": 156836,
-  "ms_per_frame": 112.59,
+  "render_ms": 183231,
+  "ms_per_frame": 128.22,
   "raw": {
     "path": "videos/demo-full/renders/project_raw.mp4",
-    "sha256": "324fc41036d4c77ae27f87a2b814bdc5e4e2dbdeb48b74b21e87f2d31717d058"
+    "sha256": "72421c02ae673f61f3b55fe575a11279c1c5714ffaabf52449419f1067a1ec70"
   },
   "final": {
     "path": "videos/demo-full/video.mp4",
-    "sha256": "8863123f748ef8803e979ab157790ebed8c45e61141f35a2d5e41f00352f446f"
+    "sha256": "7c0325522ddcdcbe03f08db6ccafa2bb9f89f29f54f7daf2e01ccf198d03fbb1"
   },
   "previews": [
     {
       "path": "videos/demo-full/frames/scene_001.png",
-      "sha256": "9a19cfd01c25c17e4f4bb4e9ad106faded8310f540e5e09686bb4a1a0b0614dd"
+      "sha256": "30b91b8235000628385108eed1a48ec538413fa81ce36ff36d8847eda04ad482"
     },
     {
       "path": "videos/demo-full/frames/scene_002.png",
-      "sha256": "693985119ed5e003bacaa920f98bfc05e5a7512b0b673c6ee1b9e03154ffd954"
+      "sha256": "5b345e09b06a26ffa7dd13185b9ae4794ebecc8ef612e02c2d1f853b3e4af868"
     },
     {
       "path": "videos/demo-full/frames/scene_003.png",
-      "sha256": "7639ca766a1809747730a5f007ea2287ef440e94f6f9494c301567fba26f2dc0"
+      "sha256": "85427d6a62e12766e7dcc137b41e1445af34c7b223432ee8068ea9ffe85a1d7b"
     },
     {
       "path": "videos/demo-full/frames/scene_004.png",
-      "sha256": "c40cab14bfe10c4db2c58e01e06fb1f14a0e910edeac758e68ca486fd29362b2"
+      "sha256": "59cade373ab7e0e6d985b5eba4aef0d77b676de8e4f657574e216476f0779e82"
     }
   ],
-  "createdAt": "2026-12-28T18:29:31.712Z"
+  "createdAt": "2026-12-28T18:55:23.894Z"
 }

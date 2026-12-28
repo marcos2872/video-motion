@@ -4,4 +4,4 @@ Catálogo gerado automaticamente a partir das pastas em `videos/`. Pesquise com 
 
 | Vídeo | Tema | Modo | Alvo | Duração | Status | Quality | Fontes |
 |---|---|---|---|---|---|---|---|
-| [demo-full](demo-full/README.md) | Como funciona um motor a combustão | mixed | 45s | 46.4333s | COMPLETED | 100 | 6 |
+| [demo-full](demo-full/README.md) | Como funciona um motor a combustão | mixed | 45s | 47.6333s | COMPLETED | 100 | 6 |

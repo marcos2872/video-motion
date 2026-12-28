@@ -5,7 +5,7 @@ Fábrica de vídeos educativos 2D/3D que roda como **harness local do Pi** neste
 ## Uso rápido
 
 ```bash
-# Pi limpo: ignora packages/extensões/skills/agentes/MCPs globais e carrega só o harness deste projeto
+# Carrega o harness local com os plugins globais do Pi (subagentes/web) e apenas as skills do projeto
 ./pi
 
 # ou direto com um pedido:
@@ -17,22 +17,20 @@ Fábrica de vídeos educativos 2D/3D que roda como **harness local do Pi** neste
 ```
 
 O que o `./pi` faz:
-- cria `.pi/pi-isolated/` (gitignored) com apenas auth/catálogo de modelos e settings mínimo (`defaultProvider`/`defaultModel`, sem packages/skills/agentes/MCPs globais);
-- exporta `PI_CODING_AGENT_DIR`, `VIDEO_PI_AGENT_DIR`, `AI_AGENT`, `PI_CODING_AGENT`;
-- executa `pi --agent-dir .pi/pi-isolated --approve --no-skills --skill .pi/skills`, carregando somente os recursos locais de `.pi/`.
-
-Também é possível abrir `pi` normalmente na pasta do projeto e aceitar o trust (ou usar `pi --approve`), mas aí os recursos globais do seu `~/.pi` também são carregados.
+- usa a configuração global do Pi (auth, modelos, pacotes/plugins: subagentes do pi-code-harness, web search do pi-web-access, etc.) e aceita/trust do projeto local (`--approve`);
+- carrega **apenas as skills do projeto** (`.pi/skills`) via `--no-skills --skill`, removendo skills globais que atrapalham este ramo (ponytail etc.) e desativa a extensão ponytail (`PONYTAIL_DEFAULT_MODE=off`);
+- coloca um shim `.pi/bin/pi` no `PATH` para que subprocessos/subagentes filhos também usem só as skills do projeto;
+- mantém prompts/agentes/extensões locais de `.pi/` (`/video`, `/videos`, plugin `video-factory`).
 
 ## Harness local (`.pi/`)
 
 | Caminho | Papel |
 |---|---|
 | `.pi/APPEND_SYSTEM.md` | Prompt do **agente principal orquestrador** (fluxo, regras de grounded research, animação, saída em `videos/`) |
-| `.pi/agents/video-*.md` | Subagentes: `video-researcher`, `video-writer`, `video-fact-checker`, `video-visual`, `video-audio`, `video-qa` |
+| `.pi/agents/video-*.md` | Perfis de subagente (usados pelo plugin global de subagentes): `video-researcher`, `video-writer`, `video-fact-checker`, `video-visual`, `video-audio`, `video-qa` |
 | `.pi/skills/` | Skills locais: `video-factory`, `video-library` (RAG local), `direction`, `research`, `scripting`, `fact-check`, `storyboard`, `animation`, `audio`, `quality`, `anatomy`, `build123d`, `threejs`, `remotion` |
-| `.pi/extensions/video-factory/index.js` | Plugin Pi: ferramentas `video_create`, `video_stage`, `video_search`, `video_list`, `video_status`, `subagent`, `subagents_list` |
+| `.pi/extensions/video-factory/index.js` | Plugin Pi local: `video_create`, `video_stage`, `video_cad` (build123d nativo), `video_tts` (Boson obrigatório), `video_search`, `video_list`, `video_status`; subagentes/web vêm dos plugins globais do Pi |
 | `.pi/prompts/` | Templates slash: `/video`, `/videos` |
-| `.pi/mcp.json` | MCP web local (`scripts/web-mcp.mjs` → `pi-web-access` instalado no projeto) |
 | `.pi/settings.json` | Settings do projeto (sessões em `.pi/sessions/`) |
 
 Fluxo de orquestração (definido no prompt principal + skill `video-factory`):
@@ -43,8 +41,8 @@ Fluxo de orquestração (definido no prompt principal + skill `video-factory`):
    - `video-researcher` → `research` (agente web via MCP + Wikipédia, fontes, candidatos 3D)
    - `video-writer` → `script` (roteiro grounded, duração alvo)
    - `video-fact-checker` → `fact-check` (bloqueia claim crítica sem suporte)
-   - `video-visual` → `storyboard`, `assets`
-   - `video-audio` → `audio` (Boson TTS voz pt-BR nativa/fallback, timeline, legendas, mix)
+   - `video-visual` → `storyboard`, `assets` (CAD nativo build123d em `.venv`, sem Docker)
+   - `video-audio` → `audio` (Boson TTS sempre com a voz do `.env`; sem fallback — falha explícita, timeline, legendas, mix)
    - `video-visual` → `previews` (frames + revisão de animação)
    - `video-qa` → `render`, `quality`, `package`
 5. Entrega o caminho do vídeo, markdowns e `quality.md`.
@@ -100,7 +98,7 @@ Estágios são idempotentes por hash de entradas (checkpoint em `meta/state.json
 
 ## Requisitos
 
-Node 22+, FFmpeg, Chrome/Chromium (`CHROME_BIN`), Podman (workers offline de TTS/CAD), `pi` 1.12+ no PATH. Dependências npm: `npm install` (inclui `pi-web-access` local). Credenciais em `.env` (nunca commitado): Boson TTS (`BOSON_AI_URL`/`BOSON_AI_KEY`) e opcional LLM; provedor/modelo do Pi vêm do seu `auth.json`/settings global, copiados só para `.pi/pi-isolated/`.
+Node 22+, Python 3 + `venv`/pip (build123d é instalado automaticamente no `.venv` local na primeira geração CAD; sem Docker/Podman), FFmpeg, Chrome/Chromium (`CHROME_BIN`) e `pi` 1.12+ com seus plugins globais (subagentes, web search). Credenciais em `.env` (nunca commitado): Boson TTS (`BOSON_AI_URL`/`BOSON_AI_KEY`) e opcional LLM; sem Boson o pipeline de áudio para com erro explícito (não há fallback).
 
 ## Testes
 

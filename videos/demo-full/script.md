@@ -3,7 +3,7 @@
 - Projeto: demo-full
 - Idioma: pt-BR
 - Duração alvo: 45s
-- Duração estimada: 45.89s
+- Duração estimada: 46.36s
 - Gerado por: offline_template
 
 ## 1. Abertura (hook)
@@ -34,13 +34,13 @@ Motor de combustão interna é uma máquina térmica que transforma a energia pr
 
 - ID: sec_003
 - Texto em tela: Na prática
-- Duração estimada: 19.45s
+- Duração estimada: 19.92s
 - Claims: claim_002, claim_003
-- Bullets: Combustão · Externa · Motor
+- Bullets: Motor · Explosão · Interna
 
 ### Narração
 
-Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).
+Motores de combustão interna também são popularmente chamados motores de explosão. O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.
 
 ## 4. Resumo (conclusion)
 
@@ -48,7 +48,7 @@ Motor de combustão externa é o motor onde a queima do combustível ocorre fora
 - Texto em tela: Pontos principais
 - Duração estimada: 10.88s
 - Claims: nenhum
-- Bullets: Combustão · Motor · Energia
+- Bullets: Motor · Interna · Combustão
 
 ### Narração
 
@@ -59,5 +59,5 @@ Agora você já pode explicar o princípio por trás do tema. Revise os pontos p
 | Claim | Texto | Fontes |
 |---|---|---|
 | claim_001 | Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. | src_001 |
-| claim_002 | Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. | src_005 |
-| claim_003 | Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor). | src_005 |
+| claim_002 | Motores de combustão interna também são popularmente chamados motores de explosão. | src_001 |
+| claim_003 | O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos. | src_004 |

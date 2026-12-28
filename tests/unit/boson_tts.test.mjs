@@ -131,3 +131,24 @@ test("default config uses native pt-BR masculine reference and pitch_low instead
   assert.equal(custom.reference, null);
   assert.equal(custom.prosody, null);
 });
+
+test("runTts não cai em fallback quando Boson não está configurado", async () => {
+  const { mkdtempSync, rmSync } = await import("node:fs");
+  const { tmpdir } = await import("node:os");
+  const { join } = await import("node:path");
+  const { runTts } = await import("../../workers/audio/audio_pipeline.mjs");
+  const dir = mkdtempSync(join(tmpdir(), "vmf-tts-noBoson-"));
+  const saved = { url: process.env.BOSON_AI_URL, key: process.env.BOSON_AI_KEY, api: process.env.BOSON_API_KEY };
+  delete process.env.BOSON_AI_URL; delete process.env.BOSON_AI_KEY; delete process.env.BOSON_API_KEY;
+  try {
+    await assert.rejects(
+      () => runTts({ rootDir: dir, projectDir: dir, script: { language: "pt-BR", sections: [] } }),
+      /Boson TTS não configurado/,
+    );
+  } finally {
+    if (saved.url !== undefined) process.env.BOSON_AI_URL = saved.url;
+    if (saved.key !== undefined) process.env.BOSON_AI_KEY = saved.key;
+    if (saved.api !== undefined) process.env.BOSON_API_KEY = saved.api;
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

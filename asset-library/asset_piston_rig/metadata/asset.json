@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "asset_id": "asset_piston_rig_v2",
+  "asset_id": "asset_piston_rig",
   "lineage": "asset_piston_rig",
   "version": "1",
   "asset_type": "cad_3d",
@@ -17,10 +17,11 @@
   "software_version": "0.15.0",
   "parameters": {
     "cad_spec_hash": "89314c34192c0b4e73f9dfb060c1174241b3338328cc5034cc360543d96507e9",
-    "worker_script_hash": "b5050dc794ce363ed5394f16e7cb4ecd258d98b58daa3a46fb6a2e1b821f95e0",
-    "dockerfile_hash": "ce6dfca6f04d75011bcef8187582b10433f9c1ab0a01f7b3ab695e64b8be4c7e"
+    "worker_script_hash": "619b26220e2b890d0a4647c5ccadf4367704666ae6527804ec94d29d5d79da6e",
+    "runner_hash": "e12255372dfeddba484df33db5e87f1534019b2dd2b01ac0ad1987bd03b7b8b3",
+    "requirements_hash": "5e4638950c98ad7856423b8d496a54f3d90057833f133340fca5ccde8bdf8bba"
   },
-  "parameters_hash": "6997899cc8feed7fb0342b49c503f7eabf17f4fc56fa9a033658a2a4e3c625c2",
+  "parameters_hash": "54f381cdec62baff1a8ea8dd7bac9a80258d6402808c241d3b5abf1e822dfb3f",
   "source_method": "generated",
   "source_project": "demo-full",
   "reused_by_projects": [
@@ -57,6 +58,6 @@
   "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
   "status": "APPROVED",
   "quarantine_reason": null,
-  "created_at": "2026-12-28T16:34:04.432Z",
-  "updated_at": "2026-12-28T16:34:04.432Z"
+  "created_at": "2026-12-28T18:49:26.785Z",
+  "updated_at": "2026-12-28T18:49:26.785Z"
 }

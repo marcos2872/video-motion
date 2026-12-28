@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Shim usado apenas quando o ambiente é iniciado pelo ./pi: garante que processos
+# filhos (ex.: subagentes globais do pi-code-harness) também carreguem só as
+# skills deste projeto, mantendo plugins/extensões/pacotes globais.
+set -euo pipefail
+ROOT="${VIDEO_PI_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}"
+REAL_PI="${VIDEO_PI_REAL_BIN:?VIDEO_PI_REAL_BIN não definido}"
+case "${1:-}" in
+  mcp|--version|-v|--help|-h) exec "$REAL_PI" "$@" ;;
+esac
+exec "$REAL_PI" --no-skills --skill "$ROOT/.pi/skills" "$@"

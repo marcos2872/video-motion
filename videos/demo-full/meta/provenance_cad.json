@@ -22,11 +22,11 @@
     "version": "0.15.0",
     "kernel": "OpenCascade"
   },
-  "worker_image": "video-motion/cad-worker:phase0",
+  "runtime": "build123d nativo (venv .venv)",
   "exports": {
     "step": {
       "path": "piston_rig.step",
-      "sha256": "86a5d88212313ee56cf2ed90a1c0badf7044d269837cd74bdb51ea4f5c593bde"
+      "sha256": "1b9e1e455fd96916ad6f04c550df5669c46d53d6bf73aa5ec033b22255560550"
     },
     "glb": {
       "path": "piston_rig.glb",

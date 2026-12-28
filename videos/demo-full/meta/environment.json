@@ -6,11 +6,10 @@
     "npm": "10.9.9",
     "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
     "chrome": "Google Chrome 159.0.8154.112",
-    "podman": "podman version 6.2.1",
+    "python": "Python 3.15.2",
     "remotion": "4.0.552",
     "three": "0.188.0",
-    "build123d": "0.15.0",
-    "python_cad_worker": "3.12 (python:3.12-slim)",
+    "build123d": "0.15.0 (venv local .venv)",
     "harness": ".pi local harness + launcher ./pi (isolated agent dir)",
     "tts_provider": "boson-higgs-tts",
     "boson_model": "higgs-tts-3.1",
@@ -24,10 +23,10 @@
     "kit_hash": "191412b65d6d96008eec511b028deeeabe57a39d2a32a45884852634cb8dbd2d"
   },
   "limitations": [
-    "Narração usa Boson AI Higgs TTS (ou espeak-ng como fallback offline); faixas de música são sintéticas determinísticas.",
+    "Narração usa sempre Boson AI Higgs TTS (voz pt-BR nativa; sem fallback: falha explícita se o áudio não puder ser gerado); faixas de música são sintéticas determinísticas.",
     "Pesquisa usa agente web via pi-web-access MCP (Exa/degoog/DuckDuckGo conforme disponível) + múltiplas páginas da Wikipédia + busca de candidatos 3D no Sketchfab; allowlist permanece para fontes configuradas; pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
     "Pesquisa/fact-check por LLM é opcional; o verificador padrão é determinístico por sobreposição com as fontes.",
-    "Render local (Chromium/Remotion + FFmpeg); sem banco de dados nem dashboard; saída organizada em videos/<id>/.",
+    "CAD usa build123d nativo em venv local .venv (sem Docker/Podman); render local (Chromium/Remotion + FFmpeg); sem banco de dados nem dashboard; saída organizada em videos/<id>/.",
     "Subagentes/skills/plugins ficam no harness local .pi/ e são carregados pelo Pi via ./pi ou pi --approve."
   ]
 }

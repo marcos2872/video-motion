@@ -6,6 +6,7 @@ import { fileURLToPath } from "node:url";
 import { createProject } from "../orchestrator/create_project.mjs";
 import { exportVideoMarkdown, updateLibraryIndex } from "../orchestrator/lib/markdown.mjs";
 import { listVideos, searchVideos, videoDirFor, videoStatus } from "../orchestrator/lib/video_library.mjs";
+import { buildCadModel } from "../workers/cad-build123d/run_cad.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -153,6 +154,26 @@ function cmdStatus(positional, flags) {
   return 0;
 }
 
+function cmdCad(positional, flags) {
+  const id = positional[0];
+  if (!id) throw new Error("uso: scripts/video.mjs cad <video_id>");
+  const dir = videoDirFor(ROOT, id);
+  const report = buildCadModel({ projectDir: dir, logger: flags.json ? null : { info: (_e, m) => console.log(m) } });
+  const summary = {
+    video_id: id,
+    cad_id: report.cad_id,
+    components: report.expected_components || [],
+    glb_nodes: report.glb_nodes,
+    step_path: `videos/${id}/assets/cad/piston_rig.step`,
+    glb_path: `videos/${id}/assets/cad/piston_rig.glb`,
+    report_path: `videos/${id}/assets/cad/report.json`,
+    validation: report.validation,
+  };
+  if (flags.json) jsonOut(summary);
+  else console.log(`CAD nativo gerado (${summary.cad_id}): ${summary.glb_path}`);
+  return 0;
+}
+
 function cmdSearch(positional, flags) {
   const query = flags.query || positional.join(" ");
   if (!query) throw new Error("uso: scripts/video.mjs search <consulta> [--limit 8]");
@@ -178,9 +199,10 @@ async function main() {
     case "export": return cmdExport(positional, flags);
     case "list": return cmdList(flags);
     case "status": return cmdStatus(positional, flags);
+    case "cad": return cmdCad(positional, flags);
     case "search": return cmdSearch(positional, flags);
     default:
-      console.log(`Video Motion Factory (harness local Pi)\n\nComandos:\n  create --topic "Tema" [--duration 60] [--mode mixed|2d|2d_animated|2d_anatomy|3d] [--fps 30] [--resolution 1080x1920] [--sources url,url] [--json]\n  stage <video_id> <research|script|fact-check|storyboard|assets|audio|previews|render|quality|package|all>\n  export [video_id] [--json]\n  list [--json]\n  status <video_id> [--json]\n  search <consulta> [--limit 8] [--json]`);
+      console.log(`Video Motion Factory (harness local Pi)\n\nComandos:\n  create --topic "Tema" [--duration 60] [--mode mixed|2d|2d_animated|2d_anatomy|3d] [--fps 30] [--resolution 1080x1920] [--sources url,url] [--json]\n  stage <video_id> <research|script|fact-check|storyboard|assets|audio|previews|render|quality|package|all>\n  cad <video_id> [--json]\n  export [video_id] [--json]\n  list [--json]\n  status <video_id> [--json]\n  search <consulta> [--limit 8] [--json]`);
       return cmd ? 1 : 0;
   }
 }
