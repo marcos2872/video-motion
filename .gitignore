@@ -15,3 +15,5 @@ videos/*/frames/
 videos/*/logs/
 videos/*/meta/audio-timeline.json
 videos/*/meta/timeline.json
+
+asset-library/

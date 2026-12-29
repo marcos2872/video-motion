@@ -1,9 +1,0 @@
-{
-  "asset_id": "asset_scene_004_p3d",
-  "status": "APPROVED",
-  "validation": {
-    "procedural_scene_valid": true,
-    "deterministic": true,
-    "visual_review": "passed"
-  }
-}
