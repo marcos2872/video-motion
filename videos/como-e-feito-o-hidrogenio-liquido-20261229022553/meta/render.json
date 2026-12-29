@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "composition": "VideoProject",
+  "project_id": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_frames": 1910,
+  "duration_seconds": 63.6667,
+  "renderer": "Remotion",
+  "remotion_version": "4.0.552",
+  "three_version": "0.188.0",
+  "chromium": "/usr/bin/google-chrome",
+  "gl": "angle",
+  "codec": "h264",
+  "audio_codec": "aac",
+  "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
+  "render_ms": 310603,
+  "ms_per_frame": 162.62,
+  "raw": {
+    "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/renders/project_raw.mp4",
+    "sha256": "5c5a274f4f55825f990bf18246ad12f1038859eefee8cb8479cf76a201027700"
+  },
+  "final": {
+    "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/video.mp4",
+    "sha256": "6840ccdcc65324d59387ccd4987d6ae3a7cbfb5d7559f0456b6580a7e666a97d"
+  },
+  "previews": [
+    {
+      "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_001.png",
+      "sha256": "193b168cf532131e55fb941e2c52d7527f823a185f7b15313f928981296abf3f"
+    },
+    {
+      "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_002.png",
+      "sha256": "88946c5427c74da717c05c4b99d3bb0a4970fc98c4d50517bf962b9a9ff9af24"
+    },
+    {
+      "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_003.png",
+      "sha256": "bc39952e542ebae041627fbcf13d80e752dfa73658ed6b934db883eadd78e973"
+    },
+    {
+      "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_004.png",
+      "sha256": "d8513ee9b308fd8be9978bb9d0cb6821ab337e1f9329d669f1a785584717c97d"
+    },
+    {
+      "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_005.png",
+      "sha256": "c80742dcf6708071d1658e3844535b2405a9b62d5e09fd1629c2b0ec333fa75e"
+    },
+    {
+      "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_006.png",
+      "sha256": "2872a09827f3c125c1b469321a36536065d146c01e03aec8998741614ef8cb43"
+    },
+    {
+      "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_007.png",
+      "sha256": "14bbb2effc25d50c5b40bb579f75b054f5240d18934434b0f5e8944fa77e0b7d"
+    },
+    {
+      "path": "videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_008.png",
+      "sha256": "36a948729de0d89d2a14a2999c173cdcaffcc30ba9606cc8d3b3ecb5d1359fd5"
+    }
+  ],
+  "createdAt": "2026-12-29T03:12:43.586Z"
+}

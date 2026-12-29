@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_002_svg_v7",
+  "lineage": "asset_scene_002_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como é feito o hidrogênio líquido",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_002"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_002",
+    "title": "Etapa 1 · Pré-resfriar a 80 K",
+    "subtitle": "Pré-resfriar a 80 K",
+    "bullets": [
+      "N₂ ≈ −193 °C",
+      "H₂ a 80 K"
+    ],
+    "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+  },
+  "parameters_hash": "edc62cad6ea39f02535c9ffaedab37d4cb90cd8f2f4163fa35ee92f8842b0504",
+  "source_method": "generated",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "reused_by_projects": [
+    "como-e-feito-o-hidrogenio-liquido-20261229022553"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_002_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_002_diagram.svg",
+    "exports/scene_002_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 51838,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:fced86b964373be696d58f2d9842aa7e3f15da2677cac910e87bc28f2dcc07a6",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-29T02:42:41.803Z",
+  "updated_at": "2026-12-29T02:42:41.803Z"
+}

@@ -1,0 +1,12 @@
+O que é LED? — Brasil Escola
+https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm
+
+A palavra LED vem do inglês light emitting diode, que, na língua portuguesa, significa diodo emissor de luz. É um dispositivo capaz de emitir luz de forma eficiente e econômica.
+
+Diferentemente do laser, o LED não emite luz monocromática, mas uma faixa pequena de determinadas cores.
+
+Os LEDs são feitos de materiais semicondutores. Substituindo alguns dos seus átomos por outros em um processo chamado de dopagem, é possível controlar a cor emitida pelo dispositivo, ou seja, a composição do LED afeta a cor da luz emitida.
+
+Esses dispositivos normalmente operam com tensões elétricas entre 1,5 V e 3,3 V.
+
+As diversas vantagens do uso de LEDs estão ligadas à sua popularização. Essa popularização deve-se a alguns fatores, como: Baixo consumo de energia elétrica, em relação às lâmpadas convencionais incandescentes e às lâmpadas fluorescentes. Alto rendimento, ou seja, baixa dissipação de energia. Essa tecnologia é produzida com materiais semicondutores, como o silício, causando menos impactos na natureza do que as tradicionais lâmpadas de mercúrio. Vida útil mais longa, podendo ultrapassar facilmente 100 mil horas de uso.

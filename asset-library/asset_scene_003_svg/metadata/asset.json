@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_003_svg",
+  "lineage": "asset_scene_003_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como funciona uma lente antirreflexo",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_003"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "phase0",
+  "parameters": {
+    "topic": "Como funciona uma lente antirreflexo",
+    "scene_id": "scene_003",
+    "title": "Camada de quarto de onda",
+    "subtitle": "Interferência destrutiva",
+    "bullets": [
+      "d = λ₀ / (4 n)",
+      "Ondas 180° fora de fase",
+      "≈80–100 nm por camada"
+    ],
+    "generator_hash": "938f259e0199437411c3eddccebb8267c06d85f5d6d21b2743b251e2c4d08ac5"
+  },
+  "parameters_hash": "19c850ccdf694904de21d4f54106541a8e7ba812f47f76bbb6679e4f0c2843e8",
+  "source_method": "generated",
+  "source_project": "como-funciona-uma-lente-antirreflexo-20261228202244",
+  "reused_by_projects": [
+    "como-funciona-uma-lente-antirreflexo-20261228202244"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_003_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_003_diagram.svg",
+    "exports/scene_003_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 82002,
+    "visual_review": "passed",
+    "has_data_anim": true
+  },
+  "hash": "sha256:634ad7c1d1b0fa9da1e3517f6a842a4ef8504321ce5d17811b7532a1fcf927a4",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T20:36:42.207Z",
+  "updated_at": "2026-12-28T20:48:44.990Z"
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "source": "sketchfab",
+    "uid": "c0b73b5a311e4ebb86d2c8411aa7ae44",
+    "title": "Motor Wankel",
+    "url": "https://sketchfab.com/3d-models/none-c0b73b5a311e4ebb86d2c8411aa7ae44",
+    "author_or_org": "museoETSII",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 769218,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false
+  },
+  {
+    "source": "sketchfab",
+    "uid": "1e9b68b557824b6fa8f5e9451b87d60b",
+    "title": "Rotor motor Wankel 13B Mazda RX8",
+    "url": "https://sketchfab.com/3d-models/none-1e9b68b557824b6fa8f5e9451b87d60b",
+    "author_or_org": "RaulLuengo",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 139318,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false
+  },
+  {
+    "source": "sketchfab",
+    "uid": "a12b2f7d41dc4a54a4a55c7b7f8b0422",
+    "title": "2015 Mazda RX-Vision Concept",
+    "url": "https://sketchfab.com/3d-models/none-a12b2f7d41dc4a54a4a55c7b7f8b0422",
+    "author_or_org": "kevin (ケビン)",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 1494555,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false
+  },
+  {
+    "source": "sketchfab",
+    "uid": "6d19395599fd490eab73ae28d30663b2",
+    "title": "2008 | Mazda furai",
+    "url": "https://sketchfab.com/3d-models/none-6d19395599fd490eab73ae28d30663b2",
+    "author_or_org": "kevin (ケビン)",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 144243,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false
+  },
+  {
+    "source": "sketchfab",
+    "uid": "50c0cac35c2144e887e60953c3b7d575",
+    "title": "1991 Mazda 787B",
+    "url": "https://sketchfab.com/3d-models/none-50c0cac35c2144e887e60953c3b7d575",
+    "author_or_org": "Dave Love SketchFab",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 111750,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false
+  },
+  {
+    "source": "sketchfab",
+    "uid": "1b68abbc96554baf8961b4c177393574",
+    "title": "1991 Mazda 787B",
+    "url": "https://sketchfab.com/3d-models/none-1b68abbc96554baf8961b4c177393574",
+    "author_or_org": "Dave Love SketchFab",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 50402,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false
+  }
+]

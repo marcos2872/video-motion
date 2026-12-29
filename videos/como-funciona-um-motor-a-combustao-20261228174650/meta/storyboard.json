@@ -1,0 +1,658 @@
+{
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "narration_segment_id": "voice_001",
+      "narration_text": "Vamos entender como funciona um motor a combustão em etapas simples.",
+      "narration_sentences": [
+        "Vamos entender como funciona um motor a combustão em etapas simples."
+      ],
+      "duration_frames": 169,
+      "learning_objective": "Apresentar o tema: Como funciona um motor a combustão",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "hook"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Como funciona um motor a combustão"
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "O princípio",
+      "narration_segment_id": "voice_002",
+      "narration_text": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Energia química convertida em movimento O motor de combustão interna transforma parte da energia química do combustível em trabalho mecânico. Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
+      "narration_sentences": [
+        "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos.",
+        "Energia química convertida em movimento O motor de combustão interna transforma parte da energia química do combustível em trabalho mecânico.",
+        "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro."
+      ],
+      "duration_frames": 783,
+      "learning_objective": "Explicar: Os fundamentos",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_piston_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "piston_rig",
+        "asset_id": "asset_piston_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "piston-cycle-v1",
+        "duration_frames": 783,
+        "fps": 30,
+        "components": {
+          "crankshaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 720
+          },
+          "piston": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          },
+          "connecting_rod": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.4,
+            0.55
+          ],
+          "end": [
+            0.5,
+            0.38,
+            0.65
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Os fundamentos"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Motor",
+            "Combustão",
+            "Combustível"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "motores4t etapas · funcionamento motor combustao"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001",
+        "claim_002",
+        "claim_003"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "Como as partes trabalham",
+      "narration_segment_id": "voice_003",
+      "narration_text": "E hoje nós vamos explicar a você como funciona um motor de combustão interna. Conhecer como esses estágios do funcionamento do motor de combustão interna ocorrem ajuda-nos a compreender por que é importante usar gasolinas de qualidade com alto índice de octanagem.",
+      "narration_sentences": [
+        "E hoje nós vamos explicar a você como funciona um motor de combustão interna.",
+        "Conhecer como esses estágios do funcionamento do motor de combustão interna ocorrem ajuda-nos a compreender por que é importante usar gasolinas de qualidade com alto índice de octanagem."
+      ],
+      "duration_frames": 612,
+      "learning_objective": "Explicar: Na prática",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_piston_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "piston_rig",
+        "asset_id": "asset_piston_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "piston-cycle-v1",
+        "duration_frames": 612,
+        "fps": 30,
+        "components": {
+          "crankshaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 720
+          },
+          "piston": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          },
+          "connecting_rod": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.4,
+            0.55
+          ],
+          "end": [
+            0.5,
+            0.38,
+            0.65
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Na prática"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Combustão",
+            "Interna",
+            "Motor"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "motores4t etapas · funcionamento motor combustao"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_004",
+        "claim_005"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "Componentes e controle",
+      "narration_segment_id": "voice_004",
+      "narration_text": "Uma dúvida geral – que até poderia ser considerada uma curiosidade – é saber como funciona um motor de combustão interna. Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+      "narration_sentences": [
+        "Uma dúvida geral – que até poderia ser considerada uma curiosidade – é saber como funciona um motor de combustão interna.",
+        "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+        "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor)."
+      ],
+      "duration_frames": 941,
+      "learning_objective": "Explicar: Anatomia do sistema",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_piston_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "piston_rig",
+        "asset_id": "asset_piston_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "piston-cycle-v1",
+        "duration_frames": 941,
+        "fps": 30,
+        "components": {
+          "crankshaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 720
+          },
+          "piston": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          },
+          "connecting_rod": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.4,
+            0.55
+          ],
+          "end": [
+            0.5,
+            0.38,
+            0.65
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Anatomia do sistema"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Combustão",
+            "Interna",
+            "Energia"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "motores4t etapas · funcionamento motor combustao"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_006",
+        "claim_007",
+        "claim_008"
+      ],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_005",
+      "title": "Aplicações e detalhes",
+      "narration_segment_id": "voice_005",
+      "narration_text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos. Motores de combustão interna também são popularmente chamados motores de explosão. Motor Wankel - é um motor rotativo de combustão interna, inventado por Felix Wankel, que utiliza rotores com formato semelhante ao de um triângulo em vez dos pistões dos motores alternativos convencionais.",
+      "narration_sentences": [
+        "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+        "Motores de combustão interna também são popularmente chamados motores de explosão.",
+        "Motor Wankel - é um motor rotativo de combustão interna, inventado por Felix Wankel, que utiliza rotores com formato semelhante ao de um triângulo em vez dos pistões dos motores alternativos convencionais."
+      ],
+      "duration_frames": 1055,
+      "learning_objective": "Explicar: Aplicações",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_piston_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "piston_rig",
+        "asset_id": "asset_piston_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "piston-cycle-v1",
+        "duration_frames": 1055,
+        "fps": 30,
+        "components": {
+          "crankshaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 720
+          },
+          "piston": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          },
+          "connecting_rod": {
+            "type": "parametric_translation",
+            "axis": "y",
+            "driver": "crankshaft_angle",
+            "formula": "slider_crank",
+            "parameters": {
+              "crank_radius_mm": 40,
+              "rod_length_mm": 140
+            }
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.4,
+            0.55
+          ],
+          "end": [
+            0.5,
+            0.38,
+            0.65
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Aplicações"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Motor",
+            "Interna",
+            "Combustão"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "motores4t etapas · funcionamento motor combustao"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_009",
+        "claim_010",
+        "claim_011"
+      ],
+      "section_id": "sec_005",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_006",
+      "title": "Resumo",
+      "narration_segment_id": "voice_006",
+      "narration_text": "Agora você já pode explicar o princípio por trás do tema. Revise os pontos principais e note como cada etapa se conecta.",
+      "narration_sentences": [
+        "Agora você já pode explicar o princípio por trás do tema.",
+        "Revise os pontos principais e note como cada etapa se conecta."
+      ],
+      "duration_frames": 326,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "outro"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Pontos principais"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Motor",
+            "Combustão",
+            "Interna"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [],
+      "section_id": "sec_006",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "scene_id": "scene_001",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_002",
+      "strategy": "cad_3d",
+      "score": 0.751,
+      "constraint": "mandatory_geometry",
+      "candidates": [
+        {
+          "strategy": "cad_3d",
+          "score": 0.751
+        },
+        {
+          "strategy": "hybrid_svg_3d",
+          "score": 0.724
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (mandatory_geometry); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_003",
+      "strategy": "cad_3d",
+      "score": 0.751,
+      "constraint": "mandatory_geometry",
+      "candidates": [
+        {
+          "strategy": "cad_3d",
+          "score": 0.751
+        },
+        {
+          "strategy": "hybrid_svg_3d",
+          "score": 0.724
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (mandatory_geometry); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_004",
+      "strategy": "cad_3d",
+      "score": 0.751,
+      "constraint": "mandatory_geometry",
+      "candidates": [
+        {
+          "strategy": "cad_3d",
+          "score": 0.751
+        },
+        {
+          "strategy": "hybrid_svg_3d",
+          "score": 0.724
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (mandatory_geometry); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_005",
+      "strategy": "cad_3d",
+      "score": 0.751,
+      "constraint": "mandatory_geometry",
+      "candidates": [
+        {
+          "strategy": "cad_3d",
+          "score": 0.751
+        },
+        {
+          "strategy": "hybrid_svg_3d",
+          "score": 0.724
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (mandatory_geometry); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_006",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    }
+  ],
+  "mechanism": true,
+  "visual_kind": "piston",
+  "visual_mode": "3d"
+}

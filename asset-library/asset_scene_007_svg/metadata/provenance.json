@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_007_svg",
+  "source_project": "como-funciona-a-injecao-eletronica-20261228215853",
+  "provenance": {
+    "generator": "src/domains/assets/svg/template.mjs",
+    "scene_id": "scene_007",
+    "created_at": "2026-12-28T23:03:45.876Z"
+  },
+  "parameters": {
+    "topic": "Como funciona a injeção eletrônica",
+    "scene_id": "scene_007",
+    "title": "Recapitulando",
+    "subtitle": "Resumo",
+    "bullets": [
+      "Sensores → ECU",
+      "Largura de pulso",
+      "Mistura ideal + catalisador"
+    ],
+    "generator_hash": "a8317c3e0ad44c4e5dde01e1b26d1dc0bc921e9e1bb9b928b458de8e3e4790f0"
+  },
+  "parameters_hash": "c1cd3cfa6348bc52bef6ae8b9d5493f10d74249cb79a7cccc022ff7b4fa3938a",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "created_at": "2026-12-28T23:03:45.879Z"
+}

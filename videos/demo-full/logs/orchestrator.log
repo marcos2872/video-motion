@@ -1294,3 +1294,21 @@
 [2026-12-28T22:51:46.488Z] INFO quality_gate: score=100 passed=true
 [2026-12-28T22:51:46.592Z] INFO task_skipped: package_delivery cache hit
 [2026-12-28T22:51:46.713Z] INFO run_completed: delivery ready at videos/demo-full/video.mp4
+[2026-12-28T22:52:57.484Z] INFO run_started: Full pipeline for videos/demo-full
+[2026-12-28T22:52:57.714Z] INFO task_skipped: research_project cache hit
+[2026-12-28T22:52:57.746Z] INFO task_skipped: draft_script cache hit
+[2026-12-28T22:52:57.765Z] INFO task_skipped: fact_check_script cache hit
+[2026-12-28T22:52:57.783Z] INFO task_skipped: design_beats cache hit
+[2026-12-28T22:52:57.797Z] INFO task_skipped: create_storyboard cache hit
+[2026-12-28T22:52:57.816Z] INFO task_skipped: plan_scene_assets cache hit
+[2026-12-28T22:52:57.852Z] INFO task_skipped: produce_scene_assets cache hit
+[2026-12-28T22:52:57.879Z] INFO task_skipped: tts_narration cache hit
+[2026-12-28T22:52:57.894Z] INFO task_skipped: align_timeline cache hit
+[2026-12-28T22:52:58.055Z] INFO task_skipped: assemble_audio cache hit
+[2026-12-28T22:52:58.142Z] INFO task_skipped: prepare_remotion_assets cache hit
+[2026-12-28T22:52:58.220Z] INFO task_skipped: render_scene_previews cache hit
+[2026-12-28T22:52:58.302Z] INFO task_skipped: render_video cache hit
+[2026-12-28T22:52:58.352Z] INFO task_skipped: run_quality_checks cache hit
+[2026-12-28T22:52:58.366Z] INFO quality_gate: score=100 passed=true
+[2026-12-28T22:52:58.385Z] INFO task_skipped: package_delivery cache hit
+[2026-12-28T22:52:58.414Z] INFO run_completed: delivery ready at videos/demo-full/video.mp4

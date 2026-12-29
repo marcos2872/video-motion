@@ -1,0 +1,78 @@
+[
+  {
+    "source": "sketchfab",
+    "uid": "25ec52ae5e5c4561aa3aa54a054e2078",
+    "title": "Hydrogen liquefier",
+    "url": "https://sketchfab.com/3d-models/hydrogen-liquefier-25ec52ae5e5c4561aa3aa54a054e2078",
+    "author_or_org": "Virtual Museums of Małopolska",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 254090,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false,
+    "note": "Liquefeitor histórico de hidrogênio (Karol Olszewski / Władysław Grodzicki, 1903, Museu da Universidade Jaguelônica, Cracóvia) — contexto histórico"
+  },
+  {
+    "source": "sketchfab",
+    "uid": "c9b1c89380e947f58aa06eb56c93c6d8",
+    "title": "Hydrogen tank",
+    "url": "https://sketchfab.com/3d-models/hydrogen-tank-c9b1c89380e947f58aa06eb56c93c6d8",
+    "author_or_org": "ChesterGames",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 1214,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false,
+    "note": "Tanque de hidrogênio estilizado, pronto para remix/animação"
+  },
+  {
+    "source": "sketchfab",
+    "uid": "4199d9f72bc842edbf7773bce59ba4e2",
+    "title": "NASA Space Launch System Core Stage",
+    "url": "https://sketchfab.com/3d-models/nasa-space-launch-system-core-stage-4199d9f72bc842edbf7773bce59ba4e2",
+    "author_or_org": "GeoYT Models",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 37844,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false,
+    "note": "Estágio central do SLS (tanques de LH2/LOX) — ilustra uso do hidrogênio líquido como propelente"
+  },
+  {
+    "source": "sketchfab",
+    "uid": "11d057ee16d64755a514d2b68e2bfe88",
+    "title": "Cryogenic Tank",
+    "url": "https://sketchfab.com/3d-models/cryogenic-tank-11d057ee16d64755a514d2b68e2bfe88",
+    "author_or_org": "nekorodrigues",
+    "license": {
+      "type": "CC Attribution-NonCommercial-NoDerivs",
+      "source_url": null,
+      "commercial_use_allowed": false,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 3320,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false,
+    "note": "Tanque criogênico simples; licença NC-ND (veda uso comercial e derivados) — usar apenas se atendido o licenciamento"
+  }
+]

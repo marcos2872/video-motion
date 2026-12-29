@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_001_svg_v9",
+  "lineage": "asset_scene_001_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como é feito o hidrogênio líquido",
+  "tags": [
+    "svg",
+    "diagram",
+    "liquefaction",
+    "hydrogen",
+    "scene_001",
+    "hook_850x"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "hydrogen-liquefaction-svg-1.0",
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_001",
+    "variant": "hook_850x",
+    "title": "Hidrogênio líquido: −253 °C",
+    "subtitle": "850× menos volume",
+    "bullets": [],
+    "generator": "hydrogen_liquefaction_svg_v1",
+    "generator_hash": "216d7f57a85dbec8731cef605f83bc77da67cf62c2bc2930306ac33dc632a58d",
+    "plan_hash": "3b3d887a6d8e75cee441cfa618c27a4e17971dba24175ff7290543f4369eb986",
+    "theme_hash": "46c4e976dd46dba733ef95622bdb0ade4faa811b84e5da0f67d810dffc3e071d"
+  },
+  "parameters_hash": "40c6d5b88fa07b96926739cf56cdb22e76b6ee75695e6054e930c06996a32eb3",
+  "source_method": "generated",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "reused_by_projects": [
+    "como-e-feito-o-hidrogenio-liquido-20261229022553"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "assets/svg/scene_001_diagram.svg"
+  ],
+  "render_files": [
+    "assets/svg/scene_001_diagram.svg",
+    "assets/svg/scene_001_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "has_data_anim": true,
+    "required_hooks_present": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "animation_hooks": [
+      "pulse",
+      "flow",
+      "oscillate"
+    ],
+    "animation_count": 37,
+    "preview_bytes": 173116,
+    "visual_review": "passed"
+  },
+  "provenance": {
+    "generator": "videos/<id>/tools/build_svgs.mjs",
+    "scene_id": "scene_001",
+    "variant": "hook_850x",
+    "animation_hooks": [
+      "pulse",
+      "flow",
+      "oscillate"
+    ],
+    "created_at": "2026-12-29T02:47:27.339Z"
+  },
+  "hash": "sha256:5855e1e4b72916196227a5ce0da481793877fbf5689e8a9e6773d40367ecbcac",
+  "status": "APPROVED",
+  "created_at": "2026-12-29T02:47:27.333Z",
+  "updated_at": "2026-12-29T02:47:27.333Z"
+}

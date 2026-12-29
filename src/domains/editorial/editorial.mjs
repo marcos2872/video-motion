@@ -682,6 +682,12 @@ export function factCheckScript({ script, research }) {
 }
 
 const MECHANISM_RE = /pist[aã]o|virabrequim|biela|combust[aã]o|motor a combust|motor de combust|cilindro|v[aá]lvula/i;
+const INJECTION_RE = /inje[cç][aã]o\s+eletr[oô]nica/i;
+export const INJECTION_SCENE_VARIANTS = ["hook", "sensors_ecu", "injector_pulse", "stoich_mix", "closed_loop", "port_vs_direct", "recap"];
+
+export function isInjectionTopic(project) {
+  return INJECTION_RE.test(String(project?.topic || ""));
+}
 
 export function isMechanismTopic(project, research) {
   const text = `${project.topic} ${(research?.sources || []).map((s) => s.excerpt).join(" ")}`;
@@ -689,9 +695,13 @@ export function isMechanismTopic(project, research) {
 }
 
 export function detectVisualKind(project, research) {
+  if (isInjectionTopic(project)) return "injection";
+  // Tema brushless explícito no tópico tem prioridade: fontes de pesquisa podem
+  // citar "motor a combustão" apenas como comparação e não devem desviar o kind.
+  if (isBrushlessTopic(project.topic)) return "brushless";
   if (isMechanismTopic(project, research)) return "piston";
   const researchText = `${project.topic} ${(research?.sources || []).map((s) => s.excerpt).join(" ")}`;
-  if (isBrushlessTopic(project.topic) || /brushless|sem escovas/i.test(researchText)) return "brushless";
+  if (/brushless|sem escovas/i.test(researchText)) return "brushless";
   return "generic";
 }
 
@@ -699,7 +709,7 @@ export function planStoryboard({ project, script, research, router, mechanism = 
   const fps = project.video?.fps || 30;
   const visualKind = mechanism === false ? "generic" : detectVisualKind(project, research);
   const mode = normalizeVisualMode(visualMode || project.visual_mode) || "mixed";
-  const topicIsMechanism = visualKind !== "generic";
+  const topicIsMechanism = visualKind === "piston" || visualKind === "brushless";
   let explanationIndex = 0;
   const scenes = [];
   const decisions = [];
@@ -715,8 +725,17 @@ export function planStoryboard({ project, script, research, router, mechanism = 
     const svgPlan = () => {
       const assetId = `asset_${scene_id}_svg`;
       plannedAssets = [assetId];
-      assetPlan = { kind: "svg_template", generator: visualKind === "brushless" ? "brushless_diagram" : "diagram_template", asset_id: assetId };
+      const generator = visualKind === "brushless" ? "brushless_diagram" : visualKind === "injection" ? "injection_diagram" : "diagram_template";
+      assetPlan = { kind: "svg_template", generator, asset_id: assetId };
       if (visualKind === "brushless") assetPlan.variant = explanationIndex === 0 ? "motor" : "drive";
+      if (visualKind === "injection") {
+        const explanationVariants = INJECTION_SCENE_VARIANTS.slice(1, -1);
+        assetPlan.variant = section.role === "hook"
+          ? "hook"
+          : section.role === "conclusion"
+            ? "recap"
+            : explanationVariants[Math.min(explanationIndex, explanationVariants.length - 1)];
+      }
       requirements = { requires_flow: true, requires_sequence: true };
       forcedStrategy = "svg_diagram";
     };
@@ -745,7 +764,10 @@ export function planStoryboard({ project, script, research, router, mechanism = 
       forcedStrategy = "procedural_webgl";
     };
 
-    if (section.role === "hook") {
+    if (visualKind === "injection") {
+      svgPlan();
+      if (section.role !== "hook" && section.role !== "conclusion") explanationIndex += 1;
+    } else if (section.role === "hook") {
       requirements = { typographic: true, requires_motion: true, abstract_process: true };
       assetPlan = { kind: "motion_graphics", design: "hook" };
       forcedStrategy = "motion_graphics";

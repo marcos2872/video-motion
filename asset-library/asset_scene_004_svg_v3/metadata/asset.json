@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_004_svg_v3",
+  "lineage": "asset_scene_004_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Motor Wankel",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_004"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Motor Wankel",
+    "scene_id": "scene_004",
+    "title": "4 tempos, 3 câmaras",
+    "subtitle": "Quatro tempos, três câmaras",
+    "bullets": [
+      "Admissão",
+      "Compressão",
+      "Combustão",
+      "Exaustão"
+    ],
+    "generator_hash": "d0683b4cfea04b6aac3d7839702a2091c81c7fe29c80194802bf3f787cb15866"
+  },
+  "parameters_hash": "2c70c8d281d3d1b95b886d5d923e5d01e24357117a0f5f480f4b2ee6cea49d08",
+  "source_method": "generated",
+  "source_project": "motor-wankel-20261228232103",
+  "reused_by_projects": [
+    "motor-wankel-20261228232103"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_004_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_004_diagram.svg",
+    "exports/scene_004_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 194886,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:c212952dc687bfdf5744b2be230a39d5bd0370d920bc175bdafa28f41bc6d6df",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T23:41:16.115Z",
+  "updated_at": "2026-12-28T23:41:16.115Z"
+}

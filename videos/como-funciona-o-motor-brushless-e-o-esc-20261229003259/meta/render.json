@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "composition": "VideoProject",
+  "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_frames": 4204,
+  "duration_seconds": 140.1333,
+  "renderer": "Remotion",
+  "remotion_version": "4.0.552",
+  "three_version": "0.188.0",
+  "chromium": "/usr/bin/google-chrome",
+  "gl": "angle",
+  "codec": "h264",
+  "audio_codec": "aac",
+  "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
+  "render_ms": 501516,
+  "ms_per_frame": 119.29,
+  "raw": {
+    "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/renders/project_raw.mp4",
+    "sha256": "dd52abc77b5c3bf3e2c399ef37bd8b3a7f9f70aadd24af42ef0042b651d238f7"
+  },
+  "final": {
+    "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/video.mp4",
+    "sha256": "ff413597c63f270d80954fffc562bdcfd81625e8f18f00d85f39b270f1ff7e76"
+  },
+  "previews": [
+    {
+      "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_001.png",
+      "sha256": "db20d77a4f800aadda46839ed1c7368913c3e8a3d342928a8a9d8772e0f836ff"
+    },
+    {
+      "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_002.png",
+      "sha256": "0fe4909c63f4ca69c6163b95c337317a489750c6af819fd38a74384af6350d23"
+    },
+    {
+      "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_003.png",
+      "sha256": "e190a71ffb8da126736a198480a2de9cc318aa74398a7bd0d96bbc26e17e59db"
+    },
+    {
+      "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_004.png",
+      "sha256": "c1be2f814a6f18feb4cac02e26df10cf1e8f3a273659c1c4ded2f16d27a22574"
+    },
+    {
+      "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_005.png",
+      "sha256": "d6fa355df296cc36746c253faa61cf5476c65364965c733f793297a2772158cf"
+    },
+    {
+      "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_006.png",
+      "sha256": "202adc5a7fa99da91522ada85fcdf489dce85446d3cf8cb0d3be1dad4fbf7f1d"
+    },
+    {
+      "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_007.png",
+      "sha256": "e75380c0b61ce71395e931571789f9c38609f555edbc39a6894d87d66bf4a436"
+    },
+    {
+      "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_008.png",
+      "sha256": "4217fdb5b4d5d3c4de39779f673c38a37d7afc0cf6b579dce58d5b4565a41f60"
+    }
+  ],
+  "createdAt": "2026-12-29T01:13:33.575Z"
+}

@@ -1,0 +1,922 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+  "current_state": "COMPLETED",
+  "tasks": {
+    "research_project": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:research_project",
+      "task_name": "research_project",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:research_project:1bd7feeab81c0a68",
+      "input_hash": "b5a0397e6f71443603b0c21256859bb9e4e99b4eb0e405aeccd00e07c1f8ee24",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T22:05:27.216Z",
+      "finished_at": "2026-12-28T22:05:35.151Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/research.json",
+          "sha256": "017b2193c4c2ec5d5c62a1c6ceb69847b61b2ce779d8b01a9b21e1606dbc56de",
+          "size": 22514
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/src_001.txt",
+          "sha256": "b88a15507facf98771c7182c6e264ac799a427141e35d2923fe5528133ae532b",
+          "size": 1946
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/src_002.txt",
+          "sha256": "04c30ab54e951985a8244d268305c2a6e56f88bf86625e33c51213b47673794a",
+          "size": 1426
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/src_003.txt",
+          "sha256": "b6fd6c1054ed0e5e984a5fe50abda92883456196f61201af7fe6b5ce9036a088",
+          "size": 2628
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/src_004.txt",
+          "sha256": "d2ee608f08a492f997a8e410f45004d6ba639414503e6f4d5a36f97fdf949588",
+          "size": 1852
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/src_005.txt",
+          "sha256": "ee0ab83a5412bc8dcc85440a93b72db5caded80f79f6e061f97f84bdcdea59d0",
+          "size": 1684
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/src_006.txt",
+          "sha256": "b64aa190f83093ce8b9b955cfd09fce90f6e20dc2b59f5bd0ea2a4bbb89578b8",
+          "size": 2050
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/src_007.txt",
+          "sha256": "916575b2004433ca80fd16b9c560b41406d5665d219f661f0fffb00b720a481c",
+          "size": 1559
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/src_008.txt",
+          "sha256": "d62363fa2d1e825a64af9a0ba0be0a128d8bf49f8bfa6860cffe7a4edd6aeb52",
+          "size": 1071
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/sources/model_candidates.json",
+          "sha256": "a680c8afb692484841c8a7c887dbe01850a3188f658a96068ba44b1ef47aa0c9",
+          "size": 1489
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T21:59:16.002Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T21:59:29.578Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T22:05:27.216Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T22:05:35.151Z"
+        }
+      ],
+      "duration_ms": 7930,
+      "cost": 0
+    },
+    "draft_script": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:draft_script",
+      "task_name": "draft_script",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:draft_script:d6c2b7bedc29c7aa",
+      "input_hash": "e18136c7bb3b9bb86fa46f982c4e787520085a2528f393e9ab99cdd2afec3f57",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T22:07:36.489Z",
+      "finished_at": "2026-12-28T22:07:36.501Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/script.json",
+          "sha256": "a613a9ac9c9f0a4d07457e20ae7441191b90ce83c5d2230eb3f83d06a06b252c",
+          "size": 26461
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T22:05:35.204Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T22:05:35.213Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T22:07:36.489Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T22:07:36.501Z"
+        }
+      ],
+      "duration_ms": 11,
+      "cost": 0
+    },
+    "fact_check_script": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:fact_check_script",
+      "task_name": "fact_check_script",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:fact_check_script:05aa11237f1934e0",
+      "input_hash": "d95b305ccd740656ba0c53a25e21be55d515798580bc880dd421a2464f345229",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T22:10:40.743Z",
+      "finished_at": "2026-12-28T22:10:40.750Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/fact-check.json",
+          "sha256": "0c1bd2f3aa5af04f56a6e81f6197b9e7940acb894eb4ff7e37e1a650d22df3cb",
+          "size": 22534
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T22:10:40.743Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T22:10:40.750Z"
+        }
+      ],
+      "duration_ms": 6,
+      "cost": 0
+    },
+    "design_beats": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:design_beats",
+      "task_name": "design_beats",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:design_beats:c5e3ec141b81c3f8",
+      "input_hash": "c5e3ec141b81c3f8611c934f9a4a37a107f0be2c353403d50a9ddc67a2eaf304",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:03:26.767Z",
+      "finished_at": "2026-12-28T23:03:26.773Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/beats.json",
+          "sha256": "de5c37e95188a0d64096d5bd0769383f25cd4f24d5092a2628b9c85452445b22",
+          "size": 8427
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:03:26.767Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:03:26.773Z"
+        }
+      ],
+      "duration_ms": 4,
+      "cost": 0
+    },
+    "create_storyboard": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:create_storyboard",
+      "task_name": "create_storyboard",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:create_storyboard:761dccd47dfcfef8",
+      "input_hash": "761dccd47dfcfef8b52077f7067d7eab5a87fbfc78619e390ccd570623204a8b",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:03:26.786Z",
+      "finished_at": "2026-12-28T23:03:26.792Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/storyboard.json",
+          "sha256": "3cdb5fbaafb22ca6d77914e4bd94af86f2252c18ad94ce2602e4923bd0c2d3e6",
+          "size": 23980
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:03:26.786Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:03:26.792Z"
+        }
+      ],
+      "duration_ms": 5,
+      "cost": 0
+    },
+    "plan_scene_assets": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:plan_scene_assets",
+      "task_name": "plan_scene_assets",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:plan_scene_assets:08f131665758cf1a",
+      "input_hash": "08f131665758cf1a98aaa735b51b3aece444a66bf54ee88a14d3ed3ae4a0eb1c",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:03:26.809Z",
+      "finished_at": "2026-12-28T23:03:26.812Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/asset-plan.json",
+          "sha256": "63a8373608fe6a4cf2c7a80633fa85a1ae517ca17ad4419f6afc30ad2de1228d",
+          "size": 7341
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:03:26.809Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:03:26.812Z"
+        }
+      ],
+      "duration_ms": 2,
+      "cost": 0
+    },
+    "produce_scene_assets": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:produce_scene_assets",
+      "task_name": "produce_scene_assets",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:produce_scene_assets:914c12cdd0746838",
+      "input_hash": "914c12cdd0746838d881e761bda4010f25d326cc28e08a9421a9b0197496f222",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T23:04:07.075Z",
+      "finished_at": "2026-12-28T23:04:07.108Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_001_diagram.svg",
+          "sha256": "90b207a1be2eb19ac9ac0dc9096d1120044a3a6c2639da88e32bc4d4b57811db",
+          "size": 17778
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_001_diagram.preview.png",
+          "sha256": "d727f45b9697ed7dc997cf31f09de5267ebdaa2132dd7087f11eb16b8165d545",
+          "size": 130963
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/asset_scene_001_svg.json",
+          "sha256": "f2815aaaf35c64fffc533ae9ff3df37767a13206a7d05864691e6fe718b762fb",
+          "size": 1909
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_002_diagram.svg",
+          "sha256": "613a50b5c758f0089eb2e0fcaaea7c62c70b2e79d7fc4cd611d744843958cf38",
+          "size": 20444
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_002_diagram.preview.png",
+          "sha256": "614243447e410c7c672af66cf18e91efdaa3c013c8ced023c83ed75bcb21e877",
+          "size": 129378
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/asset_scene_002_svg.json",
+          "sha256": "fbd08e26a06e7b1728d3ba3c8c24400c03f091138c6a1427025bf055eb738950",
+          "size": 1997
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_003_diagram.svg",
+          "sha256": "3411f948fce2f3afc1e102a48f663118917514096b7d240bc3b1dfb59f308256",
+          "size": 16294
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_003_diagram.preview.png",
+          "sha256": "75ed56abdcfbed0895770119e18faecf9db9e2882a0a58045856db5917dc3c15",
+          "size": 123930
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/asset_scene_003_svg.json",
+          "sha256": "a9e99a918efcba3d1f55ec0f2f307587047583b85a6b551d8c97461cef650e43",
+          "size": 1992
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_004_diagram.svg",
+          "sha256": "d88838bf583aa5347d4288cfc9594e555a3a2f6a007c0611b1016a7ff7d8d490",
+          "size": 18716
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_004_diagram.preview.png",
+          "sha256": "de784ecf843299057e6138730e6fef03d4cdc8ab61e3e517fa0f6693787fe644",
+          "size": 137189
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/asset_scene_004_svg.json",
+          "sha256": "26db93cbfc880e478682f27d4f52901239ed85dcbc7d13ae898f51895d00ceca",
+          "size": 2004
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_005_diagram.svg",
+          "sha256": "506eb33cad49925a2e8be9bd66e64c322c27802779ce967ba525af804eca6966",
+          "size": 17817
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_005_diagram.preview.png",
+          "sha256": "54b5d2703d4eca0fd4d9a9d57548bc18696547a1db387e276786d23bdbed9976",
+          "size": 118620
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/asset_scene_005_svg.json",
+          "sha256": "8bd973ec28c4cb7f4ade817600df8aed133d303e61fb3cb6d93f856a2a3dad1b",
+          "size": 1989
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_006_diagram.svg",
+          "sha256": "23806f863cc8a86049cc047ca7f8ce7c4841e4accb6441483556aec56deaf91c",
+          "size": 22692
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_006_diagram.preview.png",
+          "sha256": "23edc4797e0272e8e4ab832dfbdf41e61fd2495d2a7651d651072e613f3030eb",
+          "size": 111723
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/asset_scene_006_svg.json",
+          "sha256": "672c2209a6f9b1fcd04de458d6d0af89c16a0cddd9b139e0ae0af9115e0f76a6",
+          "size": 2001
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_007_diagram.svg",
+          "sha256": "e35c2c003a0981d26c21e9ac5b2b79482abdd14971f5bd580e549c20179bdc89",
+          "size": 16771
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/assets/svg/scene_007_diagram.preview.png",
+          "sha256": "f76e0c0910a2b7d014c53a951d28b7b2184b8fe659feb958ef4ba4a2216a098a",
+          "size": 83744
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/asset_scene_007_svg.json",
+          "sha256": "2160cfc6457a3f8e096f0c9514d4966807ff070976d3036c05f0946117b9ccf6",
+          "size": 1975
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:03:35.351Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:03:45.888Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T23:04:07.075Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:04:07.108Z"
+        }
+      ],
+      "duration_ms": 14,
+      "cost": 0
+    },
+    "tts_narration": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:tts_narration",
+      "task_name": "tts_narration",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:tts_narration:a03063928695dc47",
+      "input_hash": "a03063928695dc473abea52aa478d5302c837f83d8833c954af3d6f61db95063",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:04:07.126Z",
+      "finished_at": "2026-12-28T23:04:24.066Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/timings.json",
+          "sha256": "8c1c8d6116c1e65e0c5cf0e5a55106dead6e5805736b11f06fdcf8b69524cab1",
+          "size": 5225
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/narration.json",
+          "sha256": "0d611d9c9c0cb3ae52b41c3212311737c764a04d025c409dcb6e475021a6aab2",
+          "size": 672
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_001_s01.wav",
+          "sha256": "3797601bcbcabeff2a0017673b547a86aaf20d13ef601b9759487c758a19d369",
+          "size": 203840
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_001_s02.wav",
+          "sha256": "4feb441fb8bfb15605a8fec102a2f89f3c5448317a990783168a4e7b054e3e96",
+          "size": 65016
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_002_s01.wav",
+          "sha256": "aac143b2d33bfe795219b0624b4b48c9607f5c5ceb8a728e47757909f203c03b",
+          "size": 242954
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_002_s02.wav",
+          "sha256": "d783a65389b8ba84b222a5b2110d6640e3215d484b71b71c40fcde40d960e8dd",
+          "size": 152654
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_003_s01.wav",
+          "sha256": "6345156f4b9556a77fc3b688bf832af9f732a6c59eb328039c7bbe500de85c6c",
+          "size": 255168
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_003_s02.wav",
+          "sha256": "1694562791d8d33e238ea389d9bfb4530709ee2613b31e06096bfb098fd52a32",
+          "size": 317104
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_004_s01.wav",
+          "sha256": "eca72d35468e8e13c55327d86abedecc3ab87ec19c2c077040dd9c01ef791935",
+          "size": 414564
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_005_s01.wav",
+          "sha256": "80c91b9dc31fa3978f12a1235c542e9ce5fdd82ab24ef58a4ca334c84577e80a",
+          "size": 326054
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_005_s02.wav",
+          "sha256": "5e9e1e6f8b0da1aefeb0adce315c2406c58a31df3a733aec9d0948c869420f8c",
+          "size": 181398
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_006_s01.wav",
+          "sha256": "526c133de3a94b5a1d73062a77d67415f5d905adba0c0ebfae3df7939578ee87",
+          "size": 281902
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_006_s02.wav",
+          "sha256": "68ea895079c3046f1150b44d8fcb89c638082caf597e49ceee92c1b391e3d6d9",
+          "size": 209998
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sentences/sec_007_s01.wav",
+          "sha256": "09bbacf3c45897c5ad64b4b9dfd6c5e501ea60c4a964a349a1766ee9b312f3d1",
+          "size": 367092
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:04:07.126Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:04:24.066Z"
+        }
+      ],
+      "duration_ms": 16924,
+      "cost": 0
+    },
+    "align_timeline": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:align_timeline",
+      "task_name": "align_timeline",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:align_timeline:41b36d9f4923dc51",
+      "input_hash": "41b36d9f4923dc51b8b8b1aad24ef18530ddc1871890d3aadf47cfc1d39f3463",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:04:24.086Z",
+      "finished_at": "2026-12-28T23:04:24.093Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/project.json",
+          "sha256": "f1242b1f46ce1724dd05b58d1ebff2f015d57ef28b04ef73414dbe45e4be765f",
+          "size": 39502
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/timeline.json",
+          "sha256": "1c81ce6e5621b0d6a0a3d141a46de78197ba17cd031693bc9f7d79ba363222fe",
+          "size": 22976
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/captions.srt",
+          "sha256": "7ddd0481aba9f11f9b2fb086d1c801f21858a9fc6102c0cc4b9d0d4aff0f9ead",
+          "size": 1181
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/captions.vtt",
+          "sha256": "c3827a43b32dcc17fb985263a58da5cd859db892912af466ff12950b4dfb605f",
+          "size": 1189
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/captions.json",
+          "sha256": "545e9f7c088f5fe4513dbc523e1d2b089d6a06d951ebec26ae1c62e4b5d4ac4d",
+          "size": 17773
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:04:24.086Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:04:24.093Z"
+        }
+      ],
+      "duration_ms": 6,
+      "cost": 0
+    },
+    "assemble_audio": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:assemble_audio",
+      "task_name": "assemble_audio",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:assemble_audio:6360a43475a80fb9",
+      "input_hash": "6360a43475a80fb91d59161b7e61e32135b63359f3ea5ce82e75803b3d559fed",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:04:24.110Z",
+      "finished_at": "2026-12-28T23:04:34.875Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/narration.wav",
+          "sha256": "51bac07fe8efc0073685b17c774af8b294be0d9e397e6260e49777af019bb671",
+          "size": 13587286
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/music.wav",
+          "sha256": "4f82443532278d3a3921e0b30a865b8bacf2775bc5accdf166f5583939d4dd5d",
+          "size": 13587286
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/mix.wav",
+          "sha256": "c2f49cd58e4e74c1d5330c098229c598fcc35ea4f4a0658483536f0f2b64bf86",
+          "size": 13580894
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/audio_mix.json",
+          "sha256": "6f088d4a098f67690efefbc9059a5b3f3a17b18ba2e0a0be399d4cd82c927a56",
+          "size": 1067
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sfx/mix.wav",
+          "sha256": "88f727b87004d582119bdab43d552d1be7911c4ada753c339739f23680066260",
+          "size": 13587252
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:04:24.110Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:04:34.875Z"
+        }
+      ],
+      "duration_ms": 10510,
+      "cost": 0
+    },
+    "prepare_remotion_assets": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:prepare_remotion_assets",
+      "task_name": "prepare_remotion_assets",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:prepare_remotion_assets:4a88d4d47eae00f6",
+      "input_hash": "4a88d4d47eae00f6a1e9fa3b9e16d1ef3856409e8cc5be623aaae77724cc6cd2",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:05:18.715Z",
+      "finished_at": "2026-12-28T23:05:18.813Z",
+      "outputs": [
+        {
+          "path": "apps/remotion/public/assets/como-funciona-a-injecao-eletronica-20261228215853/svg/scene_001_diagram.svg",
+          "sha256": "90b207a1be2eb19ac9ac0dc9096d1120044a3a6c2639da88e32bc4d4b57811db",
+          "size": 17778
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-a-injecao-eletronica-20261228215853/svg/scene_002_diagram.svg",
+          "sha256": "613a50b5c758f0089eb2e0fcaaea7c62c70b2e79d7fc4cd611d744843958cf38",
+          "size": 20444
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-a-injecao-eletronica-20261228215853/svg/scene_003_diagram.svg",
+          "sha256": "3411f948fce2f3afc1e102a48f663118917514096b7d240bc3b1dfb59f308256",
+          "size": 16294
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-a-injecao-eletronica-20261228215853/svg/scene_004_diagram.svg",
+          "sha256": "d88838bf583aa5347d4288cfc9594e555a3a2f6a007c0611b1016a7ff7d8d490",
+          "size": 18716
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-a-injecao-eletronica-20261228215853/svg/scene_005_diagram.svg",
+          "sha256": "506eb33cad49925a2e8be9bd66e64c322c27802779ce967ba525af804eca6966",
+          "size": 17817
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-a-injecao-eletronica-20261228215853/svg/scene_006_diagram.svg",
+          "sha256": "23806f863cc8a86049cc047ca7f8ce7c4841e4accb6441483556aec56deaf91c",
+          "size": 22692
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-a-injecao-eletronica-20261228215853/svg/scene_007_diagram.svg",
+          "sha256": "e35c2c003a0981d26c21e9ac5b2b79482abdd14971f5bd580e549c20179bdc89",
+          "size": 16771
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-a-injecao-eletronica-20261228215853/audio/mix.wav",
+          "sha256": "c2f49cd58e4e74c1d5330c098229c598fcc35ea4f4a0658483536f0f2b64bf86",
+          "size": 13580894
+        },
+        {
+          "path": "apps/remotion/src/generated/active-project.json",
+          "sha256": "7850400184254b16f05c804373fee122371b73dff79040eacdfe1bd85652ffd3",
+          "size": 180894
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:05:18.715Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:05:18.813Z"
+        }
+      ],
+      "duration_ms": 7,
+      "cost": 0
+    },
+    "render_scene_previews": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:render_scene_previews",
+      "task_name": "render_scene_previews",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:render_scene_previews:ae89bdfd03e33ae7",
+      "input_hash": "ae89bdfd03e33ae7870928ed5a47fac3a895c6a45f388b6fc3d175def115489b",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:05:18.887Z",
+      "finished_at": "2026-12-28T23:06:25.132Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_001.png",
+          "sha256": "93221d8b27bfc589f36cec078dc105a0ff3442076bd70fb4e663317c89657e70",
+          "size": 656535
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_002.png",
+          "sha256": "8dee25cfd1dc65193e2ccf97fba6ff25daf29e5831c4647eb391794330377ad2",
+          "size": 654039
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_003.png",
+          "sha256": "43d7d377b6faef3c08ad4ddc236dcaafc44a592619c9afc278a4f5f565f73fb4",
+          "size": 662579
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_004.png",
+          "sha256": "fceb2c69e47cd7de593eb1fb75233f1311fb697719fd17d96ad077fb7829c7f6",
+          "size": 668710
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_005.png",
+          "sha256": "3dac031371256a78d897d64151ac1f202469e83b178575114e00b3cbb09f13b4",
+          "size": 660220
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_006.png",
+          "sha256": "eda6e0d05eb63fc8daf50b29d176d25fec024277ec398ebcddf035cfff119a62",
+          "size": 647722
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_007.png",
+          "sha256": "173c1f67dea83403234b188e7effcfac2a2747004e8f84deffd1e8a302542e10",
+          "size": 601106
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:05:18.888Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:06:25.132Z"
+        }
+      ],
+      "duration_ms": 66214,
+      "cost": 0
+    },
+    "render_video": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:render_video",
+      "task_name": "render_video",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:render_video:4cee0bbac98a8fe5",
+      "input_hash": "4cee0bbac98a8fe5a0abe60cefb7f3b95761a5038c1eaab958703b88e8516f2d",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:09:44.259Z",
+      "finished_at": "2026-12-28T23:13:50.889Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/renders/project_raw.mp4",
+          "sha256": "eb8b4f805bb521923fcc1372ce83217026c2d891cb3a390b0a264668693d28fa",
+          "size": 11039065
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/video.mp4",
+          "sha256": "6b03d33606105e2340f2f9259507100d93628539be1763d9c2c71d241fa1aebd",
+          "size": 11054866
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/render.json",
+          "sha256": "62489368786005ec5d0cedab0fe08ea830559ded2452988371dd0bdc2945f0c9",
+          "size": 2317
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:09:44.259Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:13:50.889Z"
+        }
+      ],
+      "duration_ms": 246538,
+      "cost": 0
+    },
+    "run_quality_checks": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:run_quality_checks",
+      "task_name": "run_quality_checks",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:run_quality_checks:c9f508dd0deaf859",
+      "input_hash": "c9f508dd0deaf859dcee048092f04d78b100850d8e32ee56a76a3deebd9ad030",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:13:57.440Z",
+      "finished_at": "2026-12-28T23:14:19.785Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/quality-report.json",
+          "sha256": "5c4613f5f2d31f61be82a23c9424dd57c6126d0c237157d556ab4fa9823e13cf",
+          "size": 61487
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:13:57.440Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:14:19.785Z"
+        }
+      ],
+      "duration_ms": 22343,
+      "cost": 0
+    },
+    "package_delivery": {
+      "task_id": "como-funciona-a-injecao-eletronica-20261228215853:package_delivery",
+      "task_name": "package_delivery",
+      "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+      "idempotency_key": "como-funciona-a-injecao-eletronica-20261228215853:package_delivery:175a33b6f94e212a",
+      "input_hash": "175a33b6f94e212a5393c6aced4bda51ed88d44bf468ec6f1e73aadd0dd6b0b4",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T23:14:32.684Z",
+      "finished_at": "2026-12-28T23:14:32.894Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/meta/manifest.json",
+          "sha256": "968021f9ecff48b8d3f34125f0f579705412efdab1becb08da11a8fc1b177752",
+          "size": 74695
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/README.md",
+          "sha256": "8b904376fb306e8fa10ce50f21337000709e80f1278476b25756ee7194473f38",
+          "size": 3666
+        },
+        {
+          "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/quality.md",
+          "sha256": "55b58e6da6a8e6718851e73ea0e58cacdbf48273a9b381328d7bab634a331445",
+          "size": 4677
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T23:14:32.684Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T23:14:32.894Z"
+        }
+      ],
+      "duration_ms": 209,
+      "cost": 0
+    }
+  },
+  "history": [
+    {
+      "state": "RESEARCHING",
+      "from": "CREATED",
+      "at": "2026-12-28T21:59:16.001Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-28T22:05:35.204Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-28T22:10:40.742Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-28T23:03:26.766Z",
+      "reason": "start task design_beats"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T23:03:26.808Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T23:03:35.351Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T23:04:24.086Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T23:09:44.258Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T23:13:57.440Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T23:14:32.683Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T23:14:32.916Z",
+      "reason": "project delivery packaged"
+    }
+  ]
+}

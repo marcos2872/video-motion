@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_008_svg_v4",
+  "lineage": "asset_scene_008_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como é feito o hidrogênio líquido",
+  "tags": [
+    "svg",
+    "diagram",
+    "liquefaction",
+    "hydrogen",
+    "scene_008",
+    "truck_summary"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "hydrogen-liquefaction-svg-1.0",
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_008",
+    "variant": "truck_summary",
+    "title": "1 caminhão = 16 caminhões",
+    "subtitle": "1 caminhão = 16 caminhões",
+    "bullets": [
+      "3,6 t de LH₂",
+      "16 caminhões a 200 bar",
+      "850× menos volume"
+    ],
+    "generator": "hydrogen_liquefaction_svg_v1",
+    "generator_hash": "53ab3d129a846ba2fb61e909d468aa40db3494d84c0fc44392aa22fe0adf1176",
+    "plan_hash": "3b3d887a6d8e75cee441cfa618c27a4e17971dba24175ff7290543f4369eb986",
+    "theme_hash": "46c4e976dd46dba733ef95622bdb0ade4faa811b84e5da0f67d810dffc3e071d"
+  },
+  "parameters_hash": "49ec72ab19c1a0842e126216d22d64d62c8ed9c22a9553de29ce01cbaa5fadb8",
+  "source_method": "generated",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "reused_by_projects": [
+    "como-e-feito-o-hidrogenio-liquido-20261229022553"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_008_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_008_diagram.svg",
+    "exports/scene_008_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "has_data_anim": true,
+    "required_hooks_present": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "animation_hooks": [
+      "pulse",
+      "spin",
+      "flow"
+    ],
+    "animation_count": 30,
+    "preview_bytes": 91501,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:f6fd8f48279d31b3f4d5198c8ddbf723c7c0c677a91de13b370cedf297dc1c7a",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-29T02:46:59.670Z",
+  "updated_at": "2026-12-29T02:46:59.670Z"
+}

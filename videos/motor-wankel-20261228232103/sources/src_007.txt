@@ -1,0 +1,16 @@
+Wankel engine
+https://en.wikipedia.org/wiki/Wankel_engine
+Autor/Organização: Wikipédia (en) · Acessado em: 2026-12-28
+Licença: CC BY-SA 4.0 (comercial: sim, atribuição: sim)
+
+The Wankel engine is a type of pistonless rotary internal combustion engine. The Wankel engine's rotor is similar in shape to a Reuleaux triangle, with the sides having less curvature. In the KKM type, the rotor spins inside a figure-eight-like epitrochoidal housing around a fixed gear. The midpoint of the rotor moves in a circle around the output shaft, rotating the shaft via a cam.
+
+The rotor spins around the center of the eccentric lobe and around the axis of the eccentric shaft in a hula hoop-like fashion, resulting in the rotor making one complete revolution for every three revolutions of the eccentric shaft. Torque is taken from the eccentric shaft.
+
+In its basic gasoline-fuelled form, both the KKM and DKM Wankel engines have lower thermal efficiency and higher exhaust emissions relative to the typical four-stroke reciprocating engine. The advantages of compact design, smoothness, lower weight, and fewer parts over reciprocating internal combustion engines make Wankel engines suited for applications such as chainsaws, auxiliary power units, aircraft, personal watercraft, snowmobiles, motorcycles, racing cars, and automotive range extenders.
+
+The Wankel engine has a spinning eccentric power take-off shaft with an eccentric lobe around which the rotor revolves. The rotor's crown gear has one and a half times the number of teeth as the gear that is fixed to the housing (a 2:3 gear ratio). The rotor and housing constantly form three moving working chambers. The rotor does not make contact with its housing, so seals at the rotor's apices press against the housing's periphery to prevent pressure loss. The increase in pressure from combustion pushes against the rotor face, in turn transferring force to the eccentric part of the output shaft.
+
+All practical Wankel engines are Otto cycle (four-stroke) engines, with each of the three rotor faces undergoing its own intake, compression, expansion, and exhaust cycles. Wankel engines have a much lower degree of irregularity relative to reciprocating engines, leading to much smoother operation. The eccentric output shaft lacks the stress-related contours of a reciprocating engine's crankshaft. In practice, automotive Wankel engines are not operated at much higher output shaft speeds than reciprocating piston engines of similar output. Wankel engines in auto racing are operated at speeds up to 10,000 rpm.
+
+The four strokes of a four-stroke Wankel occur at fixed locations, causing a very uneven thermal load on the rotor housing. Hardened steel synchronizing gears are used for extended operation above 7,000 or 8,000 rpm. Early closing of the intake port increases low-end torque, but reduces high-end torque; late closing reduces low-end torque while increasing torque at high engine speeds.

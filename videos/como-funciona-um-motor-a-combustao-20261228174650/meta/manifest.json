@@ -1,0 +1,1011 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-funciona-um-motor-a-combustao-20261228174650",
+  "topic": "Como funciona um motor a combustão",
+  "status": "COMPLETED",
+  "generated_at": "2026-12-28T17:55:40.997Z",
+  "video": {
+    "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 124.2,
+    "duration_frames": 3726,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "deliverables": [
+    {
+      "id": "video",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/video.mp4",
+      "sha256": "11395e459e069b6df3301944b2baee5ff9fb8d537f34a8a58d927ec4f22f5468",
+      "size": 15552441
+    },
+    {
+      "id": "audio_mix",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/audio/mix.wav",
+      "sha256": "b2e1d2f98946d3171e53e0a1ef11123c7b15e5cc6c89d389cae6d1b7cc4a3765",
+      "size": 23846478
+    },
+    {
+      "id": "narration",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/audio/narration.wav",
+      "sha256": "75a96a85c736f6d950c615c5b897a040fd3fe61399c915b5cc814503e2472354",
+      "size": 23846478
+    },
+    {
+      "id": "subtitles_srt",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/audio/captions.srt",
+      "sha256": "a631695784117ad2da3251b66ef43c2c275c1cd411d88af733c36796ac9e1d8f",
+      "size": 2187
+    },
+    {
+      "id": "subtitles_vtt",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/audio/captions.vtt",
+      "sha256": "56bfdbd7d3510d177d6b5a6b23619704c98289616a9e913c4bac6696e2cbcf7b",
+      "size": 2195
+    },
+    {
+      "id": "quality_report",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/meta/quality-report.json",
+      "sha256": "6dca1d7f01f0ff9f140a29845f1e8d3c369c65708caf7af5d7521d9b93732111",
+      "size": 57632
+    },
+    {
+      "id": "research_brief",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/meta/research.json",
+      "sha256": "2c7eedaafdc58b164a80af94923ebaabc0ed83ea02e95858d1b509b816464975",
+      "size": 32267
+    },
+    {
+      "id": "script",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/meta/script.json",
+      "sha256": "4e26acd3074585943a2982ab9e518a0fce08ddb35b1749dd66e0bb8652eee58f",
+      "size": 14056
+    },
+    {
+      "id": "fact_check",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/meta/fact-check.json",
+      "sha256": "67156bb1faa096834ac1432a7ab28d20574a472bc72a9d22ed5c77c6ba0e3cd5",
+      "size": 9962
+    },
+    {
+      "id": "storyboard",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/meta/storyboard.json",
+      "sha256": "b62295d9ec20b4c27674ef199b47ea00154274662c246eea07fea741c8d57b61",
+      "size": 19294
+    },
+    {
+      "id": "preview_1",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_001.png",
+      "sha256": "3563f3247999185a4402238736afe27fc22a81970152332d8d472186b509553a",
+      "size": 1140742
+    },
+    {
+      "id": "preview_2",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_002.png",
+      "sha256": "2d4eafd3b48f36877511a625b7945002991c2a6982b9abcb0067d95481931ede",
+      "size": 962031
+    },
+    {
+      "id": "preview_3",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_003.png",
+      "sha256": "fc5e61043408603bd2695121408f14aa0917eab0364335cc6b9aec153a26536d",
+      "size": 972894
+    },
+    {
+      "id": "preview_4",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_004.png",
+      "sha256": "e264444cd77a27e616d2b186371114af2c5f03a7b77fb00ade76d5bc7882effa",
+      "size": 964671
+    },
+    {
+      "id": "preview_5",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_005.png",
+      "sha256": "43f274e7b84dbbf0eafa675a701a42b543991f8b99aa0d083044ce1023c78cb9",
+      "size": 956403
+    },
+    {
+      "id": "preview_6",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_006.png",
+      "sha256": "0fbf1230100e5bec4caaedb997a0c04ef92597df0138aab0abad4f3f425efdb4",
+      "size": 940163
+    },
+    {
+      "id": "cad_step",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/assets/cad/piston_rig.step",
+      "sha256": "7270dcf10da099e1b50d844326d32564de2a1984a4c8e46e5efb96a2abdd9053",
+      "size": 360250
+    },
+    {
+      "id": "cad_glb",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/assets/cad/piston_rig.glb",
+      "sha256": "a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "size": 574420
+    },
+    {
+      "id": "cad_report",
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/assets/cad/report.json",
+      "sha256": "35f023df53a8c4b8053093a07a80851d1aba69f98fa432610906938fac03d6e6",
+      "size": 3956
+    }
+  ],
+  "assets": [
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_piston_rig_v3",
+      "lineage": "asset_piston_rig",
+      "version": "1",
+      "asset_type": "cad_3d",
+      "subject": "Como funciona um motor a combustão",
+      "tags": [
+        "cad",
+        "3d",
+        "piston",
+        "mechanism"
+      ],
+      "units": "mm",
+      "scale": "1:1",
+      "software": "build123d",
+      "software_version": "0.15.0",
+      "parameters": {
+        "cad_spec_hash": "1675e3b6838760541f6c968ad987800841f9bd0cefdb6da84cdcebd3ed9bf1ac",
+        "worker_script_hash": "b5050dc794ce363ed5394f16e7cb4ecd258d98b58daa3a46fb6a2e1b821f95e0",
+        "dockerfile_hash": "ce6dfca6f04d75011bcef8187582b10433f9c1ab0a01f7b3ab695e64b8be4c7e"
+      },
+      "parameters_hash": "b0cf10ec9f20c40b256ac3a6465463379d45233965134c6419a4ac0e5faf1abf",
+      "source_method": "generated",
+      "source_project": "como-funciona-um-motor-a-combustao-20261228174650",
+      "reused_by_projects": [
+        "como-funciona-um-motor-a-combustao-20261228174650"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/cad/piston_rig.step",
+        "assets/cad/report.json"
+      ],
+      "render_files": [
+        "assets/cad/piston_rig.glb"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": "https://build123d.readthedocs.io/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "geometry_valid": true,
+        "step_valid": true,
+        "glb_valid": true,
+        "expected_components_present": true,
+        "units": "mm",
+        "animatable_components_separated": [
+          "crankshaft",
+          "connecting_rod",
+          "piston"
+        ],
+        "dimensions_checked": true,
+        "visual_review": "pending_preview"
+      },
+      "hash": "sha256:a0b80f7c85647e87472da62aeeba7bfdfdb0a1ab7b3d04821b25bd6600d75dc9",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-28T17:47:13.680Z",
+      "updated_at": "2026-12-28T17:47:13.680Z",
+      "library_path": "asset-library/asset_piston_rig_v3"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-28",
+      "title": "motores4t etapas",
+      "url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+      "author_or_org": "www.if.ufrgs.br",
+      "excerpt": "<table width=\"760\" height=\"86\"><tbody><tr><td height=\"39\" width=\"124\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/topicos.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/topicos3.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"124\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/indice.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/indice1.jpg\" height=\"33\" width=\"100\"></a></p></td><td height=\"39\" width=\"125\"><p align=\"center\"><a href=\"https://www.if.ufrgs.br/~dschulz/web/ajuda.htm\"><img src=\"https://www.if.ufrgs.br/~dschulz/web/arquivos/ajuda1.jpg\" height=\"33\" width=\"100\"></a></p></td></tr><tr><td height=\"39\" width=\"748\" colspan=\"6\"><font>\\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/maquinastermicas.htm\">M�quinas T�rmicas</a> \\ Combust�o interna \\ <a href=\"https://www.if.ufrgs.br/~dschulz/web/motores4t.htm\">Motores 4 Tempos</a> \\ Etapas de Funcionamento</font></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"><p align=\"center\"><b>4 TEMPOS: ETAPAS DE FUNCIONAMENTO</b></p></td></tr><tr><td height=\"41\" width=\"760\" colspan=\"6\"></td></tr></tbody></table> | Figura 1 4 Etapas de Funcionamento de um motor tipo Otto. Fonte: Wikipedia. Acesso Jun/09. | A o lado temos uma anima��o dos 4 ciclos de um motor quatro tempos em funcionamento. | | --- | --- | A s m�quinas � combust�o interna do tipo Otto e Diesel, inventadas no final do s�culo XIX, s�o compostas de no m�nimo um cilindro, contendo um �mbolo m�vel (pist�o) e diversas pe�as m�veis. A figura 2 � uma representa��o esquem�tica e simplificada das partes principais de uma m�quina Otto. Figura 2 Descri��o dos componentes internos de um motor. A seguir est� descrito detalhadamente o funcionamento de um motor tipo Otto para cada ciclo de funcionamento. Esse ciclo descreve como funcionam os motores mais comumente usados com os combust�veis de gasolina e �lcool. | A primeira etapa, tamb�m denominada de primeiro tempo, � denominada admiss�o. Nessa etapa a v�lvula de admiss�o permite a entrada, na c�mara de combust�o, de uma mistura de ar e combust�vel enquanto o pist�o se move de forma a aumentar o espa�o no interior da c�mara. | Figura 3 Admiss�o | | --- | --- | | Figura 4 Compress�o | A segunda etapa � a compress�o. Nesta o pist�o se move de forma a comprimir a mistura, fazendo seu volume diminuir. Aqui ocorre uma compress�o adiab�tica e em seguida a m�quina t�rmica recebe calor numa transforma��o isoc�rica. | | --- | --- | | A terceira etapa denomina-se explos�o. No t�rmino da compress�o um dispositivo el�trico gera uma centelha que ocasiona a explos�o da mistura ocasionando sua expans�o. | Figura 5 Compress�o | | --- | --- | | Figura 6 Exaust�o | A p�s isto ocorre ent�o o quarto tempo quando a v�lvula de sa�da abre e permite a exaust�o do g�s queimado na explos�o. A expans�o adiab�tica leva a m�quina ao pr�ximo estado, onde ela perde calor e retorna ao seu estado inicial, onde o ciclo se reinicia. | | --- | --- | N �o deixe de ver tamb�m a montagem, a descri��o dos elementos e o funcionamento em 3D de um motor DOHC 4 cilindros e 16 v�lvulas! N este outro endere�o, externo, � poss�vel ver o que acontece numa c�mara de combust�o de um motor. Clique e observe! E ste � um dos tipos de m�quina t�rmica. Voc� saberia dizer quais outros equipamentos utilizados no dia-a-dia pertencem �s m�quinas t�rmicas? Refer�ncias SEARS, F. W.,ZEMANSKY, M. W. F�sica. Bras�lia, v.2, Ed Universidade de Bras�lia, 1973. APRENDIZAGEM SIGNIFICATIVA DE TERMODIN�MICA NO ENSINO M�DIO ATRAV�S DO ESTUDO DE M�QUINAS T�RMICAS COMO TEMA MOTIVADOR Desenvolvido por Daniel Schulz - UFRGS - 2009 --- Full content is stored as responseId \"my7kkf9o88qe3k\". Use getsearchcontent({ responseId: \"my7kkf9o88qe3k\", urlIndex: 0, offset: 0 }) to retrieve it.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.if.ufrgs.br/~dschulz/web/motores4t_etapas.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-28",
+      "title": "funcionamento motor combustao",
+      "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
+      "author_or_org": "brasilescola.uol.com.br",
+      "excerpt": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos. Ele é chamado assim porque seu funcionamento se baseia exatamente em quatro estágios ou tempos diferentes. Veja cada um deles: 1º Estágio: nesse estágio, o pistão do motor move-se para baixo e puxa a mistura de combustível (vapor) e ar atmosférico através da válvula de entrada. 2º Estágio: depois que a câmara de combustão foi preenchida, a válvula de entrada da mistura de ar e vapor de combustível é fechada e o pistão sobe, comprimindo essa mistura. É muito importante que o combustível aguente bem essa compressão, não explodindo antes do 3º tempo. Se o combustível explodir prematuramente durante a compressão, diminuirá a potência do motor e produzirá um ruído conhecido como batida de pino (knocking). Gasolinas com maior índice de octanagem são melhores por causa disso: quanto maior o índice de octanagem, mais resistente a gasolina será à compressão sofrida e melhor será o desempenho do motor. É por isso também que se adicionam antidetonantes à gasolina, como o etanol. 3º Estágio: quando o pistão atinge o ponto máximo, a vela de ignição emite uma faísca elétrica que provoca a explosão, deslocando o pistão para baixo. A energia cinética dos gases em expansão é transmitida para o pistão, que movimenta o eixo do virabrequim, fazendo o carro se movimentar. Essa parte é muito importante, pois é nela que a energia química (proveniente da combustão) é transformada em energia mecânica (que vai mover o automóvel). Uma imagem da faísca produzida pela vela de ignição é mostrada a seguir: 4º Estágio: o pistão sobe novamente e a válvula de exaustão ou de saída é aberta, permitindo que os gases formados na combustão sejam liberados. Quando essa válvula se fecha, a válvula de entrada é aberta e o processo recomeça. Por Jennifer Fogaça Graduada em Química --- Full content is stored as responseId \"my7kkgb9gnt5my\". Use getsearchcontent({ responseId: \"my7kkgb9gnt5my\", urlIndex: 0, offset: 0 }) to retrieve it.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_003",
+      "accessed_at": "2026-12-28",
+      "title": "como funciona um motor de combustao interna",
+      "url": "https://www.blogiveco.com.br/como-funciona-um-motor-de-combustao-interna/",
+      "author_or_org": "www.blogiveco.com.br",
+      "excerpt": "A linha de motores da FPT dá energia para os brutos da IVECO. E hoje nós vamos explicar a você como funciona um motor de combustão interna. Uma dúvida geral – que até poderia ser considerada uma curiosidade – é saber como funciona um motor de combustão interna. O processo é bem simples e neste post vamos explicar todos os passos. A combustão nada mais é do que a reação química entre dois reagentes ou mais, gerando a liberação de energia. O motor de combustão convencional (também conhecido como motor de explosão) funciona em quatro processos distintos, ou seja, quatro tempos. São eles: entrada de combustível e ar, compressão desses dois elementos, explosão e escapes desses gases formados no processo. Admissão: uma das válvulas do cilindro é aberta para trazer ar e combustível e o pistão desce aspirando essa mistura. Compressão: a mistura dos dois elementos é comprimida. A válvula é fechada e o pistão sobe. Explosão: a válvula permanece fechada e a mistura comprimida na câmara de combustão recebe uma faísca. Graças à expansão dos gases, o pistão desloca-se para baixo. Escape: outra válvula ligada ao escapamento é aberta e o pistão sobe, empurrando para fora os gases queimados. Também conhecida como etapa de exaustão. Os motores costumam possuir quatro cilindros, cada um localizado nas fases descritas acima. Dessa forma, sempre haverá um cilindro diferente na fase da explosão, transferindo energia para o motor. Esta denominação de motor de combustão interna é referente a motores que utilizam os próprios gases gerados na combustão como “forma” de trabalho. Esses próprios gases gerados realizam as etapas de compressão, aumento de temperatura que ocasiona a queima dos gases, sua expansão e, finalmente, exaustão. Esse tipo de motor é popularmente conhecido como motor de explosão, porém sugere uma atividade que não ocorre. A explosão de fato não acontece, mas sim um aumento de pressão interna decorrente da alta temperatura/queima dos gases. Fonte: Blog da FPT Aprendeu sobre o motor de combustão interna? Tem outra dúvida? Deixe o seu comentário! 20/11/2017 --- Full content is stored as responseId \"my7kkkgfq02ppz\". Use getsearchcontent({ responseId: \"my7kkkgfq02ppz\", urlIndex: 0, offset: 0 }) to retrieve it.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.blogiveco.com.br/como-funciona-um-motor-de-combustao-interna/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_004",
+      "accessed_at": "2026-12-28",
+      "title": "funcionamento motor combustao interna",
+      "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+      "author_or_org": "mundoeducacao.uol.com.br",
+      "excerpt": "O combustível mais utilizado atualmente no mundo inteiro é a gasolina. O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos. Não pare agora... Tem mais depois da publicidade ;) Os termos “combustão” e “explosão” são usados no nome desse motor porque o seu princípio de funcionamento baseia-se no aproveitamento da energia liberada na reação de combustão de uma mistura de ar e combustível que ocorre dentro do cilindro do veículo. Esse motor também é chamado de “motor de quatro tempos” porque seu funcionamento ocorre em quatro estágios ou tempos diferentes. Conhecer como esses estágios do funcionamento do motor de combustão interna ocorrem ajuda-nos a compreender por que é importante usar gasolinas de qualidade com alto índice de octanagem. Antes, porém, veja quais são os nomes das principais partes do motor: .jpg \"Motor de combustão interna\") Partes de um motor de combustão interna Agora veja como funciona o motor de um carro e o que ocorre em cada tempo: 1º tempo: Admissão — No início, o pistão está em cima, isto é, no chamado ponto morto superior. Nesse primeiro estágio, a válvula de admissão abre e o pistão desce, sendo puxado pelo eixo virabrequim. Uma mistura de ar e vapor de gasolina entra pela válvula para ser “aspirada” para dentro da câmara de combustão, que está a baixa pressão. O pistão chega ao ponto morto inferior, e a válvula de admissão fecha, completando o primeiro tempo do motor. Não pare agora... Tem mais depois da publicidade ;) 2º tempo: Compressão — O pistão sobe e comprime a mistura de ar e vapor de gasolina. O tempo de compressão fecha quando o pistão sobe totalmente. 3º tempo: Explosão ou combustão — Para dar início à combustão da mistura combustível que está comprimida, solta-se uma descarga elétrica entre dois pontos da vela de ignição. Essa faísca da vela detona a mistura e empurra o pistão para baixo, fazendo com que ele atinja o ponto morto inferior. 4º tempo: Escape — A mistura de ar e combustível foi queimada, mas ficaram alguns resíduos dessa combustão que precisam ser retirados de dentro do motor. Isso é feito quando o pistão sobe, a válvula de escape abre, e os gases residuais são expulsos. Esquematicamente, temos: Esquema de funcionamento de um motor a explosão de quatro tempos Esse processo inicia-se novamente, e os quatro tempos ocorrem de modo sucessivo. Os pistões (carros de passeio costumam ter de quatro a seis pistões), que ficam subindo e descendo, movem um eixo de manivela, chamado virabrequim, que está ligado às rodas por motores, fazendo-as girar e, consequentemente, o carro andar. Uma analogia que pode ajudar no entendimento desse processo é pensar em como fazemos uma bicicleta movimentar-se. Fazemos com as pernas movimentos de sobe e desce, assim como os pistões do carro. As manivelas presas aos pedais da bicicleta estão conectadas à corrente, que se movimenta e faz as rodas girarem. Algo parecido ocorre no carro: o movimento de cima para baixo dos pistões gira o virabrequim, que leva a energia mecânica até o sistema de transmissão, que, por sua vez, distribui essa energia para as rodas. Isso nos mostra que energia química (da reação química de combustão) é transformada em energia mecânica, que, por sua vez, faz as rodas do carro movimentarem-se. A energia que faz o combustível explodir vem da bateria do automóvel. Essa corrente elétrica é amplificada pela bobina, e um distribuidor faz a sua divisão entre as velas em cada cilindro. Além disso, a combustão é uma reação exotérmica, liberando grande quantidade de calor. Assim, é preciso que o radiador use água para resfriar o motor e garantir que ele continue funcionando. Veja que, no 2º tempo, se a gasolina for de baixa qualidade, os seus componentes não aguentarão tamanha pressão e poderão estourar antes da hora, antes da faísca soltar da vela, que é o que acontece no próximo estágio. Isso resulta em um menor desempenho do motor, que começa a bater pino, pois a explosão ocorre de forma tumultuada. Para entender melhor como isso ocorre, leia o texto Índice de octanagem da gasolina. --- Full content is stored as responseId \"my7kklfohffuz7\". Use getsearchcontent({ responseId: \"my7kklfohffuz7\", urlIndex: 0, offset: 0 }) to retrieve it.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_005",
+      "accessed_at": "2026-12-28",
+      "title": "motor ciclos componentes funcionamento",
+      "url": "https://www.cursosprofec.com.br/material-de-estudo/nocoes-basicas-de-mecanica-automotiva/motor-ciclos-componentes-funcionamento",
+      "author_or_org": "www.cursosprofec.com.br",
+      "excerpt": "Energia química convertida em movimento O motor de combustão interna transforma parte da energia química do combustível em trabalho mecânico. No motor de ignição por centelha, uma mistura de ar e combustível é preparada e inflamada por uma vela. Em motores de ignição por compressão, o ar é comprimido até atingir temperatura suficiente para inflamar o combustível injetado. Os princípios de ambos ajudam a compreender o conjunto, mas os procedimentos e componentes não são intercambiáveis. A identificação correta da motorização deve preceder a consulta a especificações ou a qualquer desmontagem. No motor de quatro tempos, cada cilindro completa admissão, compressão, combustão e escape em duas voltas do virabrequim. Na admissão, a válvula correspondente permite a entrada de ar ou mistura, conforme o projeto. Na compressão, as válvulas ficam fechadas e o pistão sobe, elevando a pressão e a temperatura do conteúdo do cilindro. A combustão produz expansão e empurra o pistão para baixo. No escape, a válvula de saída abre e os gases são expelidos. A abertura e o fechamento efetivos das válvulas podem ocorrer antes ou depois dos pontos extremos do pistão; o comando busca favorecer enchimento e limpeza do cilindro em diferentes regimes. Bloco, pistões e virabrequim O bloco abriga cilindros, galerias e apoios do virabrequim. Conforme a construção, os cilindros podem ser usinados diretamente no bloco ou receber camisas. O pistão desliza no cilindro, transmite forças à biela e contém canais para anéis. Os anéis de compressão ajudam a limitar a passagem de gases da câmara para o cárter; o anel de controle de óleo regula a película lubrificante nas paredes. A folga entre componentes é indispensável à operação, mas seu valor depende de material, dimensão e temperatura. Folga excessiva pode provocar ruído, consumo de óleo ou perda de vedação; folga insuficiente pode causar atrito elevado e travamento quando o conjunto aquece. A biela conecta pistão e virabrequim. O movimento alternativo do pistão transforma-se em rotação no eixo, cuja geometria inclui moentes e contrapesos. O volante ou flexplate, conforme a transmissão, auxilia na uniformidade da rotação e conecta o motor ao conjunto de transmissão. Mancais e bronzinas formam superfícies de apoio; a película de óleo reduz contato direto. Ruídos de parte inferior podem sugerir folga, mas o som sozinho não identifica com segurança o componente. Pressão de óleo, condição do lubrificante, localização do ruído e inspeções específicas devem ser consideradas antes de condenar um motor. O cabeçote fecha os cilindros e abriga, conforme o projeto, válvulas, comandos, velas ou injetores. A junta do cabeçote veda passagens de óleo, líquido de arrefecimento e gases de combustão. Falha de vedação pode produzir sintomas distintos, como perda de fluido, contaminação entre circuitos, superaquecimento ou gases no sistema de arrefecimento. Emulsão clara sob a tampa de óleo, por si só, não confirma defeito: trajetos curtos em clima frio podem formar condensação. O diagnóstico requer verificar o conjunto e as condições de uso, sem extrapolar um indício isolado. Distribuição e sincronismo O virabrequim e o comando de válvulas precisam manter relação angular determinada. Correia, corrente ou engrenagens podem transmitir esse movimento. A correia tem intervalo e procedimento de substituição próprios; a corrente não é automaticamente livre de desgaste. Tensor, guias, polias e lubrificação influenciam a durabilidade. Se a sincronização se deslocar, o motor pode perder potência, apresentar dificuldade de partida ou não funcionar. Em motores nos quais pistões e válvulas podem ocupar a mesma região em momentos diferentes, a quebra ou montagem incorreta pode causar danos graves. Marcas de sincronismo não devem ser alinhadas por tentativa nem usadas sem confirmar o procedimento do motor específico. Antes de desmontar, verifique se há travas, ferramentas de posicionamento, sequência de remoção, torque e ângulo de aperto indicados pela documentação. Girar o motor manualmente após a montagem permite verificar interferências conforme o procedimento aplicável, mas não substitui as conferências de fase. Parafusos de uso único ou componentes que exijam substituição não devem ser reutilizados sem autorização técnica expressa do fabricante. Lubrificação e controle térmico O sistema de lubrificação armazena, movimenta, filtra e distribui óleo para reduzir atrito, remover calor e ajudar a limpar superfícies. A bomba aspira óleo pelo pescador e o envia sob pressão aos circuitos; o filtro retém contaminantes dentro de sua capacidade. A pressão no painel é um indicador geral, não uma medida completa da qualidade da lubrificação de cada componente. Nível baixo, óleo inadequado, filtro obstruído, folgas elevadas ou problema ",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.cursosprofec.com.br/material-de-estudo/nocoes-basicas-de-mecanica-automotiva/motor-ciclos-componentes-funcionamento",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_006",
+      "accessed_at": "2026-12-28",
+      "title": "Motor de combustão interna",
+      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases. A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura. No ano de 1860 que surgiu a ideia de construir uma máquina que utilizasse o benzeno como combustível se concretizando apenas em 1866, realizada pelo engenheiro e físico alemão Nicolaus Otto o qual determinou o ciclo teórico sob que trabalha o motor de explosão, conhecido como ciclo Otto.\nSão considerados motores de combustão interna aqueles que utilizam os próprios gases de combustão como fluido de trabalho, ou seja, são estes gases que realizam os processos de compressão, aumento de temperatura (queima), expansão e finalmente exaustão.\nEste tipo de motor distingue-se dos ciclos de combustão externa, nos quais os processos de combustão ocorrem externamente ao motor (motor a vácuo, Stirling, etc.). Neste caso, os gases de combustão transferem calor a um segundo fluído que funciona como fluído de trabalho, como ocorre nos ciclos Rankine. Os motores de combustão externa, teoricamente, seriam mais eficientes.\nMotores de combustão interna também são popularmente chamados motores de explosão. Esta denominação, apesar de frequente, não é tecnicamente correta. De fato, o que ocorre no interior das câmaras de combustão não é uma explosão de gases. O que impulsiona os pistões é o aumento da pressão interna da câmara, decorrente da combustão (queima controlada com frente de chama). O que se pode chamar explosão (queima descontrolada sem frente de chama definida) é uma detonação dos gases, que deve ser evitada nos motores de combustão interna, com o objetivo de proporcionar maior durabilidade dos mesmos e menores taxas de emissão de poluentes atmosféricos provenientes da dissociação de pinogênio nitrogênio.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_007",
+      "accessed_at": "2026-12-28",
+      "title": "Motor de combustão externa",
+      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro. Em teoria, motores de combustão externa seriam os motores mais eficientes já inventados.\nNestes, o fluido de trabalho que circula é aquecido fora do motor. O fluido de trabalho pode ser vapor de água (nas máquinas a vapor, usinas termoelétricas e nucleares) ou gases nobres e mesmo o ar (no motor Stirling). De uma forma ou de outra, tais motores funcionam no princípio da máquina térmica, e diferem na maneira de fornecer calor para o fluido de trabalho. O fluido de trabalho pode ser de qualquer composição e o sistema pode ser monofásico (apenas líquido ou apenas gás) ou bifásico (líquido/gás ao memmo tempo). As substâncias são escolhidas é por sua condutividade térmica e baixa agressividade química. Apesar da alta eficiência das turbinas a vapor de mercúrio, seu uso no setor de energia é limitado devido à alta toxicidade deste elemento.\nOs motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor). No campo do transporte, seu uso no século XX diminuiu significativamente: os carros a vapor desapareceram das ruas e as locomotivas a vapor remanescentes são usadas principalmente em ferrovias de países do terceiro mundo.\nTendo sido historicamente os primeiros motores térmicos para transporte e indústria, os motores de combustão externa possibilitaram a revolução industrial. Apareceram em grandes quantidades nas locomotivas e navios a vapor do século XIX mudando completamente o transporte mundial. A produção de carvão mineral para abastecê-los com combustível aumentou o volume de operações de mineração.\nUma vez que dois terços da eletricidade no mundo é gerada em usinas termoelétricas principalmente com a ajuda de turbinas a vapor, e a produção de calor nas usinas nucleares também é realizada com sua ajuda, os motores de combustão externa permanecem os primeiros em termos de capacidade instalada na energia mundial um longo tempo.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_008",
+      "accessed_at": "2026-12-28",
+      "title": "Motor a diesel",
+      "url": "https://pt.wikipedia.org/wiki/Motor_a_diesel",
+      "author_or_org": "Wikipédia",
+      "excerpt": "O motor diesel (e não motor a diesel) é um dispositivo mecânico de combustão interna, no qual a ignição do combustível é gerada pela elevação da temperatura do ar no cilindro, devido à compressão mecânica; por isso é chamado de motor de ignição por compressão. Isso contrasta com os motores que usam vela de ignição da mistura ar-combustível, como os motores a gasolina, etanol ou gás.\nFoi batizado em homenagem a Rudolf Diesel.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_a_diesel",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_009",
+      "accessed_at": "2026-12-28",
+      "title": "Motor Wankel",
+      "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Motor Wankel - é um motor rotativo de combustão interna, inventado por Felix Wankel, que utiliza rotores com formato semelhante ao de um triângulo em vez dos pistões dos motores alternativos convencionais.\nWankel concebeu seu motor rotativo por volta de 1924 e obteve sua primeira carta patente em 1933. Durante a década de 1940, dedicou-se a melhorar o seu projeto. Ainda nas décadas de 1950 e 1960, houve um esforço considerável no desenvolvimento de motores rotativos. Eram particularmente interessantes por funcionar de um modo suave e silencioso, devido à simplicidade de seu mecanismo, e também pelo número reduzido de peças, comparado com os motores alternativos a pistão.\nDiferentemente dos motores com cilindro e pistão, o motor Wankel não utiliza o princípio da biela e manivela. Ele não produz nenhum movimento alternativo, por isso tem um funcionamento mais suave, com menos atrito, menos vibração e mais silencioso. O conjunto inclui também um número reduzido de peças. Estas vantagens o tornam uma atraente solução técnica que encontra uma vasta gama de aplicações em todas as áreas de transportes (carros, motocicletas e aeronaves). As maiores dificuldades em sua aplicação em larga escala são a vedação interna entre as câmaras, baixa durabilidade e alto consumo de combustível, porém vem sendo aprimorado devido aos recursos do controle eletrônico e novas tecnologias de fabricação. Em 2009, no setor automobilístico, a Mazda era o único fabricante que ainda incorporava esses motores em seus veículos.\nEm 22 de junho de 2012, a Mazda fabricou seu último motor Wankel tradicional como tracionador de um veículo; assim, o motor parou de ser fabricado, já que a Mazda era a única fabricante que o usava.\nApós a interrupção da produção em larga escala no setor automotivo convencional, o motor Wankel continuou a ser estudado e utilizado em aplicações específicas. A partir da década de 2020, a Mazda anunciou o retorno do motor Wankel em configurações híbridas, atuando como gerador auxiliar (range extender) em veículos elétricos. \nEm janeiro de 2023 a Mazda anunciou no Salão do Automóvel de Bruxelas o SUV compacto MX-30 R-EV, veículo híbrido plug-in (PHEV ou VEHP). Com um tanque de 50l de combustível do qual alimenta o motor rotativo, funcionando em faixas controladas como gerador, dispensando um grande volume de baterias para alcançar uma autonomia combinada de 680 km para o carro. O veículo porém foi descontinuado em 2026 globalmente.\nA Mazda segue com projetos de pesquisa para a implantação dos motores rotativos como geradores em carros híbridos urbanos e protótipos.\nAlém do setor automotivo, motores rotativos seguem sendo empregados em aplicações como geradores estacionários, veículos aéreos não tripulados e projetos experimentais, devido à sua elevada relação potência-peso e funcionamento contínuo.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_010",
+      "accessed_at": "2026-12-28",
+      "title": "Motor",
+      "url": "https://pt.wikipedia.org/wiki/Motor",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Um motor é um dispositivo que converte outras formas de energia em energia mecânica.  Ele pode funcionar com diferentes tipos de energia, como elétrica, térmica, química ou hidráulica,  é utilizado em uma ampla gama de aplicações, desde veículos e máquinas industriais até eletrodomésticos.\nDesde os primórdios, a humanidade utiliza fontes motoras para realizar trabalho. Os primeiros motores utilizavam força humana, tração animal, correntes de água, vento ou vapor.\n\n",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "O motor que normalmente equipa os automóveis é o motor de explosão ou de combustão de quatro tempos.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "funcionamento motor combustao",
+          "url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
+          "author_or_org": "brasilescola.uol.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://brasilescola.uol.com.br/quimica/funcionamento-motor-combustao.htm",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Energia química convertida em movimento O motor de combustão interna transforma parte da energia química do combustível em trabalho mecânico.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "motor ciclos componentes funcionamento",
+          "url": "https://www.cursosprofec.com.br/material-de-estudo/nocoes-basicas-de-mecanica-automotiva/motor-ciclos-componentes-funcionamento",
+          "author_or_org": "www.cursosprofec.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.cursosprofec.com.br/material-de-estudo/nocoes-basicas-de-mecanica-automotiva/motor-ciclos-componentes-funcionamento",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Motor de combustão externa é o motor onde a queima do combustível ocorre fora do cilindro.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_007",
+          "title": "Motor de combustão externa",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "E hoje nós vamos explicar a você como funciona um motor de combustão interna.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "como funciona um motor de combustao interna",
+          "url": "https://www.blogiveco.com.br/como-funciona-um-motor-de-combustao-interna/",
+          "author_or_org": "www.blogiveco.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.blogiveco.com.br/como-funciona-um-motor-de-combustao-interna/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "Conhecer como esses estágios do funcionamento do motor de combustão interna ocorrem ajuda-nos a compreender por que é importante usar gasolinas de qualidade com alto índice de octanagem.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "funcionamento motor combustao interna",
+          "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+          "author_or_org": "mundoeducacao.uol.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "Uma dúvida geral – que até poderia ser considerada uma curiosidade – é saber como funciona um motor de combustão interna.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "como funciona um motor de combustao interna",
+          "url": "https://www.blogiveco.com.br/como-funciona-um-motor-de-combustao-interna/",
+          "author_or_org": "www.blogiveco.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.blogiveco.com.br/como-funciona-um-motor-de-combustao-interna/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "Os motores de combustão externa têm a mais ampla aplicação na geração de eletricidade (usinas térmicas e nucleares são equipadas com turbinas a vapor).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_007",
+          "title": "Motor de combustão externa",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_externa",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "O motor que normalmente equipa os automóveis movidos a gasolina é o motor de combustão interna, também chamado de motor de explosão interna ou motor a explosão de quatro tempos.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "funcionamento motor combustao interna",
+          "url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+          "author_or_org": "mundoeducacao.uol.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://mundoeducacao.uol.com.br/quimica/funcionamento-motor-combustao-interna.htm",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "Motores de combustão interna também são popularmente chamados motores de explosão.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Motor de combustão interna",
+          "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "Motor Wankel - é um motor rotativo de combustão interna, inventado por Felix Wankel, que utiliza rotores com formato semelhante ao de um triângulo em vez dos pistões dos motores alternativos convencionais.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_009",
+          "title": "Motor Wankel",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "fact_check": {
+    "total": 11,
+    "supported": 11,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "narration": {
+    "schema_version": "1.0",
+    "provider": "boson-higgs-tts",
+    "engine": "higgs-tts-3.1",
+    "voice": "persona:masculina",
+    "voice_label": "Masculina (pt-BR nativo)",
+    "persona": "masculina",
+    "reference_source": "persona:masculina",
+    "prosody": "pitch_low",
+    "tempo": 1.22,
+    "language": "por",
+    "model": "higgs-tts-3.1",
+    "parameters": {
+      "speed_wpm": null
+    },
+    "fallback_reason": null,
+    "total_chars": 1645,
+    "total_sentences": 14,
+    "total_duration_seconds": 116.817,
+    "estimated_cost": 0.02303,
+    "cost_currency": "USD",
+    "usage": {
+      "requests": 14,
+      "input_chars": 1645,
+      "audio_bytes": 5608312
+    },
+    "createdAt": "2026-12-28T17:47:34.708Z"
+  },
+  "audio": {
+    "schema_version": "1.0",
+    "provider": "boson-higgs-tts",
+    "voice": "persona:masculina",
+    "model": "higgs-tts-3.1",
+    "ducking": true,
+    "music": {
+      "source": "generated",
+      "license": "generated",
+      "commercial_use_allowed": true
+    },
+    "narration_wav": "videos/como-funciona-um-motor-a-combustao-20261228174650/audio/narration.wav",
+    "music_wav": "videos/como-funciona-um-motor-a-combustao-20261228174650/audio/music.wav",
+    "mix_wav": "videos/como-funciona-um-motor-a-combustao-20261228174650/audio/mix.wav",
+    "stats": {
+      "duration_seconds": 124.2,
+      "mean_volume_db": -18.1,
+      "max_volume_db": -1.5,
+      "peak_level_db": -1.499683,
+      "flat_factor": 0
+    },
+    "narration_stats": {
+      "duration_seconds": 124.2,
+      "mean_volume_db": -28.5,
+      "max_volume_db": -6,
+      "peak_level_db": -6.038378,
+      "flat_factor": 0
+    },
+    "target_seconds": 124.2,
+    "createdAt": "2026-12-28T17:47:49.136Z"
+  },
+  "subtitles": {
+    "srt": "audio/captions.srt",
+    "vtt": "audio/captions.vtt",
+    "count": 14
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "duration_frames": 188,
+      "visual_strategy": "motion_graphics",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "assets": []
+    },
+    {
+      "scene_id": "scene_002",
+      "title": "O princípio",
+      "duration_frames": 737,
+      "visual_strategy": "cad_3d",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "assets": [
+        "asset_piston_rig"
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "title": "Como as partes trabalham",
+      "duration_frames": 600,
+      "visual_strategy": "cad_3d",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "assets": [
+        "asset_piston_rig"
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "title": "Componentes e controle",
+      "duration_frames": 885,
+      "visual_strategy": "cad_3d",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "assets": [
+        "asset_piston_rig"
+      ]
+    },
+    {
+      "scene_id": "scene_005",
+      "title": "Aplicações e detalhes",
+      "duration_frames": 982,
+      "visual_strategy": "cad_3d",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "assets": [
+        "asset_piston_rig"
+      ]
+    },
+    {
+      "scene_id": "scene_006",
+      "title": "Resumo",
+      "duration_frames": 334,
+      "visual_strategy": "motion_graphics",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "assets": []
+    }
+  ],
+  "quality": {
+    "score": 100,
+    "passed": true,
+    "failures": [],
+    "report": "videos/como-funciona-um-motor-a-combustao-20261228174650/meta/quality-report.json"
+  },
+  "costs": {
+    "schema_version": "1.0",
+    "currency": "BRL",
+    "budget_limit": null,
+    "total": 0.02303,
+    "by_currency": {
+      "USD": 0.02303
+    },
+    "by_category": {
+      "tts_narration": 0.02303
+    },
+    "entries": [
+      {
+        "at": "2026-12-28T17:47:34.709Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 1645,
+        "unit": "chars",
+        "cost": 0.02303,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 14
+        }
+      }
+    ]
+  },
+  "metrics": {
+    "schema_version": "1.0",
+    "tasks": {
+      "research_project": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 12640,
+        "last_ms": 12640,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "draft_script": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 19,
+        "last_ms": 19,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "fact_check_script": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 3,
+        "last_ms": 3,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "create_storyboard": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 3,
+        "last_ms": 3,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "plan_scene_assets": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 15,
+        "last_ms": 15,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "produce_scene_assets": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 4426,
+        "last_ms": 4426,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "tts_narration": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 20989,
+        "last_ms": 20989,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "align_timeline": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 5,
+        "last_ms": 5,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "assemble_audio": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 14385,
+        "last_ms": 14385,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "prepare_remotion_assets": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 55,
+        "last_ms": 55,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "render_scene_previews": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 42400,
+        "last_ms": 42400,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "render_video": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 399008,
+        "last_ms": 399008,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "run_quality_checks": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 29415,
+        "last_ms": 29415,
+        "last_status": "completed",
+        "last_attempt": 1
+      },
+      "package_delivery": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 0,
+        "last_ms": 0,
+        "last_status": "started"
+      }
+    },
+    "retries": 0,
+    "task_runs": 14,
+    "task_failures": 0,
+    "task_skips": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "updated_at": "2026-12-28T17:55:40.993Z",
+    "render_ms": 398879,
+    "render_ms_per_frame": 107.05
+  },
+  "environment": {
+    "schema_version": "1.0",
+    "platform": "linux",
+    "versions": {
+      "node": "v26.15.1",
+      "npm": "11.21.3",
+      "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+      "chrome": "Google Chrome 159.0.8154.112",
+      "podman": "podman version 6.2.1",
+      "remotion": "4.0.552",
+      "three": "0.188.0",
+      "build123d": "0.15.0",
+      "python_cad_worker": "3.12 (python:3.12-slim)",
+      "pi_durable": "1.12.0",
+      "durable_backend": "Pi Durable (SQLite mirror) + JSON checkpoint",
+      "tts_provider": "boson-higgs-tts",
+      "boson_model": "higgs-tts-3.1",
+      "boson_voice": "persona:masculina (pt-BR nativo)",
+      "boson_prosody": "pitch_low"
+    },
+    "anatomy_skill": {
+      "path": ".pi/skills/anatomy",
+      "license": "MIT",
+      "source": "https://github.com/wheresryan22/anatomy",
+      "kit_hash": "191412b65d6d96008eec511b028deeeabe57a39d2a32a45884852634cb8dbd2d"
+    },
+    "limitations": [
+      "Narração usa Boson AI Higgs TTS (ou espeak-ng como fallback offline); faixas de música são sintéticas determinísticas.",
+      "Pesquisa usa agente web via pi-web-access MCP (Exa/degoog/DuckDuckGo conforme disponível) + múltiplas páginas da Wikipédia + busca de candidatos 3D no Sketchfab; allowlist permanece para fontes configuradas; pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
+      "Pesquisa/fact-check por LLM é opcional; o verificador padrão é determinístico por sobreposição com as fontes.",
+      "Render local (Chromium/Remotion + FFmpeg); filas distribuídas e render em cluster ficam fora do MVP local."
+    ]
+  },
+  "timeline": {
+    "total_frames": 3726,
+    "total_seconds": 124.2,
+    "scene_timings": [
+      {
+        "scene_id": "scene_001",
+        "start_frame": 0,
+        "end_frame": 188,
+        "start_seconds": 0,
+        "end_seconds": 6.2667,
+        "duration_frames": 188,
+        "duration_seconds": 6.2667
+      },
+      {
+        "scene_id": "scene_002",
+        "start_frame": 188,
+        "end_frame": 925,
+        "start_seconds": 6.2667,
+        "end_seconds": 30.8333,
+        "duration_frames": 737,
+        "duration_seconds": 24.5667
+      },
+      {
+        "scene_id": "scene_003",
+        "start_frame": 925,
+        "end_frame": 1525,
+        "start_seconds": 30.8333,
+        "end_seconds": 50.8333,
+        "duration_frames": 600,
+        "duration_seconds": 20
+      },
+      {
+        "scene_id": "scene_004",
+        "start_frame": 1525,
+        "end_frame": 2410,
+        "start_seconds": 50.8333,
+        "end_seconds": 80.3333,
+        "duration_frames": 885,
+        "duration_seconds": 29.5
+      },
+      {
+        "scene_id": "scene_005",
+        "start_frame": 2410,
+        "end_frame": 3392,
+        "start_seconds": 80.3333,
+        "end_seconds": 113.0667,
+        "duration_frames": 982,
+        "duration_seconds": 32.7333
+      },
+      {
+        "scene_id": "scene_006",
+        "start_frame": 3392,
+        "end_frame": 3726,
+        "start_seconds": 113.0667,
+        "end_seconds": 124.2,
+        "duration_frames": 334,
+        "duration_seconds": 11.1333
+      }
+    ]
+  }
+}

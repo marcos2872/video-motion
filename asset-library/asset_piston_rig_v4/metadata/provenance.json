@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_piston_rig_v4",
+  "source_project": "como-funciona-a-injecao-eletronica-20261228215853",
+  "provenance": {
+    "cad_id": "como-funciona-a-injecao-eletronica-20261228215853_cad_piston_rig_v1",
+    "tool": {
+      "library": "build123d",
+      "version": "0.15.0",
+      "kernel": "OpenCascade"
+    },
+    "runtime": "build123d nativo (venv .venv)",
+    "parameters": {
+      "crank_radius_mm": 40,
+      "rod_length_mm": 140,
+      "bore_diameter_mm": 44,
+      "piston_length_mm": 44,
+      "mechanism_plane_z_mm": 60
+    },
+    "created_at": "2026-12-28T22:36:07+00:00"
+  },
+  "parameters": {
+    "cad_spec_hash": "3e439b2f11f47e676b63871c5321e6b25bcfcb5ac442d5025f9a6aa897813eab",
+    "worker_script_hash": "619b26220e2b890d0a4647c5ccadf4367704666ae6527804ec94d29d5d79da6e",
+    "runner_hash": "f43fbdd37c4606e84558924aa8ff31dd67500d2beefa0c616ecfd0b4086f9181",
+    "requirements_hash": "5e4638950c98ad7856423b8d496a54f3d90057833f133340fca5ccde8bdf8bba"
+  },
+  "parameters_hash": "3c5920fbc714542642e663026bea56fe97bdfbbdb11b75b0e4818b972f67df59",
+  "software": "build123d",
+  "software_version": "0.15.0",
+  "created_at": "2026-12-28T22:36:08.246Z"
+}

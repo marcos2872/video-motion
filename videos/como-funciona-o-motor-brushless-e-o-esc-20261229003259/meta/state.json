@@ -1,0 +1,1016 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+  "current_state": "COMPLETED",
+  "tasks": {
+    "research_project": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:research_project",
+      "task_name": "research_project",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:research_project:13f81c43a900b118",
+      "input_hash": "13f81c43a900b1185f5016c015f26545e8876deed6466a63895533ac5ab8a377",
+      "status": "completed",
+      "attempts": 3,
+      "started_at": "2026-12-29T00:43:13.309Z",
+      "finished_at": "2026-12-29T00:43:21.216Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/research.json",
+          "sha256": "741eab06d0e13846c05ab21dac4ed2e8f13c842e272a8100bc7436667cde7bef",
+          "size": 35412
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/sources/src_001.txt",
+          "sha256": "fc198e9299dffb62856cccf9315ddb6efa713f018de809063a1b0f4ca4813428",
+          "size": 5028
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/sources/src_002.txt",
+          "sha256": "2ccd18577744021a158de818f2edbf22ee947f294ba7fda455164a6be4610461",
+          "size": 5038
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/sources/src_003.txt",
+          "sha256": "1353ac8fd3b96477a2691741bd80561b5600233a68a6883cf14aef765d7719cb",
+          "size": 4018
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/sources/src_004.txt",
+          "sha256": "48464df337058df42a9a257e9e2b958fbcec4aa63b85e733d166c3ef0b19d658",
+          "size": 4993
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/sources/src_005.txt",
+          "sha256": "ae494c58cb0793cdd3995b0db7f330b85a91c0f3d7da6a8f610f564c02ec8aeb",
+          "size": 5050
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/sources/src_006.txt",
+          "sha256": "9adc817f48ad7b96b6f4e6743d5458bfe131a60a1c223f30f7e42e3f9610f67a",
+          "size": 5072
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/sources/model_candidates.json",
+          "sha256": "4294a1bb333ef337be0ff16146e97126efe22a4191dfa78105db036901504ae9",
+          "size": 2691
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:33:12.609Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:33:20.737Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-29T00:37:52.574Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:37:57.926Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-29T00:43:13.309Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:43:21.216Z"
+        }
+      ],
+      "duration_ms": 7901,
+      "cost": 0
+    },
+    "draft_script": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:draft_script",
+      "task_name": "draft_script",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:draft_script:70707bd86afc55d2",
+      "input_hash": "70707bd86afc55d2dad63216baec060977fbd0d9fdfe92f17822d47f53ccb274",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-29T00:43:21.256Z",
+      "finished_at": "2026-12-29T00:43:21.272Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/script.json",
+          "sha256": "e3bc25e46e2de3da4ea65af72bf75f293a4e53875f78c8a3cedb4c61ce250a11",
+          "size": 28537
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:37:57.955Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:37:57.973Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-29T00:43:21.256Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:43:21.272Z"
+        }
+      ],
+      "duration_ms": 15,
+      "cost": 0
+    },
+    "fact_check_script": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:fact_check_script",
+      "task_name": "fact_check_script",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:fact_check_script:a3e2fc82fa67492a",
+      "input_hash": "a3e2fc82fa67492ad8ab7d3d82fc5660882a33122fa8703cdc5c57194909a49a",
+      "status": "completed",
+      "attempts": 3,
+      "started_at": "2026-12-29T00:46:16.260Z",
+      "finished_at": "2026-12-29T00:46:16.274Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/fact-check.json",
+          "sha256": "cdb593d0dd3b948321d137df638035dc4a47be8d1a3bb83f9e31ce787507495c",
+          "size": 23116
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:41:21.390Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:41:21.402Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-29T00:43:21.295Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:43:21.301Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-29T00:46:16.260Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:46:16.274Z"
+        }
+      ],
+      "duration_ms": 11,
+      "cost": 0
+    },
+    "design_beats": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:design_beats",
+      "task_name": "design_beats",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:design_beats:40cfec984c065bd6",
+      "input_hash": "40cfec984c065bd60f95551c90b7dc1123f20c06912c8138450dec189ff77b3d",
+      "status": "completed",
+      "attempts": 3,
+      "started_at": "2026-12-29T00:46:19.647Z",
+      "finished_at": "2026-12-29T00:46:19.652Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/beats.json",
+          "sha256": "d3256d342e118a70eaef5c5fe75d0b1726bd63b25e6ee4cee1e9aa5cf26890d8",
+          "size": 15827
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:42:40.336Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:42:40.340Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-29T00:43:21.329Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:43:21.335Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-29T00:46:19.647Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:46:19.652Z"
+        }
+      ],
+      "duration_ms": 3,
+      "cost": 0
+    },
+    "create_storyboard": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:create_storyboard",
+      "task_name": "create_storyboard",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:create_storyboard:f0a26ad977ea58d6",
+      "input_hash": "f0a26ad977ea58d699d6619c3546f9fcb32f75021b94f7077e5d9c5d5f799ec1",
+      "status": "completed",
+      "attempts": 3,
+      "started_at": "2026-12-29T00:46:19.677Z",
+      "finished_at": "2026-12-29T00:46:19.687Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/storyboard.json",
+          "sha256": "f8183376082317959aa39bb99e191a384183cbc517964acaf4acd4250e0001f9",
+          "size": 40814
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:42:40.361Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:42:40.367Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-29T00:43:21.356Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:43:21.362Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-29T00:46:19.677Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:46:19.687Z"
+        }
+      ],
+      "duration_ms": 8,
+      "cost": 0
+    },
+    "plan_scene_assets": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:plan_scene_assets",
+      "task_name": "plan_scene_assets",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:plan_scene_assets:e044716f30b237fa",
+      "input_hash": "e044716f30b237faa7e9756bb77fd22d0bd83c10413eb660988147c0e7fdc5fb",
+      "status": "completed",
+      "attempts": 3,
+      "started_at": "2026-12-29T00:46:19.709Z",
+      "finished_at": "2026-12-29T00:46:19.712Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/asset-plan.json",
+          "sha256": "7d16cdb2cb60f13c6da2d681ab2351f38295e27629c45dce1d190efffbd340c6",
+          "size": 6567
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:42:40.401Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:42:40.405Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-29T00:43:21.382Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:43:21.386Z"
+        },
+        {
+          "event": "started",
+          "attempt": 3,
+          "at": "2026-12-29T00:46:19.709Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:46:19.712Z"
+        }
+      ],
+      "duration_ms": 2,
+      "cost": 0
+    },
+    "produce_scene_assets": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:produce_scene_assets",
+      "task_name": "produce_scene_assets",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:produce_scene_assets:4b8bebbe7f3f570e",
+      "input_hash": "4b8bebbe7f3f570e80d235812732ba935897125a345237b1de59ed616a782852",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-29T00:54:36.688Z",
+      "finished_at": "2026-12-29T00:54:36.706Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/assets/cad/piston_rig.step",
+          "sha256": "4f3a51a49271cf4ed2cc7f22e60edc995534ca29c0a28cf36ba51c9f3375a46b",
+          "size": 398615
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/assets/cad/piston_rig.glb",
+          "sha256": "14f34e507422d9f58504e9bdcbf972886a87b3a557cf162c3b6efa8a9b53dee3",
+          "size": 189480
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/assets/cad/report.json",
+          "sha256": "78d586e61485ff7bc448057af6a21d02e23354832556beef24e82e2e2cfc6380",
+          "size": 3729
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/asset_brushless_rig.json",
+          "sha256": "88960b3981f55bda36a57639699a9524cc13f1ccc5ffee8532b69ca1cf823779",
+          "size": 1980
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/provenance_cad.json",
+          "sha256": "42c9268565759d9b98eef2c45c4efea079a0df62aa5a38a087eb6f4e24c7dee1",
+          "size": 1284
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:46:28.428Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:46:36.038Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-29T00:54:36.688Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:54:36.706Z"
+        }
+      ],
+      "duration_ms": 12,
+      "cost": 0
+    },
+    "tts_narration": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:tts_narration",
+      "task_name": "tts_narration",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:tts_narration:63aebaaffdcf5397",
+      "input_hash": "63aebaaffdcf5397ae13a4d3837ea05c1a5ffe6b0500d124ea04f47563079418",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T00:55:40.232Z",
+      "finished_at": "2026-12-29T00:56:22.796Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/timings.json",
+          "sha256": "d3e0c2cc3e48862f6f52ced90e657297d1576f476510e954feac2a3469e54d20",
+          "size": 9186
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/narration.json",
+          "sha256": "afc181a8fb780d2b279b8c4832a85389487d1fd6670526ef26813faabdbbb18b",
+          "size": 688
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_001_s01.wav",
+          "sha256": "e1717039b6ed8399ee5cfb187ef5184f7042469564542d8eb0414d2baef62460",
+          "size": 148470
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_001_s02.wav",
+          "sha256": "5fa4358098c93f78a32bfab5eaf3cd32769a2b00f3b1fa6e8ec11262bc3a3ce4",
+          "size": 104034
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_001_s03.wav",
+          "sha256": "27ad4e2e26e01e3525ed128fdbcec403cadf324fd714de93ee88d33b97e01264",
+          "size": 133986
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_002_s01.wav",
+          "sha256": "ed926fb240eb82b9e913fc78d16f29934d85636816074b354c20cbe6ca766a4c",
+          "size": 363590
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_002_s02.wav",
+          "sha256": "a2c5fc95166acfe7bbce9af3f061e048632cb044738ecfc4665b9afa16ad3a04",
+          "size": 138774
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_002_s03.wav",
+          "sha256": "672fa0d7b6f497272828be93df575d7c2e27b6e3288208507439e06386043ea8",
+          "size": 326110
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_003_s01.wav",
+          "sha256": "d77fd4e3052ad7f81ac4cca66b195ba226359b7009ec16a8ccf987e645132780",
+          "size": 337428
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_003_s02.wav",
+          "sha256": "77640f3ec967beb41b69b9b4362028128abe66f62099c8da12ab9228b8f61843",
+          "size": 178104
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_003_s03.wav",
+          "sha256": "b70ff832bc34d93840f8f9c522888db2d62cfb6ee79e4c7c131b8c9c33a972a3",
+          "size": 309076
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_004_s01.wav",
+          "sha256": "902524fab8973517bedeef89ad5de1b68a9bd15b8b2945e39229ec9f9824981f",
+          "size": 260174
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_004_s02.wav",
+          "sha256": "83b638635bb752d4b24559090da88afd96112e868e0a8dc04fe98686c9e79d58",
+          "size": 365364
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_004_s03.wav",
+          "sha256": "a48bb4fa2c5fae4c3329462290344619be472d9915046814202602481c533492",
+          "size": 170192
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_005_s01.wav",
+          "sha256": "2ad338b47e533adfbd91008f83efe4d36efde1a51c99f1fe30c53d430f970bae",
+          "size": 315200
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_005_s02.wav",
+          "sha256": "258e39f71fad7c6d135321ed8b2fb8332ecb36d94567211c8275cb402655889b",
+          "size": 477410
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_006_s01.wav",
+          "sha256": "9bb8adb9b82173252ad1a851ac13598abf5d0486dc1d7c9e89ff596ab4594c2e",
+          "size": 194234
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_006_s02.wav",
+          "sha256": "1750cea464563b46eb6551e68c15271d56755a6f8569430a1872ab5ed231ba64",
+          "size": 274456
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_006_s03.wav",
+          "sha256": "a31b91c003eeb06726f06092e3331a01ff7b22b67e52ad3eafe09b1269e1584c",
+          "size": 79196
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_006_s04.wav",
+          "sha256": "d8a419ea337c2e9f4a974da82b8612c9ce38fc9d331d00f59fabe7c4173bd4d9",
+          "size": 378210
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_007_s01.wav",
+          "sha256": "e761efbc5d27d5331c60e159c0f24f4be4f0591a58f60e42b0a186da9a1725da",
+          "size": 475572
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_007_s02.wav",
+          "sha256": "114d7bffb6a1b301c4d7bdd535a8e0e273e93ef155f9fab0895d9e05d81bb081",
+          "size": 357378
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_008_s01.wav",
+          "sha256": "749c16214879bf0f9606d0dbbadd01dc0fd8a8ed4a85cc0f251acf7b7c4bd814",
+          "size": 379632
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_008_s02.wav",
+          "sha256": "064571f358c4341d22e78bc4566bc661d71b2101bab63d5ab82493a07311375e",
+          "size": 313842
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sentences/sec_008_s03.wav",
+          "sha256": "5d39198a760055ba1a17fcd89ead645565f0734a748e4c6c7c4ecf666502db87",
+          "size": 140366
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:55:40.232Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:56:22.796Z"
+        }
+      ],
+      "duration_ms": 42537,
+      "cost": 0
+    },
+    "align_timeline": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:align_timeline",
+      "task_name": "align_timeline",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:align_timeline:debecc09fdbcbbfe",
+      "input_hash": "debecc09fdbcbbfe384b434022ca67dacd94836c937410f40dd8687c9e5133ea",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T00:56:22.832Z",
+      "finished_at": "2026-12-29T00:56:22.843Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/project.json",
+          "sha256": "b47e8be6960e9713421cd96fc129016adac530a35da1d9c54483c39cd20e15ad",
+          "size": 68460
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/timeline.json",
+          "sha256": "bb160f636cead9f6fbc142f42e9c2a560764ccaa5f8cb8b1d1ce6d4b0cef848b",
+          "size": 45493
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/captions.srt",
+          "sha256": "45fe54b6484a7c9cef6ebe7239035cb6120f9f8b59a91303ef3bfa4b5aff50b0",
+          "size": 2378
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/captions.vtt",
+          "sha256": "9994fd4c788cd5f82dc88c596fe3832ca8f66edbfbd6d96b01870a5c131aa9fd",
+          "size": 2386
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/captions.json",
+          "sha256": "2a10c19eb54899d275238e2983604f02f7217dc2df03afc2ac8e7821b9515428",
+          "size": 36658
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:56:22.832Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:56:22.843Z"
+        }
+      ],
+      "duration_ms": 9,
+      "cost": 0
+    },
+    "assemble_audio": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:assemble_audio",
+      "task_name": "assemble_audio",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:assemble_audio:3a741145d1f3b081",
+      "input_hash": "3a741145d1f3b0816b0891906eabdb2f9e3591e6107e71e05ff2e8345fcf5220",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T00:56:22.867Z",
+      "finished_at": "2026-12-29T00:56:41.287Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/narration.wav",
+          "sha256": "b4bf9b80c4de5a1fc222600cf5c52f47b4212c5ba9a4464207156ce3d7167658",
+          "size": 26905670
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/music.wav",
+          "sha256": "139eadcede91cf0911a5aae5eaa5957389cf58f68dab801d174e88d645d52039",
+          "size": 26905670
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/mix.wav",
+          "sha256": "c045f42b204571e0a490bd4458adf4b63022dec943c2e7d6f4308da86fccaa27",
+          "size": 26892866
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/audio_mix.json",
+          "sha256": "01b0c607169f5cba703eb28182c30bbef32b2b7399cc6bf8beac72ed78ce9ef2",
+          "size": 1090
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/sfx/mix.wav",
+          "sha256": "4289d254b7612abdab48ee510fb1fe118f36d5a668e8ea871f6db0e396b39ad0",
+          "size": 26905640
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:56:22.867Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:56:41.287Z"
+        }
+      ],
+      "duration_ms": 17965,
+      "cost": 0
+    },
+    "prepare_remotion_assets": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:prepare_remotion_assets",
+      "task_name": "prepare_remotion_assets",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:prepare_remotion_assets:b2cd7e0132406bc7",
+      "input_hash": "b2cd7e0132406bc7f21bb71b43c0f87d4aedbdbf9bd379029af110144b8b3382",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T00:57:21.553Z",
+      "finished_at": "2026-12-29T00:57:21.720Z",
+      "outputs": [
+        {
+          "path": "apps/remotion/public/assets/como-funciona-o-motor-brushless-e-o-esc-20261229003259/cad/piston_rig.glb",
+          "sha256": "14f34e507422d9f58504e9bdcbf972886a87b3a557cf162c3b6efa8a9b53dee3",
+          "size": 189480
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-o-motor-brushless-e-o-esc-20261229003259/cad/piston_rig.glb",
+          "sha256": "14f34e507422d9f58504e9bdcbf972886a87b3a557cf162c3b6efa8a9b53dee3",
+          "size": 189480
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-o-motor-brushless-e-o-esc-20261229003259/cad/piston_rig.glb",
+          "sha256": "14f34e507422d9f58504e9bdcbf972886a87b3a557cf162c3b6efa8a9b53dee3",
+          "size": 189480
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-o-motor-brushless-e-o-esc-20261229003259/cad/piston_rig.glb",
+          "sha256": "14f34e507422d9f58504e9bdcbf972886a87b3a557cf162c3b6efa8a9b53dee3",
+          "size": 189480
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-o-motor-brushless-e-o-esc-20261229003259/cad/piston_rig.glb",
+          "sha256": "14f34e507422d9f58504e9bdcbf972886a87b3a557cf162c3b6efa8a9b53dee3",
+          "size": 189480
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-o-motor-brushless-e-o-esc-20261229003259/cad/piston_rig.glb",
+          "sha256": "14f34e507422d9f58504e9bdcbf972886a87b3a557cf162c3b6efa8a9b53dee3",
+          "size": 189480
+        },
+        {
+          "path": "apps/remotion/public/assets/como-funciona-o-motor-brushless-e-o-esc-20261229003259/audio/mix.wav",
+          "sha256": "c045f42b204571e0a490bd4458adf4b63022dec943c2e7d6f4308da86fccaa27",
+          "size": 26892866
+        },
+        {
+          "path": "apps/remotion/src/generated/active-project.json",
+          "sha256": "0b61a5b0243da0ceaa0f7f7fb7802d855bc44b520b63e31f2fa837c964bcb6d2",
+          "size": 65567
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:57:21.553Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:57:21.720Z"
+        }
+      ],
+      "duration_ms": 4,
+      "cost": 0
+    },
+    "render_scene_previews": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:render_scene_previews",
+      "task_name": "render_scene_previews",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:render_scene_previews:f55191f01a187e9a",
+      "input_hash": "f55191f01a187e9afe12f5cbf1a23e03ca5ebcebd1e2a3bf2d1ed61dfafbae67",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T00:57:21.847Z",
+      "finished_at": "2026-12-29T00:58:38.651Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_001.png",
+          "sha256": "db20d77a4f800aadda46839ed1c7368913c3e8a3d342928a8a9d8772e0f836ff",
+          "size": 1261335
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_002.png",
+          "sha256": "0fe4909c63f4ca69c6163b95c337317a489750c6af819fd38a74384af6350d23",
+          "size": 944707
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_003.png",
+          "sha256": "e190a71ffb8da126736a198480a2de9cc318aa74398a7bd0d96bbc26e17e59db",
+          "size": 934982
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_004.png",
+          "sha256": "c1be2f814a6f18feb4cac02e26df10cf1e8f3a273659c1c4ded2f16d27a22574",
+          "size": 948070
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_005.png",
+          "sha256": "d6fa355df296cc36746c253faa61cf5476c65364965c733f793297a2772158cf",
+          "size": 952639
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_006.png",
+          "sha256": "202adc5a7fa99da91522ada85fcdf489dce85446d3cf8cb0d3be1dad4fbf7f1d",
+          "size": 926576
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_007.png",
+          "sha256": "e75380c0b61ce71395e931571789f9c38609f555edbc39a6894d87d66bf4a436",
+          "size": 935174
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/frames/scene_008.png",
+          "sha256": "4217fdb5b4d5d3c4de39779f673c38a37d7afc0cf6b579dce58d5b4565a41f60",
+          "size": 1065145
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T00:57:21.847Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T00:58:38.651Z"
+        }
+      ],
+      "duration_ms": 76761,
+      "cost": 0
+    },
+    "render_video": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:render_video",
+      "task_name": "render_video",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:render_video:559525e666899317",
+      "input_hash": "559525e666899317fdb7d02b3594d952f5fdf5d3fec9b4260de7c15e28068d13",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T01:05:11.692Z",
+      "finished_at": "2026-12-29T01:13:33.936Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/renders/project_raw.mp4",
+          "sha256": "dd52abc77b5c3bf3e2c399ef37bd8b3a7f9f70aadd24af42ef0042b651d238f7",
+          "size": 39857442
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/video.mp4",
+          "sha256": "ff413597c63f270d80954fffc562bdcfd81625e8f18f00d85f39b270f1ff7e76",
+          "size": 39893220
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/render.json",
+          "sha256": "d397b588b07da26577cb3191c8358936260eed37985266c8edc9711855faa39a",
+          "size": 2564
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T01:05:11.692Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T01:13:33.936Z"
+        }
+      ],
+      "duration_ms": 501883,
+      "cost": 0
+    },
+    "run_quality_checks": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:run_quality_checks",
+      "task_name": "run_quality_checks",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:run_quality_checks:f623db9ba0bd4d68",
+      "input_hash": "f623db9ba0bd4d687c38d68a31d148011a1718e59078f79e4b20e522f738d36f",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T01:13:40.251Z",
+      "finished_at": "2026-12-29T01:14:26.939Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/quality-report.json",
+          "sha256": "39e40fa56b591a6091b1fc8c33afbe4c74ddd3cba363854ea8d6669d48be6e42",
+          "size": 74120
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T01:13:40.251Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T01:14:26.939Z"
+        }
+      ],
+      "duration_ms": 46685,
+      "cost": 0
+    },
+    "package_delivery": {
+      "task_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:package_delivery",
+      "task_name": "package_delivery",
+      "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+      "idempotency_key": "como-funciona-o-motor-brushless-e-o-esc-20261229003259:package_delivery:cf487b5b50eec71c",
+      "input_hash": "cf487b5b50eec71c6bdd6f52cb25576fde449ae15a348f8e5ebdad67c60ad06e",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T01:14:35.138Z",
+      "finished_at": "2026-12-29T01:14:35.630Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/meta/manifest.json",
+          "sha256": "95a98dea177f20fdabe6bc741d3ea66464eceef505037f61dcacbcbc66ff6b48",
+          "size": 76818
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/README.md",
+          "sha256": "89c61fbea93807b14c089a9af1ba4fb84ca8c67af0d71b2800f7fc61e2060929",
+          "size": 2291
+        },
+        {
+          "path": "videos/como-funciona-o-motor-brushless-e-o-esc-20261229003259/quality.md",
+          "sha256": "095d659cac75251a3fad2985be04b160c2037f4f7311ecc8c90416ba9d5c7831",
+          "size": 3752
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T01:14:35.138Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T01:14:35.630Z"
+        }
+      ],
+      "duration_ms": 491,
+      "cost": 0
+    }
+  },
+  "history": [
+    {
+      "state": "RESEARCHING",
+      "from": "CREATED",
+      "at": "2026-12-29T00:33:12.608Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-29T00:37:57.955Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-29T00:41:21.389Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-29T00:42:40.335Z",
+      "reason": "start task design_beats"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-29T00:42:40.400Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "RESEARCHING",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-29T00:43:13.309Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-29T00:43:21.256Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-29T00:43:21.294Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-29T00:43:21.329Z",
+      "reason": "start task design_beats"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-29T00:43:21.382Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-29T00:46:16.259Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-29T00:46:19.646Z",
+      "reason": "start task design_beats"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-29T00:46:19.708Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-29T00:46:28.427Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-29T00:56:22.832Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-29T01:05:11.691Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-29T01:13:40.250Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-29T01:14:35.137Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-29T01:14:35.655Z",
+      "reason": "project delivery packaged"
+    }
+  ]
+}

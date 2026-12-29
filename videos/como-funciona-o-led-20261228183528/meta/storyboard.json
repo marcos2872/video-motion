@@ -1,0 +1,481 @@
+{
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "narration_segment_id": "voice_001",
+      "narration_text": "Como um LED transforma eletricidade em luz? Vamos ver em três etapas.",
+      "narration_sentences": [
+        "Como um LED transforma eletricidade em luz?",
+        "Vamos ver em três etapas."
+      ],
+      "duration_frames": 183,
+      "learning_objective": "Apresentar o tema: Como funciona o LED",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "hook"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Como funciona o LED"
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "O princípio: eletroluminescência",
+      "narration_segment_id": "voice_002",
+      "narration_text": "O LED é um diodo semicondutor que emite luz sob corrente elétrica: é a eletroluminescência. Na junção P-N polarizada diretamente, elétrons e lacunas se recombinam e parte da energia liberada é emitida como fótons.",
+      "narration_sentences": [
+        "O LED é um diodo semicondutor que emite luz sob corrente elétrica: é a eletroluminescência.",
+        "Na junção P-N polarizada diretamente, elétrons e lacunas se recombinam e parte da energia liberada é emitida como fótons."
+      ],
+      "duration_frames": 498,
+      "learning_objective": "Explicar: Eletroluminescência",
+      "visual_strategy": "procedural_webgl",
+      "assets": [
+        "asset_scene_002_3d"
+      ],
+      "asset_plan": {
+        "kind": "procedural_3d",
+        "generator": "procedural_threejs",
+        "asset_id": "asset_scene_002_3d"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "procedural-orbit-v1",
+        "duration_frames": 498,
+        "fps": 30,
+        "components": {
+          "core": {
+            "type": "rotation",
+            "axis": "y",
+            "start_degrees": 0,
+            "end_degrees": 360
+          },
+          "ring": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 240
+          },
+          "satellite": {
+            "type": "rotation",
+            "axis": "x",
+            "start_degrees": 0,
+            "end_degrees": 180
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Eletroluminescência"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Diodo semicondutor",
+            "Junção P-N",
+            "Recombinação",
+            "Fótons"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Diodo emissor de luz · Lâmpada LED"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001",
+        "claim_003",
+        "claim_005",
+        "claim_006"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "procedural_webgl",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "A cor vem do material",
+      "narration_segment_id": "voice_003",
+      "narration_text": "A cor emitida depende do material semicondutor empregado. Pela dopagem, controla-se a cor emitida: o nitreto de gálio é usado nos LEDs azuis. A luz branca vem de um LED azul que excita um material fosforescente, ou da combinação de LEDs vermelhos, verdes e azuis (RGB).",
+      "narration_sentences": [
+        "A cor emitida depende do material semicondutor empregado.",
+        "Pela dopagem, controla-se a cor emitida: o nitreto de gálio é usado nos LEDs azuis.",
+        "A luz branca vem de um LED azul que excita um material fosforescente, ou da combinação de LEDs vermelhos, verdes e azuis (RGB)."
+      ],
+      "duration_frames": 669,
+      "learning_objective": "Explicar: Materiais e cores",
+      "visual_strategy": "procedural_webgl",
+      "assets": [
+        "asset_scene_003_3d"
+      ],
+      "asset_plan": {
+        "kind": "procedural_3d",
+        "generator": "procedural_threejs",
+        "asset_id": "asset_scene_003_3d"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "procedural-orbit-v1",
+        "duration_frames": 669,
+        "fps": 30,
+        "components": {
+          "core": {
+            "type": "rotation",
+            "axis": "y",
+            "start_degrees": 0,
+            "end_degrees": 360
+          },
+          "ring": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 240
+          },
+          "satellite": {
+            "type": "rotation",
+            "axis": "x",
+            "start_degrees": 0,
+            "end_degrees": 180
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Materiais e cores"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Material semicondutor",
+            "Dopagem",
+            "Nitreto de gálio",
+            "LED azul ou RGB"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Diodo emissor de luz · Lâmpada LED"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_004",
+        "claim_007",
+        "claim_008",
+        "claim_009"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "procedural_webgl",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "Eficiência e economia",
+      "narration_segment_id": "voice_004",
+      "narration_text": "Os LEDs fornecem mais luz por watt e duram mais. Para a mesma luz, a lâmpada LED consome menos eletricidade que as incandescentes e fluorescentes equivalentes.",
+      "narration_sentences": [
+        "Os LEDs fornecem mais luz por watt e duram mais.",
+        "Para a mesma luz, a lâmpada LED consome menos eletricidade que as incandescentes e fluorescentes equivalentes."
+      ],
+      "duration_frames": 383,
+      "learning_objective": "Explicar: Eficiência",
+      "visual_strategy": "procedural_webgl",
+      "assets": [
+        "asset_scene_004_3d"
+      ],
+      "asset_plan": {
+        "kind": "procedural_3d",
+        "generator": "procedural_threejs",
+        "asset_id": "asset_scene_004_3d"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "procedural-orbit-v1",
+        "duration_frames": 383,
+        "fps": 30,
+        "components": {
+          "core": {
+            "type": "rotation",
+            "axis": "y",
+            "start_degrees": 0,
+            "end_degrees": 360
+          },
+          "ring": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 240
+          },
+          "satellite": {
+            "type": "rotation",
+            "axis": "x",
+            "start_degrees": 0,
+            "end_degrees": 180
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Eficiência"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Mais luz por watt",
+            "Maior durabilidade",
+            "Menos eletricidade"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Diodo emissor de luz · Lâmpada LED"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_002",
+        "claim_010"
+      ],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "procedural_webgl",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_005",
+      "title": "Resumo",
+      "narration_segment_id": "voice_005",
+      "narration_text": "Resumindo: corrente elétrica na junção P-N faz o semicondutor emitir luz.",
+      "narration_sentences": [
+        "Resumindo: corrente elétrica na junção P-N faz o semicondutor emitir luz."
+      ],
+      "duration_frames": 169,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "outro"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Em resumo"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Semicondutor",
+            "Junção P-N",
+            "Corrente elétrica"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [],
+      "section_id": "sec_005",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "scene_id": "scene_001",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_002",
+      "strategy": "procedural_webgl",
+      "score": 0.838,
+      "constraint": "components_preferred",
+      "candidates": [
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.838
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8115
+        },
+        {
+          "strategy": "cad_3d",
+          "score": 0.739
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (components_preferred); estratégia escolhida por pontuação ponderada entre as permitidas. Modo visual \"3d\" fixou procedural_webgl."
+    },
+    {
+      "scene_id": "scene_003",
+      "strategy": "procedural_webgl",
+      "score": 0.838,
+      "constraint": "components_preferred",
+      "candidates": [
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.838
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8115
+        },
+        {
+          "strategy": "cad_3d",
+          "score": 0.739
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (components_preferred); estratégia escolhida por pontuação ponderada entre as permitidas. Modo visual \"3d\" fixou procedural_webgl."
+    },
+    {
+      "scene_id": "scene_004",
+      "strategy": "procedural_webgl",
+      "score": 0.838,
+      "constraint": "components_preferred",
+      "candidates": [
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.838
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8115
+        },
+        {
+          "strategy": "cad_3d",
+          "score": 0.739
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (components_preferred); estratégia escolhida por pontuação ponderada entre as permitidas. Modo visual \"3d\" fixou procedural_webgl."
+    },
+    {
+      "scene_id": "scene_005",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    }
+  ],
+  "mechanism": false,
+  "visual_kind": "generic",
+  "visual_mode": "3d"
+}

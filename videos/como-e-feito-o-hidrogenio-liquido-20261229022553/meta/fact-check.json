@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "script_id": "como-e-feito-o-hidrogenio-liquido-20261229022553_script_v1",
+  "verified_by": "deterministic-source-overlap-v1",
+  "blocked": false,
+  "blocking_claim_ids": [],
+  "summary": {
+    "total": 15,
+    "supported": 15,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Converting hydrogen into its liquid format shrinks its volume by 850 times",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Hydrogen liquefier — large scale",
+          "url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+          "author_or_org": "Air Liquide Engineering & Technologies",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "H2 needs to be cooled to 20.28 K (−252.87 °C; −423.17 °F)",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_008",
+          "title": "Liquid hydrogen",
+          "url": "https://en.wikipedia.org/wiki/Liquid_hydrogen",
+          "author_or_org": "Wikipédia (en)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://en.wikipedia.org/wiki/Liquid_hydrogen",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        },
+        {
+          "source_id": "src_001",
+          "title": "Hidrogénio líquido",
+          "url": "https://pt.wikipedia.org/wiki/Hidrog%C3%A9nio_l%C3%ADquido",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Hidrog%C3%A9nio_l%C3%ADquido",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "The liquid state is more compact and easier to handle than its gaseous form.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Hydrogen liquefaction — Why liquefy?",
+          "url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+          "author_or_org": "Linde Engineering",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "H₂ is first precooled from ambient temperature to 80K (-190° C) with a close nitrogen refrigeration loop",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "Pure hydrogen gas at approx. 20 bar is fed into the vacuum-insulated cold box",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Hydrogen liquefaction — Why liquefy?",
+          "url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+          "author_or_org": "Linde Engineering",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "the use of a turbo-expander together with cryogenic exchangers",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "H₂ is then cooled down to 20K and liquefied thanks to a H₂ cycle and the use of cryogenic expanders",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "Once liquid, H₂ is expanded to reach the storage pressure through a JT valve or a liquid turbine for more efficiency.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "For liquefaction capacities over 3 mTPD, the necessary refrigeration for cooling and ortho-para conversion of the hydrogen is attained by means of a hydrogen Claude process.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Hydrogen liquefaction — Why liquefy?",
+          "url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+          "author_or_org": "Linde Engineering",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "The particularity of hydrogen liquefaction is the use of a catalyst to convert ortho-hydrogen into para-hydrogen in order to reduce boil-off in storage and the logistics chain.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "If this were not done, slow conversion of the 75% ortho-H2 to para-H2 would generate heat sufficient to evaporate the liquid hydrogen.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "DOE Hydrogen and Fuel Cells Program Record 9013: Energy requirements for hydrogen gas compression and liquefaction as related to vehicle storage needs",
+          "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+          "author_or_org": "U.S. Department of Energy (Monterey Gardiner; aprovado por Sunita Satyapal)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "public domain (US Government work)",
+            "source_url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_012",
+      "text": "Product: Liquid hydrogen (>95% Para)",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_013",
+      "text": "Actual liquefaction energy requirements are substantially higher, typically 10-13 kWh/kg LH2, depending on the size of the liquefaction operation.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "DOE Hydrogen and Fuel Cells Program Record 9013: Energy requirements for hydrogen gas compression and liquefaction as related to vehicle storage needs",
+          "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+          "author_or_org": "U.S. Department of Energy (Monterey Gardiner; aprovado por Sunita Satyapal)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "public domain (US Government work)",
+            "source_url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_014",
+      "text": "The lower heating value (LHV) of hydrogen is 33.3 kWh/kg H2",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "DOE Hydrogen and Fuel Cells Program Record 9013: Energy requirements for hydrogen gas compression and liquefaction as related to vehicle storage needs",
+          "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+          "author_or_org": "U.S. Department of Energy (Monterey Gardiner; aprovado por Sunita Satyapal)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "public domain (US Government work)",
+            "source_url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_015",
+      "text": "A single truck carrying 3.6 tonnes of liquid hydrogen is equivalent to 16 trucks of compressed gas (at 200 bar).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Hydrogen liquefier — large scale",
+          "url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+          "author_or_org": "Air Liquide Engineering & Technologies",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_004_p3d",
+  "lineage": "asset_scene_004_p3d",
+  "version": "1",
+  "asset_type": "procedural_3d",
+  "subject": "Como funciona o LED",
+  "tags": [
+    "3d",
+    "procedural",
+    "threejs",
+    "scene_004"
+  ],
+  "units": "3d_scene",
+  "scale": "1:1",
+  "software": "three.js",
+  "software_version": "0.188.0",
+  "parameters": {
+    "topic": "Como funciona o LED",
+    "scene_id": "scene_004",
+    "title": "Eficiência e economia",
+    "overlays": [
+      {
+        "type": "title",
+        "text": "Eficiência"
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Mais luz por watt",
+          "Maior durabilidade",
+          "Menos eletricidade"
+        ]
+      },
+      {
+        "type": "source",
+        "text": "Diodo emissor de luz · Lâmpada LED"
+      }
+    ],
+    "motion_id": "procedural-orbit-v1",
+    "generator": "procedural-threejs-v1"
+  },
+  "parameters_hash": "d8c32c776f59fe4d113c46f9ae917403677f7056e4dbd3604b0457a7f0bf40e4",
+  "source_method": "generated",
+  "source_project": "como-funciona-o-led-20261228183528",
+  "reused_by_projects": [
+    "como-funciona-o-led-20261228183528"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "assets/procedural/scene_004_3d.json"
+  ],
+  "render_files": [
+    "assets/procedural/scene_004_3d.json"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://threejs.org/",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "procedural_scene_valid": true,
+    "deterministic": true,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:149280b815fb5b3854f7002293c83fa18869cf355fdd402c5de5fa84cd789076",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T19:13:23.540Z",
+  "updated_at": "2026-12-28T19:13:23.540Z",
+  "library_path": "asset-library/asset_scene_004_p3d"
+}

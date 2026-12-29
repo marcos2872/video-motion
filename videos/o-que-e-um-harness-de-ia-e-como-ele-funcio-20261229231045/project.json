@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "project_id": "o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045",
+  "topic": "O que é um harness de IA e como ele funciona",
+  "language": "pt-BR",
+  "audience": "público geral interessado em tecnologia e IA",
+  "tone": "educativo, claro e direto",
+  "visual_style": "tech_dark",
+  "visual_mode": "mixed",
+  "target_duration_seconds": 60,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "aspect_ratio": "9:16",
+  "autonomy": "automatic",
+  "budget": {
+    "currency": "BRL",
+    "max_total": null
+  },
+  "quality_profile": "standard",
+  "scenes": []
+}

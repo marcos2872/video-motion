@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "cad_id": "motor-wankel-20261228232103_cad_wankel_rotary_v1",
+  "units": "mm",
+  "model_type": "assembly",
+  "parameters": {
+    "generating_radius_mm": 105,
+    "eccentricity_mm": 15,
+    "rotor_width_mm": 80,
+    "housing_width_mm": 70,
+    "rotor_apexes": 3,
+    "shaft_to_rotor_ratio": "3:1"
+  },
+  "components": [
+    {
+      "component_id": "rotor",
+      "part_type": "rotor",
+      "parameters": {
+        "apexes": 3,
+        "generating_radius_mm": 105,
+        "flank_profile": "reuleaux_convex"
+      }
+    },
+    {
+      "component_id": "eccentric_shaft",
+      "part_type": "eccentric_shaft",
+      "parameters": {
+        "eccentricity_mm": 15
+      }
+    },
+    {
+      "component_id": "housing",
+      "part_type": "housing",
+      "parameters": {
+        "inner_curve": "two_lobe_epitrochoid"
+      }
+    },
+    {
+      "component_id": "apex_seals",
+      "part_type": "seals",
+      "parameters": {
+        "count": 3
+      }
+    }
+  ],
+  "constraints": [
+    "rotor apexes follow the epitrochoidal housing wall",
+    "rotor centre orbits the shaft axis at eccentricity e",
+    "rotor spins at one third of the eccentric shaft speed, same direction",
+    "three chambers run the four strokes simultaneously in different phases"
+  ],
+  "exports": [
+    "step",
+    "glb"
+  ],
+  "validation_profile": "wankel_educational",
+  "note": "Wankel geometry reference for this project. Scenes are rendered as animated 2D cutaway SVGs (generator wankel_diagram) that reproduce the 1:3 kinematics exactly; the piston CAD rig is intentionally not used."
+}

@@ -1,0 +1,861 @@
+{
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "narration_segment_id": "voice_001",
+      "narration_text": "A cada volta, seu carro decide quanto combustível injetar. Vamos ver como.",
+      "narration_sentences": [
+        "A cada volta, seu carro decide quanto combustível injetar.",
+        "Vamos ver como."
+      ],
+      "duration_frames": 183,
+      "learning_objective": "Apresentar o tema: Como funciona a injeção eletrônica",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_001_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "injection_diagram",
+        "asset_id": "asset_scene_001_svg",
+        "variant": "hook"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Como funciona a injeção eletrônica"
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.8475,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_001",
+        "beat_002"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "Sensores e ECU",
+      "narration_segment_id": "voice_002",
+      "narration_text": "Sensores enviam sinais elétricos à central eletrônica, a ECU. O microprocessador comanda os atuadores.",
+      "narration_sentences": [
+        "Sensores enviam sinais elétricos à central eletrônica, a ECU.",
+        "O microprocessador comanda os atuadores."
+      ],
+      "duration_frames": 212,
+      "learning_objective": "Explicar: Sensores → ECU → Atuadores",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_002_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "injection_diagram",
+        "asset_id": "asset_scene_002_svg",
+        "variant": "sensors_ecu"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Sensores → ECU → Atuadores"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Sensores",
+            "Central eletrônica (ECU)",
+            "Microprocessador"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "O que é e como funciona a injeção eletrônica · Injeção eletrónica"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001",
+        "claim_002",
+        "claim_003"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.8475,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_003",
+        "beat_004"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "O pulso do bico injetor",
+      "narration_segment_id": "voice_003",
+      "narration_text": "O bico injetor é um solenoide que abre com o comando elétrico. O tempo em que fica aberto, a largura de pulso, define quanto combustível entra.",
+      "narration_sentences": [
+        "O bico injetor é um solenoide que abre com o comando elétrico.",
+        "O tempo em que fica aberto, a largura de pulso, define quanto combustível entra."
+      ],
+      "duration_frames": 383,
+      "learning_objective": "Explicar: Largura de pulso",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_003_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "injection_diagram",
+        "asset_id": "asset_scene_003_svg",
+        "variant": "injector_pulse"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Largura de pulso"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bico injetor solenoide",
+            "Tempo de injeção",
+            "5 a 15 ms"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "O que é e como funciona a injeção eletrônica · Injeção eletrónica"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_004",
+        "claim_005",
+        "claim_006",
+        "claim_007"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.8475,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_005",
+        "beat_006"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "A mistura ar-combustível",
+      "narration_segment_id": "voice_004",
+      "narration_text": "A mistura ideal é a estequiométrica: 14,7 partes de ar para 1 de gasolina — lambda igual a 1.",
+      "narration_sentences": [
+        "A mistura ideal é a estequiométrica: 14,7 partes de ar para 1 de gasolina — lambda igual a 1."
+      ],
+      "duration_frames": 284,
+      "learning_objective": "Explicar: Mistura ar-combustível",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_004_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "injection_diagram",
+        "asset_id": "asset_scene_004_svg",
+        "variant": "stoich_mix"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Mistura ar-combustível"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "14,7:1 ar/gasolina",
+            "Mistura estequiométrica",
+            "Lambda = 1"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "O que é e como funciona a injeção eletrônica · Injeção eletrónica"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_008",
+        "claim_009",
+        "claim_010",
+        "claim_020"
+      ],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.8475,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_007"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_005",
+      "title": "Sonda lambda e catalisador",
+      "narration_segment_id": "voice_005",
+      "narration_text": "A sonda lambda mede o oxigênio no escape, e a ECU corrige a injeção em malha fechada. Só então o catalisador converte os poluentes.",
+      "narration_sentences": [
+        "A sonda lambda mede o oxigênio no escape, e a ECU corrige a injeção em malha fechada.",
+        "Só então o catalisador converte os poluentes."
+      ],
+      "duration_frames": 355,
+      "learning_objective": "Explicar: Malha fechada",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_005_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "injection_diagram",
+        "asset_id": "asset_scene_005_svg",
+        "variant": "closed_loop"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Malha fechada"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Sonda lambda",
+            "Correção do pulso",
+            "Catalisador de 3 vias"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "O que é e como funciona a injeção eletrônica · Injeção eletrónica"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_012",
+        "claim_013",
+        "claim_014",
+        "claim_021",
+        "claim_011",
+        "claim_015"
+      ],
+      "section_id": "sec_005",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.8475,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_008",
+        "beat_009"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_006",
+      "title": "Injeção indireta e direta",
+      "narration_segment_id": "voice_006",
+      "narration_text": "Na injeção indireta, o combustível é borrifado antes da válvula de admissão. Na direta, é injetado a alta pressão dentro da câmara.",
+      "narration_sentences": [
+        "Na injeção indireta, o combustível é borrifado antes da válvula de admissão.",
+        "Na direta, é injetado a alta pressão dentro da câmara."
+      ],
+      "duration_frames": 326,
+      "learning_objective": "Explicar: Indireta × Direta",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_006_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "injection_diagram",
+        "asset_id": "asset_scene_006_svg",
+        "variant": "port_vs_direct"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Indireta × Direta"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Indireta: antes da válvula",
+            "Direta: na câmara",
+            "Alta pressão"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "O que é e como funciona a injeção eletrônica · Injeção eletrónica"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_017",
+        "claim_016",
+        "claim_018",
+        "claim_019"
+      ],
+      "section_id": "sec_006",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.8475,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_010",
+        "beat_011"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_007",
+      "title": "Resumo",
+      "narration_segment_id": "voice_007",
+      "narration_text": "Sensores, ECU e bico trabalham juntos: mistura ideal e catalisador eficiente.",
+      "narration_sentences": [
+        "Sensores, ECU e bico trabalham juntos: mistura ideal e catalisador eficiente."
+      ],
+      "duration_frames": 169,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_007_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "injection_diagram",
+        "asset_id": "asset_scene_007_svg",
+        "variant": "recap"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Recapitulando"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Sensores → ECU",
+            "Largura de pulso",
+            "Mistura ideal + catalisador"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [],
+      "section_id": "sec_007",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.8475,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_012"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "scene_id": "scene_001",
+      "strategy": "svg_diagram",
+      "score": 0.8475,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8475
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.8045
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_002",
+      "strategy": "svg_diagram",
+      "score": 0.8475,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8475
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.8045
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_003",
+      "strategy": "svg_diagram",
+      "score": 0.8475,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8475
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.8045
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_004",
+      "strategy": "svg_diagram",
+      "score": 0.8475,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8475
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.8045
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_005",
+      "strategy": "svg_diagram",
+      "score": 0.8475,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8475
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.8045
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_006",
+      "strategy": "svg_diagram",
+      "score": 0.8475,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8475
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.8045
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_007",
+      "strategy": "svg_diagram",
+      "score": 0.8475,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8475
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.8045
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    }
+  ],
+  "mechanism": false,
+  "visual_kind": "injection",
+  "visual_mode": "mixed",
+  "style": "tech_dark",
+  "beats": [
+    {
+      "beat_id": "beat_001",
+      "scene_id": "scene_001",
+      "section_id": "sec_001",
+      "section_role": "hook",
+      "role": "hook",
+      "narration": "A cada volta, seu carro decide quanto combustível injetar.",
+      "on_screen_text": "Como funciona a injeção eletrônica",
+      "labels": [
+        "Combustível",
+        "Injetar",
+        "Decide"
+      ],
+      "emphasis_words": [
+        "combustível",
+        "injetar"
+      ],
+      "visual_kind": "kinetic_title",
+      "motion_action": "snap_reveal",
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 4.19,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_002",
+      "scene_id": "scene_001",
+      "section_id": "sec_001",
+      "section_role": "hook",
+      "role": "mechanism",
+      "narration": "Vamos ver como.",
+      "on_screen_text": "Vamos",
+      "labels": [
+        "Vamos"
+      ],
+      "emphasis_words": [
+        "vamos"
+      ],
+      "visual_kind": "kinetic_title",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 1.4,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_003",
+      "scene_id": "scene_002",
+      "section_id": "sec_002",
+      "section_role": "explanation",
+      "role": "rule",
+      "narration": "Sensores enviam sinais elétricos à central eletrônica, a ECU.",
+      "on_screen_text": "Sensores → ECU → Atuadores",
+      "labels": [
+        "Eletrônica",
+        "Elétricos",
+        "Sensores"
+      ],
+      "emphasis_words": [
+        "eletrônica",
+        "elétricos"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "highlight_rule",
+      "camera": "pan_right",
+      "sfx": "click",
+      "transition": "dissolve",
+      "duration_seconds": 4.19,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_004",
+      "scene_id": "scene_002",
+      "section_id": "sec_002",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "O microprocessador comanda os atuadores.",
+      "on_screen_text": "Microprocessador · Atuadores",
+      "labels": [
+        "Microprocessador",
+        "Atuadores",
+        "Comanda"
+      ],
+      "emphasis_words": [
+        "microprocessador",
+        "atuadores"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 2.33,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_005",
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "O bico injetor é um solenoide que abre com o comando elétrico.",
+      "on_screen_text": "Largura de pulso",
+      "labels": [
+        "Solenoide",
+        "Elétrico",
+        "Injetor"
+      ],
+      "emphasis_words": [
+        "solenoide",
+        "elétrico"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "dissolve",
+      "duration_seconds": 5.58,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_006",
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "O tempo em que fica aberto, a largura de pulso, define quanto combustível entra.",
+      "on_screen_text": "Combustível · Largura",
+      "labels": [
+        "Combustível",
+        "Largura",
+        "Aberto"
+      ],
+      "emphasis_words": [
+        "combustível",
+        "largura"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 6.51,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_007",
+      "scene_id": "scene_004",
+      "section_id": "sec_004",
+      "section_role": "explanation",
+      "role": "analogy",
+      "narration": "A mistura ideal é a estequiométrica: 14,7 partes de ar para 1 de gasolina — lambda igual a 1.",
+      "on_screen_text": "Mistura ar-combustível",
+      "labels": [
+        "Estequiométrica",
+        "Gasolina",
+        "Mistura"
+      ],
+      "emphasis_words": [
+        "estequiométrica",
+        "gasolina"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "split_compare",
+      "camera": "orbit_slow",
+      "sfx": "pop",
+      "transition": "dissolve",
+      "duration_seconds": 8.84,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_008",
+      "scene_id": "scene_005",
+      "section_id": "sec_005",
+      "section_role": "explanation",
+      "role": "proof",
+      "narration": "A sonda lambda mede o oxigênio no escape, e a ECU corrige a injeção em malha fechada.",
+      "on_screen_text": "Malha fechada",
+      "labels": [
+        "Oxigênio",
+        "Corrige",
+        "Injeção"
+      ],
+      "emphasis_words": [
+        "oxigênio",
+        "corrige"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_proof",
+      "camera": "zoom_in",
+      "sfx": "tick",
+      "transition": "dissolve",
+      "duration_seconds": 7.91,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_009",
+      "scene_id": "scene_005",
+      "section_id": "sec_005",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Só então o catalisador converte os poluentes.",
+      "on_screen_text": "Catalisador · Poluentes",
+      "labels": [
+        "Catalisador",
+        "Poluentes",
+        "Converte"
+      ],
+      "emphasis_words": [
+        "catalisador",
+        "poluentes"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 3.26,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_010",
+      "scene_id": "scene_006",
+      "section_id": "sec_006",
+      "section_role": "explanation",
+      "role": "rule",
+      "narration": "Na injeção indireta, o combustível é borrifado antes da válvula de admissão.",
+      "on_screen_text": "Indireta × Direta",
+      "labels": [
+        "Combustível",
+        "Borrifado",
+        "Indireta"
+      ],
+      "emphasis_words": [
+        "combustível",
+        "borrifado"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "highlight_rule",
+      "camera": "pan_right",
+      "sfx": "click",
+      "transition": "dissolve",
+      "duration_seconds": 5.58,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_011",
+      "scene_id": "scene_006",
+      "section_id": "sec_006",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Na direta, é injetado a alta pressão dentro da câmara.",
+      "on_screen_text": "Injetado · Pressão",
+      "labels": [
+        "Injetado",
+        "Pressão",
+        "Direta"
+      ],
+      "emphasis_words": [
+        "injetado",
+        "pressão"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 4.65,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_012",
+      "scene_id": "scene_007",
+      "section_id": "sec_007",
+      "section_role": "conclusion",
+      "role": "payoff",
+      "narration": "Sensores, ECU e bico trabalham juntos: mistura ideal e catalisador eficiente.",
+      "on_screen_text": "Recapitulando",
+      "labels": [
+        "Catalisador",
+        "Trabalham",
+        "Eficiente"
+      ],
+      "emphasis_words": [
+        "catalisador",
+        "trabalham"
+      ],
+      "visual_kind": "summary_card",
+      "motion_action": "assemble_summary",
+      "camera": "hold",
+      "sfx": "hit",
+      "transition": "dissolve",
+      "duration_seconds": 5.12,
+      "hold_frames": 12
+    }
+  ]
+}

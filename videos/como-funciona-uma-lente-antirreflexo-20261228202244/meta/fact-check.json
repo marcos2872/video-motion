@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "script_id": "como-funciona-uma-lente-antirreflexo-20261228202244_script_v1",
+  "verified_by": "deterministic-source-overlap-v1",
+  "blocked": false,
+  "blocking_claim_ids": [],
+  "summary": {
+    "total": 4,
+    "supported": 4,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Na verdade, o antirreflexo é formado por camadas extremamente finas aplicadas sobre a lente, calculadas para interferir na luz refletida e diminuir sua intensidade.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "como funciona o antirreflexo em uma lente",
+          "url": "https://oticasdifiori.com.br/blogs/novidades/como-funciona-o-antirreflexo-em-uma-lente",
+          "author_or_org": "oticasdifiori.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://oticasdifiori.com.br/blogs/novidades/como-funciona-o-antirreflexo-em-uma-lente",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "O antirreflexo é um dos tratamentos no panorama de tipos de lentes de óculos, que classifica as lentes por correção, material, tratamento e controle de luz.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "lentes antirreflexo",
+          "url": "https://www.optogrid.com/pt-blog/lentes-antirreflexo/",
+          "author_or_org": "www.optogrid.com",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.optogrid.com/pt-blog/lentes-antirreflexo/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "É por isso que lentes de alto índice, como 1.67 e 1.74, costumam se beneficiar bastante de um bom tratamento antirreflexo.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "como funciona o antirreflexo em uma lente",
+          "url": "https://oticasdifiori.com.br/blogs/novidades/como-funciona-o-antirreflexo-em-uma-lente",
+          "author_or_org": "oticasdifiori.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://oticasdifiori.com.br/blogs/novidades/como-funciona-o-antirreflexo-em-uma-lente",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "O que é o tratamento antirreflexo (e por que não é uma lente separada) Uma dúvida comum de clientes no balcão: “lente antirreflexo” é um tipo diferente de lente?",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "lentes antirreflexo",
+          "url": "https://www.optogrid.com/pt-blog/lentes-antirreflexo/",
+          "author_or_org": "www.optogrid.com",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.optogrid.com/pt-blog/lentes-antirreflexo/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

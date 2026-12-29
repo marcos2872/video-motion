@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_injecao_eletronica_scene_003_svg",
+  "lineage": "asset_scene_003_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como funciona a injeção eletrônica",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_003"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "phase0",
+  "parameters": {
+    "topic": "Como funciona a injeção eletrônica",
+    "scene_id": "scene_003",
+    "title": "Largura de pulso",
+    "subtitle": "O pulso do bico injetor",
+    "bullets": [
+      "Bico injetor solenoide",
+      "Tempo de injeção",
+      "5 a 15 ms"
+    ],
+    "generator_hash": "94bf55023d249d2eb5d32027c9a6f1acecefeb3fa849c64c6812fde58b983c82"
+  },
+  "parameters_hash": "be0ac6b9050cc967043168d7e84c246254f8770657c821ce7a5aae8791829241",
+  "source_method": "generated",
+  "source_project": "como-funciona-a-injecao-eletronica-20261228215853",
+  "reused_by_projects": [
+    "como-funciona-a-injecao-eletronica-20261228215853"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_003_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_003_diagram.svg",
+    "exports/scene_003_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 123930,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:3411f948fce2f3afc1e102a48f663118917514096b7d240bc3b1dfb59f308256",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T22:23:36.758Z",
+  "updated_at": "2026-12-28T22:23:36.758Z"
+}

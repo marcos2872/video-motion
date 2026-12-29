@@ -1,0 +1,2677 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+  "topic": "Como funciona o motor brushless e o ESC",
+  "language": "pt-BR",
+  "audience": "público geral",
+  "tone": "educativo e direto",
+  "visual_style": "mechanical_cutaway",
+  "visual_mode": "3d",
+  "target_duration_seconds": 120,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "aspect_ratio": "9:16",
+  "autonomy": "automatic",
+  "budget": {
+    "currency": "BRL",
+    "max_total": null
+  },
+  "quality_profile": "standard",
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "narration_segment_id": "voice_001",
+      "narration_text": "O motor brushless não tem escovas. Então como ele gira? A resposta está no ESC.",
+      "narration_sentences": [
+        "O motor brushless não tem escovas.",
+        "Então como ele gira?",
+        "A resposta está no ESC."
+      ],
+      "duration_frames": 282,
+      "learning_objective": "Apresentar o tema: Como funciona o motor brushless e o ESC",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "hook"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Como funciona o motor brushless e o ESC"
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001",
+        "claim_002"
+      ],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_001",
+        "beat_002",
+        "beat_003"
+      ],
+      "narration_start_seconds": 0.45,
+      "narration_end_seconds": 8.817,
+      "narration_sentences_timed": [
+        {
+          "text": "O motor brushless não tem escovas.",
+          "start_seconds": 0.45,
+          "end_seconds": 3.5415
+        },
+        {
+          "text": "Então como ele gira?",
+          "start_seconds": 3.7015,
+          "end_seconds": 5.8673
+        },
+        {
+          "text": "A resposta está no ESC.",
+          "start_seconds": 6.0273,
+          "end_seconds": 8.8171
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "Escovas x comutação eletrônica",
+      "narration_segment_id": "voice_002",
+      "narration_text": "No motor comum, as escovas levam corrente às bobinas enquanto o rotor gira, com contato físico. Isso gera atrito e desgaste. O brushless elimina esse contato: a comutação vira eletrônica — e aí entra o ESC.",
+      "narration_sentences": [
+        "No motor comum, as escovas levam corrente às bobinas enquanto o rotor gira, com contato físico.",
+        "Isso gera atrito e desgaste.",
+        "O brushless elimina esse contato: a comutação vira eletrônica — e aí entra o ESC."
+      ],
+      "duration_frames": 558,
+      "learning_objective": "Explicar: Escovas: contato que desgasta",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_brushless_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "brushless_motor",
+        "asset_id": "asset_brushless_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "brushless-rotor-v1",
+        "duration_frames": 558,
+        "fps": 30,
+        "components": {
+          "rotor": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 180,
+            "end_degrees": 900
+          },
+          "magnets": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 180,
+            "end_degrees": 900
+          },
+          "shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 180,
+            "end_degrees": 900
+          },
+          "stator_core": {
+            "type": "static"
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Escovas: contato que desgasta"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "escovas",
+            "atrito",
+            "comutação eletrônica"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "o que e esc · o que e motor sem escovas"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_003",
+        "claim_004",
+        "claim_005",
+        "claim_006",
+        "claim_002"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "beat_ids": [
+        "beat_004",
+        "beat_005",
+        "beat_006"
+      ],
+      "narration_start_seconds": 9.85,
+      "narration_end_seconds": 27.425,
+      "narration_sentences_timed": [
+        {
+          "text": "No motor comum, as escovas levam corrente às bobinas enquanto o rotor gira, com contato físico.",
+          "start_seconds": 9.85,
+          "end_seconds": 17.4232
+        },
+        {
+          "text": "Isso gera atrito e desgaste.",
+          "start_seconds": 17.5832,
+          "end_seconds": 20.4727
+        },
+        {
+          "text": "O brushless elimina esse contato: a comutação vira eletrônica — e aí entra o ESC.",
+          "start_seconds": 20.6327,
+          "end_seconds": 27.425
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "Estator e rotor",
+      "narration_segment_id": "voice_003",
+      "narration_text": "Duas partes: o estator, parado, com eletroímãs — bobinas que viram ímãs quando a corrente passa. E o rotor, com ímãs permanentes, que gira. Inverter a corrente inverte a polaridade: o eletroímã atrai em vez de repelir.",
+      "narration_sentences": [
+        "Duas partes: o estator, parado, com eletroímãs — bobinas que viram ímãs quando a corrente passa.",
+        "E o rotor, com ímãs permanentes, que gira.",
+        "Inverter a corrente inverte a polaridade: o eletroímã atrai em vez de repelir."
+      ],
+      "duration_frames": 555,
+      "learning_objective": "Explicar: Estator + rotor",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_brushless_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "brushless_motor",
+        "asset_id": "asset_brushless_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "brushless-rotor-v1",
+        "duration_frames": 555,
+        "fps": 30,
+        "components": {
+          "rotor": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 360,
+            "end_degrees": 1080
+          },
+          "magnets": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 360,
+            "end_degrees": 1080
+          },
+          "shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 360,
+            "end_degrees": 1080
+          },
+          "stator_core": {
+            "type": "static"
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Estator + rotor"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "estator",
+            "eletroímãs",
+            "ímãs do rotor"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "o que e esc · o que e motor sem escovas"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_007",
+        "claim_008",
+        "claim_009",
+        "claim_010",
+        "claim_011"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "beat_ids": [
+        "beat_007",
+        "beat_008",
+        "beat_009"
+      ],
+      "narration_start_seconds": 28.45,
+      "narration_end_seconds": 45.944,
+      "narration_sentences_timed": [
+        {
+          "text": "Duas partes: o estator, parado, com eletroímãs — bobinas que viram ímãs quando a corrente passa.",
+          "start_seconds": 28.45,
+          "end_seconds": 35.4781
+        },
+        {
+          "text": "E o rotor, com ímãs permanentes, que gira.",
+          "start_seconds": 35.6381,
+          "end_seconds": 39.347
+        },
+        {
+          "text": "Inverter a corrente inverte a polaridade: o eletroímã atrai em vez de repelir.",
+          "start_seconds": 39.507,
+          "end_seconds": 45.9445
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "Campo girante",
+      "narration_segment_id": "voice_004",
+      "narration_text": "Energize uma bobina: o ímã do rotor se alinha e para. Energize a próxima, depois a seguinte: o campo gira, e os ímãs do rotor correm atrás dele. É esse campo girante que o ESC cria.",
+      "narration_sentences": [
+        "Energize uma bobina: o ímã do rotor se alinha e para.",
+        "Energize a próxima, depois a seguinte: o campo gira, e os ímãs do rotor correm atrás dele.",
+        "É esse campo girante que o ESC cria."
+      ],
+      "duration_frames": 537,
+      "learning_objective": "Explicar: Campo magnético girante",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_brushless_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "brushless_motor",
+        "asset_id": "asset_brushless_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "brushless-rotor-v1",
+        "duration_frames": 537,
+        "fps": 30,
+        "components": {
+          "rotor": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 540,
+            "end_degrees": 1260
+          },
+          "magnets": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 540,
+            "end_degrees": 1260
+          },
+          "shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 540,
+            "end_degrees": 1260
+          },
+          "stator_core": {
+            "type": "static"
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Campo magnético girante"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "sequência",
+            "campo girante",
+            "rotação"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "o que e esc · o que e motor sem escovas"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_012",
+        "claim_013",
+        "claim_014"
+      ],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "beat_ids": [
+        "beat_010",
+        "beat_011",
+        "beat_012"
+      ],
+      "narration_start_seconds": 46.95,
+      "narration_end_seconds": 63.843,
+      "narration_sentences_timed": [
+        {
+          "text": "Energize uma bobina: o ímã do rotor se alinha e para.",
+          "start_seconds": 46.95,
+          "end_seconds": 52.3687
+        },
+        {
+          "text": "Energize a próxima, depois a seguinte: o campo gira, e os ímãs do rotor correm atrás dele.",
+          "start_seconds": 52.5287,
+          "end_seconds": 60.1388
+        },
+        {
+          "text": "É esse campo girante que o ESC cria.",
+          "start_seconds": 60.2988,
+          "end_seconds": 63.8428
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_005",
+      "title": "A ponte trifásica",
+      "narration_segment_id": "voice_005",
+      "narration_text": "Para isso, o ESC converte a corrente contínua da bateria em pulsos trifásicos. Seis transistores MOSFET, em três pares, ligam e desligam a energia nos três fios do motor, seguindo a sequência do microcontrolador.",
+      "narration_sentences": [
+        "Para isso, o ESC converte a corrente contínua da bateria em pulsos trifásicos.",
+        "Seis transistores MOSFET, em três pares, ligam e desligam a energia nos três fios do motor, seguindo a sequência do microcontrolador."
+      ],
+      "duration_frames": 531,
+      "learning_objective": "Explicar: 6 MOSFETs = 3 fases",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_brushless_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "brushless_motor",
+        "asset_id": "asset_brushless_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "brushless-rotor-v1",
+        "duration_frames": 531,
+        "fps": 30,
+        "components": {
+          "rotor": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 720,
+            "end_degrees": 1440
+          },
+          "magnets": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 720,
+            "end_degrees": 1440
+          },
+          "shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 720,
+            "end_degrees": 1440
+          },
+          "stator_core": {
+            "type": "static"
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "6 MOSFETs = 3 fases"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "trifásico",
+            "MOSFETs",
+            "microcontrolador"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "o que e esc · o que e motor sem escovas"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_015",
+        "claim_016",
+        "claim_017",
+        "claim_018"
+      ],
+      "section_id": "sec_005",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "beat_ids": [
+        "beat_013",
+        "beat_014"
+      ],
+      "narration_start_seconds": 64.85,
+      "narration_end_seconds": 81.519,
+      "narration_sentences_timed": [
+        {
+          "text": "Para isso, o ESC converte a corrente contínua da bateria em pulsos trifásicos.",
+          "start_seconds": 64.85,
+          "end_seconds": 71.415
+        },
+        {
+          "text": "Seis transistores MOSFET, em três pares, ligam e desligam a energia nos três fios do motor, seguindo a sequência do microcontrolador.",
+          "start_seconds": 71.575,
+          "end_seconds": 81.5194
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_006",
+      "title": "Posição e velocidade",
+      "narration_segment_id": "voice_006",
+      "narration_text": "Mas o ESC precisa saber onde está o rotor. Muitos fazem isso sem sensor: leem a indução na bobina desligada. E a velocidade? O sinal do acelerador vira frequência de chaveamento: mais acelerador, mais rápido os MOSFETs trocam.",
+      "narration_sentences": [
+        "Mas o ESC precisa saber onde está o rotor.",
+        "Muitos fazem isso sem sensor: leem a indução na bobina desligada.",
+        "E a velocidade?",
+        "O sinal do acelerador vira frequência de chaveamento: mais acelerador, mais rápido os MOSFETs trocam."
+      ],
+      "duration_frames": 624,
+      "learning_objective": "Explicar: Sensorless + PWM",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_brushless_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "brushless_motor",
+        "asset_id": "asset_brushless_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "brushless-rotor-v1",
+        "duration_frames": 624,
+        "fps": 30,
+        "components": {
+          "rotor": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 900,
+            "end_degrees": 1620
+          },
+          "magnets": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 900,
+            "end_degrees": 1620
+          },
+          "shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 900,
+            "end_degrees": 1620
+          },
+          "stator_core": {
+            "type": "static"
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Sensorless + PWM"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "posição do rotor",
+            "indução",
+            "PWM"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "o que e esc · o que e motor sem escovas"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_019",
+        "claim_020",
+        "claim_021",
+        "claim_022",
+        "claim_023"
+      ],
+      "section_id": "sec_006",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "beat_ids": [
+        "beat_015",
+        "beat_016",
+        "beat_017",
+        "beat_018"
+      ],
+      "narration_start_seconds": 82.55,
+      "narration_end_seconds": 102.317,
+      "narration_sentences_timed": [
+        {
+          "text": "Mas o ESC precisa saber onde está o rotor.",
+          "start_seconds": 82.55,
+          "end_seconds": 86.5949
+        },
+        {
+          "text": "Muitos fazem isso sem sensor: leem a indução na bobina desligada.",
+          "start_seconds": 86.7549,
+          "end_seconds": 92.4711
+        },
+        {
+          "text": "E a velocidade?",
+          "start_seconds": 92.6311,
+          "end_seconds": 94.2794
+        },
+        {
+          "text": "O sinal do acelerador vira frequência de chaveamento: mais acelerador, mais rápido os MOSFETs trocam.",
+          "start_seconds": 94.4394,
+          "end_seconds": 102.3171
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_007",
+      "title": "Por que importa",
+      "narration_segment_id": "voice_007",
+      "narration_text": "O resultado é alta eficiência, menos ruído e vida longa: sem escovas para desgastar, a rotação fica apoiada só nos rolamentos. Por isso estão em drones, aeromodelos, carrinhos, barcos, ventoinhas e ferramentas elétricas.",
+      "narration_sentences": [
+        "O resultado é alta eficiência, menos ruído e vida longa: sem escovas para desgastar, a rotação fica apoiada só nos rolamentos.",
+        "Por isso estão em drones, aeromodelos, carrinhos, barcos, ventoinhas e ferramentas elétricas."
+      ],
+      "duration_frames": 556,
+      "learning_objective": "Explicar: Eficiência e aplicações",
+      "visual_strategy": "cad_3d",
+      "assets": [
+        "asset_brushless_rig"
+      ],
+      "asset_plan": {
+        "kind": "cad",
+        "generator": "brushless_motor",
+        "asset_id": "asset_brushless_rig"
+      },
+      "motion_2d": false,
+      "camera": {
+        "type": "orbit",
+        "start": [
+          0.6,
+          0.4,
+          0.55
+        ],
+        "end": [
+          0.5,
+          0.38,
+          0.65
+        ]
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "brushless-rotor-v1",
+        "duration_frames": 556,
+        "fps": 30,
+        "components": {
+          "rotor": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 1080,
+            "end_degrees": 1800
+          },
+          "magnets": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 1080,
+            "end_degrees": 1800
+          },
+          "shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 1080,
+            "end_degrees": 1800
+          },
+          "stator_core": {
+            "type": "static"
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Eficiência e aplicações"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "eficiência",
+            "rolamentos",
+            "aplicações"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "o que e esc · o que e motor sem escovas"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_024",
+        "claim_025",
+        "claim_026",
+        "claim_028"
+      ],
+      "section_id": "sec_007",
+      "router_decision": {
+        "strategy": "cad_3d",
+        "score": 0.751,
+        "constraint": "mandatory_geometry"
+      },
+      "beat_ids": [
+        "beat_019",
+        "beat_020"
+      ],
+      "narration_start_seconds": 103.35,
+      "narration_end_seconds": 120.86,
+      "narration_sentences_timed": [
+        {
+          "text": "O resultado é alta eficiência, menos ruído e vida longa: sem escovas para desgastar, a rotação fica apoiada só nos rolamentos.",
+          "start_seconds": 103.35,
+          "end_seconds": 113.2561
+        },
+        {
+          "text": "Por isso estão em drones, aeromodelos, carrinhos, barcos, ventoinhas e ferramentas elétricas.",
+          "start_seconds": 113.4161,
+          "end_seconds": 120.8598
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_008",
+      "title": "Resumo",
+      "narration_segment_id": "voice_008",
+      "narration_text": "Resumindo: bobinas fixas, ímãs girando, campos que se revezam e um ESC que comanda tudo no ritmo certo. O acelerador só pede a velocidade; o ESC decide quando cada fase liga. Sem escovas, quem comuta é ele.",
+      "narration_sentences": [
+        "Resumindo: bobinas fixas, ímãs girando, campos que se revezam e um ESC que comanda tudo no ritmo certo.",
+        "O acelerador só pede a velocidade; o ESC decide quando cada fase liga.",
+        "Sem escovas, quem comuta é ele."
+      ],
+      "duration_frames": 561,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "outro"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Resumo"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "bobinas fixas",
+            "ESC",
+            "comutação eletrônica"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [
+        "claim_012",
+        "claim_014",
+        "claim_022",
+        "claim_027"
+      ],
+      "section_id": "sec_008",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      },
+      "beat_ids": [
+        "beat_021",
+        "beat_022",
+        "beat_023"
+      ],
+      "narration_start_seconds": 121.883,
+      "narration_end_seconds": 139.57,
+      "narration_sentences_timed": [
+        {
+          "text": "Resumindo: bobinas fixas, ímãs girando, campos que se revezam e um ESC que comanda tudo no ritmo certo.",
+          "start_seconds": 121.8833,
+          "end_seconds": 129.7907
+        },
+        {
+          "text": "O acelerador só pede a velocidade; o ESC decide quando cada fase liga.",
+          "start_seconds": 129.9507,
+          "end_seconds": 136.4874
+        },
+        {
+          "text": "Sem escovas, quem comuta é ele.",
+          "start_seconds": 136.6474,
+          "end_seconds": 139.5701
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "title": "o que e esc",
+      "url": "https://www.alexbaroni.com.br/o-que-e-esc/",
+      "author_or_org": "www.alexbaroni.com.br",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.alexbaroni.com.br/o-que-e-esc/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_002",
+      "title": "o que e motor sem escovas",
+      "url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+      "author_or_org": "www.alexbaroni.com.br",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_003",
+      "title": "motor brushless esc guia",
+      "url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+      "author_or_org": "blog.mamuteeletronica.com.br",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_004",
+      "title": "o que e esc drone",
+      "url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+      "author_or_org": "www.produtoramaxvision.com.br",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_005",
+      "title": "esc caracteristicas e funcionamento",
+      "url": "https://blog.eletrogate.com/esc-caracteristicas-e-funcionamento/",
+      "author_or_org": "blog.eletrogate.com",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://blog.eletrogate.com/esc-caracteristicas-e-funcionamento/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_006",
+      "title": "how brushless motors work",
+      "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+      "author_or_org": "www.tytorobotics.com",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    }
+  ],
+  "mechanism": true,
+  "visual_kind": "brushless",
+  "captions": [
+    {
+      "index": 0,
+      "scene_id": "scene_001",
+      "text": "O motor brushless não tem escovas.",
+      "start_seconds": 0.45,
+      "end_seconds": 3.5415,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 0.45,
+          "end_seconds": 0.715
+        },
+        {
+          "text": "motor",
+          "start_seconds": 0.715,
+          "end_seconds": 1.245
+        },
+        {
+          "text": "brushless",
+          "start_seconds": 1.245,
+          "end_seconds": 2.1282
+        },
+        {
+          "text": "não",
+          "start_seconds": 2.1282,
+          "end_seconds": 2.4816
+        },
+        {
+          "text": "tem",
+          "start_seconds": 2.4816,
+          "end_seconds": 2.8349
+        },
+        {
+          "text": "escovas.",
+          "start_seconds": 2.8349,
+          "end_seconds": 3.5415
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "scene_id": "scene_001",
+      "text": "Então como ele gira?",
+      "start_seconds": 3.7015,
+      "end_seconds": 5.8673,
+      "words": [
+        {
+          "text": "Então",
+          "start_seconds": 3.7015,
+          "end_seconds": 4.3512
+        },
+        {
+          "text": "como",
+          "start_seconds": 4.3512,
+          "end_seconds": 4.8927
+        },
+        {
+          "text": "ele",
+          "start_seconds": 4.8927,
+          "end_seconds": 5.3258
+        },
+        {
+          "text": "gira?",
+          "start_seconds": 5.3258,
+          "end_seconds": 5.8673
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_001",
+      "text": "A resposta está no ESC.",
+      "start_seconds": 6.0273,
+      "end_seconds": 8.8171,
+      "words": [
+        {
+          "text": "A",
+          "start_seconds": 6.0273,
+          "end_seconds": 6.376
+        },
+        {
+          "text": "resposta",
+          "start_seconds": 6.376,
+          "end_seconds": 7.4222
+        },
+        {
+          "text": "está",
+          "start_seconds": 7.4222,
+          "end_seconds": 8.0034
+        },
+        {
+          "text": "no",
+          "start_seconds": 8.0034,
+          "end_seconds": 8.3521
+        },
+        {
+          "text": "ESC.",
+          "start_seconds": 8.3521,
+          "end_seconds": 8.8171
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_002",
+      "text": "No motor comum, as escovas levam corrente às bobinas enquanto o rotor gira, com contato físico.",
+      "start_seconds": 9.85,
+      "end_seconds": 17.4232,
+      "words": [
+        {
+          "text": "No",
+          "start_seconds": 9.85,
+          "end_seconds": 10.0917
+        },
+        {
+          "text": "motor",
+          "start_seconds": 10.0917,
+          "end_seconds": 10.5751
+        },
+        {
+          "text": "comum,",
+          "start_seconds": 10.5751,
+          "end_seconds": 11.0585
+        },
+        {
+          "text": "as",
+          "start_seconds": 11.0585,
+          "end_seconds": 11.3002
+        },
+        {
+          "text": "escovas",
+          "start_seconds": 11.3002,
+          "end_seconds": 11.9447
+        },
+        {
+          "text": "levam",
+          "start_seconds": 11.9447,
+          "end_seconds": 12.4281
+        },
+        {
+          "text": "corrente",
+          "start_seconds": 12.4281,
+          "end_seconds": 13.1532
+        },
+        {
+          "text": "às",
+          "start_seconds": 13.1532,
+          "end_seconds": 13.3949
+        },
+        {
+          "text": "bobinas",
+          "start_seconds": 13.3949,
+          "end_seconds": 14.0394
+        },
+        {
+          "text": "enquanto",
+          "start_seconds": 14.0394,
+          "end_seconds": 14.7645
+        },
+        {
+          "text": "o",
+          "start_seconds": 14.7645,
+          "end_seconds": 15.0062
+        },
+        {
+          "text": "rotor",
+          "start_seconds": 15.0062,
+          "end_seconds": 15.4896
+        },
+        {
+          "text": "gira,",
+          "start_seconds": 15.4896,
+          "end_seconds": 15.8924
+        },
+        {
+          "text": "com",
+          "start_seconds": 15.8924,
+          "end_seconds": 16.2147
+        },
+        {
+          "text": "contato",
+          "start_seconds": 16.2147,
+          "end_seconds": 16.8592
+        },
+        {
+          "text": "físico.",
+          "start_seconds": 16.8592,
+          "end_seconds": 17.4232
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_002",
+      "text": "Isso gera atrito e desgaste.",
+      "start_seconds": 17.5832,
+      "end_seconds": 20.4727,
+      "words": [
+        {
+          "text": "Isso",
+          "start_seconds": 17.5832,
+          "end_seconds": 18.0814
+        },
+        {
+          "text": "gera",
+          "start_seconds": 18.0814,
+          "end_seconds": 18.5796
+        },
+        {
+          "text": "atrito",
+          "start_seconds": 18.5796,
+          "end_seconds": 19.277
+        },
+        {
+          "text": "e",
+          "start_seconds": 19.277,
+          "end_seconds": 19.576
+        },
+        {
+          "text": "desgaste.",
+          "start_seconds": 19.576,
+          "end_seconds": 20.4727
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_002",
+      "text": "O brushless elimina esse contato: a comutação vira eletrônica — e aí entra o ESC.",
+      "start_seconds": 20.6327,
+      "end_seconds": 27.425,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 20.6327,
+          "end_seconds": 20.8724
+        },
+        {
+          "text": "brushless",
+          "start_seconds": 20.8724,
+          "end_seconds": 21.6715
+        },
+        {
+          "text": "elimina",
+          "start_seconds": 21.6715,
+          "end_seconds": 22.3108
+        },
+        {
+          "text": "esse",
+          "start_seconds": 22.3108,
+          "end_seconds": 22.7103
+        },
+        {
+          "text": "contato:",
+          "start_seconds": 22.7103,
+          "end_seconds": 23.3496
+        },
+        {
+          "text": "a",
+          "start_seconds": 23.3496,
+          "end_seconds": 23.5893
+        },
+        {
+          "text": "comutação",
+          "start_seconds": 23.5893,
+          "end_seconds": 24.3884
+        },
+        {
+          "text": "vira",
+          "start_seconds": 24.3884,
+          "end_seconds": 24.788
+        },
+        {
+          "text": "eletrônica",
+          "start_seconds": 24.788,
+          "end_seconds": 25.667
+        },
+        {
+          "text": "—",
+          "start_seconds": 25.667,
+          "end_seconds": 25.9067
+        },
+        {
+          "text": "e",
+          "start_seconds": 25.9067,
+          "end_seconds": 26.1464
+        },
+        {
+          "text": "aí",
+          "start_seconds": 26.1464,
+          "end_seconds": 26.3862
+        },
+        {
+          "text": "entra",
+          "start_seconds": 26.3862,
+          "end_seconds": 26.8656
+        },
+        {
+          "text": "o",
+          "start_seconds": 26.8656,
+          "end_seconds": 27.1054
+        },
+        {
+          "text": "ESC.",
+          "start_seconds": 27.1054,
+          "end_seconds": 27.425
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "scene_id": "scene_003",
+      "text": "Duas partes: o estator, parado, com eletroímãs — bobinas que viram ímãs quando a corrente passa.",
+      "start_seconds": 28.45,
+      "end_seconds": 35.4781,
+      "words": [
+        {
+          "text": "Duas",
+          "start_seconds": 28.45,
+          "end_seconds": 28.816
+        },
+        {
+          "text": "partes:",
+          "start_seconds": 28.816,
+          "end_seconds": 29.3285
+        },
+        {
+          "text": "o",
+          "start_seconds": 29.3285,
+          "end_seconds": 29.5481
+        },
+        {
+          "text": "estator,",
+          "start_seconds": 29.5481,
+          "end_seconds": 30.1338
+        },
+        {
+          "text": "parado,",
+          "start_seconds": 30.1338,
+          "end_seconds": 30.6463
+        },
+        {
+          "text": "com",
+          "start_seconds": 30.6463,
+          "end_seconds": 30.9391
+        },
+        {
+          "text": "eletroímãs",
+          "start_seconds": 30.9391,
+          "end_seconds": 31.7444
+        },
+        {
+          "text": "—",
+          "start_seconds": 31.7444,
+          "end_seconds": 31.9641
+        },
+        {
+          "text": "bobinas",
+          "start_seconds": 31.9641,
+          "end_seconds": 32.5497
+        },
+        {
+          "text": "que",
+          "start_seconds": 32.5497,
+          "end_seconds": 32.8426
+        },
+        {
+          "text": "viram",
+          "start_seconds": 32.8426,
+          "end_seconds": 33.2818
+        },
+        {
+          "text": "ímãs",
+          "start_seconds": 33.2818,
+          "end_seconds": 33.6479
+        },
+        {
+          "text": "quando",
+          "start_seconds": 33.6479,
+          "end_seconds": 34.1603
+        },
+        {
+          "text": "a",
+          "start_seconds": 34.1603,
+          "end_seconds": 34.38
+        },
+        {
+          "text": "corrente",
+          "start_seconds": 34.38,
+          "end_seconds": 35.0388
+        },
+        {
+          "text": "passa.",
+          "start_seconds": 35.0388,
+          "end_seconds": 35.4781
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "scene_id": "scene_003",
+      "text": "E o rotor, com ímãs permanentes, que gira.",
+      "start_seconds": 35.6381,
+      "end_seconds": 39.347,
+      "words": [
+        {
+          "text": "E",
+          "start_seconds": 35.6381,
+          "end_seconds": 35.903
+        },
+        {
+          "text": "o",
+          "start_seconds": 35.903,
+          "end_seconds": 36.1679
+        },
+        {
+          "text": "rotor,",
+          "start_seconds": 36.1679,
+          "end_seconds": 36.6978
+        },
+        {
+          "text": "com",
+          "start_seconds": 36.6978,
+          "end_seconds": 37.051
+        },
+        {
+          "text": "ímãs",
+          "start_seconds": 37.051,
+          "end_seconds": 37.4926
+        },
+        {
+          "text": "permanentes,",
+          "start_seconds": 37.4926,
+          "end_seconds": 38.5522
+        },
+        {
+          "text": "que",
+          "start_seconds": 38.5522,
+          "end_seconds": 38.9055
+        },
+        {
+          "text": "gira.",
+          "start_seconds": 38.9055,
+          "end_seconds": 39.347
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "scene_id": "scene_003",
+      "text": "Inverter a corrente inverte a polaridade: o eletroímã atrai em vez de repelir.",
+      "start_seconds": 39.507,
+      "end_seconds": 45.9445,
+      "words": [
+        {
+          "text": "Inverter",
+          "start_seconds": 39.507,
+          "end_seconds": 40.2312
+        },
+        {
+          "text": "a",
+          "start_seconds": 40.2312,
+          "end_seconds": 40.4726
+        },
+        {
+          "text": "corrente",
+          "start_seconds": 40.4726,
+          "end_seconds": 41.1968
+        },
+        {
+          "text": "inverte",
+          "start_seconds": 41.1968,
+          "end_seconds": 41.8406
+        },
+        {
+          "text": "a",
+          "start_seconds": 41.8406,
+          "end_seconds": 42.082
+        },
+        {
+          "text": "polaridade:",
+          "start_seconds": 42.082,
+          "end_seconds": 42.9672
+        },
+        {
+          "text": "o",
+          "start_seconds": 42.9672,
+          "end_seconds": 43.2086
+        },
+        {
+          "text": "eletroímã",
+          "start_seconds": 43.2086,
+          "end_seconds": 44.0132
+        },
+        {
+          "text": "atrai",
+          "start_seconds": 44.0132,
+          "end_seconds": 44.4961
+        },
+        {
+          "text": "em",
+          "start_seconds": 44.4961,
+          "end_seconds": 44.7375
+        },
+        {
+          "text": "vez",
+          "start_seconds": 44.7375,
+          "end_seconds": 45.0593
+        },
+        {
+          "text": "de",
+          "start_seconds": 45.0593,
+          "end_seconds": 45.3008
+        },
+        {
+          "text": "repelir.",
+          "start_seconds": 45.3008,
+          "end_seconds": 45.9445
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "scene_id": "scene_004",
+      "text": "Energize uma bobina: o ímã do rotor se alinha e para.",
+      "start_seconds": 46.95,
+      "end_seconds": 52.3687,
+      "words": [
+        {
+          "text": "Energize",
+          "start_seconds": 46.95,
+          "end_seconds": 47.8531
+        },
+        {
+          "text": "uma",
+          "start_seconds": 47.8531,
+          "end_seconds": 48.2545
+        },
+        {
+          "text": "bobina:",
+          "start_seconds": 48.2545,
+          "end_seconds": 48.9569
+        },
+        {
+          "text": "o",
+          "start_seconds": 48.9569,
+          "end_seconds": 49.258
+        },
+        {
+          "text": "ímã",
+          "start_seconds": 49.258,
+          "end_seconds": 49.6594
+        },
+        {
+          "text": "do",
+          "start_seconds": 49.6594,
+          "end_seconds": 49.9604
+        },
+        {
+          "text": "rotor",
+          "start_seconds": 49.9604,
+          "end_seconds": 50.5625
+        },
+        {
+          "text": "se",
+          "start_seconds": 50.5625,
+          "end_seconds": 50.8635
+        },
+        {
+          "text": "alinha",
+          "start_seconds": 50.8635,
+          "end_seconds": 51.5659
+        },
+        {
+          "text": "e",
+          "start_seconds": 51.5659,
+          "end_seconds": 51.867
+        },
+        {
+          "text": "para.",
+          "start_seconds": 51.867,
+          "end_seconds": 52.3687
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "scene_id": "scene_004",
+      "text": "Energize a próxima, depois a seguinte: o campo gira, e os ímãs do rotor correm atrás dele.",
+      "start_seconds": 52.5287,
+      "end_seconds": 60.1388,
+      "words": [
+        {
+          "text": "Energize",
+          "start_seconds": 52.5287,
+          "end_seconds": 53.2813
+        },
+        {
+          "text": "a",
+          "start_seconds": 53.2813,
+          "end_seconds": 53.5322
+        },
+        {
+          "text": "próxima,",
+          "start_seconds": 53.5322,
+          "end_seconds": 54.2012
+        },
+        {
+          "text": "depois",
+          "start_seconds": 54.2012,
+          "end_seconds": 54.7866
+        },
+        {
+          "text": "a",
+          "start_seconds": 54.7866,
+          "end_seconds": 55.0375
+        },
+        {
+          "text": "seguinte:",
+          "start_seconds": 55.0375,
+          "end_seconds": 55.7902
+        },
+        {
+          "text": "o",
+          "start_seconds": 55.7902,
+          "end_seconds": 56.0411
+        },
+        {
+          "text": "campo",
+          "start_seconds": 56.0411,
+          "end_seconds": 56.5428
+        },
+        {
+          "text": "gira,",
+          "start_seconds": 56.5428,
+          "end_seconds": 56.961
+        },
+        {
+          "text": "e",
+          "start_seconds": 56.961,
+          "end_seconds": 57.2118
+        },
+        {
+          "text": "os",
+          "start_seconds": 57.2118,
+          "end_seconds": 57.4627
+        },
+        {
+          "text": "ímãs",
+          "start_seconds": 57.4627,
+          "end_seconds": 57.8809
+        },
+        {
+          "text": "do",
+          "start_seconds": 57.8809,
+          "end_seconds": 58.1317
+        },
+        {
+          "text": "rotor",
+          "start_seconds": 58.1317,
+          "end_seconds": 58.6335
+        },
+        {
+          "text": "correm",
+          "start_seconds": 58.6335,
+          "end_seconds": 59.2189
+        },
+        {
+          "text": "atrás",
+          "start_seconds": 59.2189,
+          "end_seconds": 59.7207
+        },
+        {
+          "text": "dele.",
+          "start_seconds": 59.7207,
+          "end_seconds": 60.1388
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "scene_id": "scene_004",
+      "text": "É esse campo girante que o ESC cria.",
+      "start_seconds": 60.2988,
+      "end_seconds": 63.8428,
+      "words": [
+        {
+          "text": "É",
+          "start_seconds": 60.2988,
+          "end_seconds": 60.5786
+        },
+        {
+          "text": "esse",
+          "start_seconds": 60.5786,
+          "end_seconds": 61.0449
+        },
+        {
+          "text": "campo",
+          "start_seconds": 61.0449,
+          "end_seconds": 61.6045
+        },
+        {
+          "text": "girante",
+          "start_seconds": 61.6045,
+          "end_seconds": 62.3506
+        },
+        {
+          "text": "que",
+          "start_seconds": 62.3506,
+          "end_seconds": 62.7236
+        },
+        {
+          "text": "o",
+          "start_seconds": 62.7236,
+          "end_seconds": 63.0034
+        },
+        {
+          "text": "ESC",
+          "start_seconds": 63.0034,
+          "end_seconds": 63.3765
+        },
+        {
+          "text": "cria.",
+          "start_seconds": 63.3765,
+          "end_seconds": 63.8428
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "scene_id": "scene_005",
+      "text": "Para isso, o ESC converte a corrente contínua da bateria em pulsos trifásicos.",
+      "start_seconds": 64.85,
+      "end_seconds": 71.415,
+      "words": [
+        {
+          "text": "Para",
+          "start_seconds": 64.85,
+          "end_seconds": 65.2655
+        },
+        {
+          "text": "isso,",
+          "start_seconds": 65.2655,
+          "end_seconds": 65.681
+        },
+        {
+          "text": "o",
+          "start_seconds": 65.681,
+          "end_seconds": 65.9303
+        },
+        {
+          "text": "ESC",
+          "start_seconds": 65.9303,
+          "end_seconds": 66.2627
+        },
+        {
+          "text": "converte",
+          "start_seconds": 66.2627,
+          "end_seconds": 67.0106
+        },
+        {
+          "text": "a",
+          "start_seconds": 67.0106,
+          "end_seconds": 67.2599
+        },
+        {
+          "text": "corrente",
+          "start_seconds": 67.2599,
+          "end_seconds": 68.0078
+        },
+        {
+          "text": "contínua",
+          "start_seconds": 68.0078,
+          "end_seconds": 68.7558
+        },
+        {
+          "text": "da",
+          "start_seconds": 68.7558,
+          "end_seconds": 69.0051
+        },
+        {
+          "text": "bateria",
+          "start_seconds": 69.0051,
+          "end_seconds": 69.6699
+        },
+        {
+          "text": "em",
+          "start_seconds": 69.6699,
+          "end_seconds": 69.9192
+        },
+        {
+          "text": "pulsos",
+          "start_seconds": 69.9192,
+          "end_seconds": 70.5009
+        },
+        {
+          "text": "trifásicos.",
+          "start_seconds": 70.5009,
+          "end_seconds": 71.415
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "scene_id": "scene_005",
+      "text": "Seis transistores MOSFET, em três pares, ligam e desligam a energia nos três fios do motor, seguindo a sequência do microcontrolador.",
+      "start_seconds": 71.575,
+      "end_seconds": 81.5194,
+      "words": [
+        {
+          "text": "Seis",
+          "start_seconds": 71.575,
+          "end_seconds": 71.9488
+        },
+        {
+          "text": "transistores",
+          "start_seconds": 71.9488,
+          "end_seconds": 72.9209
+        },
+        {
+          "text": "MOSFET,",
+          "start_seconds": 72.9209,
+          "end_seconds": 73.4442
+        },
+        {
+          "text": "em",
+          "start_seconds": 73.4442,
+          "end_seconds": 73.6686
+        },
+        {
+          "text": "três",
+          "start_seconds": 73.6686,
+          "end_seconds": 74.0424
+        },
+        {
+          "text": "pares,",
+          "start_seconds": 74.0424,
+          "end_seconds": 74.491
+        },
+        {
+          "text": "ligam",
+          "start_seconds": 74.491,
+          "end_seconds": 74.9396
+        },
+        {
+          "text": "e",
+          "start_seconds": 74.9396,
+          "end_seconds": 75.164
+        },
+        {
+          "text": "desligam",
+          "start_seconds": 75.164,
+          "end_seconds": 75.8369
+        },
+        {
+          "text": "a",
+          "start_seconds": 75.8369,
+          "end_seconds": 76.0612
+        },
+        {
+          "text": "energia",
+          "start_seconds": 76.0612,
+          "end_seconds": 76.6594
+        },
+        {
+          "text": "nos",
+          "start_seconds": 76.6594,
+          "end_seconds": 76.9584
+        },
+        {
+          "text": "três",
+          "start_seconds": 76.9584,
+          "end_seconds": 77.3323
+        },
+        {
+          "text": "fios",
+          "start_seconds": 77.3323,
+          "end_seconds": 77.7061
+        },
+        {
+          "text": "do",
+          "start_seconds": 77.7061,
+          "end_seconds": 77.9304
+        },
+        {
+          "text": "motor,",
+          "start_seconds": 77.9304,
+          "end_seconds": 78.3791
+        },
+        {
+          "text": "seguindo",
+          "start_seconds": 78.3791,
+          "end_seconds": 79.052
+        },
+        {
+          "text": "a",
+          "start_seconds": 79.052,
+          "end_seconds": 79.2763
+        },
+        {
+          "text": "sequência",
+          "start_seconds": 79.2763,
+          "end_seconds": 80.024
+        },
+        {
+          "text": "do",
+          "start_seconds": 80.024,
+          "end_seconds": 80.2483
+        },
+        {
+          "text": "microcontrolador.",
+          "start_seconds": 80.2483,
+          "end_seconds": 81.5194
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "scene_id": "scene_006",
+      "text": "Mas o ESC precisa saber onde está o rotor.",
+      "start_seconds": 82.55,
+      "end_seconds": 86.5949,
+      "words": [
+        {
+          "text": "Mas",
+          "start_seconds": 82.55,
+          "end_seconds": 82.9177
+        },
+        {
+          "text": "o",
+          "start_seconds": 82.9177,
+          "end_seconds": 83.1935
+        },
+        {
+          "text": "ESC",
+          "start_seconds": 83.1935,
+          "end_seconds": 83.5612
+        },
+        {
+          "text": "precisa",
+          "start_seconds": 83.5612,
+          "end_seconds": 84.2967
+        },
+        {
+          "text": "saber",
+          "start_seconds": 84.2967,
+          "end_seconds": 84.8482
+        },
+        {
+          "text": "onde",
+          "start_seconds": 84.8482,
+          "end_seconds": 85.3079
+        },
+        {
+          "text": "está",
+          "start_seconds": 85.3079,
+          "end_seconds": 85.7675
+        },
+        {
+          "text": "o",
+          "start_seconds": 85.7675,
+          "end_seconds": 86.0433
+        },
+        {
+          "text": "rotor.",
+          "start_seconds": 86.0433,
+          "end_seconds": 86.5949
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "scene_id": "scene_006",
+      "text": "Muitos fazem isso sem sensor: leem a indução na bobina desligada.",
+      "start_seconds": 86.7549,
+      "end_seconds": 92.4711,
+      "words": [
+        {
+          "text": "Muitos",
+          "start_seconds": 86.7549,
+          "end_seconds": 87.3705
+        },
+        {
+          "text": "fazem",
+          "start_seconds": 87.3705,
+          "end_seconds": 87.8981
+        },
+        {
+          "text": "isso",
+          "start_seconds": 87.8981,
+          "end_seconds": 88.3378
+        },
+        {
+          "text": "sem",
+          "start_seconds": 88.3378,
+          "end_seconds": 88.6896
+        },
+        {
+          "text": "sensor:",
+          "start_seconds": 88.6896,
+          "end_seconds": 89.3052
+        },
+        {
+          "text": "leem",
+          "start_seconds": 89.3052,
+          "end_seconds": 89.7449
+        },
+        {
+          "text": "a",
+          "start_seconds": 89.7449,
+          "end_seconds": 90.0087
+        },
+        {
+          "text": "indução",
+          "start_seconds": 90.0087,
+          "end_seconds": 90.7123
+        },
+        {
+          "text": "na",
+          "start_seconds": 90.7123,
+          "end_seconds": 90.9761
+        },
+        {
+          "text": "bobina",
+          "start_seconds": 90.9761,
+          "end_seconds": 91.5917
+        },
+        {
+          "text": "desligada.",
+          "start_seconds": 91.5917,
+          "end_seconds": 92.4711
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "scene_id": "scene_006",
+      "text": "E a velocidade?",
+      "start_seconds": 92.6311,
+      "end_seconds": 94.2794,
+      "words": [
+        {
+          "text": "E",
+          "start_seconds": 92.6311,
+          "end_seconds": 92.922
+        },
+        {
+          "text": "a",
+          "start_seconds": 92.922,
+          "end_seconds": 93.2129
+        },
+        {
+          "text": "velocidade?",
+          "start_seconds": 93.2129,
+          "end_seconds": 94.2794
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "scene_id": "scene_006",
+      "text": "O sinal do acelerador vira frequência de chaveamento: mais acelerador, mais rápido os MOSFETs trocam.",
+      "start_seconds": 94.4394,
+      "end_seconds": 102.3171,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 94.4394,
+          "end_seconds": 94.6757
+        },
+        {
+          "text": "sinal",
+          "start_seconds": 94.6757,
+          "end_seconds": 95.1484
+        },
+        {
+          "text": "do",
+          "start_seconds": 95.1484,
+          "end_seconds": 95.3847
+        },
+        {
+          "text": "acelerador",
+          "start_seconds": 95.3847,
+          "end_seconds": 96.2513
+        },
+        {
+          "text": "vira",
+          "start_seconds": 96.2513,
+          "end_seconds": 96.6452
+        },
+        {
+          "text": "frequência",
+          "start_seconds": 96.6452,
+          "end_seconds": 97.5117
+        },
+        {
+          "text": "de",
+          "start_seconds": 97.5117,
+          "end_seconds": 97.748
+        },
+        {
+          "text": "chaveamento:",
+          "start_seconds": 97.748,
+          "end_seconds": 98.6934
+        },
+        {
+          "text": "mais",
+          "start_seconds": 98.6934,
+          "end_seconds": 99.0872
+        },
+        {
+          "text": "acelerador,",
+          "start_seconds": 99.0872,
+          "end_seconds": 99.9538
+        },
+        {
+          "text": "mais",
+          "start_seconds": 99.9538,
+          "end_seconds": 100.3477
+        },
+        {
+          "text": "rápido",
+          "start_seconds": 100.3477,
+          "end_seconds": 100.8991
+        },
+        {
+          "text": "os",
+          "start_seconds": 100.8991,
+          "end_seconds": 101.1354
+        },
+        {
+          "text": "MOSFETs",
+          "start_seconds": 101.1354,
+          "end_seconds": 101.7657
+        },
+        {
+          "text": "trocam.",
+          "start_seconds": 101.7657,
+          "end_seconds": 102.3171
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "scene_id": "scene_007",
+      "text": "O resultado é alta eficiência, menos ruído e vida longa: sem escovas para desgastar, a rotação fica apoiada só nos rolamentos.",
+      "start_seconds": 103.35,
+      "end_seconds": 113.2561,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 103.35,
+          "end_seconds": 103.584
+        },
+        {
+          "text": "resultado",
+          "start_seconds": 103.584,
+          "end_seconds": 104.364
+        },
+        {
+          "text": "é",
+          "start_seconds": 104.364,
+          "end_seconds": 104.598
+        },
+        {
+          "text": "alta",
+          "start_seconds": 104.598,
+          "end_seconds": 104.988
+        },
+        {
+          "text": "eficiência,",
+          "start_seconds": 104.988,
+          "end_seconds": 105.846
+        },
+        {
+          "text": "menos",
+          "start_seconds": 105.846,
+          "end_seconds": 106.314
+        },
+        {
+          "text": "ruído",
+          "start_seconds": 106.314,
+          "end_seconds": 106.782
+        },
+        {
+          "text": "e",
+          "start_seconds": 106.782,
+          "end_seconds": 107.016
+        },
+        {
+          "text": "vida",
+          "start_seconds": 107.016,
+          "end_seconds": 107.406
+        },
+        {
+          "text": "longa:",
+          "start_seconds": 107.406,
+          "end_seconds": 107.874
+        },
+        {
+          "text": "sem",
+          "start_seconds": 107.874,
+          "end_seconds": 108.186
+        },
+        {
+          "text": "escovas",
+          "start_seconds": 108.186,
+          "end_seconds": 108.8101
+        },
+        {
+          "text": "para",
+          "start_seconds": 108.8101,
+          "end_seconds": 109.2001
+        },
+        {
+          "text": "desgastar,",
+          "start_seconds": 109.2001,
+          "end_seconds": 109.9801
+        },
+        {
+          "text": "a",
+          "start_seconds": 109.9801,
+          "end_seconds": 110.2141
+        },
+        {
+          "text": "rotação",
+          "start_seconds": 110.2141,
+          "end_seconds": 110.8381
+        },
+        {
+          "text": "fica",
+          "start_seconds": 110.8381,
+          "end_seconds": 111.2281
+        },
+        {
+          "text": "apoiada",
+          "start_seconds": 111.2281,
+          "end_seconds": 111.8521
+        },
+        {
+          "text": "só",
+          "start_seconds": 111.8521,
+          "end_seconds": 112.0861
+        },
+        {
+          "text": "nos",
+          "start_seconds": 112.0861,
+          "end_seconds": 112.3981
+        },
+        {
+          "text": "rolamentos.",
+          "start_seconds": 112.3981,
+          "end_seconds": 113.2561
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "scene_id": "scene_007",
+      "text": "Por isso estão em drones, aeromodelos, carrinhos, barcos, ventoinhas e ferramentas elétricas.",
+      "start_seconds": 113.4161,
+      "end_seconds": 120.8598,
+      "words": [
+        {
+          "text": "Por",
+          "start_seconds": 113.4161,
+          "end_seconds": 113.7469
+        },
+        {
+          "text": "isso",
+          "start_seconds": 113.7469,
+          "end_seconds": 114.1605
+        },
+        {
+          "text": "estão",
+          "start_seconds": 114.1605,
+          "end_seconds": 114.6567
+        },
+        {
+          "text": "em",
+          "start_seconds": 114.6567,
+          "end_seconds": 114.9048
+        },
+        {
+          "text": "drones,",
+          "start_seconds": 114.9048,
+          "end_seconds": 115.4838
+        },
+        {
+          "text": "aeromodelos,",
+          "start_seconds": 115.4838,
+          "end_seconds": 116.4763
+        },
+        {
+          "text": "carrinhos,",
+          "start_seconds": 116.4763,
+          "end_seconds": 117.3034
+        },
+        {
+          "text": "barcos,",
+          "start_seconds": 117.3034,
+          "end_seconds": 117.8823
+        },
+        {
+          "text": "ventoinhas",
+          "start_seconds": 117.8823,
+          "end_seconds": 118.7921
+        },
+        {
+          "text": "e",
+          "start_seconds": 118.7921,
+          "end_seconds": 119.0402
+        },
+        {
+          "text": "ferramentas",
+          "start_seconds": 119.0402,
+          "end_seconds": 120.0327
+        },
+        {
+          "text": "elétricas.",
+          "start_seconds": 120.0327,
+          "end_seconds": 120.8598
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "scene_id": "scene_008",
+      "text": "Resumindo: bobinas fixas, ímãs girando, campos que se revezam e um ESC que comanda tudo no ritmo certo.",
+      "start_seconds": 121.8833,
+      "end_seconds": 129.7907,
+      "words": [
+        {
+          "text": "Resumindo:",
+          "start_seconds": 121.8833,
+          "end_seconds": 122.6662
+        },
+        {
+          "text": "bobinas",
+          "start_seconds": 122.6662,
+          "end_seconds": 123.2925
+        },
+        {
+          "text": "fixas,",
+          "start_seconds": 123.2925,
+          "end_seconds": 123.7623
+        },
+        {
+          "text": "ímãs",
+          "start_seconds": 123.7623,
+          "end_seconds": 124.1537
+        },
+        {
+          "text": "girando,",
+          "start_seconds": 124.1537,
+          "end_seconds": 124.7801
+        },
+        {
+          "text": "campos",
+          "start_seconds": 124.7801,
+          "end_seconds": 125.3281
+        },
+        {
+          "text": "que",
+          "start_seconds": 125.3281,
+          "end_seconds": 125.6413
+        },
+        {
+          "text": "se",
+          "start_seconds": 125.6413,
+          "end_seconds": 125.8761
+        },
+        {
+          "text": "revezam",
+          "start_seconds": 125.8761,
+          "end_seconds": 126.5025
+        },
+        {
+          "text": "e",
+          "start_seconds": 126.5025,
+          "end_seconds": 126.7373
+        },
+        {
+          "text": "um",
+          "start_seconds": 126.7373,
+          "end_seconds": 126.9722
+        },
+        {
+          "text": "ESC",
+          "start_seconds": 126.9722,
+          "end_seconds": 127.2854
+        },
+        {
+          "text": "que",
+          "start_seconds": 127.2854,
+          "end_seconds": 127.5985
+        },
+        {
+          "text": "comanda",
+          "start_seconds": 127.5985,
+          "end_seconds": 128.2249
+        },
+        {
+          "text": "tudo",
+          "start_seconds": 128.2249,
+          "end_seconds": 128.6163
+        },
+        {
+          "text": "no",
+          "start_seconds": 128.6163,
+          "end_seconds": 128.8512
+        },
+        {
+          "text": "ritmo",
+          "start_seconds": 128.8512,
+          "end_seconds": 129.321
+        },
+        {
+          "text": "certo.",
+          "start_seconds": 129.321,
+          "end_seconds": 129.7907
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "scene_id": "scene_008",
+      "text": "O acelerador só pede a velocidade; o ESC decide quando cada fase liga.",
+      "start_seconds": 129.9507,
+      "end_seconds": 136.4874,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 129.9507,
+          "end_seconds": 130.2231
+        },
+        {
+          "text": "acelerador",
+          "start_seconds": 130.2231,
+          "end_seconds": 131.2217
+        },
+        {
+          "text": "só",
+          "start_seconds": 131.2217,
+          "end_seconds": 131.4941
+        },
+        {
+          "text": "pede",
+          "start_seconds": 131.4941,
+          "end_seconds": 131.948
+        },
+        {
+          "text": "a",
+          "start_seconds": 131.948,
+          "end_seconds": 132.2204
+        },
+        {
+          "text": "velocidade;",
+          "start_seconds": 132.2204,
+          "end_seconds": 133.2191
+        },
+        {
+          "text": "o",
+          "start_seconds": 133.2191,
+          "end_seconds": 133.4914
+        },
+        {
+          "text": "ESC",
+          "start_seconds": 133.4914,
+          "end_seconds": 133.8546
+        },
+        {
+          "text": "decide",
+          "start_seconds": 133.8546,
+          "end_seconds": 134.4901
+        },
+        {
+          "text": "quando",
+          "start_seconds": 134.4901,
+          "end_seconds": 135.1256
+        },
+        {
+          "text": "cada",
+          "start_seconds": 135.1256,
+          "end_seconds": 135.5795
+        },
+        {
+          "text": "fase",
+          "start_seconds": 135.5795,
+          "end_seconds": 136.0335
+        },
+        {
+          "text": "liga.",
+          "start_seconds": 136.0335,
+          "end_seconds": 136.4874
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "scene_id": "scene_008",
+      "text": "Sem escovas, quem comuta é ele.",
+      "start_seconds": 136.6474,
+      "end_seconds": 139.5701,
+      "words": [
+        {
+          "text": "Sem",
+          "start_seconds": 136.6474,
+          "end_seconds": 137.0245
+        },
+        {
+          "text": "escovas,",
+          "start_seconds": 137.0245,
+          "end_seconds": 137.7788
+        },
+        {
+          "text": "quem",
+          "start_seconds": 137.7788,
+          "end_seconds": 138.2502
+        },
+        {
+          "text": "comuta",
+          "start_seconds": 138.2502,
+          "end_seconds": 138.9101
+        },
+        {
+          "text": "é",
+          "start_seconds": 138.9101,
+          "end_seconds": 139.193
+        },
+        {
+          "text": "ele.",
+          "start_seconds": 139.193,
+          "end_seconds": 139.5701
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "total_frames": 4204,
+    "total_seconds": 140.1333,
+    "scene_timings": [
+      {
+        "scene_id": "scene_001",
+        "start_frame": 0,
+        "end_frame": 282,
+        "start_seconds": 0,
+        "end_seconds": 9.4,
+        "duration_frames": 282,
+        "duration_seconds": 9.4
+      },
+      {
+        "scene_id": "scene_002",
+        "start_frame": 282,
+        "end_frame": 840,
+        "start_seconds": 9.4,
+        "end_seconds": 28,
+        "duration_frames": 558,
+        "duration_seconds": 18.6
+      },
+      {
+        "scene_id": "scene_003",
+        "start_frame": 840,
+        "end_frame": 1395,
+        "start_seconds": 28,
+        "end_seconds": 46.5,
+        "duration_frames": 555,
+        "duration_seconds": 18.5
+      },
+      {
+        "scene_id": "scene_004",
+        "start_frame": 1395,
+        "end_frame": 1932,
+        "start_seconds": 46.5,
+        "end_seconds": 64.4,
+        "duration_frames": 537,
+        "duration_seconds": 17.9
+      },
+      {
+        "scene_id": "scene_005",
+        "start_frame": 1932,
+        "end_frame": 2463,
+        "start_seconds": 64.4,
+        "end_seconds": 82.1,
+        "duration_frames": 531,
+        "duration_seconds": 17.7
+      },
+      {
+        "scene_id": "scene_006",
+        "start_frame": 2463,
+        "end_frame": 3087,
+        "start_seconds": 82.1,
+        "end_seconds": 102.9,
+        "duration_frames": 624,
+        "duration_seconds": 20.8
+      },
+      {
+        "scene_id": "scene_007",
+        "start_frame": 3087,
+        "end_frame": 3643,
+        "start_seconds": 102.9,
+        "end_seconds": 121.4333,
+        "duration_frames": 556,
+        "duration_seconds": 18.5333
+      },
+      {
+        "scene_id": "scene_008",
+        "start_frame": 3643,
+        "end_frame": 4204,
+        "start_seconds": 121.4333,
+        "end_seconds": 140.1333,
+        "duration_frames": 561,
+        "duration_seconds": 18.7
+      }
+    ]
+  },
+  "narration": {
+    "provider": "boson-higgs-tts",
+    "voice": "persona:masculina",
+    "engine": "higgs-tts-3.1",
+    "total_seconds": 129.563
+  }
+}

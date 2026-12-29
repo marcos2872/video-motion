@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_006_svg_v2",
+  "source_project": "motor-wankel-20261228232103",
+  "provenance": {
+    "generator": "src/domains/assets/svg/template.mjs",
+    "scene_id": "scene_006",
+    "created_at": "2026-12-28T23:41:18.600Z"
+  },
+  "parameters": {
+    "topic": "Motor Wankel",
+    "scene_id": "scene_006",
+    "title": "Desvantagens",
+    "subtitle": "Desvantagens",
+    "bullets": [
+      "Alto consumo",
+      "Emissões de HC",
+      "Selos do ápice"
+    ],
+    "generator_hash": "d0683b4cfea04b6aac3d7839702a2091c81c7fe29c80194802bf3f787cb15866"
+  },
+  "parameters_hash": "2dc7e1c53e07283737b86296b2af65622cdd1c06775a63fa7270f10ab0902b61",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "created_at": "2026-12-28T23:41:18.603Z"
+}

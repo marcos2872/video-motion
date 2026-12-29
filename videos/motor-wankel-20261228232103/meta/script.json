@@ -1,0 +1,679 @@
+{
+  "schema_version": "1.0",
+  "script_id": "motor-wankel-20261228232103_script_v1",
+  "project_id": "motor-wankel-20261228232103",
+  "language": "pt-BR",
+  "fps": 30,
+  "target_duration_seconds": 60,
+  "estimated_duration_seconds": 68.52,
+  "generated_by": {
+    "provider": "editorial_manual",
+    "model": "deepseek-v4.1-flash",
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "sec_001",
+      "role": "hook",
+      "title": "Abertura",
+      "narration": "E se um motor não tivesse pistões? O Wankel usa um rotor triangular.",
+      "on_screen_text": "Motor Wankel",
+      "bullets": [],
+      "pronunciations": [
+        {
+          "term": "Wankel",
+          "pronunciation": "Vânkel"
+        }
+      ],
+      "claim_ids": [
+        "claim_001",
+        "claim_002"
+      ],
+      "estimated_duration_seconds": 6.59
+    },
+    {
+      "id": "sec_002",
+      "role": "explanation",
+      "title": "Rotor e carcaça",
+      "narration": "O rotor é quase um triângulo de Reuleaux, de lados convexos, girando numa carcaça epitrocoidal em forma de oito.",
+      "on_screen_text": "Rotor + carcaça",
+      "bullets": [
+        "Triângulo de Reuleaux",
+        "Carcaça epitrocoidal",
+        "Forma de oito"
+      ],
+      "pronunciations": [
+        {
+          "term": "Reuleaux",
+          "pronunciation": "Rulô"
+        },
+        {
+          "term": "epitrocoidal",
+          "pronunciation": "epitrocoidau"
+        }
+      ],
+      "claim_ids": [
+        "claim_002",
+        "claim_003"
+      ],
+      "estimated_duration_seconds": 9.45
+    },
+    {
+      "id": "sec_003",
+      "role": "explanation",
+      "title": "Eixo excêntrico",
+      "narration": "O eixo excêntrico equivale ao virabrequim: num bambolê, o rotor gira em volta dele, uma volta do rotor para três do eixo.",
+      "on_screen_text": "Eixo excêntrico",
+      "bullets": [
+        "1 volta do rotor",
+        "3 voltas do eixo",
+        "3 explosões"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_004",
+        "claim_005",
+        "claim_006",
+        "claim_021"
+      ],
+      "estimated_duration_seconds": 10.88
+    },
+    {
+      "id": "sec_004",
+      "role": "explanation",
+      "title": "Quatro tempos, três câmaras",
+      "narration": "Nas três câmaras, admissão, compressão, combustão e exaustão acontecem ao mesmo tempo, em fases diferentes, sem válvulas de admissão.",
+      "on_screen_text": "4 tempos, 3 câmaras",
+      "bullets": [
+        "Admissão",
+        "Compressão",
+        "Combustão",
+        "Exaustão"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_007",
+        "claim_008",
+        "claim_022"
+      ],
+      "estimated_duration_seconds": 9.45
+    },
+    {
+      "id": "sec_005",
+      "role": "explanation",
+      "title": "Wankel x motor a pistão",
+      "narration": "Sem bielas, tem menos peças móveis, gira mais suave, passa de 8.000 rpm e gera mais potência e torque que um convencional de mesma cilindrada.",
+      "on_screen_text": "Wankel x motor a pistão",
+      "bullets": [
+        "Menos peças móveis",
+        "Mais suave e leve",
+        "Mais potência e torque",
+        "Acima de 8.000 rpm"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_009",
+        "claim_010",
+        "claim_011",
+        "claim_012",
+        "claim_013",
+        "claim_014"
+      ],
+      "estimated_duration_seconds": 12.3
+    },
+    {
+      "id": "sec_006",
+      "role": "explanation",
+      "title": "Desvantagens",
+      "narration": "Em troca, consome mais combustível e óleo, emite hidrocarbonetos não queimados e os selos do ápice desgastam rápido.",
+      "on_screen_text": "Desvantagens",
+      "bullets": [
+        "Alto consumo",
+        "Emissões de HC",
+        "Selos do ápice"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_015",
+        "claim_016",
+        "claim_017",
+        "claim_018"
+      ],
+      "estimated_duration_seconds": 8.97
+    },
+    {
+      "id": "sec_007",
+      "role": "conclusion",
+      "title": "Wankel hoje",
+      "narration": "Um rotor, três câmaras, quatro tempos. O RX-8 saiu de linha em 2012; hoje o Wankel volta como gerador auxiliar em híbridos.",
+      "on_screen_text": "Wankel hoje",
+      "bullets": [
+        "RX-8 até 2012",
+        "Gerador auxiliar em híbridos"
+      ],
+      "pronunciations": [
+        {
+          "term": "RX-8",
+          "pronunciation": "R X oito"
+        }
+      ],
+      "claim_ids": [
+        "claim_019",
+        "claim_020"
+      ],
+      "estimated_duration_seconds": 10.88
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "O motor Wankel, nomeado em homenagem ao seu inventor Felix Wankel, substitui os pistões e cilindros tradicionais por um design radicalmente diferente.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Rotor: Uma peça triangular com lados convexos (semelhante a um triângulo de Reuleaux) que gira dentro da carcaça.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Carcaça (ou Estator): Com um formato interno epitrocoidal (semelhante a um \"oito\" ovalado), onde o rotor se move.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "Dentro dela, um rotor mais ou menos triangular gira excentricamente com relação ao eixo principal, que equivale ao virabrequim dos motores a pistões.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_008",
+          "title": "Motor Wankel (pt) — seção de funcionamento e ciclo",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "Eixo Excêntrico: Equivalente ao virabrequim de um motor a pistão, ele transfere o movimento do rotor para o sistema de transmissão.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "Para cada rotação completa do rotor, o eixo excêntrico gira três vezes, resultando em três explosões por volta do rotor.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "O ciclo de quatro tempos (admissão, compressão, combustão e exaustão) ocorre de forma contínua e simultânea em três câmaras separadas, formadas entre as faces do rotor e a parede interna da carcaça.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "Não há válvulas de admissão. A mistura ar-combustível é admitida pela janela de admissão, através da pressão negativa gerada pelo movimento do motor.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "magica em video e assim que um motor wankel funciona",
+          "url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+          "author_or_org": "quatrorodas.abril.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "Os motores Wankel possuem menos peças móveis, o que faz com que sejam menos ruidosos. Por não ter pistões invertendo o movimento, é mais suave.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "magica em video e assim que um motor wankel funciona",
+          "url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+          "author_or_org": "quatrorodas.abril.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "não existem vibrações devido ao fato de que só há um movimento rotativo; tem poucos componentes e é bem menor. Além disso ele gera mais potência e mais torque que um motor \"convencional\" de mesma cilindrada.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_008",
+          "title": "Motor Wankel (pt) — seção de funcionamento e ciclo",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "Diferentemente dos motores com cilindro e pistão, o motor Wankel não utiliza o princípio da biela e manivela.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor Wankel",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "pt.wikipedia.org",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_012",
+      "text": "Com rotor em vez de pistões, este motor é menor e gera mais potência que os convencionais, de ciclo Otto.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "magica em video e assim que um motor wankel funciona",
+          "url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+          "author_or_org": "quatrorodas.abril.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_013",
+      "text": "Alta relação potência-peso: por ser compacto e ter poucas peças móveis, o motor Wankel era significativamente mais leve e menor que um motor a pistão de potência equivalente.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_014",
+      "text": "Altas rotações (RPM): a capacidade de girar acima de 8.000 ou 9.000 RPM.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_015",
+      "text": "Alto consumo de combustível: a forma longa e móvel da câmara de combustão resultava em uma queima menos eficiente, levando a um consumo consideravelmente maior.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_016",
+      "text": "Elevadas emissões de poluentes: a queima incompleta gerava altos níveis de hidrocarbonetos (HC) não queimados no escapamento.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_017",
+      "text": "Consumo de óleo: o projeto exigia a injeção de uma pequena quantidade de óleo na câmara para lubrificar os selos do rotor.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_018",
+      "text": "Durabilidade e manutenção: os selos do ápice do rotor (apex seals) eram um ponto crítico de desgaste, sujeitos a altas temperaturas e atrito.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_019",
+      "text": "A dificuldade em conciliar o motor com metas de emissões e consumo levou a Mazda a descontinuar o RX-8 em 2012, o último carro de produção em massa a usar um motor Wankel como propulsor principal.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_020",
+      "text": "A partir da década de 2020, a Mazda anunciou o retorno do motor Wankel em configurações híbridas, atuando como gerador auxiliar (range extender) em veículos elétricos.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor Wankel",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "pt.wikipedia.org",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_021",
+      "text": "The rotor spins around the center of the eccentric lobe and around the axis of the eccentric shaft in a hula hoop-like fashion.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_007",
+          "title": "Wankel engine (English Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Wankel_engine",
+          "author_or_org": "Wikipédia (en)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://en.wikipedia.org/wiki/Wankel_engine",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": "Fonte da analogia do bambolê (hula hoop-like): rotor girando em volta do lóbulo excêntrico."
+    },
+    {
+      "claim_id": "claim_022",
+      "text": "as três faces do rotor estão em três fases diferentes do ciclo, ao mesmo tempo.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_008",
+          "title": "Motor Wankel (pt) — seção de funcionamento e ciclo",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

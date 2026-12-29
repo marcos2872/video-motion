@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_injecao_eletronica_scene_003_svg",
+  "source_project": "como-funciona-a-injecao-eletronica-20261228215853",
+  "provenance": {
+    "generator": "workers/svg/template_svg.mjs",
+    "scene_id": "scene_003",
+    "created_at": "2026-12-28T22:23:36.757Z"
+  },
+  "parameters": {
+    "topic": "Como funciona a injeção eletrônica",
+    "scene_id": "scene_003",
+    "title": "Largura de pulso",
+    "subtitle": "O pulso do bico injetor",
+    "bullets": [
+      "Bico injetor solenoide",
+      "Tempo de injeção",
+      "5 a 15 ms"
+    ],
+    "generator_hash": "94bf55023d249d2eb5d32027c9a6f1acecefeb3fa849c64c6812fde58b983c82"
+  },
+  "parameters_hash": "be0ac6b9050cc967043168d7e84c246254f8770657c821ce7a5aae8791829241",
+  "software": "svg-template",
+  "software_version": "phase0",
+  "created_at": "2026-12-28T22:23:36.758Z"
+}

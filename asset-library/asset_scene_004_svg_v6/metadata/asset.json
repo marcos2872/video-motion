@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_004_svg_v6",
+  "lineage": "asset_scene_004_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como é feito o hidrogênio líquido",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_004"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_004",
+    "title": "Etapa 3 · 80 K → 20 K",
+    "subtitle": "De 80 K a 20 K",
+    "bullets": [
+      "Ciclo de H₂",
+      "Turbinas de expansão",
+      "Liquefaz a 20 K"
+    ],
+    "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+  },
+  "parameters_hash": "8e099b2d5cf08d4e76625beb7a1c6f8d86b1ea7192e59a70427425438e20ce23",
+  "source_method": "generated",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "reused_by_projects": [
+    "como-e-feito-o-hidrogenio-liquido-20261229022553"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_004_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_004_diagram.svg",
+    "exports/scene_004_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 56521,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:fcee89a88d1f494c2014bead0499e82ef63ac21a925aa29a724f73b3fe756fd9",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-29T02:42:44.294Z",
+  "updated_at": "2026-12-29T02:42:44.294Z"
+}

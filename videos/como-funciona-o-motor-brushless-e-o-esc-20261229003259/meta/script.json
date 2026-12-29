@@ -1,0 +1,832 @@
+{
+  "schema_version": "1.0",
+  "script_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259_script_v1",
+  "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+  "language": "pt-BR",
+  "fps": 30,
+  "target_duration_seconds": 120,
+  "estimated_duration_seconds": 129.86,
+  "generated_by": {
+    "provider": "editorial_manual",
+    "model": null,
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "sec_001",
+      "role": "hook",
+      "title": "Abertura",
+      "narration": "O motor brushless não tem escovas. Então como ele gira? A resposta está no ESC.",
+      "on_screen_text": "Como funciona o motor brushless e o ESC",
+      "bullets": [],
+      "pronunciations": [
+        {
+          "term": "ESC",
+          "pronunciation": "ê-esse-cê"
+        }
+      ],
+      "claim_ids": [
+        "claim_001",
+        "claim_002"
+      ],
+      "estimated_duration_seconds": 7.54
+    },
+    {
+      "id": "sec_002",
+      "role": "explanation",
+      "title": "Escovas x comutação eletrônica",
+      "narration": "No motor comum, as escovas levam corrente às bobinas enquanto o rotor gira, com contato físico. Isso gera atrito e desgaste. O brushless elimina esse contato: a comutação vira eletrônica — e aí entra o ESC.",
+      "on_screen_text": "Escovas: contato que desgasta",
+      "bullets": [
+        "escovas",
+        "atrito",
+        "comutação eletrônica"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_003",
+        "claim_004",
+        "claim_005",
+        "claim_006",
+        "claim_002"
+      ],
+      "estimated_duration_seconds": 17.54
+    },
+    {
+      "id": "sec_003",
+      "role": "explanation",
+      "title": "Estator e rotor",
+      "narration": "Duas partes: o estator, parado, com eletroímãs — bobinas que viram ímãs quando a corrente passa. E o rotor, com ímãs permanentes, que gira. Inverter a corrente inverte a polaridade: o eletroímã atrai em vez de repelir.",
+      "on_screen_text": "Estator + rotor",
+      "bullets": [
+        "estator",
+        "eletroímãs",
+        "ímãs do rotor"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_007",
+        "claim_008",
+        "claim_009",
+        "claim_010",
+        "claim_011"
+      ],
+      "estimated_duration_seconds": 18.02
+    },
+    {
+      "id": "sec_004",
+      "role": "explanation",
+      "title": "Campo girante",
+      "narration": "Energize uma bobina: o ímã do rotor se alinha e para. Energize a próxima, depois a seguinte: o campo gira, e os ímãs do rotor correm atrás dele. É esse campo girante que o ESC cria.",
+      "on_screen_text": "Campo magnético girante",
+      "bullets": [
+        "sequência",
+        "campo girante",
+        "rotação"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_012",
+        "claim_013",
+        "claim_014"
+      ],
+      "estimated_duration_seconds": 17.54
+    },
+    {
+      "id": "sec_005",
+      "role": "explanation",
+      "title": "A ponte trifásica",
+      "narration": "Para isso, o ESC converte a corrente contínua da bateria em pulsos trifásicos. Seis transistores MOSFET, em três pares, ligam e desligam a energia nos três fios do motor, seguindo a sequência do microcontrolador.",
+      "on_screen_text": "6 MOSFETs = 3 fases",
+      "bullets": [
+        "trifásico",
+        "MOSFETs",
+        "microcontrolador"
+      ],
+      "pronunciations": [
+        {
+          "term": "MOSFETs",
+          "pronunciation": "mós-fets"
+        }
+      ],
+      "claim_ids": [
+        "claim_015",
+        "claim_016",
+        "claim_017",
+        "claim_018"
+      ],
+      "estimated_duration_seconds": 16.59
+    },
+    {
+      "id": "sec_006",
+      "role": "explanation",
+      "title": "Posição e velocidade",
+      "narration": "Mas o ESC precisa saber onde está o rotor. Muitos fazem isso sem sensor: leem a indução na bobina desligada. E a velocidade? O sinal do acelerador vira frequência de chaveamento: mais acelerador, mais rápido os MOSFETs trocam.",
+      "on_screen_text": "Sensorless + PWM",
+      "bullets": [
+        "posição do rotor",
+        "indução",
+        "PWM"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_019",
+        "claim_020",
+        "claim_021",
+        "claim_022",
+        "claim_023"
+      ],
+      "estimated_duration_seconds": 18.5
+    },
+    {
+      "id": "sec_007",
+      "role": "explanation",
+      "title": "Por que importa",
+      "narration": "O resultado é alta eficiência, menos ruído e vida longa: sem escovas para desgastar, a rotação fica apoiada só nos rolamentos. Por isso estão em drones, aeromodelos, carrinhos, barcos, ventoinhas e ferramentas elétricas.",
+      "on_screen_text": "Eficiência e aplicações",
+      "bullets": [
+        "eficiência",
+        "rolamentos",
+        "aplicações"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_024",
+        "claim_025",
+        "claim_026",
+        "claim_028"
+      ],
+      "estimated_duration_seconds": 16.11
+    },
+    {
+      "id": "sec_008",
+      "role": "conclusion",
+      "title": "Resumo",
+      "narration": "Resumindo: bobinas fixas, ímãs girando, campos que se revezam e um ESC que comanda tudo no ritmo certo. O acelerador só pede a velocidade; o ESC decide quando cada fase liga. Sem escovas, quem comuta é ele.",
+      "on_screen_text": "Resumo",
+      "bullets": [
+        "bobinas fixas",
+        "ESC",
+        "comutação eletrônica"
+      ],
+      "pronunciations": [],
+      "claim_ids": [
+        "claim_012",
+        "claim_014",
+        "claim_022",
+        "claim_027"
+      ],
+      "estimated_duration_seconds": 18.02
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Brushless significa literalmente “sem escovas”",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "o que e motor sem escovas",
+          "url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+          "author_or_org": "www.alexbaroni.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Sem o ESC, o brushless não gira — os dois são um conjunto.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "motor brushless esc guia",
+          "url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+          "author_or_org": "blog.mamuteeletronica.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "As escovas são contatos elétricos que permitem levar corrente para as bobinas do motor enquanto ele gira.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "o que e motor sem escovas",
+          "url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+          "author_or_org": "www.alexbaroni.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "Enquanto o rotor gira, existe contato físico.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "o que e motor sem escovas",
+          "url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+          "author_or_org": "www.alexbaroni.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "Existe: contato + movimento + atrito. Com o tempo, ocorre desgaste.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "o que e motor sem escovas",
+          "url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+          "author_or_org": "www.alexbaroni.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "No brushless, essa comutação precisa ser realizada eletronicamente.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "o que e esc",
+          "url": "https://www.alexbaroni.com.br/o-que-e-esc/",
+          "author_or_org": "www.alexbaroni.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.alexbaroni.com.br/o-que-e-esc/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "O estator é estático, não se move e contém os eletroímãs.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "Em vez de escovas, o brushless tem bobinas fixas e ímãs no rotor.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "motor brushless esc guia",
+          "url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+          "author_or_org": "blog.mamuteeletronica.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "O rotor é o componente rotativo que contém os ímanes permanentes.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "quando uma corrente elétrica passa pelo fio, este induz-o a comportar-se como um íman.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "Se uma corrente negativa passar pelo mesmo fio, o íman terá agora o efeito oposto, atraindo outro íman em vez de o repelir.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_012",
+      "text": "O ESC energiza as bobinas em sequência, criando um campo girante que puxa os ímãs — e o motor gira.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "motor brushless esc guia",
+          "url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+          "author_or_org": "blog.mamuteeletronica.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_013",
+      "text": "O passo seguinte é alimentar outro eletroímã para impedir que a rotação pare, seguido do próximo eletroímã, e do seguinte, e assim sucessivamente.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_014",
+      "text": "O chaveamento cria um campo magnético giratório. Esse campo força os ímãs do motor a girar.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "o que e esc drone",
+          "url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+          "author_or_org": "www.produtoramaxvision.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_015",
+      "text": "Ele converte a corrente contínua da bateria em pulsos trifásicos.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "o que e esc drone",
+          "url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+          "author_or_org": "www.produtoramaxvision.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_016",
+      "text": "Cada ESC reúne seis transistores MOSFET. Eles formam três pares, e cada par alimenta um dos três fios do motor.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "o que e esc drone",
+          "url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+          "author_or_org": "www.produtoramaxvision.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_017",
+      "text": "Utiliza corrente contínua juntamente com um sistema de comutação para produzir uma corrente trifásica alternada.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_018",
+      "text": "Tudo é controlado por um microcontrolador que possui uma sequência binária pré-definida em seu firmware para o acionamento do circuito de MOSFETs que irão energizar as bobinas na devida sequência.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "esc caracteristicas e funcionamento",
+          "url": "https://blog.eletrogate.com/esc-caracteristicas-e-funcionamento/",
+          "author_or_org": "blog.eletrogate.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://blog.eletrogate.com/esc-caracteristicas-e-funcionamento/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_019",
+      "text": "Os ESCs sem escovas necessitam de informações sobre a posição atual do rotor para conseguirem arrancar o motor e escolher uma direção de rotação.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_020",
+      "text": "Para determinar a sua posição, o ESC utiliza informações do último eletroímã sem alimentação para medir a sua indução.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_021",
+      "text": "O ESC precisa saber a posição do rotor para acertar a sequência; muitos fazem isso sem sensor, 'lendo' o próprio motor.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "motor brushless esc guia",
+          "url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+          "author_or_org": "blog.mamuteeletronica.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_022",
+      "text": "O acelerador é utilizado para variar a velocidade do motor. Para tal, o ESC tem de ajustar a frequência de comutação com base no sinal do acelerador.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "how brushless motors work",
+          "url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+          "author_or_org": "www.tytorobotics.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.tytorobotics.com/pt/blogs/articles/how-brushless-motors-work",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_023",
+      "text": "O controle da velocidade é feito através de um sinal PWM recebido e interpretado pelo microcontrolador, que converte em uma frequência diferente de chaveamento",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "esc caracteristicas e funcionamento",
+          "url": "https://blog.eletrogate.com/esc-caracteristicas-e-funcionamento/",
+          "author_or_org": "blog.eletrogate.com",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://blog.eletrogate.com/esc-caracteristicas-e-funcionamento/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_024",
+      "text": "Por isso é mais durável, eficiente e silencioso.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "motor brushless esc guia",
+          "url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+          "author_or_org": "blog.mamuteeletronica.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://blog.mamuteeletronica.com.br/motor-brushless-esc-guia/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_025",
+      "text": "Zero atrito físico; rotação apoiada sobre rolamentos",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "o que e esc drone",
+          "url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+          "author_or_org": "www.produtoramaxvision.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_026",
+      "text": "Podemos encontrá-los em: drones; aeromodelos; barcos RC; automodelos; ventoinhas de computador; ferramentas elétricas; diversos equipamentos eletrônicos.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "o que e motor sem escovas",
+          "url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+          "author_or_org": "www.alexbaroni.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_027",
+      "text": "O receptor fornece o comando. O ESC controla eletronicamente o motor.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "o que e motor sem escovas",
+          "url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+          "author_or_org": "www.alexbaroni.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.alexbaroni.com.br/o-que-e-motor-sem-escovas/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_028",
+      "text": "O controlador ajusta a rotação de cada hélice milhares de vezes por segundo.",
+      "status": "supported",
+      "confidence": 0.9,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "o que e esc drone",
+          "url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+          "author_or_org": "www.produtoramaxvision.com.br",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.produtoramaxvision.com.br/blog/o-que-e-esc-drone",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_006_svg_v9",
+  "lineage": "asset_scene_006_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como é feito o hidrogênio líquido",
+  "tags": [
+    "svg",
+    "diagram",
+    "liquefaction",
+    "hydrogen",
+    "scene_006",
+    "ortho_para"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "hydrogen-liquefaction-svg-1.0",
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_006",
+    "variant": "ortho_para",
+    "title": "Orto → para-hidrogênio",
+    "subtitle": "Orto → para-hidrogênio",
+    "bullets": [
+      "Catalisador",
+      "Para-hidrogênio > 95%",
+      "Evita boil-off"
+    ],
+    "generator": "hydrogen_liquefaction_svg_v1",
+    "generator_hash": "216d7f57a85dbec8731cef605f83bc77da67cf62c2bc2930306ac33dc632a58d",
+    "plan_hash": "3b3d887a6d8e75cee441cfa618c27a4e17971dba24175ff7290543f4369eb986",
+    "theme_hash": "46c4e976dd46dba733ef95622bdb0ade4faa811b84e5da0f67d810dffc3e071d"
+  },
+  "parameters_hash": "0346e7a68d52419fb89d54c79c7ef57aa0cce9eaeeed35bd82a819f34e6df941",
+  "source_method": "generated",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "reused_by_projects": [
+    "como-e-feito-o-hidrogenio-liquido-20261229022553"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "assets/svg/scene_006_diagram.svg"
+  ],
+  "render_files": [
+    "assets/svg/scene_006_diagram.svg",
+    "assets/svg/scene_006_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "has_data_anim": true,
+    "required_hooks_present": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "animation_hooks": [
+      "flow",
+      "pulse",
+      "oscillate"
+    ],
+    "animation_count": 31,
+    "preview_bytes": 137725,
+    "visual_review": "passed"
+  },
+  "provenance": {
+    "generator": "videos/<id>/tools/build_svgs.mjs",
+    "scene_id": "scene_006",
+    "variant": "ortho_para",
+    "animation_hooks": [
+      "flow",
+      "pulse",
+      "oscillate"
+    ],
+    "created_at": "2026-12-29T02:47:35.703Z"
+  },
+  "hash": "sha256:8e1e4cb48d6cda88d8fca1bed0173d5f21aba3b36ac2d35a34ca20153f4ec4ba",
+  "status": "APPROVED",
+  "created_at": "2026-12-29T02:47:35.699Z",
+  "updated_at": "2026-12-29T02:47:35.699Z"
+}

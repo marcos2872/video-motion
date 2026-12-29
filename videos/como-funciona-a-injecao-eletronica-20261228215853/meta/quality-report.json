@@ -1,0 +1,1400 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+  "profile": "standard",
+  "passed": true,
+  "score": 100,
+  "pass_threshold": 80,
+  "critical_failures": [],
+  "failures": [],
+  "breakdown": {
+    "factual": {
+      "score": 30,
+      "max": 30,
+      "checks": [
+        {
+          "id": "fact_check_passed",
+          "ok": true
+        },
+        {
+          "id": "sources_traceable",
+          "ok": true
+        },
+        {
+          "id": "no_placeholder_sources",
+          "ok": true
+        }
+      ]
+    },
+    "clarity": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "script_sections_valid",
+          "ok": true
+        },
+        {
+          "id": "subtitles_valid",
+          "ok": true
+        },
+        {
+          "id": "captions_cover_narration",
+          "ok": true
+        },
+        {
+          "id": "captions_word_synced",
+          "ok": true
+        },
+        {
+          "id": "beats_planned",
+          "ok": true
+        }
+      ]
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "previews_not_blank",
+          "ok": true
+        },
+        {
+          "id": "video_frames_not_blank",
+          "ok": true
+        },
+        {
+          "id": "video_no_brightness_flashes",
+          "ok": true
+        },
+        {
+          "id": "safe_area_clear",
+          "ok": true
+        },
+        {
+          "id": "scenes_animated",
+          "ok": true
+        },
+        {
+          "id": "visual_style_valid",
+          "ok": true
+        }
+      ]
+    },
+    "audio": {
+      "score": 10,
+      "max": 10,
+      "checks": [
+        {
+          "id": "audio_not_silent",
+          "ok": true
+        },
+        {
+          "id": "audio_no_clipping",
+          "ok": true
+        },
+        {
+          "id": "audio_sync",
+          "ok": true
+        },
+        {
+          "id": "audio_sfx_cues",
+          "ok": true
+        }
+      ]
+    },
+    "assets": {
+      "score": 15,
+      "max": 15,
+      "checks": [
+        {
+          "id": "svg_assets_valid",
+          "ok": true
+        },
+        {
+          "id": "cad_assets_valid",
+          "ok": true
+        },
+        {
+          "id": "asset_licenses_known",
+          "ok": true
+        },
+        {
+          "id": "asset_hashes_match",
+          "ok": true
+        },
+        {
+          "id": "registry_approved",
+          "ok": true
+        }
+      ]
+    },
+    "format": {
+      "score": 5,
+      "max": 5,
+      "checks": [
+        {
+          "id": "video_exists",
+          "ok": true
+        },
+        {
+          "id": "video_decodes",
+          "ok": true
+        },
+        {
+          "id": "video_format_matches_spec",
+          "ok": true
+        },
+        {
+          "id": "video_duration_matches_timeline",
+          "ok": true
+        },
+        {
+          "id": "video_duration_in_target_tolerance",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "fact_check_passed",
+      "ok": true,
+      "detail": "{\"total\":21,\"supported\":21,\"partially_supported\":0,\"disputed\":0,\"unsupported\":0,\"critical_unsupported\":0,\"approved\":false}",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "sources_traceable",
+      "ok": true,
+      "detail": "8 fontes com título/URL/data/trecho",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "no_placeholder_sources",
+      "ok": true,
+      "detail": "nenhuma fonte placeholder",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "script_sections_valid",
+      "ok": true,
+      "detail": "7 seções de roteiro",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "subtitles_valid",
+      "ok": true,
+      "detail": "12 legendas SRT/VTT sincronizadas dentro de 70.7667s",
+      "group": "clarity",
+      "critical": true
+    },
+    {
+      "id": "captions_cover_narration",
+      "ok": true,
+      "detail": "12/12 sentenças",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "captions_word_synced",
+      "ok": true,
+      "detail": "12/12 legendas com palavras",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "beats_planned",
+      "ok": true,
+      "detail": "12 beats para 7 seções",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "svg_assets_valid",
+      "ok": true,
+      "detail": "[{\"file\":\"scene_001_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":17778},{\"file\":\"scene_002_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":20444},{\"file\":\"scene_003_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":16294},{\"file\":\"scene_004_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":18716},{\"file\":\"scene_005_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":17817},{\"file\":\"scene_006_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":22692},{\"file\":\"scene_007_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":16771}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "cad_assets_valid",
+      "ok": true,
+      "detail": "n/a (nenhuma cena CAD)",
+      "group": "assets",
+      "critical": false
+    },
+    {
+      "id": "asset_licenses_known",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_002_svg_v3\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_003_svg_v2\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_004_svg_v2\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_005_svg\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_006_svg\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_007_svg\",\"licenseOk\":true}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "asset_hashes_match",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg\",\"hashOk\":true},{\"asset_id\":\"asset_scene_002_svg_v3\",\"hashOk\":true},{\"asset_id\":\"asset_scene_003_svg_v2\",\"hashOk\":true},{\"asset_id\":\"asset_scene_004_svg_v2\",\"hashOk\":true},{\"asset_id\":\"asset_scene_005_svg\",\"hashOk\":true},{\"asset_id\":\"asset_scene_006_svg\",\"hashOk\":true},{\"asset_id\":\"asset_scene_007_svg\",\"hashOk\":true}]",
+      "group": "assets",
+      "critical": false
+    },
+    {
+      "id": "registry_approved",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg\",\"registryOk\":true},{\"asset_id\":\"asset_scene_002_svg_v3\",\"registryOk\":true},{\"asset_id\":\"asset_scene_003_svg_v2\",\"registryOk\":true},{\"asset_id\":\"asset_scene_004_svg_v2\",\"registryOk\":true},{\"asset_id\":\"asset_scene_005_svg\",\"registryOk\":true},{\"asset_id\":\"asset_scene_006_svg\",\"registryOk\":true},{\"asset_id\":\"asset_scene_007_svg\",\"registryOk\":true}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "audio_not_silent",
+      "ok": true,
+      "detail": "{\"mix\":{\"duration_seconds\":70.73,\"mean_volume_db\":-16.6,\"max_volume_db\":-1.5,\"peak_level_db\":-1.499683,\"flat_factor\":0},\"narration\":{\"duration_seconds\":70.77,\"mean_volume_db\":-29,\"max_volume_db\":-9.2,\"peak_level_db\":-9.247933,\"flat_factor\":0}}",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_no_clipping",
+      "ok": true,
+      "detail": "{\"peak\":-1.499683,\"max\":-1.5,\"flat\":0}",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_sync",
+      "ok": true,
+      "detail": "mix=70.73s timeline=70.7667s",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_sfx_cues",
+      "ok": true,
+      "detail": "{\"cues\":14,\"mix\":\"videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sfx/mix.wav\",\"kit\":\"generated\"}",
+      "group": "audio",
+      "critical": false
+    },
+    {
+      "id": "previews_exist",
+      "ok": true,
+      "detail": "656535,654039,662579,668710,660220,647722,601106",
+      "group": "visual",
+      "critical": true
+    },
+    {
+      "id": "previews_not_blank",
+      "ok": true,
+      "detail": "[{\"yavg\":22.389,\"ymax\":237},{\"yavg\":23.5805,\"ymax\":237},{\"yavg\":24.5498,\"ymax\":237},{\"yavg\":24.4754,\"ymax\":237},{\"yavg\":24.5695,\"ymax\":237},{\"yavg\":24.2362,\"ymax\":237},{\"yavg\":22.6333,\"ymax\":237}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "safe_area_clear",
+      "ok": true,
+      "detail": "[{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0274,\"ymax\":21},\"right\":{\"yavg\":17.0283,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0274,\"ymax\":21},\"right\":{\"yavg\":17.0283,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0274,\"ymax\":21},\"right\":{\"yavg\":17.0283,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0224,\"ymax\":21},\"right\":{\"yavg\":17.0238,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0224,\"ymax\":21},\"right\":{\"yavg\":17.0238,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0224,\"ymax\":21},\"right\":{\"yavg\":17.0238,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.0274,\"ymax\":21},\"right\":{\"yavg\":17.0283,\"ymax\":21}}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "scenes_animated",
+      "ok": true,
+      "detail": "[{\"scene_id\":\"scene_001\",\"ok\":true,\"detail\":\"scene_001_diagram.svg animado\"},{\"scene_id\":\"scene_002\",\"ok\":true,\"detail\":\"scene_002_diagram.svg animado\"},{\"scene_id\":\"scene_003\",\"ok\":true,\"detail\":\"scene_003_diagram.svg animado\"},{\"scene_id\":\"scene_004\",\"ok\":true,\"detail\":\"scene_004_diagram.svg animado\"},{\"scene_id\":\"scene_005\",\"ok\":true,\"detail\":\"scene_005_diagram.svg animado\"},{\"scene_id\":\"scene_006\",\"ok\":true,\"detail\":\"scene_006_diagram.svg animado\"},{\"scene_id\":\"scene_007\",\"ok\":true,\"detail\":\"scene_007_diagram.svg animado\"}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "visual_style_valid",
+      "ok": true,
+      "detail": "estilo=tech_dark",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "video_exists",
+      "ok": true,
+      "detail": "/home/marcos/Projetos/video-motion/videos/como-funciona-a-injecao-eletronica-20261228215853/video.mp4",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_decodes",
+      "ok": true,
+      "detail": "ffmpeg decode ok",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_format_matches_spec",
+      "ok": true,
+      "detail": "video=h264 1080x1920 @30 audio=aac",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_matches_timeline",
+      "ok": true,
+      "detail": "video=70.78s timeline=70.7667s",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_in_target_tolerance",
+      "ok": true,
+      "detail": "video=70.78s target=60s tol=±15.0s",
+      "group": "format",
+      "critical": false
+    },
+    {
+      "id": "video_frames_not_blank",
+      "ok": true,
+      "detail": "frames=71 minYMax=209 avgY=23.6",
+      "group": "visual",
+      "critical": true
+    },
+    {
+      "id": "video_no_brightness_flashes",
+      "ok": true,
+      "detail": "maxDeltaY=3.7",
+      "group": "visual",
+      "critical": false
+    }
+  ],
+  "explainability": "Score determinístico por critério; falha crítica reprova independentemente do score.",
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Os sensores do sistema de injeção eletrônica monitoram diferentes condições de funcionamento do motor e do veículo e enviam essas informações, na forma de sinais elétricos, para a central eletrônica (ECU).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Sensores do sistema de Injeção Eletrônica: Tipos e Funções",
+          "url": "https://www.gauss.com.br/pt-br/tecgauss/artigo/conheca-os-sensores-do-sistema-de-injecao-25",
+          "author_or_org": "Gauss Componentes Automotivos (TecGauss)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Gauss Componentes Automotivos)",
+            "source_url": "https://www.gauss.com.br/pt-br/tecgauss/artigo/conheca-os-sensores-do-sistema-de-injecao-25",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "O microprocessador usa esses dados para determinar a condição do motor e gerar sinais de comando amplificados que chegam aos atuadores.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Bosch M-Motronic Engine Management — Technical Instruction (4ª ed., fev. 2000)",
+          "url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+          "author_or_org": "Robert Bosch GmbH",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Robert Bosch GmbH; trecho traduzido para pt-BR)",
+            "source_url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Em sistemas de injeção eletrônica Bosch Motronic, o gerenciamento eletrônico do motor fica reunido em uma única unidade de controle (ECU), que controla a ignição e a injeção de combustível e comanda os atuadores do motor de ignição por centelha.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Bosch M-Motronic Engine Management — Technical Instruction (4ª ed., fev. 2000)",
+          "url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+          "author_or_org": "Robert Bosch GmbH",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Robert Bosch GmbH; trecho traduzido para pt-BR)",
+            "source_url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "Nos sistemas de injeção eletrônica de combustível para motores a gasolina, os bicos injetores são solenoides que se abrem quando recebem um comando elétrico.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Gasoline and Diesel Fuel Injection: Operation, Diagnosis, and Service (cap. 29, Pearson/AutoTec)",
+          "url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+          "author_or_org": "Pearson Education Canada / AutoTec (J. D. Halderman)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Pearson Education Canada; trecho traduzido para pt-BR)",
+            "source_url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "A quantidade de combustível é determinada pelo tempo de injeção (largura de pulso): a duração básica vem do sinal de carga e da constante do bico, com correções de tensão da bateria, pós-partida, aquecimento, transição e controle lambda.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Bosch M-Motronic Engine Management — Technical Instruction (4ª ed., fev. 2000)",
+          "url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+          "author_or_org": "Robert Bosch GmbH",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Robert Bosch GmbH; trecho traduzido para pt-BR)",
+            "source_url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "Os injetores são pulsados em liga-desliga para controlar o volume de combustível: quanto mais tempo ficam abertos, maior a quantidade de combustível injetada no coletor de admissão ou no duto de admissão.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Gasoline and Diesel Fuel Injection: Operation, Diagnosis, and Service (cap. 29, Pearson/AutoTec)",
+          "url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+          "author_or_org": "Pearson Education Canada / AutoTec (J. D. Halderman)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Pearson Education Canada; trecho traduzido para pt-BR)",
+            "source_url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "Os injetores nunca operam com ciclo de trabalho de 100%; o tempo de “ligado” é chamado de largura de pulso (pulse width), e esse tempo costuma ficar na faixa de 5 a 15 milissegundos.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Gasoline and Diesel Fuel Injection: Operation, Diagnosis, and Service (cap. 29, Pearson/AutoTec)",
+          "url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+          "author_or_org": "Pearson Education Canada / AutoTec (J. D. Halderman)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Pearson Education Canada; trecho traduzido para pt-BR)",
+            "source_url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "No caso de motores ciclo Otto a gasolina, esta mistura é de 14,7 partes de ar para 1 parte de gasolina.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "O que é e como funciona a injeção eletrônica",
+          "url": "https://totalenergies.com.br/o-que-e-e-como-funciona-injecao-eletronica",
+          "author_or_org": "TotalEnergies Brasil",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© TotalEnergies; uso informativo com atribuição)",
+            "source_url": "https://totalenergies.com.br/o-que-e-e-como-funciona-injecao-eletronica",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "Para realizar a queima completa de combustível, a fim de manter a eficiência do motor o mais alta possível e assim ajudar a reduzir o consumo de combustível, precisamos misturar ar e combustível em quantidades ideais, o que se conhece como “Mistura Estequiométrica”.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "O que é e como funciona a injeção eletrônica",
+          "url": "https://totalenergies.com.br/o-que-e-e-como-funciona-injecao-eletronica",
+          "author_or_org": "TotalEnergies Brasil",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© TotalEnergies; uso informativo com atribuição)",
+            "source_url": "https://totalenergies.com.br/o-que-e-e-como-funciona-injecao-eletronica",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "A unidade de controle do motor usa as informações do sensor lambda para regular a mistura de modo que seja o mais estequiométrica possível (relação ar-combustível de lambda = 1).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Conversor catalítico de três vias e sensor lambda",
+          "url": "https://www.ms-motorservice.com/br/pt_br/tecnipedia/catalisador-de-3-vias-e-sonda-lambda-1250",
+          "author_or_org": "MS Motorservice International GmbH (Pierburg)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© MS Motorservice International GmbH)",
+            "source_url": "https://www.ms-motorservice.com/br/pt_br/tecnipedia/catalisador-de-3-vias-e-sonda-lambda-1250",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "Só então o catalisador de três vias pode converter eficientemente todos os poluentes.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Conversor catalítico de três vias e sensor lambda",
+          "url": "https://www.ms-motorservice.com/br/pt_br/tecnipedia/catalisador-de-3-vias-e-sonda-lambda-1250",
+          "author_or_org": "MS Motorservice International GmbH (Pierburg)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© MS Motorservice International GmbH)",
+            "source_url": "https://www.ms-motorservice.com/br/pt_br/tecnipedia/catalisador-de-3-vias-e-sonda-lambda-1250",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_012",
+      "text": "O sensor de oxigênio, popularmente conhecido como sonda lambda, monitora a presença de oxigênio nos gases de escape; a informação é enviada para a central eletrônica e utilizada no gerenciamento da relação ar-combustível.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Sensores do sistema de Injeção Eletrônica: Tipos e Funções",
+          "url": "https://www.gauss.com.br/pt-br/tecgauss/artigo/conheca-os-sensores-do-sistema-de-injecao-25",
+          "author_or_org": "Gauss Componentes Automotivos (TecGauss)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Gauss Componentes Automotivos)",
+            "source_url": "https://www.gauss.com.br/pt-br/tecgauss/artigo/conheca-os-sensores-do-sistema-de-injecao-25",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_013",
+      "text": "O controle lambda em malha fechada usa uma sonda de oxigênio no escapamento antes do conversor catalítico de três vias, que transforma CO, HC e NOx em H2O, CO2 e N2.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Bosch M-Motronic Engine Management — Technical Instruction (4ª ed., fev. 2000)",
+          "url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+          "author_or_org": "Robert Bosch GmbH",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Robert Bosch GmbH; trecho traduzido para pt-BR)",
+            "source_url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_014",
+      "text": "A ECU então alonga ou encurta o tempo de injeção para manter a mistura oscilando próxima de λ = 1; sensores antes e depois do catalisador monitoram o conversor.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Bosch M-Motronic Engine Management — Technical Instruction (4ª ed., fev. 2000)",
+          "url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+          "author_or_org": "Robert Bosch GmbH",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Robert Bosch GmbH; trecho traduzido para pt-BR)",
+            "source_url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_015",
+      "text": "O conversor catalítico (catalisador) de três vias controlado converte os gases de escape/emissões brutas, como NOx, CO e hidrocarbonetos, em CO₂, água e nitrogênio a partir de uma determinada temperatura.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Conversor catalítico de três vias e sensor lambda",
+          "url": "https://www.ms-motorservice.com/br/pt_br/tecnipedia/catalisador-de-3-vias-e-sonda-lambda-1250",
+          "author_or_org": "MS Motorservice International GmbH (Pierburg)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© MS Motorservice International GmbH)",
+            "source_url": "https://www.ms-motorservice.com/br/pt_br/tecnipedia/catalisador-de-3-vias-e-sonda-lambda-1250",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_016",
+      "text": "Na injeção multiponto (port injection), cada cilindro recebe um bico que borrifa uma névoa fina de combustível no coletor de admissão, logo acima da válvula de admissão, onde o combustível evapora e se mistura ao ar antes de entrar no cilindro.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Gasoline and Diesel Fuel Injection: Operation, Diagnosis, and Service (cap. 29, Pearson/AutoTec)",
+          "url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+          "author_or_org": "Pearson Education Canada / AutoTec (J. D. Halderman)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Pearson Education Canada; trecho traduzido para pt-BR)",
+            "source_url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_017",
+      "text": "Na injeção indireta (manifold injection), o ar e o combustível se misturam fora da câmara de combustão; na injeção multiponto (port injection), o combustível é injetado nos dutos de admissão logo antes da válvula de admissão de cada cilindro.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_007",
+          "title": "Fuel injection (Wikipédia em inglês)",
+          "url": "https://en.wikipedia.org/wiki/Fuel_injection",
+          "author_or_org": "Wikipédia (en)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://en.wikipedia.org/wiki/Fuel_injection",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_018",
+      "text": "Na injeção direta, o combustível é injetado dentro da câmara de combustão principal de cada cilindro; como o ar e o combustível só se misturam dentro da câmara, apenas ar é aspirado durante o curso de admissão.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_007",
+          "title": "Fuel injection (Wikipédia em inglês)",
+          "url": "https://en.wikipedia.org/wiki/Fuel_injection",
+          "author_or_org": "Wikipédia (en)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://en.wikipedia.org/wiki/Fuel_injection",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_019",
+      "text": "A injeção direta de gasolina (GDI) pulveriza combustível a alta pressão, de 8.000 a 13.000 kPa (1.200 a 1.950 psi), diretamente na câmara de combustão, quando o pistão se aproxima do ponto morto superior da compressão; a combinação com bicos de alta pressão e vórtice permite que o motor opere com mistura bem mais pobre que a injeção indireta.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Gasoline and Diesel Fuel Injection: Operation, Diagnosis, and Service (cap. 29, Pearson/AutoTec)",
+          "url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+          "author_or_org": "Pearson Education Canada / AutoTec (J. D. Halderman)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Pearson Education Canada; trecho traduzido para pt-BR)",
+            "source_url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_020",
+      "text": "Em outras palavras, a injeção eletrônica consegue adaptar a mistura de ar e combustível adequada para cada etapa ou ciclo de rotação do motor.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Injeção eletrónica",
+          "url": "https://pt.wikipedia.org/wiki/Inje%C3%A7%C3%A3o_eletr%C3%B3nica",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Inje%C3%A7%C3%A3o_eletr%C3%B3nica",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_021",
+      "text": "Misturas pobres (λ > 1) geram cerca de 100 mV na sonda, e misturas ricas (λ < 1), cerca de 800 mV; em λ = 1 a tensão salta abruptamente.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Bosch M-Motronic Engine Management — Technical Instruction (4ª ed., fev. 2000)",
+          "url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+          "author_or_org": "Robert Bosch GmbH",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference (© Robert Bosch GmbH; trecho traduzido para pt-BR)",
+            "source_url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-28",
+      "title": "O que é e como funciona a injeção eletrônica",
+      "url": "https://totalenergies.com.br/o-que-e-e-como-funciona-injecao-eletronica",
+      "author_or_org": "TotalEnergies Brasil",
+      "excerpt": "Nos motores de combustão interna é necessário misturar ar com combustível, a fim de realizar a queima e subsequente produção de potência. Para realizar a queima completa de combustível, a fim de manter a eficiência do motor o mais alta possível e assim ajudar a reduzir o consumo de combustível, precisamos misturar ar e combustível em quantidades ideais, o que se conhece como “Mistura Estequiométrica”. No caso de motores ciclo Otto a gasolina, esta mistura é de 14,7 partes de ar para 1 parte de gasolina. Historicamente, desde os primórdios dos motores de combustão interna, este controle da mistura ar-combustível foi realizado maiormente pelos carburadores. Em meados do século XX os sistemas de injeção mecânica podiam ser encontrados em diversos veículos, porém a grande maioria dos veículos de produção continuava usando carburadores. Foi apenas a partir da década de 1980 que a injeção eletrônica começaria a substituir os carburadores nos veículos de produção em massa. No Brasil, a presença de carburadores em veículos novos durou até o final da década dos 90s. Hoje em dia, todos os carros 0km vendidos no país contam com injeção eletrônica. Em termos gerais, a injeção eletrônica é muito mais eficiente do ponto de vista de controle da mistura ar-combustível que os carburadores, isto é, porque a injeção eletrônica consegue fazer ajustes durante a operação do motor, podendo corrigir a mistura e outros parâmetros (como tempo de ignição, marcha lenta, temporização de válvulas, etc) sem necessidade de o veículo estar parado, como ocorria com os carburadores. Devido a que a mistura é mais eficiente, o consumo de combustível é reduzido ao comparar com os carburadores e, consequentemente, ajuda na redução de emissões de gases poluentes.",
+      "license": {
+        "type": "reference (© TotalEnergies; uso informativo com atribuição)",
+        "source_url": "https://totalenergies.com.br/o-que-e-e-como-funciona-injecao-eletronica",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-28",
+      "title": "Injeção eletrónica",
+      "url": "https://pt.wikipedia.org/wiki/Inje%C3%A7%C3%A3o_eletr%C3%B3nica",
+      "author_or_org": "Wikipédia (pt)",
+      "excerpt": "A injeção eletrónica (português europeu) ou injeção eletrônica (português brasileiro) é um sistema de alimentação de combustível e gerenciamento eletrônico do motor de um veículo automotor - motor a combustão. Sua utilização em larga escala se deve à necessidade de as indústrias de automóveis reduzirem o índice de emissão de gases poluentes. Esse sistema permite um controle mais eficaz da mistura admitida pelo motor, mantendo-a mais próxima da mistura estequiométrica (mistura ar / combustível). Isso se traduz em maior economia de combustível, já que o motor trabalha sempre com a mistura adequada, e também melhora o desempenho do motor. A injeção eletrônica substituiu o carburador e trouxe maior fidedignidade, permitindo que o ar a ser misturado com o combustível seja melhor dosado, evitando afogamentos e também que a quantidade de combustível seja suficiente porém sem causar desperdícios. Em outras palavras, a injeção eletrônica consegue adaptar a mistura de ar e combustível adequada para cada etapa ou ciclo de rotação do motor. O sistema faz a leitura de diversos sensores espalhados em pontos estratégicos do motor, examina as informações e manda sinais para o módulo de controle (ECM), que envia comandos para diversos atuadores espalhados em pontos estratégicos do motor.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Inje%C3%A7%C3%A3o_eletr%C3%B3nica",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_003",
+      "accessed_at": "2026-12-28",
+      "title": "Bosch M-Motronic Engine Management — Technical Instruction (4ª ed., fev. 2000)",
+      "url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+      "author_or_org": "Robert Bosch GmbH",
+      "excerpt": "Em sistemas de injeção eletrônica Bosch Motronic, o gerenciamento eletrônico do motor fica reunido em uma única unidade de controle (ECU), que controla a ignição e a injeção de combustível e comanda os atuadores do motor de ignição por centelha. Sensores instalados no motor coletam os dados de operação e os enviam aos circuitos de entrada da ECU: tensão da bateria, temperatura do motor, temperatura do ar de admissão, quantidade de ar, ângulo da borboleta, sonda lambda (sensor de oxigênio), sensor de detonação e rotação do motor. O microprocessador usa esses dados para determinar a condição do motor e gerar sinais de comando amplificados que chegam aos atuadores. A carga é monitorada por medidor de massa de ar de fio ou filme quente, sensor de pressão do coletor (MAP) ou sensor de posição da borboleta (TPS), um potenciômetro que informa à ECU o ângulo da borboleta. A rotação e a posição do virabrequim vêm de um sensor indutivo que lê uma roda dentada; a ECU usa o intervalo entre dentes para calcular a rotação e sincronizar o motor. Uma bomba elétrica leva o combustível aos bicos; um regulador de pressão de diafragma, referenciado à pressão do coletor, mantém constante a diferença de pressão entre combustível e coletor, e o excesso retorna ao tanque. No bico injetor eletromagnético, uma agulha presa a uma armadura de solenoide se abre quando a ECU envia corrente: a armadura sobe de 60 a 100 µm e o combustível escoa pelo orifício calibrado em direção à válvula de admissão. A quantidade de combustível é determinada pelo tempo de injeção (largura de pulso): a duração básica vem do sinal de carga e da constante do bico, com correções de tensão da bateria, pós-partida, aquecimento, transição e controle lambda. O controle lambda em malha fechada usa uma sonda de oxigênio no escapamento antes do conversor catalítico de três vias, que transforma CO, HC e NOx em H2O, CO2 e N2. A faixa de conversão simultânea dos três poluentes é muito estreita — a chamada janela lambda (λ de 0,99 a 1) —, por isso o controle em malha fechada é essencial. Misturas pobres (λ > 1) geram cerca de 100 mV na sonda, e misturas ricas (λ < 1), cerca de 800 mV; em λ = 1 a tensão salta abruptamente. A ECU então alonga ou encurta o tempo de injeção para manter a mistura oscilando próxima de λ = 1; sensores antes e depois do catalisador monitoram o conversor.",
+      "license": {
+        "type": "reference (© Robert Bosch GmbH; trecho traduzido para pt-BR)",
+        "source_url": "https://e28goodies.com/wp-content/uploads/2016/11/Bosch-M-Motronic-Technical-Instruction.pdf",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "fetch_content:manual (curadoria subagente research)"
+    },
+    {
+      "source_id": "src_004",
+      "accessed_at": "2026-12-28",
+      "title": "Gasoline and Diesel Fuel Injection: Operation, Diagnosis, and Service (cap. 29, Pearson/AutoTec)",
+      "url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+      "author_or_org": "Pearson Education Canada / AutoTec (J. D. Halderman)",
+      "excerpt": "Nos sistemas de injeção eletrônica de combustível para motores a gasolina, os bicos injetores são solenoides que se abrem quando recebem um comando elétrico. Os injetores são pulsados em liga-desliga para controlar o volume de combustível: quanto mais tempo ficam abertos, maior a quantidade de combustível injetada no coletor de admissão ou no duto de admissão. Os injetores nunca operam com ciclo de trabalho de 100%; o tempo de “ligado” é chamado de largura de pulso (pulse width), e esse tempo costuma ficar na faixa de 5 a 15 milissegundos. Na injeção multiponto (port injection), cada cilindro recebe um bico que borrifa uma névoa fina de combustível no coletor de admissão, logo acima da válvula de admissão, onde o combustível evapora e se mistura ao ar antes de entrar no cilindro. A pressão do combustível fica em torno de 200 a 350 kPa (30 a 50 psi) na injeção multiponto. Um regulador de pressão de diafragma, controlado pela depressão do coletor de admissão, aumenta a pressão do combustível em cerca de 35 kPa (5 psi) quando a borboleta abre, compensando a queda de depressão do coletor. Na injeção sequencial, o momento da injeção é cronometrado e, em geral, ocorre no fim do curso de escape, quando a válvula de admissão começa a abrir. A injeção direta de gasolina (GDI) pulveriza combustível a alta pressão, de 8.000 a 13.000 kPa (1.200 a 1.950 psi), diretamente na câmara de combustão, quando o pistão se aproxima do ponto morto superior da compressão; a combinação com bicos de alta pressão e vórtice permite que o motor opere com mistura bem mais pobre que a injeção indireta.",
+      "license": {
+        "type": "reference (© Pearson Education Canada; trecho traduzido para pt-BR)",
+        "source_url": "https://www.pearsoned.ca/highered/divisions/virtual_tours/halderman/data/Halderman_AutoTec_ch29.pdf",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "fetch_content:manual (curadoria subagente research)"
+    },
+    {
+      "source_id": "src_005",
+      "accessed_at": "2026-12-28",
+      "title": "Conversor catalítico de três vias e sensor lambda",
+      "url": "https://www.ms-motorservice.com/br/pt_br/tecnipedia/catalisador-de-3-vias-e-sonda-lambda-1250",
+      "author_or_org": "MS Motorservice International GmbH (Pierburg)",
+      "excerpt": "O conversor catalítico (catalisador) de três vias controlado converte os gases de escape/emissões brutas, como NOx, CO e hidrocarbonetos, em CO₂, água e nitrogênio a partir de uma determinada temperatura. A relação ar-combustível é crucial para isso. O controle lambda preciso com sensor de tipo estreito (salto) ou de banda larga localizado antes do catalisador mede a quantidade de oxigênio restante nos gases de escape. Esse valor permite que o sistema de gerenciamento do motor calcule a quantidade de combustível a ser injetada de modo que a mistura ar-combustível queime em uma relação estequiométrica e, portanto, queime de forma ideal. Os sensores de monitoramento depois do catalisador monitoram a operação do catalisador através da medição do conteúdo residual de oxigênio e detectam defeitos em estágio inicial. O sensor lambda, também conhecido como sensor de oxigênio, é um componente central no sistema dos gases de escape de veículos com motor quatro tempos a gasolina. As principais funções do sensor lambda são a medição do teor de oxigênio nos gases de escape e o controle da relação ar-combustível. O teor de oxigênio nos gases de escape indica se a mistura ar-combustível é muito rica ou muito pobre. A unidade de controle do motor usa as informações do sensor lambda para regular a mistura de modo que seja o mais estequiométrica possível (relação ar-combustível de lambda = 1). Só então o catalisador de três vias pode converter eficientemente todos os poluentes.",
+      "license": {
+        "type": "reference (© MS Motorservice International GmbH)",
+        "source_url": "https://www.ms-motorservice.com/br/pt_br/tecnipedia/catalisador-de-3-vias-e-sonda-lambda-1250",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "fetch_content:manual (curadoria subagente research)"
+    },
+    {
+      "source_id": "src_006",
+      "accessed_at": "2026-12-28",
+      "title": "Sensores do sistema de Injeção Eletrônica: Tipos e Funções",
+      "url": "https://www.gauss.com.br/pt-br/tecgauss/artigo/conheca-os-sensores-do-sistema-de-injecao-25",
+      "author_or_org": "Gauss Componentes Automotivos (TecGauss)",
+      "excerpt": "Os sensores do sistema de injeção eletrônica monitoram diferentes condições de funcionamento do motor e do veículo e enviam essas informações, na forma de sinais elétricos, para a central eletrônica (ECU). A partir desses dados, a ECU pode determinar ou ajustar estratégias relacionadas à injeção de combustível, ignição, controle da mistura ar-combustível, marcha lenta e outros parâmetros, conforme a arquitetura do sistema. Entre os principais sensores encontrados nos veículos estão os sensores de rotação, fase, detonação, posição da borboleta (TPS), pressão do coletor (MAP), massa de ar (MAF), temperatura e oxigênio/sonda lambda. O sensor de rotação fornece à central informações relacionadas à rotação do motor, à posição do virabrequim e à referência necessária para o gerenciamento do motor. O sensor de posição da borboleta, também conhecido como TPS (Throttle Position Sensor), informa à central a posição da borboleta do corpo de aceleração; similar a um potenciômetro, ele mede o ângulo de abertura da borboleta, converte em um sinal elétrico e envia à central de injeção. O sensor MAP está localizado no coletor de admissão: informa à ECU a pressão atmosférica local quando se dá a meia chave na ignição e, com o motor em funcionamento, informa as variações de pressão no coletor de admissão para calcular a massa de ar admitida. O sensor MAF, também conhecido como medidor de fluxo de ar, mede a massa de ar admitida pelo motor e pode mensurar temperatura, umidade e densidade do ar. O sensor de oxigênio, popularmente conhecido como sonda lambda, monitora a presença de oxigênio nos gases de escape; a informação é enviada para a central eletrônica e utilizada no gerenciamento da relação ar-combustível. Alguns sistemas possuem duas sondas, sendo a segunda para o monitoramento do catalisador.",
+      "license": {
+        "type": "reference (© Gauss Componentes Automotivos)",
+        "source_url": "https://www.gauss.com.br/pt-br/tecgauss/artigo/conheca-os-sensores-do-sistema-de-injecao-25",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "fetch_content:manual (curadoria subagente research)"
+    },
+    {
+      "source_id": "src_007",
+      "accessed_at": "2026-12-28",
+      "title": "Fuel injection (Wikipédia em inglês)",
+      "url": "https://en.wikipedia.org/wiki/Fuel_injection",
+      "author_or_org": "Wikipédia (en)",
+      "excerpt": "A injeção de combustível é a introdução de combustível em um motor de combustão interna, geralmente em motores automotivos, por meio de um bico injetor. A injeção eletrônica surgiu para dosar o combustível com precisão: a Bosch desenvolveu o D-Jetronic, produzido de 1967 a 1976 e usado inicialmente no VW 1600TL/E. O D-Jetronic era um sistema do tipo speed/density, que usava a rotação do motor e a densidade do ar no coletor de admissão para calcular a quantidade de combustível a injetar. A diferença primordial entre carburador e injeção é que a injeção pulveriza o combustível por um pequeno bico sob alta pressão, enquanto a carburação depende da sucção criada pelo ar que acelera através de um tubo de Venturi. Em sistemas eletrônicos modernos, uma unidade de controle do motor (ECU) dosa o combustível e controla o ponto de ignição e várias outras funções do motor. Na injeção indireta (manifold injection), o ar e o combustível se misturam fora da câmara de combustão; na injeção multiponto (port injection), o combustível é injetado nos dutos de admissão logo antes da válvula de admissão de cada cilindro. Na injeção direta, o combustível é injetado dentro da câmara de combustão principal de cada cilindro; como o ar e o combustível só se misturam dentro da câmara, apenas ar é aspirado durante o curso de admissão. A injeção intermitente pode ser sequencial, simultânea ou individual por cilindro.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://en.wikipedia.org/wiki/Fuel_injection",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "fetch_content:manual (curadoria subagente research)"
+    },
+    {
+      "source_id": "src_008",
+      "accessed_at": "2026-12-28",
+      "title": "Gasoline direct injection (Wikipédia em inglês)",
+      "url": "https://en.wikipedia.org/wiki/Gasoline_direct_injection",
+      "author_or_org": "Wikipédia (en)",
+      "excerpt": "Na injeção direta de gasolina (GDI), o combustível é injetado diretamente na câmara de combustão. No modo de carga homogênea, o motor opera com uma mistura ar-combustível homogênea (λ = 1), com o combustível injetado no início do curso de admissão para ter o máximo de tempo para se misturar ao ar; esse modo permite usar um conversor catalítico de três vias convencional. No modo de carga estratificada, há uma zona de maior densidade de combustível em torno da vela de ignição e uma mistura mais pobre no restante da câmara. O modo estratificado é usado em cargas baixas para reduzir o consumo de combustível e as emissões; em cargas mais altas, o motor passa ao modo homogêneo com mistura estequiométrica (λ = 1) e, em cargas elevadas, com mistura mais rica. Na prática, a queima pobre inerente ao modo estratificado forma níveis mais altos de óxidos de nitrogênio (NOx), podendo exigir um adsorvedor de NOx no sistema de escape.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://en.wikipedia.org/wiki/Gasoline_direct_injection",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "fetch_content:manual (curadoria subagente research)"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset_scene_001_svg",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:90b207a1be2eb19ac9ac0dc9096d1120044a3a6c2639da88e32bc4d4b57811db"
+    },
+    {
+      "asset_id": "asset_scene_002_svg_v3",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:613a50b5c758f0089eb2e0fcaaea7c62c70b2e79d7fc4cd611d744843958cf38"
+    },
+    {
+      "asset_id": "asset_scene_003_svg_v2",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:3411f948fce2f3afc1e102a48f663118917514096b7d240bc3b1dfb59f308256"
+    },
+    {
+      "asset_id": "asset_scene_004_svg_v2",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:d88838bf583aa5347d4288cfc9594e555a3a2f6a007c0611b1016a7ff7d8d490"
+    },
+    {
+      "asset_id": "asset_scene_005_svg",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:506eb33cad49925a2e8be9bd66e64c322c27802779ce967ba525af804eca6966"
+    },
+    {
+      "asset_id": "asset_scene_006_svg",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:23806f863cc8a86049cc047ca7f8ce7c4841e4accb6441483556aec56deaf91c"
+    },
+    {
+      "asset_id": "asset_scene_007_svg",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:e35c2c003a0981d26c21e9ac5b2b79482abdd14971f5bd580e549c20179bdc89"
+    }
+  ],
+  "subtitles": {
+    "count": 12,
+    "srt": "audio/captions.srt",
+    "vtt": "audio/captions.vtt"
+  },
+  "audio": {
+    "mix": {
+      "duration_seconds": 70.73,
+      "mean_volume_db": -16.6,
+      "max_volume_db": -1.5,
+      "peak_level_db": -1.499683,
+      "flat_factor": 0
+    },
+    "narration": {
+      "duration_seconds": 70.77,
+      "mean_volume_db": -29,
+      "max_volume_db": -9.2,
+      "peak_level_db": -9.247933,
+      "flat_factor": 0
+    }
+  },
+  "video": {
+    "duration": 70.78,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "audio": {
+      "present": true,
+      "codec": "aac"
+    }
+  },
+  "video_frames": {
+    "yavg": [
+      22.2669,
+      22.1568,
+      22.2952,
+      22.2824,
+      22.1744,
+      21.7788,
+      21.4444,
+      23.5703,
+      23.1364,
+      23.4688,
+      23.3058,
+      23.2725,
+      23.3122,
+      22.9305,
+      23.3703,
+      22.9539,
+      22.8324,
+      24.316,
+      24.1606,
+      24.1443,
+      24.2975,
+      24.1892,
+      24.4046,
+      24.5076,
+      24.4676,
+      24.4369,
+      24.4667,
+      24.4635,
+      24.4704,
+      20.7249,
+      24.4279,
+      24.4177,
+      24.3945,
+      24.4253,
+      24.4178,
+      24.4288,
+      24.4216,
+      24.4173,
+      23.2402,
+      24.3835,
+      24.5646,
+      24.3884,
+      24.4988,
+      24.543,
+      24.407,
+      24.5222,
+      23.9303,
+      23.8196,
+      23.9425,
+      23.9032,
+      23.2325,
+      24.1835,
+      24.1891,
+      24.1673,
+      24.1763,
+      24.1791,
+      24.1885,
+      23.8618,
+      23.8708,
+      23.883,
+      23.8537,
+      23.8793,
+      21.4496,
+      22.5615,
+      22.5555,
+      22.5695,
+      22.5386,
+      22.5886,
+      22.528,
+      22.5899,
+      21.5246
+    ],
+    "ymax": [
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      209,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255
+    ],
+    "count": 71
+  },
+  "previews": {
+    "paths": [
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_001.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_002.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_003.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_004.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_005.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_006.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_007.png"
+    ],
+    "borders": [
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.0274,
+          "ymax": 21
+        },
+        "right": {
+          "yavg": 17.0283,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.0274,
+          "ymax": 21
+        },
+        "right": {
+          "yavg": 17.0283,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.0274,
+          "ymax": 21
+        },
+        "right": {
+          "yavg": 17.0283,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.0224,
+          "ymax": 21
+        },
+        "right": {
+          "yavg": 17.0238,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.0224,
+          "ymax": 21
+        },
+        "right": {
+          "yavg": 17.0238,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.0224,
+          "ymax": 21
+        },
+        "right": {
+          "yavg": 17.0238,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.0274,
+          "ymax": 21
+        },
+        "right": {
+          "yavg": 17.0283,
+          "ymax": 21
+        }
+      }
+    ]
+  },
+  "timeline": {
+    "total_frames": 2123,
+    "total_seconds": 70.7667
+  },
+  "evaluated_at": "2026-12-28T23:14:19.783Z"
+}

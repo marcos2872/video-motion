@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_007_svg",
+  "lineage": "asset_scene_007_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como funciona a injeção eletrônica",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_007"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Como funciona a injeção eletrônica",
+    "scene_id": "scene_007",
+    "title": "Recapitulando",
+    "subtitle": "Resumo",
+    "bullets": [
+      "Sensores → ECU",
+      "Largura de pulso",
+      "Mistura ideal + catalisador"
+    ],
+    "generator_hash": "a8317c3e0ad44c4e5dde01e1b26d1dc0bc921e9e1bb9b928b458de8e3e4790f0"
+  },
+  "parameters_hash": "c1cd3cfa6348bc52bef6ae8b9d5493f10d74249cb79a7cccc022ff7b4fa3938a",
+  "source_method": "generated",
+  "source_project": "como-funciona-a-injecao-eletronica-20261228215853",
+  "reused_by_projects": [
+    "como-funciona-a-injecao-eletronica-20261228215853"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_007_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_007_diagram.svg",
+    "exports/scene_007_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 83744,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:e35c2c003a0981d26c21e9ac5b2b79482abdd14971f5bd580e549c20179bdc89",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T23:03:45.879Z",
+  "updated_at": "2026-12-28T23:03:45.879Z"
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_002_svg_v9",
+  "lineage": "asset_scene_002_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como é feito o hidrogênio líquido",
+  "tags": [
+    "svg",
+    "diagram",
+    "liquefaction",
+    "hydrogen",
+    "scene_002",
+    "precool_n2"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "hydrogen-liquefaction-svg-1.0",
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_002",
+    "variant": "precool_n2",
+    "title": "Etapa 1 · Pré-resfriar a 80 K",
+    "subtitle": "Pré-resfriar a 80 K",
+    "bullets": [
+      "N₂ ≈ −193 °C",
+      "H₂ a 80 K"
+    ],
+    "generator": "hydrogen_liquefaction_svg_v1",
+    "generator_hash": "d1026779baa12cb63e4c23bebd5b7960b11b4c0abfdd40d2f28d42e38250fd69",
+    "plan_hash": "3b3d887a6d8e75cee441cfa618c27a4e17971dba24175ff7290543f4369eb986",
+    "theme_hash": "46c4e976dd46dba733ef95622bdb0ade4faa811b84e5da0f67d810dffc3e071d"
+  },
+  "parameters_hash": "9faee7af3daed162034a3855abf574f04d95a01c2bb81cf035d6bd53eaf1e4b5",
+  "source_method": "generated",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "reused_by_projects": [
+    "como-e-feito-o-hidrogenio-liquido-20261229022553"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_002_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_002_diagram.svg",
+    "exports/scene_002_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "has_data_anim": true,
+    "required_hooks_present": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "animation_hooks": [
+      "flow",
+      "pulse",
+      "spin",
+      "oscillate"
+    ],
+    "animation_count": 18,
+    "preview_bytes": 138338,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:88b934f096105775f93e7ba665470c4c647161aa132d5bc522bbf58e4cbb0c52",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-29T02:46:10.256Z",
+  "updated_at": "2026-12-29T02:46:10.256Z"
+}

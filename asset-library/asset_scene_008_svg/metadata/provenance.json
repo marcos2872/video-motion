@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_008_svg",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "provenance": {
+    "generator": "src/domains/assets/svg/template.mjs",
+    "scene_id": "scene_008",
+    "created_at": "2026-12-29T02:42:49.819Z"
+  },
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_008",
+    "title": "1 caminhão = 16 caminhões",
+    "subtitle": "1 caminhão = 16 caminhões",
+    "bullets": [
+      "3,6 t de LH₂",
+      "16 caminhões a 200 bar",
+      "850× menos volume"
+    ],
+    "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+  },
+  "parameters_hash": "81f43bb5c3c4668ac57aff193bca812d1dd47ae47027c56f0948243c15c5ebce",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "created_at": "2026-12-29T02:42:49.821Z"
+}

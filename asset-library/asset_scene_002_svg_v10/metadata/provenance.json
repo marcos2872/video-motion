@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_002_svg_v10",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "provenance": {
+    "generator": "videos/<id>/tools/build_svgs.mjs",
+    "scene_id": "scene_002",
+    "variant": "precool_n2",
+    "animation_hooks": [
+      "flow",
+      "pulse",
+      "spin",
+      "oscillate"
+    ],
+    "created_at": "2026-12-29T02:46:51.355Z"
+  },
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_002",
+    "variant": "precool_n2",
+    "title": "Etapa 1 · Pré-resfriar a 80 K",
+    "subtitle": "Pré-resfriar a 80 K",
+    "bullets": [
+      "N₂ ≈ −193 °C",
+      "H₂ a 80 K"
+    ],
+    "generator": "hydrogen_liquefaction_svg_v1",
+    "generator_hash": "53ab3d129a846ba2fb61e909d468aa40db3494d84c0fc44392aa22fe0adf1176",
+    "plan_hash": "3b3d887a6d8e75cee441cfa618c27a4e17971dba24175ff7290543f4369eb986",
+    "theme_hash": "46c4e976dd46dba733ef95622bdb0ade4faa811b84e5da0f67d810dffc3e071d"
+  },
+  "parameters_hash": "dc6fd6a128e04d666d7593f0c5230a9845c70287ab83653152fae1d3b9cf176e",
+  "software": "svg-template",
+  "software_version": "hydrogen-liquefaction-svg-1.0",
+  "created_at": "2026-12-29T02:46:51.356Z"
+}

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Largura de pulso">
+<defs>
+<linearGradient id="inj3metal" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#142131"/><stop offset="0.2" stop-color="#58718f"/><stop offset="0.44" stop-color="#2a3b53"/><stop offset="0.72" stop-color="#182739"/><stop offset="1" stop-color="#0b131f"/>
+</linearGradient>
+<linearGradient id="inj3metalHi" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#9cb0ca"/><stop offset="0.5" stop-color="#5e7694"/><stop offset="1" stop-color="#31445e"/>
+</linearGradient>
+<linearGradient id="inj3copper" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#a85f2c"/><stop offset="0.5" stop-color="#ffb26b"/><stop offset="1" stop-color="#7d4319"/>
+</linearGradient>
+<linearGradient id="inj3pipe" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#33465f"/><stop offset="0.45" stop-color="#1a2738"/><stop offset="1" stop-color="#0b131f"/>
+</linearGradient>
+<linearGradient id="inj3steelV" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#7288a4"/><stop offset="0.4" stop-color="#3a4d66"/><stop offset="1" stop-color="#1a2636"/>
+</linearGradient>
+<radialGradient id="inj3glow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#ffb454" stop-opacity="0.55"/><stop offset="1" stop-color="#ffb454" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="inj3blueGlow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#7fb2ff" stop-opacity="0.42"/><stop offset="1" stop-color="#7fb2ff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="inj3hot" cx="0.5" cy="0.62" r="0.6">
+  <stop offset="0" stop-color="#ffe09a" stop-opacity="0.92"/><stop offset="0.42" stop-color="#ffb454" stop-opacity="0.6"/><stop offset="1" stop-color="#ff6a3c" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1000" height="1000" fill="#0B0F17"/>
+<path d="M100 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M200 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M300 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M400 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M500 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M600 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M700 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M800 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M900 280 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M72 300 H928" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M72 400 H928" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M72 500 H928" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M72 600 H928" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M72 700 H928" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M72 800 H928" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M72 900 H928" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<rect x="44" y="44" width="912" height="912" rx="34" fill="#111722" stroke="#263247" stroke-width="2"/>
+<text x="88" y="94" font-family="ui-monospace, Menlo, monospace" font-size="19" fill="#FFB454" letter-spacing="2.4">ATUADOR · BICO INJETOR SOLENOIDE</text>
+<text x="88" y="146" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#F2EDE3">Largura de pulso</text>
+<text x="88" y="184" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" fill="#9BA9BC">O tempo em que o bico fica aberto define quanto combustível entra</text>
+<path d="M88 198 H912" stroke="#263247" stroke-width="1.5" opacity="0.85"/>
+<text x="88" y="930" font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#5A6A7E" letter-spacing="0.4">FONTES · Bosch M-Motronic · Pearson/AutoTec (Halderman)</text>
+<text x="912" y="930" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#5A6A7E" text-anchor="end" letter-spacing="0.8">INJEÇÃO ELETRÔNICA</text>
+<rect x="96" y="294" width="374" height="28" rx="14" fill="url(#inj3pipe)" stroke="#4d6584" stroke-width="2"/>
+<path d="M108 308 H458" fill="none" stroke="#FFB454" stroke-width="5.6" stroke-linecap="round" opacity="0.14"/><path d="M108 308 H458" fill="none" stroke="#FFB454" stroke-width="3.6" stroke-linecap="round" data-anim="flow" data-dash="12 13" data-flow="40" opacity="1"/>
+<text x="96" y="284" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#9BA9BC" letter-spacing="1">COMBUSTÍVEL SOB PRESSÃO</text>
+<g transform="translate(280 352) scale(1.18)"><rect x="-34" y="-30" width="68" height="32" rx="8" fill="#1b2738" stroke="#33445C" stroke-width="2"/><rect x="-20" y="-22" width="40" height="12" rx="4" fill="#0b131f" stroke="#3a4c66" stroke-width="1"/><rect x="-20" y="-40" width="6" height="14" rx="2" fill="#D6E1F0" stroke="#6e83a0" stroke-width="1"/><rect x="14" y="-40" width="6" height="14" rx="2" fill="#D6E1F0" stroke="#6e83a0" stroke-width="1"/><rect x="-68" y="0" width="136" height="240" rx="26" fill="url(#inj3metal)" stroke="#5d7696" stroke-width="3"/><path d="M-53 18 V222" stroke="#a9bdd7" stroke-width="2" opacity="0.35"/><rect x="-48" y="18" width="96" height="204" rx="14" fill="#0a1019" stroke="#2c3d56" stroke-width="2"/><g data-anim="pulse" data-delay="0.1" data-period="4.5" data-min="0.55"><rect x="-47" y="54" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="18" y="54" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="-47" y="71" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="18" y="71" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="-47" y="88" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="18" y="88" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="-47" y="105" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="18" y="105" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="-47" y="122" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/><rect x="18" y="122" width="29" height="11" rx="4" fill="url(#inj3copper)" stroke="#844a20" stroke-width="1"/></g><path d="M-13 96 L13 101 L-13 106 L13 111 L-13 116 L13 121 L-13 126 L13 131 L0 134" fill="none" stroke="#9bb0c8" stroke-width="2.4" stroke-linecap="round"/><g data-anim="oscillate" data-axis="y" data-amp="-22" data-turns="4.2"><rect x="-24" y="114" width="48" height="30" rx="7" fill="url(#inj3metalHi)" stroke="#93a8c4" stroke-width="2"/><rect x="-5" y="144" width="10" height="96" fill="#cfdbea" stroke="#7f93ad" stroke-width="1"/><path d="M-7 240 L7 240 L0 258 Z" fill="#e6eef8" stroke="#8ea2bd" stroke-width="1"/></g><rect x="-31" y="238" width="62" height="18" rx="6" fill="url(#inj3metalHi)" stroke="#7e93ae" stroke-width="2"/><rect x="-3" y="246" width="6" height="12" rx="2" fill="#04070c"/><path d="M-17 256 L17 256 L11 272 L-11 272 Z" fill="url(#inj3metal)" stroke="#5d7696" stroke-width="2"/><rect x="-5" y="262" width="3" height="9" rx="1" fill="#04070c"/><rect x="3" y="262" width="3" height="9" rx="1" fill="#04070c"/><circle cx="0" cy="70" r="36" fill="url(#inj3glow)" data-anim="pulse" data-delay="0.2" data-period="4.5" data-min="0.15"/></g>
+<rect x="88" y="376" width="80" height="46" rx="13" fill="#121A26" stroke="#FFB454" stroke-width="2"/>
+<text x="128" y="406" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700" fill="#FFB454" text-anchor="middle" letter-spacing="1.2">ECU</text>
+<path d="M168 400 C 198 400, 216 340, 242 340" fill="none" stroke="#FFB454" stroke-width="5" stroke-linecap="round" opacity="0.14"/><path d="M168 400 C 198 400, 216 340, 242 340" fill="none" stroke="#FFB454" stroke-width="3" stroke-linecap="round" data-anim="flow" data-dash="8 10" data-flow="62" opacity="1"/>
+<path d="M244.0 340.0 L235.0 335.6 L235.0 344.4 Z" fill="#FFB454"/>
+<text x="90" y="444" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#FFB454">COMANDO</text>
+<text x="90" y="459" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#FFB454">ELÉTRICO</text>
+<path d="M222 500 H172" stroke="#9BA9BC" stroke-width="1.4" opacity="0.85"/>
+<circle cx="222" cy="500" r="3.2" fill="#9BA9BC"/>
+<text x="92" y="496" font-family="ui-monospace, Menlo, monospace" font-size="13.5" font-weight="700" fill="#F2EDE3">BOBINA</text>
+<text x="92" y="514" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#9BA9BC">SOLENOIDE</text>
+<path d="M266 588 H176" stroke="#9BA9BC" stroke-width="1.4" opacity="0.85"/>
+<circle cx="266" cy="588" r="3.2" fill="#9BA9BC"/>
+<text x="96" y="586" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#F2EDE3">AGULHA +</text>
+<text x="96" y="604" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#F2EDE3">ARMADURA</text>
+<path d="M312 508 H402" stroke="#FFB454" stroke-width="1.4" opacity="0.85"/>
+<circle cx="312" cy="508" r="3.2" fill="#FFB454"/>
+<text x="408" y="504" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#FFB454">ABERTURA</text>
+<text x="408" y="523" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#9BA9BC">≈ 60–100 µm</text>
+<path d="M280 678 Q 247 713 226 764" fill="none" stroke="#FFB454" stroke-width="4.6" stroke-linecap="round" opacity="0.14"/><path d="M280 678 Q 247 713 226 764" fill="none" stroke="#FFB454" stroke-width="2.6" stroke-linecap="round" data-anim="flow" data-dash="6 8" data-flow="66" opacity="1"/>
+<circle cx="226" cy="778" r="4.4" fill="#FFB454" data-anim="pulse" data-delay="0" data-period="3" data-min="0.22"/>
+<path d="M280 678 Q 263.5 717 253 772" fill="none" stroke="#FFB454" stroke-width="4.6" stroke-linecap="round" opacity="0.14"/><path d="M280 678 Q 263.5 717 253 772" fill="none" stroke="#FFB454" stroke-width="2.6" stroke-linecap="round" data-anim="flow" data-dash="6 8" data-flow="66" opacity="1"/>
+<circle cx="253" cy="786" r="4.4" fill="#FFB454" data-anim="pulse" data-delay="0.11" data-period="3" data-min="0.22"/>
+<path d="M280 678 Q 280 720 280 778" fill="none" stroke="#FFB454" stroke-width="4.6" stroke-linecap="round" opacity="0.14"/><path d="M280 678 Q 280 720 280 778" fill="none" stroke="#FFB454" stroke-width="2.6" stroke-linecap="round" data-anim="flow" data-dash="6 8" data-flow="66" opacity="1"/>
+<circle cx="280" cy="792" r="4.4" fill="#FFB454" data-anim="pulse" data-delay="0.22" data-period="3" data-min="0.22"/>
+<path d="M280 678 Q 296.5 717 307 772" fill="none" stroke="#FFB454" stroke-width="4.6" stroke-linecap="round" opacity="0.14"/><path d="M280 678 Q 296.5 717 307 772" fill="none" stroke="#FFB454" stroke-width="2.6" stroke-linecap="round" data-anim="flow" data-dash="6 8" data-flow="66" opacity="1"/>
+<circle cx="307" cy="786" r="4.4" fill="#FFB454" data-anim="pulse" data-delay="0.33" data-period="3" data-min="0.22"/>
+<path d="M280 678 Q 313 713 334 764" fill="none" stroke="#FFB454" stroke-width="4.6" stroke-linecap="round" opacity="0.14"/><path d="M280 678 Q 313 713 334 764" fill="none" stroke="#FFB454" stroke-width="2.6" stroke-linecap="round" data-anim="flow" data-dash="6 8" data-flow="66" opacity="1"/>
+<circle cx="334" cy="778" r="4.4" fill="#FFB454" data-anim="pulse" data-delay="0.44" data-period="3" data-min="0.22"/>
+<text x="280" y="816" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#FFB454" text-anchor="middle" letter-spacing="1">NÉVOA FINA DE COMBUSTÍVEL</text>
+<rect x="516" y="288" width="412" height="226" rx="22" fill="#121A26" stroke="#263247" stroke-width="1.8"/>
+<text x="538" y="318" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#FFB454" letter-spacing="1.2">COMANDO DA ECU · ONDA QUADRADA</text>
+<text x="538" y="340" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#9BA9BC">pulso liga-desliga do solenoide</text>
+<path d="M540 376 H904" stroke="#263247" stroke-width="1.2" stroke-dasharray="4 7" opacity="0.8"/>
+<path d="M540 432 H904" stroke="#263247" stroke-width="1.2" stroke-dasharray="4 7" opacity="0.8"/>
+<text x="904" y="368" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#FFB454" text-anchor="end">LIGADO</text>
+<text x="904" y="450" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#5A6A7E" text-anchor="end">DESLIGADO</text>
+<rect x="578" y="374" width="42" height="60" rx="4" fill="#4a3318" data-anim="pulse" data-delay="0" data-period="4" data-min="0.35"/>
+<rect x="684" y="374" width="142" height="60" rx="4" fill="#4a3318" data-anim="pulse" data-delay="0.22" data-period="4" data-min="0.35"/>
+<path d="M540 434 H578 V374 H620 V434 H684 V374 H826 V434 H904" fill="none" stroke="#FFB454" stroke-width="3" stroke-linejoin="round" opacity="0.22"/>
+<path d="M540 434 H578 V374 H620 V434 H684 V374 H826 V434 H904" fill="none" stroke="#FFB454" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" data-anim="flow" data-dash="7 9" data-flow="58"/>
+<path d="M578 462 H620" stroke="#7FB2FF" stroke-width="2"/><path d="M578 456 V468 M620 456 V468" stroke="#7FB2FF" stroke-width="2"/><path d="M578.0 462.0 L585.2 465.6 L585.2 458.4 Z" fill="#7FB2FF"/><path d="M620.0 462.0 L612.8 458.4 L612.8 465.6 Z" fill="#7FB2FF"/>
+<path d="M684 462 H826" stroke="#FFB454" stroke-width="2"/><path d="M684 456 V468 M826 456 V468" stroke="#FFB454" stroke-width="2"/><path d="M684.0 462.0 L691.2 465.6 L691.2 458.4 Z" fill="#FFB454"/><path d="M826.0 462.0 L818.8 458.4 L818.8 465.6 Z" fill="#FFB454"/>
+<text x="599" y="486" font-family="ui-monospace, Menlo, monospace" font-size="13.5" fill="#7FB2FF" text-anchor="middle">5 ms</text>
+<text x="755" y="486" font-family="ui-monospace, Menlo, monospace" font-size="13.5" fill="#FFB454" text-anchor="middle">15 ms</text>
+<text x="884" y="486" font-family="ui-monospace, Menlo, monospace" font-size="12.5" fill="#9BA9BC" text-anchor="end">largura</text>
+<rect x="516" y="530" width="412" height="150" rx="22" fill="#121A26" stroke="#263247" stroke-width="1.8"/>
+<text x="538" y="558" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#FFB454" letter-spacing="1.2">DOSE DE COMBUSTÍVEL</text>
+<text x="538" y="594" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#9BA9BC">pulso curto</text>
+<rect x="660" y="578" width="248" height="22" rx="11" fill="#1b2637" stroke="#263247" stroke-width="1.2"/>
+<rect x="660" y="578" width="74" height="22" rx="11" fill="#FFB454" opacity="0.85" data-anim="pulse" data-delay="0.05" data-period="4" data-min="0.55"/>
+<text x="538" y="638" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#F2EDE3">pulso longo</text>
+<rect x="660" y="622" width="248" height="22" rx="11" fill="#1b2637" stroke="#263247" stroke-width="1.2"/>
+<rect x="660" y="622" width="212" height="22" rx="11" fill="#FFB454" opacity="0.95" data-anim="pulse" data-delay="0.3" data-period="4" data-min="0.65"/>
+<text x="720" y="668" font-family="ui-monospace, Menlo, monospace" font-size="13.5" fill="#FFB454" text-anchor="middle">mais tempo aberto → mais combustível</text>
+<rect x="516" y="700" width="412" height="172" rx="24" fill="#0C131F" stroke="#FFB454" stroke-width="2.2"/>
+<text x="722" y="738" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#9BA9BC" text-anchor="middle" letter-spacing="2">TEMPO DE INJEÇÃO</text>
+<text x="722" y="804" font-family="ui-sans-serif, system-ui, sans-serif" font-size="60" font-weight="800" fill="#FFB454" text-anchor="middle">5 a 15 ms</text>
+<text x="722" y="834" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#F2EDE3" text-anchor="middle">o injetor pulsa em liga-desliga</text>
+<text x="722" y="856" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#9BA9BC" text-anchor="middle">e nunca fica 100% aberto</text>
+</svg>

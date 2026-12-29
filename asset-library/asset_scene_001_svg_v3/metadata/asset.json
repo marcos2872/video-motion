@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_001_svg_v3",
+  "lineage": "asset_scene_001_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Motor Wankel",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_001"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Motor Wankel",
+    "scene_id": "scene_001",
+    "title": "Motor Wankel",
+    "subtitle": "Abertura",
+    "bullets": [],
+    "generator_hash": "ac995511c7f8ebef1990e1788ee47a9f061e89fa67b9dbb978a01e13f5f4bf7a"
+  },
+  "parameters_hash": "845264b34c1e8e343e5e061c535eaaaa71ca24bd265937ceb90c709b621fc374",
+  "source_method": "generated",
+  "source_project": "motor-wankel-20261228232103",
+  "reused_by_projects": [
+    "motor-wankel-20261228232103"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_001_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_001_diagram.svg",
+    "exports/scene_001_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 175528,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:3590fedc15665ec87093b5b79268d1c20efa14564bb55c2ff39fe607fb55cf21",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T23:59:35.241Z",
+  "updated_at": "2026-12-28T23:59:35.241Z"
+}

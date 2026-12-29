@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "topic": "Como funciona o LED",
+  "language": "pt-BR",
+  "fetched_at": "2026-12-28T19:06:47.048Z",
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-28",
+      "title": "Diodo emissor de luz",
+      "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+      "author_or_org": "Wikipédia",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-extract+fetch_content",
+      "excerpt": "O diodo emissor de luz (sigla LED, em inglês: light-emitting diode), é um diodo semicondutor que emite luz quando percorrido por corrente elétrica, fenômeno chamado eletroluminescência. A cor emitida depende do material semicondutor empregado.\n\nO LED é formado por uma junção P-N. Quando a junção é polarizada diretamente, elétrons e lacunas se recombinam e parte da energia liberada é emitida na forma de fótons. A luz emitida é quase monocromática, e ocupa uma banda espectral estreita, porém mais larga que a de um laser. Quando circula corrente pelo LED, cada carga de condução que atravessa a interface no LED perde uma energia correspondente à energia de um fóton. Assim, a cor da luz emitida pelo LED dependerá do semicondutor usado.\n\nO material dopante de uma área do semicondutor contém átomos com um elétron a menos na camada de valência em relação ao material semicondutor. Na ligação, os íons desse material dopante removem elétrons de valência do semicondutor, deixando \"lacunas\" (ou buracos), fazendo com que o semicondutor torne-se do tipo P. Na outra área do semicondutor, o material dopante contém átomos com um elétron a mais do que o semicondutor puro em sua camada de valência. Portanto, na ligação, esse elétron fica disponível sob a forma de elétron livre, formando o semicondutor do tipo N.\n\nO comprimento de onda da luz emitida depende da largura da banda proibida do material da junção. A cor depende do cristal semicondutor e das impurezas usadas na fabricação. O arsenieto de gálio emite radiação infravermelha, a liga de arsenieto-fosfeto de gálio permite a emissão vermelha e o nitreto de gálio é usado nos LEDs azuis. A luz branca pode ser obtida com um LED azul que excita um material fosforescente, ou pela combinação de LEDs vermelhos, verdes e azuis (RGB).\n\nA queda de tensão direta vai de cerca de 1,6 V a pouco mais de 3 V, conforme a cor."
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-28",
+      "title": "Lâmpada LED",
+      "url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+      "author_or_org": "Wikipédia",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-extract",
+      "excerpt": "Para produzir a mesma quantidade de luz, consome menos eletricidade que as lâmpadas incandescentes e fluorescentes equivalentes. A quantidade de luz produzida por unidade de potência elétrica é expressa pela eficácia luminosa, medida em lúmens por watt (lm/W). Em 2026, as lâmpadas mais eficientes disponíveis comercialmente superavam 200 lm/W. Lâmpadas LED de boa qualidade duram várias vezes mais que incandescentes e fluorescentes compactas, embora seu fluxo luminoso diminua com o uso.\n\nPara funcionar na rede elétrica, as lâmpadas precisam de um circuito eletrônico de alimentação, cujas perdas tornam a eficiência da lâmpada inferior à dos chips de LED que utiliza.\n\nEm 1993, os primeiros LEDs azuis de alto brilho, desenvolvidos por cientistas liderados por Shuji Nakamura, chegaram ao mercado e tornaram possível produzir luz branca intensa combinando a luz azul com materiais luminóforos. Em análise publicada em março de 2026, a Agência Internacional de Energia estimava que, em 2024, cerca de 70% das lâmpadas em uso nos domicílios do mundo já eram de LED."
+    },
+    {
+      "source_id": "src_003",
+      "accessed_at": "2026-12-28",
+      "title": "O que é LED? — Brasil Escola",
+      "url": "https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm",
+      "author_or_org": "Brasil Escola",
+      "license": {
+        "type": "reference",
+        "source_url": "https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch",
+      "excerpt": "A palavra LED vem do inglês light emitting diode, que, na língua portuguesa, significa diodo emissor de luz. É um dispositivo capaz de emitir luz de forma eficiente e econômica.\n\nDiferentemente do laser, o LED não emite luz monocromática, mas uma faixa pequena de determinadas cores.\n\nOs LEDs são feitos de materiais semicondutores. Substituindo alguns dos seus átomos por outros em um processo chamado de dopagem, é possível controlar a cor emitida pelo dispositivo, ou seja, a composição do LED afeta a cor da luz emitida.\n\nEsses dispositivos normalmente operam com tensões elétricas entre 1,5 V e 3,3 V.\n\nAs diversas vantagens do uso de LEDs estão ligadas à sua popularização. Essa popularização deve-se a alguns fatores, como: Baixo consumo de energia elétrica, em relação às lâmpadas convencionais incandescentes e às lâmpadas fluorescentes. Alto rendimento, ou seja, baixa dissipação de energia. Essa tecnologia é produzida com materiais semicondutores, como o silício, causando menos impactos na natureza do que as tradicionais lâmpadas de mercúrio. Vida útil mais longa, podendo ultrapassar facilmente 100 mil horas de uso."
+    },
+    {
+      "source_id": "src_004",
+      "accessed_at": "2026-12-28",
+      "title": "Eletroluminescência",
+      "url": "https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia",
+      "author_or_org": "Wikipédia",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "fetch_content",
+      "excerpt": "Eletroluminescência (EL) é um fenômeno óptico e elétrico durante o qual um material emite luz em resposta a uma corrente elétrica que o atravessa, ou a um forte campo elétrico. Deve distinguir-se a emissão de luz por causa da temperatura (incandescência) e por causa da ação de produtos químicos (quimioluminescência).\n\nNa emissão por injeção, usada nos LEDs, a luz resulta da recombinação de elétrons e lacunas em uma junção PN. Quando o diodo é polarizado diretamente, os elétrons passam a níveis de energia mais baixos e liberam a diferença na forma de fótons. A cor emitida depende dos elementos e da estrutura cristalina do semicondutor.\n\nOs LEDs, comparados às lâmpadas incandescentes, fornecem mais luz por watt, duram mais e acendem e apagam rapidamente."
+    }
+  ],
+  "model_candidates": [
+    {
+      "source": "sketchfab",
+      "uid": "0c5855559ee5465aa8044a0fdbac39fb",
+      "title": "LED (Light-emitting diode)",
+      "url": "https://sketchfab.com/3d-models/none-0c5855559ee5465aa8044a0fdbac39fb",
+      "author_or_org": "sas111",
+      "license": {
+        "type": "CC Attribution",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "format": "glb",
+      "face_count": 4810,
+      "downloadable": true,
+      "download_requires_auth": true,
+      "has_api_token": false
+    },
+    {
+      "source": "sketchfab",
+      "uid": "053abfdf28cf45b29eddc119120f198b",
+      "title": "Light-Emitting Diode (LED)",
+      "url": "https://sketchfab.com/3d-models/none-053abfdf28cf45b29eddc119120f198b",
+      "author_or_org": "Alain Sorazu",
+      "license": {
+        "type": "CC Attribution-ShareAlike",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "format": "glb",
+      "face_count": 173376,
+      "downloadable": true,
+      "download_requires_auth": true,
+      "has_api_token": false
+    },
+    {
+      "source": "sketchfab",
+      "uid": "c46b6dc2dd5245ebb8b29e5354ae3d1e",
+      "title": "Light-emitting Diode",
+      "url": "https://sketchfab.com/3d-models/none-c46b6dc2dd5245ebb8b29e5354ae3d1e",
+      "author_or_org": "Kroko.blend",
+      "license": {
+        "type": "CC Attribution",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "format": "glb",
+      "face_count": 5518,
+      "downloadable": true,
+      "download_requires_auth": true,
+      "has_api_token": false
+    },
+    {
+      "source": "sketchfab",
+      "uid": "a543634a172c484d9fe5c09821e434ba",
+      "title": "Semiconductors",
+      "url": "https://sketchfab.com/3d-models/none-a543634a172c484d9fe5c09821e434ba",
+      "author_or_org": "YyepPo",
+      "license": {
+        "type": "CC Attribution",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "format": "glb",
+      "face_count": 18428,
+      "downloadable": true,
+      "download_requires_auth": true,
+      "has_api_token": false
+    },
+    {
+      "source": "sketchfab",
+      "uid": "a1dc486364ea4142900db0ba52154218",
+      "title": "LED LAMP ROUND",
+      "url": "https://sketchfab.com/3d-models/none-a1dc486364ea4142900db0ba52154218",
+      "author_or_org": "alexandr.s.rudenko",
+      "license": {
+        "type": "CC Attribution",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "format": "glb",
+      "face_count": 348038,
+      "downloadable": true,
+      "download_requires_auth": true,
+      "has_api_token": false
+    },
+    {
+      "source": "sketchfab",
+      "uid": "96e58c78e6d6417ab8415dba243f2872",
+      "title": "Aula 25 - LED RGB Ânodo Comum",
+      "url": "https://sketchfab.com/3d-models/none-96e58c78e6d6417ab8415dba243f2872",
+      "author_or_org": "Robótica Paraná",
+      "license": {
+        "type": "CC Attribution",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "format": "glb",
+      "face_count": 672032,
+      "downloadable": true,
+      "download_requires_auth": true,
+      "has_api_token": false
+    }
+  ],
+  "notes": {
+    "warnings": [
+      "Busca web: fetch https://tecnoblog.net/responde/o-que-e-led/: conteúdo insuficiente",
+      "O estágio automático trazia apenas a introdução de 'Diodo emissor de luz' e fontes sobre lâmpadas; trechos de junção P-N, recombinação elétron-lacuna, fótons, dopagem e tensão foram complementados com o texto completo da Wikipédia (Diodo emissor de luz e Eletroluminescência) via fetch_content.",
+      "A busca web global (web_search) ficou indisponível por limite de taxa durante a revisão; o conteúdo adicional foi obtido diretamente via fetch_content em pt.wikipedia.org.",
+      "Candidatos 3D atualizados para modelos de LED/semicondutor; o download dos modelos Sketchfab exige autenticação (has_api_token=false)."
+    ],
+    "divergences": [
+      "Data do primeiro LED: Wikipédia (Diodo emissor de luz) indica 1962, na General Electric; Brasil Escola indica 1963. A data não foi incluída nos trechos finais.",
+      "Faixa de tensão típica: 1,6 V a pouco mais de 3 V (Wikipédia) e 1,5 V a 3,3 V (Brasil Escola); ambos os valores estão nos trechos."
+    ],
+    "allowed_domains": [
+      "wikipedia.org",
+      "*.wikipedia.org",
+      "nasa.gov",
+      "*.nasa.gov",
+      "build123d.readthedocs.io",
+      "docs.python.org",
+      "remotion.dev",
+      "ffmpeg.org"
+    ],
+    "web_search": {
+      "enabled": true,
+      "documents": 1
+    },
+    "model_candidates_found": 6
+  }
+}

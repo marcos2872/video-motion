@@ -2,7 +2,8 @@ import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildInjectionSvg, isInjectionTopic } from "./injection.mjs";
-// Topic-specific generator version marker: injection diagrams (v1.1).
+import { buildWankelSvg, isWankelTopic } from "./wankel.mjs";
+// Topic-specific generator version marker: injection diagrams (v1.1), Wankel cutaway (v1.0).
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const theme = JSON.parse(readFileSync(join(HERE, "../../../../templates/styles/tech_dark.json"), "utf8")).colors;
@@ -131,6 +132,7 @@ function buildBrushlessSvg({ title, subtitle = "", bullets = [], sceneNumber = "
 }
 
 export function buildDiagramSvg({ topic = "", title, subtitle = "", bullets = [], eyebrow = "DIAGRAMA TÉCNICO", sceneNumber = "01", variant = "motor" }) {
+  if (isWankelTopic(topic)) return buildWankelSvg({ title, subtitle, bullets, sceneNumber, variant, eyebrow });
   if (isInjectionTopic(topic)) return buildInjectionSvg({ title, subtitle, bullets, sceneNumber, variant, eyebrow });
   if (isBrushlessTopic(topic)) return buildBrushlessSvg({ title, subtitle, bullets, sceneNumber, variant });
   const W = 1000;

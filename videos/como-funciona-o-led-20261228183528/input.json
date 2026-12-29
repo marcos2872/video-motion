@@ -1,0 +1,23 @@
+{
+  "topic": "Como funciona o LED",
+  "target_duration_seconds": 60,
+  "visual_mode": "3d",
+  "fps": 30,
+  "resolution": "1080x1920",
+  "audience": "público geral",
+  "tone": "educativo e direto",
+  "language": "pt-BR",
+  "autonomy": "automatic",
+  "project_id": "como-funciona-o-led-20261228183528",
+  "research": {
+    "sources": [
+      { "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz" },
+      { "url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED" }
+    ],
+    "max_sources": 3
+  },
+  "budget": {
+    "currency": "BRL",
+    "max_total": null
+  }
+}

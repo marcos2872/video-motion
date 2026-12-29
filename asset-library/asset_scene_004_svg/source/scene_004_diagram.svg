@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Lente com quatro camadas antirreflexo em cada face; raios atravessam com transmissão de 93 a 97 por cento contra 92 por cento sem tratamento, com pequeno reflexo residual.">
+<rect width="1000" height="1000" fill="#0B0F17"/>
+<path d="M60 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M140 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M220 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M300 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M380 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M460 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M540 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M620 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M700 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M780 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M860 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M940 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 160 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 240 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 320 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 400 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 480 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 560 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 640 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 720 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 800 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 880 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<rect x="24" y="24" width="952" height="952" rx="34" fill="#111722" stroke="#263247" stroke-width="2"/>
+<text x="64" y="88" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="2.4" fill="#FFB454">LENTE COM AR · DEPOSIÇÃO A VÁCUO</text>
+<text x="64" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F2EDE3">Multicamadas nas duas faces</text>
+<path d="M500 190 Q 300 400 500 610 Q 700 400 500 190 Z" fill="rgba(127,178,255,0.12)" stroke="#7fb2ff" stroke-width="4"/>
+<g data-anim="pulse" data-delay="0.00" data-period="2.0" data-min="0.62"><path d="M500 190 Q 291 400 500 610" fill="none" stroke="#FFB454" stroke-width="3.4" opacity="0.92"/><path d="M500 190 Q 709 400 500 610" fill="none" stroke="#FFB454" stroke-width="3.4" opacity="0.92"/></g>
+<g data-anim="pulse" data-delay="0.14" data-period="2.0" data-min="0.62"><path d="M500 190 Q 282 400 500 610" fill="none" stroke="#7fb2ff" stroke-width="3.4" opacity="0.92"/><path d="M500 190 Q 718 400 500 610" fill="none" stroke="#7fb2ff" stroke-width="3.4" opacity="0.92"/></g>
+<g data-anim="pulse" data-delay="0.28" data-period="2.0" data-min="0.62"><path d="M500 190 Q 273 400 500 610" fill="none" stroke="#9be0a8" stroke-width="3.4" opacity="0.92"/><path d="M500 190 Q 727 400 500 610" fill="none" stroke="#9be0a8" stroke-width="3.4" opacity="0.92"/></g>
+<g data-anim="pulse" data-delay="0.42" data-period="2.0" data-min="0.62"><path d="M500 190 Q 264 400 500 610" fill="none" stroke="#c79bff" stroke-width="3.4" opacity="0.92"/><path d="M500 190 Q 736 400 500 610" fill="none" stroke="#c79bff" stroke-width="3.4" opacity="0.92"/></g>
+<text x="500" y="648" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" fill="#FFD08A">4 camadas de óxidos metálicos em cada superfície</text>
+<path d="M76 280 L433 280" fill="none" stroke="#FFB454" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="22 14" opacity="1" data-anim="flow" data-dash="22 14" data-flow="240"/>
+<path d="M429.0 280.0 L418.2 285.2 L418.2 274.8 Z" fill="#FFB454"/>
+<circle cx="433" cy="280" r="6" fill="#FFB454" opacity="0.85" data-anim="pulse" data-delay="0.04" data-period="1.7" data-min="0.3"/>
+<path d="M76 360 L404 360" fill="none" stroke="#FFB454" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="22 14" opacity="1" data-anim="flow" data-dash="22 14" data-flow="240"/>
+<path d="M400.0 360.0 L389.2 365.2 L389.2 354.8 Z" fill="#FFB454"/>
+<circle cx="404" cy="360" r="6" fill="#FFB454" opacity="0.85" data-anim="pulse" data-delay="0.13" data-period="1.7" data-min="0.3"/>
+<path d="M76 440 L404 440" fill="none" stroke="#FFB454" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="22 14" opacity="1" data-anim="flow" data-dash="22 14" data-flow="240"/>
+<path d="M400.0 440.0 L389.2 445.2 L389.2 434.8 Z" fill="#FFB454"/>
+<circle cx="404" cy="440" r="6" fill="#FFB454" opacity="0.85" data-anim="pulse" data-delay="0.22" data-period="1.7" data-min="0.3"/>
+<path d="M76 520 L433 520" fill="none" stroke="#FFB454" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="22 14" opacity="1" data-anim="flow" data-dash="22 14" data-flow="240"/>
+<path d="M429.0 520.0 L418.2 525.2 L418.2 514.8 Z" fill="#FFB454"/>
+<circle cx="433" cy="520" r="6" fill="#FFB454" opacity="0.85" data-anim="pulse" data-delay="0.31" data-period="1.7" data-min="0.3"/>
+<text x="76" y="246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="600" fill="#FFB454">luz incidente</text>
+<path d="M567 280 L924 280" fill="none" stroke="#9be0a8" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="24 14" opacity="0.92" data-anim="flow" data-dash="24 14" data-flow="230"/>
+<path d="M920.0 280.0 L910.1 284.8 L910.1 275.2 Z" fill="#9be0a8"/>
+<path d="M596 360 L924 360" fill="none" stroke="#9be0a8" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="24 14" opacity="0.92" data-anim="flow" data-dash="24 14" data-flow="230"/>
+<path d="M920.0 360.0 L910.1 364.8 L910.1 355.2 Z" fill="#9be0a8"/>
+<path d="M596 440 L924 440" fill="none" stroke="#9be0a8" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="24 14" opacity="0.92" data-anim="flow" data-dash="24 14" data-flow="230"/>
+<path d="M920.0 440.0 L910.1 444.8 L910.1 435.2 Z" fill="#9be0a8"/>
+<path d="M567 520 L924 520" fill="none" stroke="#9be0a8" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="24 14" opacity="0.92" data-anim="flow" data-dash="24 14" data-flow="230"/>
+<path d="M920.0 520.0 L910.1 524.8 L910.1 515.2 Z" fill="#9be0a8"/>
+<text x="742" y="246" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="600" fill="#9be0a8">93–97% transmitida</text>
+<path d="M433 280 L170 214" fill="none" stroke="#ff8a5c" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 12" opacity="0.62" data-anim="flow" data-dash="10 12" data-flow="150"/>
+<path d="M404 360 L160 292" fill="none" stroke="#ff8a5c" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 12" opacity="0.62" data-anim="flow" data-dash="10 12" data-flow="150"/>
+<text x="76" y="196" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" fill="#ff8a5c">reflexo residual</text>
+<rect x="60" y="682" width="880" height="244" rx="24" fill="#121A26" stroke="#263247" stroke-width="2"/>
+<text x="92" y="718" font-family="ui-monospace, Menlo, monospace" font-size="19" letter-spacing="2" fill="#FFB454">TRANSMISSÃO MEDIDA</text>
+<text x="92" y="764" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" fill="#9BA9BC">Sem tratamento</text>
+<text x="908" y="764" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="23" font-weight="700" fill="#F2EDE3">92%</text>
+<rect x="92" y="778" width="816" height="26" rx="13" fill="#1b2637" stroke="#263247" stroke-width="2"/>
+<rect x="92" y="778" width="750.7" height="26" rx="13" fill="#7b8698"/>
+<rect x="842.7" y="778" width="65.3" height="26" rx="13" fill="#d9534f" opacity="0.75"/>
+<text x="92" y="838" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="650" fill="#9be0a8">Com AR multicamadas</text>
+<text x="908" y="838" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="23" font-weight="700" fill="#9be0a8">93–97%</text>
+<rect x="92" y="852" width="816" height="26" rx="13" fill="#1b2637" stroke="#263247" stroke-width="2"/>
+<rect x="92" y="852" width="758.9" height="26" rx="13" fill="#2f6b4f"/>
+<g data-anim="pulse" data-delay="0.15" data-period="1.9" data-min="0.45"><rect x="850.9" y="852" width="32.6" height="26" fill="#9be0a8"/></g>
+<rect x="883.5" y="852" width="24.5" height="26" rx="13" fill="#FFB454" opacity="0.55"/>
+<text x="92" y="906" font-family="ui-monospace, Menlo, monospace" font-size="17" fill="#5A6A7E">videocâmara/óptica: óxidos metálicos evaporados a vácuo · reflexo residual mínimo</text>
+</svg>

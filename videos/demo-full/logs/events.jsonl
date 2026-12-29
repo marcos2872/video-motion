@@ -1244,3 +1244,21 @@
 {"ts":"2026-12-28T22:51:46.488Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
 {"ts":"2026-12-28T22:51:46.592Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"cc28c3251b4ef9dd0695cede934968f93fedd2740c10c1b1e7c9ca121791cdd5"}
 {"ts":"2026-12-28T22:51:46.713Z","level":"INFO","event":"run_completed","message":"delivery ready at videos/demo-full/video.mp4"}
+{"ts":"2026-12-28T22:52:57.484Z","level":"INFO","event":"run_started","message":"Full pipeline for videos/demo-full","topic":"Como funciona um motor a combustão","provider":"boson"}
+{"ts":"2026-12-28T22:52:57.714Z","level":"INFO","event":"task_skipped","message":"research_project cache hit","task":"research_project","input_hash":"571b83848e084beb4b607dc5a0f4a8c505c94eff22dff288d4d27ce0bdb51d66"}
+{"ts":"2026-12-28T22:52:57.746Z","level":"INFO","event":"task_skipped","message":"draft_script cache hit","task":"draft_script","input_hash":"7868e385d246dfa72f42d38440a906dd738bafa67da0cd041efe1604309beff9"}
+{"ts":"2026-12-28T22:52:57.765Z","level":"INFO","event":"task_skipped","message":"fact_check_script cache hit","task":"fact_check_script","input_hash":"ad126f6c6ea8d1a69bdd11b08ce7bc42160285ecb3fcf43c17a0f7bd9b191bd2"}
+{"ts":"2026-12-28T22:52:57.783Z","level":"INFO","event":"task_skipped","message":"design_beats cache hit","task":"design_beats","input_hash":"35a376007e1673f97ffe9cb4943df73c0590ef3b2a052c27328b0d2a0c808283"}
+{"ts":"2026-12-28T22:52:57.797Z","level":"INFO","event":"task_skipped","message":"create_storyboard cache hit","task":"create_storyboard","input_hash":"2660bf9780323d8ec622f6bfba17d37dbdf0667b77eea327f5abc2619f0b53c5"}
+{"ts":"2026-12-28T22:52:57.816Z","level":"INFO","event":"task_skipped","message":"plan_scene_assets cache hit","task":"plan_scene_assets","input_hash":"32fb904bcf77353e304fb2effaa3e55fa4822a5bbd1735e3c164e68e61cf502d"}
+{"ts":"2026-12-28T22:52:57.852Z","level":"INFO","event":"task_skipped","message":"produce_scene_assets cache hit","task":"produce_scene_assets","input_hash":"8b3c0929413a52cd1f5bd94b5156b5f6b093aeb47872b5c9476770a37bc1024e"}
+{"ts":"2026-12-28T22:52:57.879Z","level":"INFO","event":"task_skipped","message":"tts_narration cache hit","task":"tts_narration","input_hash":"2c0c99fea933955356dbbdfb489763e2123c35c977e196ab583bc8ea1ce46e59"}
+{"ts":"2026-12-28T22:52:57.894Z","level":"INFO","event":"task_skipped","message":"align_timeline cache hit","task":"align_timeline","input_hash":"dca95a34b7685f7846532cac6aa53fc980f44a8221a99a39c0d800c310600fd3"}
+{"ts":"2026-12-28T22:52:58.055Z","level":"INFO","event":"task_skipped","message":"assemble_audio cache hit","task":"assemble_audio","input_hash":"40a9e583e6d4c1e48b08a1ab9771cb3e12e8640a49403dfc028222cc8ebd32a8"}
+{"ts":"2026-12-28T22:52:58.142Z","level":"INFO","event":"task_skipped","message":"prepare_remotion_assets cache hit","task":"prepare_remotion_assets","input_hash":"4029d57ce77aad5b74c3ff70a83f2acc49856ce1f2e0825a4ba17c2b08fa11bb"}
+{"ts":"2026-12-28T22:52:58.220Z","level":"INFO","event":"task_skipped","message":"render_scene_previews cache hit","task":"render_scene_previews","input_hash":"7da5f24c51e5dce58fbfbb284db1c089ea0e99bbbfce112fc871cfcce3d64b2e"}
+{"ts":"2026-12-28T22:52:58.302Z","level":"INFO","event":"task_skipped","message":"render_video cache hit","task":"render_video","input_hash":"25b79b65335efc0ee55832f50095d3ee41aaf31f7218386f35c41afba581e6e3"}
+{"ts":"2026-12-28T22:52:58.352Z","level":"INFO","event":"task_skipped","message":"run_quality_checks cache hit","task":"run_quality_checks","input_hash":"258678c32f06fa2589e1b4c266d8411cbbb06f81e6290b24909159f60f3e50b6"}
+{"ts":"2026-12-28T22:52:58.366Z","level":"INFO","event":"quality_gate","message":"score=100 passed=true","score":100,"passed":true,"critical_failures":[]}
+{"ts":"2026-12-28T22:52:58.385Z","level":"INFO","event":"task_skipped","message":"package_delivery cache hit","task":"package_delivery","input_hash":"cc28c3251b4ef9dd0695cede934968f93fedd2740c10c1b1e7c9ca121791cdd5"}
+{"ts":"2026-12-28T22:52:58.414Z","level":"INFO","event":"run_completed","message":"delivery ready at videos/demo-full/video.mp4"}

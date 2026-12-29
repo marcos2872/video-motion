@@ -1,0 +1,1309 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "profile": "standard",
+  "passed": true,
+  "score": 100,
+  "pass_threshold": 80,
+  "critical_failures": [],
+  "failures": [],
+  "breakdown": {
+    "factual": {
+      "score": 30,
+      "max": 30,
+      "checks": [
+        {
+          "id": "fact_check_passed",
+          "ok": true
+        },
+        {
+          "id": "sources_traceable",
+          "ok": true
+        },
+        {
+          "id": "no_placeholder_sources",
+          "ok": true
+        }
+      ]
+    },
+    "clarity": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "script_sections_valid",
+          "ok": true
+        },
+        {
+          "id": "subtitles_valid",
+          "ok": true
+        },
+        {
+          "id": "captions_cover_narration",
+          "ok": true
+        },
+        {
+          "id": "captions_word_synced",
+          "ok": true
+        },
+        {
+          "id": "beats_planned",
+          "ok": true
+        }
+      ]
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "previews_not_blank",
+          "ok": true
+        },
+        {
+          "id": "video_frames_not_blank",
+          "ok": true
+        },
+        {
+          "id": "video_no_brightness_flashes",
+          "ok": true
+        },
+        {
+          "id": "safe_area_clear",
+          "ok": true
+        },
+        {
+          "id": "scenes_animated",
+          "ok": true
+        },
+        {
+          "id": "visual_style_valid",
+          "ok": true
+        }
+      ]
+    },
+    "audio": {
+      "score": 10,
+      "max": 10,
+      "checks": [
+        {
+          "id": "audio_not_silent",
+          "ok": true
+        },
+        {
+          "id": "audio_no_clipping",
+          "ok": true
+        },
+        {
+          "id": "audio_sync",
+          "ok": true
+        },
+        {
+          "id": "audio_sfx_cues",
+          "ok": true
+        }
+      ]
+    },
+    "assets": {
+      "score": 15,
+      "max": 15,
+      "checks": [
+        {
+          "id": "svg_assets_valid",
+          "ok": true
+        },
+        {
+          "id": "cad_assets_valid",
+          "ok": true
+        },
+        {
+          "id": "asset_licenses_known",
+          "ok": true
+        },
+        {
+          "id": "asset_hashes_match",
+          "ok": true
+        },
+        {
+          "id": "registry_approved",
+          "ok": true
+        }
+      ]
+    },
+    "format": {
+      "score": 5,
+      "max": 5,
+      "checks": [
+        {
+          "id": "video_exists",
+          "ok": true
+        },
+        {
+          "id": "video_decodes",
+          "ok": true
+        },
+        {
+          "id": "video_format_matches_spec",
+          "ok": true
+        },
+        {
+          "id": "video_duration_matches_timeline",
+          "ok": true
+        },
+        {
+          "id": "video_duration_in_target_tolerance",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "fact_check_passed",
+      "ok": true,
+      "detail": "{\"total\":15,\"supported\":15,\"partially_supported\":0,\"disputed\":0,\"unsupported\":0,\"critical_unsupported\":0,\"approved\":false}",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "sources_traceable",
+      "ok": true,
+      "detail": "9 fontes com título/URL/data/trecho",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "no_placeholder_sources",
+      "ok": true,
+      "detail": "nenhuma fonte placeholder",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "script_sections_valid",
+      "ok": true,
+      "detail": "8 seções de roteiro",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "subtitles_valid",
+      "ok": true,
+      "detail": "14 legendas SRT/VTT sincronizadas dentro de 63.6667s",
+      "group": "clarity",
+      "critical": true
+    },
+    {
+      "id": "captions_cover_narration",
+      "ok": true,
+      "detail": "14/14 sentenças",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "captions_word_synced",
+      "ok": true,
+      "detail": "14/14 legendas com palavras",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "beats_planned",
+      "ok": true,
+      "detail": "14 beats para 8 seções",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "svg_assets_valid",
+      "ok": true,
+      "detail": "[{\"file\":\"scene_001_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":18428},{\"file\":\"scene_002_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":14044},{\"file\":\"scene_003_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":15944},{\"file\":\"scene_004_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":13411},{\"file\":\"scene_005_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":12565},{\"file\":\"scene_006_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":17595},{\"file\":\"scene_007_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":9995},{\"file\":\"scene_008_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":19175}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "cad_assets_valid",
+      "ok": true,
+      "detail": "n/a (nenhuma cena CAD)",
+      "group": "assets",
+      "critical": false
+    },
+    {
+      "id": "asset_licenses_known",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg_v9\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_002_svg_v11\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_003_svg_v10\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_004_svg_v10\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_005_svg_v9\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_006_svg_v9\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_007_svg_v9\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_008_svg_v5\",\"licenseOk\":true}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "asset_hashes_match",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg_v9\",\"hashOk\":true},{\"asset_id\":\"asset_scene_002_svg_v11\",\"hashOk\":true},{\"asset_id\":\"asset_scene_003_svg_v10\",\"hashOk\":true},{\"asset_id\":\"asset_scene_004_svg_v10\",\"hashOk\":true},{\"asset_id\":\"asset_scene_005_svg_v9\",\"hashOk\":true},{\"asset_id\":\"asset_scene_006_svg_v9\",\"hashOk\":true},{\"asset_id\":\"asset_scene_007_svg_v9\",\"hashOk\":true},{\"asset_id\":\"asset_scene_008_svg_v5\",\"hashOk\":true}]",
+      "group": "assets",
+      "critical": false
+    },
+    {
+      "id": "registry_approved",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg_v9\",\"registryOk\":true},{\"asset_id\":\"asset_scene_002_svg_v11\",\"registryOk\":true},{\"asset_id\":\"asset_scene_003_svg_v10\",\"registryOk\":true},{\"asset_id\":\"asset_scene_004_svg_v10\",\"registryOk\":true},{\"asset_id\":\"asset_scene_005_svg_v9\",\"registryOk\":true},{\"asset_id\":\"asset_scene_006_svg_v9\",\"registryOk\":true},{\"asset_id\":\"asset_scene_007_svg_v9\",\"registryOk\":true},{\"asset_id\":\"asset_scene_008_svg_v5\",\"registryOk\":true}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "audio_not_silent",
+      "ok": true,
+      "detail": "{\"mix\":{\"duration_seconds\":63.63,\"mean_volume_db\":-16.5,\"max_volume_db\":-1.5,\"peak_level_db\":-1.494644,\"flat_factor\":0},\"narration\":{\"duration_seconds\":63.67,\"mean_volume_db\":-29,\"max_volume_db\":-7,\"peak_level_db\":-7.016324,\"flat_factor\":0}}",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_no_clipping",
+      "ok": true,
+      "detail": "{\"peak\":-1.494644,\"max\":-1.5,\"flat\":0}",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_sync",
+      "ok": true,
+      "detail": "mix=63.63s timeline=63.6667s",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_sfx_cues",
+      "ok": true,
+      "detail": "{\"cues\":16,\"mix\":\"videos/como-e-feito-o-hidrogenio-liquido-20261229022553/audio/sfx/mix.wav\",\"kit\":\"generated\"}",
+      "group": "audio",
+      "critical": false
+    },
+    {
+      "id": "previews_exist",
+      "ok": true,
+      "detail": "705599,686168,724065,661448,657156,683234,637589,649456",
+      "group": "visual",
+      "critical": true
+    },
+    {
+      "id": "previews_not_blank",
+      "ok": true,
+      "detail": "[{\"yavg\":24.095,\"ymax\":237},{\"yavg\":24.0542,\"ymax\":237},{\"yavg\":24.4075,\"ymax\":237},{\"yavg\":24.1012,\"ymax\":237},{\"yavg\":26.0461,\"ymax\":237},{\"yavg\":24.8247,\"ymax\":237},{\"yavg\":26.7813,\"ymax\":237},{\"yavg\":24.5753,\"ymax\":237}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "safe_area_clear",
+      "ok": true,
+      "detail": "[{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9161,\"ymax\":20},\"right\":{\"yavg\":17.1084,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9161,\"ymax\":20},\"right\":{\"yavg\":17.1084,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9161,\"ymax\":20},\"right\":{\"yavg\":17.1084,\"ymax\":21}}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "scenes_animated",
+      "ok": true,
+      "detail": "[{\"scene_id\":\"scene_001\",\"ok\":true,\"detail\":\"scene_001_diagram.svg animado\"},{\"scene_id\":\"scene_002\",\"ok\":true,\"detail\":\"scene_002_diagram.svg animado\"},{\"scene_id\":\"scene_003\",\"ok\":true,\"detail\":\"scene_003_diagram.svg animado\"},{\"scene_id\":\"scene_004\",\"ok\":true,\"detail\":\"scene_004_diagram.svg animado\"},{\"scene_id\":\"scene_005\",\"ok\":true,\"detail\":\"scene_005_diagram.svg animado\"},{\"scene_id\":\"scene_006\",\"ok\":true,\"detail\":\"scene_006_diagram.svg animado\"},{\"scene_id\":\"scene_007\",\"ok\":true,\"detail\":\"scene_007_diagram.svg animado\"},{\"scene_id\":\"scene_008\",\"ok\":true,\"detail\":\"scene_008_diagram.svg animado\"}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "visual_style_valid",
+      "ok": true,
+      "detail": "estilo=tech_dark",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "video_exists",
+      "ok": true,
+      "detail": "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/video.mp4",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_decodes",
+      "ok": true,
+      "detail": "ffmpeg decode ok",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_format_matches_spec",
+      "ok": true,
+      "detail": "video=h264 1080x1920 @30 audio=aac",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_matches_timeline",
+      "ok": true,
+      "detail": "video=63.68s timeline=63.6667s",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_in_target_tolerance",
+      "ok": true,
+      "detail": "video=63.68s target=60s tol=±15.0s",
+      "group": "format",
+      "critical": false
+    },
+    {
+      "id": "video_frames_not_blank",
+      "ok": true,
+      "detail": "frames=64 minYMax=140 avgY=24.5",
+      "group": "visual",
+      "critical": true
+    },
+    {
+      "id": "video_no_brightness_flashes",
+      "ok": true,
+      "detail": "maxDeltaY=4.1",
+      "group": "visual",
+      "critical": false
+    }
+  ],
+  "explainability": "Score determinístico por critério; falha crítica reprova independentemente do score.",
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Converting hydrogen into its liquid format shrinks its volume by 850 times",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Hydrogen liquefier — large scale",
+          "url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+          "author_or_org": "Air Liquide Engineering & Technologies",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "H2 needs to be cooled to 20.28 K (−252.87 °C; −423.17 °F)",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_008",
+          "title": "Liquid hydrogen",
+          "url": "https://en.wikipedia.org/wiki/Liquid_hydrogen",
+          "author_or_org": "Wikipédia (en)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://en.wikipedia.org/wiki/Liquid_hydrogen",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        },
+        {
+          "source_id": "src_001",
+          "title": "Hidrogénio líquido",
+          "url": "https://pt.wikipedia.org/wiki/Hidrog%C3%A9nio_l%C3%ADquido",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Hidrog%C3%A9nio_l%C3%ADquido",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "The liquid state is more compact and easier to handle than its gaseous form.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Hydrogen liquefaction — Why liquefy?",
+          "url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+          "author_or_org": "Linde Engineering",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "H₂ is first precooled from ambient temperature to 80K (-190° C) with a close nitrogen refrigeration loop",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "Pure hydrogen gas at approx. 20 bar is fed into the vacuum-insulated cold box",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Hydrogen liquefaction — Why liquefy?",
+          "url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+          "author_or_org": "Linde Engineering",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "the use of a turbo-expander together with cryogenic exchangers",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "H₂ is then cooled down to 20K and liquefied thanks to a H₂ cycle and the use of cryogenic expanders",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "Once liquid, H₂ is expanded to reach the storage pressure through a JT valve or a liquid turbine for more efficiency.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "For liquefaction capacities over 3 mTPD, the necessary refrigeration for cooling and ortho-para conversion of the hydrogen is attained by means of a hydrogen Claude process.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Hydrogen liquefaction — Why liquefy?",
+          "url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+          "author_or_org": "Linde Engineering",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "The particularity of hydrogen liquefaction is the use of a catalyst to convert ortho-hydrogen into para-hydrogen in order to reduce boil-off in storage and the logistics chain.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "If this were not done, slow conversion of the 75% ortho-H2 to para-H2 would generate heat sufficient to evaporate the liquid hydrogen.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "DOE Hydrogen and Fuel Cells Program Record 9013: Energy requirements for hydrogen gas compression and liquefaction as related to vehicle storage needs",
+          "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+          "author_or_org": "U.S. Department of Energy (Monterey Gardiner; aprovado por Sunita Satyapal)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "public domain (US Government work)",
+            "source_url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_012",
+      "text": "Product: Liquid hydrogen (>95% Para)",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+          "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+          "author_or_org": "Air Liquide Engineering & Construction",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_013",
+      "text": "Actual liquefaction energy requirements are substantially higher, typically 10-13 kWh/kg LH2, depending on the size of the liquefaction operation.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "DOE Hydrogen and Fuel Cells Program Record 9013: Energy requirements for hydrogen gas compression and liquefaction as related to vehicle storage needs",
+          "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+          "author_or_org": "U.S. Department of Energy (Monterey Gardiner; aprovado por Sunita Satyapal)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "public domain (US Government work)",
+            "source_url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_014",
+      "text": "The lower heating value (LHV) of hydrogen is 33.3 kWh/kg H2",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "DOE Hydrogen and Fuel Cells Program Record 9013: Energy requirements for hydrogen gas compression and liquefaction as related to vehicle storage needs",
+          "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+          "author_or_org": "U.S. Department of Energy (Monterey Gardiner; aprovado por Sunita Satyapal)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "public domain (US Government work)",
+            "source_url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_015",
+      "text": "A single truck carrying 3.6 tonnes of liquid hydrogen is equivalent to 16 trucks of compressed gas (at 200 bar).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Hydrogen liquefier — large scale",
+          "url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+          "author_or_org": "Air Liquide Engineering & Technologies",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "reference",
+            "source_url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-29",
+      "title": "Hidrogénio líquido",
+      "url": "https://pt.wikipedia.org/wiki/Hidrog%C3%A9nio_l%C3%ADquido",
+      "author_or_org": "Wikipédia (pt)",
+      "excerpt": "O hidrogénio líquido (português europeu) ou hidrogênio líquido (português brasileiro) (também denominado por LH2) é a forma líquida do hidrogênio. Propriedades: Fórmula química H2; Massa molar 2.016 g/mol; Aparência líquido incolor; Densidade 70,85 g/L; Ponto de fusão −259,14 °C (14,01 K); Ponto de ebulição −252,87 °C (20,28 K). É utilizado como propelente de combustível de foguetes pela indústria aeroespacial, por exemplo, a NASA vai utilizar quatro motores RS-25 no Core Stage (Estágio central) do Space Launch System (SLS). Atualmente, são pesquisados carros com motor de combustão interna com tanques de hidrogênio líquido (por exemplo, o BMW H2R). O hidrogênio na forma líquida também tem sua utilidade nas pesquisas de energias nucleares limpas, realizadas nos Tokamaks e Stellarators, que são reatores que têm como processo a fusão de isótopos de hidrogênio, conhecidos como deutério e trítio. O hidrogênio líquido está presente no planeta Júpiter, no qual o envolve na forma de um imenso oceano de cor azul.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Hidrog%C3%A9nio_l%C3%ADquido",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-29",
+      "title": "Hydrogen liquefaction — Why liquefy?",
+      "url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+      "author_or_org": "Linde Engineering",
+      "excerpt": "Hydrogen liquefaction is the process of compressing and cooling hydrogen gas until it condenses into a liquid state. The liquid state is more compact and easier to handle than its gaseous form. It is stored without pressure in special insulated containers until it is ready to be transported or used. For small capacity liquefaction plants up to 3 mTPD, a closed helium circuit supplies the refrigeration necessary to cool the hydrogen. Pure hydrogen gas at approx. 20 bar is fed into the vacuum-insulated cold box and, after a certain degree of subcooling at the end of the refrigeration process, it expands through a Joule-Thomson valve into the storage tank. For liquefaction capacities over 3 mTPD, the necessary refrigeration for cooling and ortho-para conversion of the hydrogen is attained by means of a hydrogen Claude process. Main components: piston compressors; liquefier cold box including TED expansion turbines with dynamic gas bearing; liquid nitrogen precooling. For larger-scale systems, separate cold boxes can be considered – a first box for cooling the hydrogen from ambient temperature to 80 K and a second box from 80 down to 20 K.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:gemini+fetch"
+    },
+    {
+      "source_id": "src_003",
+      "accessed_at": "2026-12-29",
+      "title": "Air Liquide Engineering & Construction — Technology Handbook (Hydrogen Liquefier, small to mid scale / large scale)",
+      "url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+      "author_or_org": "Air Liquide Engineering & Construction",
+      "excerpt": "Hydrogen Liquefier (small to mid scale): H₂ is first precooled from ambient temperature to 80K (-190° C) with a close nitrogen refrigeration loop and the use of a turbo-expander together with cryogenic exchangers. H₂ is then cooled down to 20K and liquefied thanks to a H₂ cycle and the use of cryogenic expanders together with a highly optimized cryogenic exchangers' arrangement. Once liquid, H₂ is expanded to reach the storage pressure through a JT valve or a liquid turbine for more efficiency. The two steps of the liquefier use brazed aluminium heat exchangers (widely used in Cryogenics). The particularity of hydrogen liquefaction is the use of a catalyst to convert ortho-hydrogen into para-hydrogen in order to reduce boil-off in storage and the logistics chain. Boil-off from LH₂ storage and trailers can be sent back to the liquefier in order to recover H₂ molecules. Product: Liquid hydrogen (>95% Para); Capacity 0-100 tpd; Economics: Opex 7-10 kWh/kg LH₂ (small to mid scale). Large scale: H2 is first precooled from ambient temperature to 80K (-190° C) with a close Mixed Refrigerant refrigeration loop... H₂ is then cooled down to 20K and liquefied thanks to an H₂ cycle and the use of cryogenic expanders... Once liquid, H2 is expanded to reach the storage pressure through a liquid turbine... Economics: Opex <7 kWh/kg LH₂; Capacity >60 tpd per train.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://engineering-technologies.airliquide.com/sites/engineering/files/2022-09/technohandbook11oct.pdf",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:gemini+fetch"
+    },
+    {
+      "source_id": "src_004",
+      "accessed_at": "2026-12-29",
+      "title": "Hydrogen liquefier — large scale",
+      "url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+      "author_or_org": "Air Liquide Engineering & Technologies",
+      "excerpt": "For mega-hubs and global trade, Air Liquide supplies large-scale liquefaction trains from 60 tpd to 150 tpd, lowering specific power consumption below 7 kWh/kg. Large-scale liquefiers integrate high-efficiency expansion turbines, optimized heat exchangers for ultra-low temperatures and advanced insulation cold boxes. Air Liquide is supplying the high-performance equipment for the largest hydrogen liquefaction plant in the world in South Korea, featuring a production capacity of 90 tonnes per day. Converting hydrogen into its liquid format shrinks its volume by 850 times, making it the only scalable method to maximize the energy payload of ocean-going vessels. A single truck carrying 3.6 tonnes of liquid hydrogen is equivalent to 16 trucks of compressed gas (at 200 bar). The Advanced Delivery System optimizes cryogenic transfer to high-capacity stations, drastically limiting evaporation losses (boil-off). The liquefaction process naturally achieves an ultra-high level of gas purity.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-large-scale",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:exa+fetch"
+    },
+    {
+      "source_id": "src_005",
+      "accessed_at": "2026-12-29",
+      "title": "Hydrogen Liquefier — small to mid-scale",
+      "url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-small-mid-scale",
+      "author_or_org": "Air Liquide Engineering & Technologies",
+      "excerpt": "Liquid hydrogen is 850 times denser than gaseous hydrogen at atmospheric pressure, making it the premier choice for scaling local logistics. Air Liquide's small to mid-scale portfolio covers capacities from 1 to 60 tonnes per day (tpd) and features two distinct process configurations: Hydrogen Refrigerant Liquefaction cycle (up to 60 tpd), leveraging a closed nitrogen loop for the initial precooling step combined with a hydrogen refrigerant liquefaction cycle; Helium Refrigerant Liquefaction cycle (up to 30 tpd), which also leverages a nitrogen refrigerant based precooling and utilizes a closed helium refrigeration cycle (Turbo-Brayton). Both utilize in-house designed brazed aluminum heat exchangers and specialized catalytic ortho-to-para hydrogen conversion to eliminate downstream boil-off during storage and transport. Air Liquide invested $250 million in its largest liquid hydrogen production and logistics infrastructure in North Las Vegas, Nevada. Operational since May 2022, this 30-tonne-per-day facility is a global benchmark.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://engineering-technologies.airliquide.com/technologies/hydrogen-syngas/hydrogen-liquefier-small-mid-scale",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:exa+fetch"
+    },
+    {
+      "source_id": "src_006",
+      "accessed_at": "2026-12-29",
+      "title": "DOE Hydrogen and Fuel Cells Program Record 9013: Energy requirements for hydrogen gas compression and liquefaction as related to vehicle storage needs",
+      "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+      "author_or_org": "U.S. Department of Energy (Monterey Gardiner; aprovado por Sunita Satyapal)",
+      "excerpt": "The minimum theoretical energy to liquefy hydrogen from ambient (300 K, 1.01 bar) conditions is 3.3 kWh/kg LH2 or 3.9 kWh/kg LH2 with conversion to para-LH2 (which is standard practice). Actual liquefaction energy requirements are substantially higher, typically 10-13 kWh/kg LH2, depending on the size of the liquefaction operation. Novel liquefaction methods such as an active magnetic regenerative liquefier may require as little as 7 kWh/kg LH2. The lower heating value (LHV) of hydrogen is 33.3 kWh/kg H2; liquefaction (including conversion to para-LH2) with today's processes requires 30-40% of LHV. Beginning with 20 bar H2 gas, liquefaction adds a theoretical minimum work of only 2.3 kWh/kg LH2. An additional 0.65 kWh/kg LH2 minimum theoretical work is necessary for conversion of equilibrium hydrogen forms (75% ortho and 25% para) at room temperature to equilibrium hydrogen forms (99.7%+ para) at 20 Kelvin. If this were not done, slow conversion of the 75% ortho-H2 to para-H2 would generate heat sufficient to evaporate the liquid hydrogen. Table: Existing Small Plant (4,400 kg/day) 13.4 kWh/kg; Existing Medium Scale (<50,000 kg/day) 12.0; Projected Large Scale (200,000 kg/day) 7.0 kWh/kg. Liquid hydrogen is stored at low pressure (2-4 bar).",
+      "license": {
+        "type": "public domain (US Government work)",
+        "source_url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/9013_energy_requirements_for_hydrogen_gas_compression.pdf",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "retrieved_via": "web-search:gemini+fetch"
+    },
+    {
+      "source_id": "src_007",
+      "accessed_at": "2026-12-29",
+      "title": "Ultra-Cold Storage — Liquid Hydrogen may be Fuel of the Future",
+      "url": "https://www.nasa.gov/humans-in-space/ultra-cold-storage-liquid-hydrogen-may-be-fuel-of-the-future/",
+      "author_or_org": "NASA (Amanda Griffin e Linda Herridge, John F. Kennedy Space Center)",
+      "excerpt": "The system is comprised of a 33,000 gallon liquid hydrogen storage tank recycled from the Titan Centaur program, with an internal cold heat exchanger supplied from a cryogenic refrigerator. The system was tested for three main objectives: zero boil-off, liquefaction and propellant densification. A zero boil-off capability is a prime candidate for use by ground systems. \"For Space Launch System launches, GSDO will fill the rocket's core stage and interim cryogenic upper stage with hundreds of thousands of gallons of liquid hydrogen,\" said Shawn Quinn. \"By accomplishing zero boil-off of liquid hydrogen, we could save one dollar in hydrogen for every 20 cents spent on electricity to keep it cooled.\" The new unit contains a cooling system that removes heat and vents it into the atmosphere. What is left is super-cooled hydrogen that is stored at minus 423 degrees Fahrenheit. Liquefaction takes gaseous hydrogen and turns it into a liquid; instead of the usual method of compression and expansion, the hydrogen is flowed into the tank and cooled down using helium refrigerant from a cryogenic refrigerator. Propellant densification, or cooling a liquid below its normal boiling point to increase the storage density, transformed the liquid hydrogen into the world's largest volume of hydrogen slush at minus 435 degrees Fahrenheit.",
+      "license": {
+        "type": "public domain (US Government work)",
+        "source_url": "https://www.nasa.gov/humans-in-space/ultra-cold-storage-liquid-hydrogen-may-be-fuel-of-the-future/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "retrieved_via": "web-search:exa+fetch"
+    },
+    {
+      "source_id": "src_008",
+      "accessed_at": "2026-12-29",
+      "title": "Liquid hydrogen",
+      "url": "https://en.wikipedia.org/wiki/Liquid_hydrogen",
+      "author_or_org": "Wikipédia (en)",
+      "excerpt": "To exist as a liquid, H2 must be cooled below its critical point of 33 K. However, for it to be in a fully liquid state at atmospheric pressure, H2 needs to be cooled to 20.28 K (−252.87 °C; −423.17 °F). A common method of obtaining liquid hydrogen involves a compressor resembling a jet engine in both appearance and principle. There are two spin isomers of hydrogen. Room temperature hydrogen is 75% orthohydrogen. At cryogenic temperature it converts exothermically to parahydrogen. The thermodynamic lowest energy state for liquid hydrogen consists of 99.79% parahydrogen and 0.21% orthohydrogen. To avoid the exothermic heat release and resulting excessive boil-off in storage, catalytic conversion to parahydrogen during liquefaction is employed (catalysts such as iron(III) oxide, activated carbon, platinized asbestos, chromium(III) oxide or nickel compounds). In 1898, hydrogen was liquefied by James Dewar by using regenerative cooling and his invention, the vacuum flask. Hydrogen requires a theoretical minimum of 3.3 kWh/kg to liquefy, and 3.9 kWh/kg including converting the hydrogen to the para isomer. Existing liquefaction facilities use 10–13 kWh/kg compared to a 33 kWh/kg heating value of hydrogen; future facilities are expected to cut the specific energy demand by half to 6.5 kWh/kg. The density of liquid hydrogen is only 70.85 kg/m3 (at 20 K). Even with thermally insulated containers the hydrogen will gradually leak away (typically at a rate of 1% per day). Liquid hydrogen is a common liquid rocket fuel used by NASA and the U.S. Air Force; it also can be used for internal combustion engines or fuel cells, submarines, neutron cooling and bubble chambers. Because the cryogenic temperature is lower than the boiling point of oxygen, air can condense on the outside of insufficiently insulated containers, leading to oxygen enrichment and explosion hazard.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://en.wikipedia.org/wiki/Liquid_hydrogen",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:gemini+fetch"
+    },
+    {
+      "source_id": "src_009",
+      "accessed_at": "2026-12-29",
+      "title": "O que é hidrogênio e como é produzido",
+      "url": "https://www.atlascopco.com/pt-br/compressors/air-compressor-blog/what-is-hydrogen-and-how-is-it-produced",
+      "author_or_org": "Atlas Copco",
+      "excerpt": "O hidrogênio é um gás incolor, inodoro e insípido... atua como um combustível potente e pode ser usado para gerar eletricidade, operar veículos e gerar calor. Produção de hidrogênio: Reforma a vapor do gás natural — atualmente a tecnologia mais usada para a produção de hidrogênio; nesse processo, o gás natural, que consiste principalmente em metano, é aquecido com vapor de água na presença de um catalisador; o metano reage com o vapor de água, produzindo hidrogênio (H2) e monóxido de carbono (CO); o hidrogênio obtido é purificado; o processo é barato, mas libera dióxido de carbono como subproduto. Eletrólise de água — a água é dividida em hidrogênio e oxigênio com a ajuda de uma corrente elétrica; equipamentos conhecidos como eletrolisadores realizam o processo de eletrólise. Produção solar de hidrogênio — a energia solar é utilizada em vez de energia elétrica para realizar o processo.",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.atlascopco.com/pt-br/compressors/air-compressor-blog/what-is-hydrogen-and-how-is-it-produced",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:duckduckgo+fetch"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset_scene_001_svg_v9",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:5855e1e4b72916196227a5ce0da481793877fbf5689e8a9e6773d40367ecbcac"
+    },
+    {
+      "asset_id": "asset_scene_002_svg_v11",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:88b934f096105775f93e7ba665470c4c647161aa132d5bc522bbf58e4cbb0c52"
+    },
+    {
+      "asset_id": "asset_scene_003_svg_v10",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:ae436582a1589ac7ac99e005ae4907636bca394bc9ed0eecfe7a5852375b8239"
+    },
+    {
+      "asset_id": "asset_scene_004_svg_v10",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:a127284c6d83d97cbef756f9f09c43f8802185609094483d2cbad27e9f64a754"
+    },
+    {
+      "asset_id": "asset_scene_005_svg_v9",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:c6a908dcc2f4cc6e032a88920b3d7cb8b3dead9c635641736da65e07be238f81"
+    },
+    {
+      "asset_id": "asset_scene_006_svg_v9",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:8e1e4cb48d6cda88d8fca1bed0173d5f21aba3b36ac2d35a34ca20153f4ec4ba"
+    },
+    {
+      "asset_id": "asset_scene_007_svg_v9",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:8c28d3a61e1da21f2747c994af2f5d37188b8d6380cfd725b428290aaa3a96cb"
+    },
+    {
+      "asset_id": "asset_scene_008_svg_v5",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://www.linde-engineering.com/products-and-services/process-plants/hydrogen-and-synthesis-gas/hydrogen-liquefaction",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:f6fd8f48279d31b3f4d5198c8ddbf723c7c0c677a91de13b370cedf297dc1c7a"
+    }
+  ],
+  "subtitles": {
+    "count": 14,
+    "srt": "audio/captions.srt",
+    "vtt": "audio/captions.vtt"
+  },
+  "audio": {
+    "mix": {
+      "duration_seconds": 63.63,
+      "mean_volume_db": -16.5,
+      "max_volume_db": -1.5,
+      "peak_level_db": -1.494644,
+      "flat_factor": 0
+    },
+    "narration": {
+      "duration_seconds": 63.67,
+      "mean_volume_db": -29,
+      "max_volume_db": -7,
+      "peak_level_db": -7.016324,
+      "flat_factor": 0
+    }
+  },
+  "video": {
+    "duration": 63.68,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "audio": {
+      "present": true,
+      "codec": "aac"
+    }
+  },
+  "video_frames": {
+    "yavg": [
+      23.4279,
+      23.6578,
+      23.5691,
+      24.0718,
+      24.0665,
+      24.0166,
+      24.0739,
+      23.2848,
+      23.6974,
+      23.6659,
+      23.5014,
+      24.0132,
+      23.9095,
+      23.7609,
+      24.0399,
+      20.3064,
+      24.4105,
+      24.2591,
+      24.4417,
+      24.2325,
+      24.4281,
+      22.0599,
+      24.0562,
+      23.9894,
+      24.0074,
+      24.0874,
+      24.0064,
+      23.2146,
+      23.2514,
+      24.3924,
+      26.0425,
+      25.8215,
+      25.9944,
+      25.0267,
+      25.3588,
+      25.5321,
+      24.9399,
+      24.5863,
+      24.7803,
+      24.5168,
+      24.6248,
+      24.7891,
+      24.0542,
+      24.0749,
+      23.8958,
+      26.6007,
+      26.7687,
+      26.6445,
+      26.6612,
+      26.7718,
+      26.6749,
+      26.6133,
+      23.6919,
+      24.579,
+      24.6233,
+      24.6098,
+      24.5828,
+      24.5684,
+      24.5395,
+      24.5582,
+      24.5133,
+      24.4963,
+      24.509,
+      23.6676
+    ],
+    "ymax": [
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      140,
+      255,
+      255,
+      255,
+      255,
+      255,
+      227,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      210,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255
+    ],
+    "count": 64
+  },
+  "previews": {
+    "paths": [
+      "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_001.png",
+      "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_002.png",
+      "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_003.png",
+      "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_004.png",
+      "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_005.png",
+      "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_006.png",
+      "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_007.png",
+      "/home/marcos/Projetos/video-motion/videos/como-e-feito-o-hidrogenio-liquido-20261229022553/frames/scene_008.png"
+    ],
+    "borders": [
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.9161,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1084,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.9161,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1084,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.9161,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1084,
+          "ymax": 21
+        }
+      }
+    ]
+  },
+  "timeline": {
+    "total_frames": 1910,
+    "total_seconds": 63.6667
+  },
+  "evaluated_at": "2026-12-29T03:13:11.934Z"
+}

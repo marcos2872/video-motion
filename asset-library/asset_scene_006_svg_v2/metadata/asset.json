@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_006_svg_v2",
+  "lineage": "asset_scene_006_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Motor Wankel",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_006"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Motor Wankel",
+    "scene_id": "scene_006",
+    "title": "Desvantagens",
+    "subtitle": "Desvantagens",
+    "bullets": [
+      "Alto consumo",
+      "Emissões de HC",
+      "Selos do ápice"
+    ],
+    "generator_hash": "d0683b4cfea04b6aac3d7839702a2091c81c7fe29c80194802bf3f787cb15866"
+  },
+  "parameters_hash": "2dc7e1c53e07283737b86296b2af65622cdd1c06775a63fa7270f10ab0902b61",
+  "source_method": "generated",
+  "source_project": "motor-wankel-20261228232103",
+  "reused_by_projects": [
+    "motor-wankel-20261228232103"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_006_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_006_diagram.svg",
+    "exports/scene_006_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 207913,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:da20f9608cbfef9ec4ad5bc9221562a6c892c76931316fd476f8b66991568a7a",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T23:41:18.603Z",
+  "updated_at": "2026-12-28T23:41:18.603Z"
+}

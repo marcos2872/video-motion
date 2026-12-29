@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_002_p3d",
+  "source_project": "como-funciona-o-led-20261228183528",
+  "provenance": {
+    "generator": "apps/remotion/src/full/FullProject.tsx",
+    "scene_id": "scene_002",
+    "keywords": [
+      {
+        "type": "title",
+        "text": "Eletroluminescência"
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Diodo semicondutor",
+          "Junção P-N",
+          "Recombinação",
+          "Fótons"
+        ]
+      },
+      {
+        "type": "source",
+        "text": "Diodo emissor de luz · Lâmpada LED"
+      }
+    ]
+  },
+  "parameters": {
+    "topic": "Como funciona o LED",
+    "scene_id": "scene_002",
+    "title": "O princípio: eletroluminescência",
+    "overlays": [
+      {
+        "type": "title",
+        "text": "Eletroluminescência"
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Diodo semicondutor",
+          "Junção P-N",
+          "Recombinação",
+          "Fótons"
+        ]
+      },
+      {
+        "type": "source",
+        "text": "Diodo emissor de luz · Lâmpada LED"
+      }
+    ],
+    "motion_id": "procedural-orbit-v1",
+    "generator": "procedural-threejs-v1"
+  },
+  "parameters_hash": "29f2624de48834f7644f2dab0e6f11d0b4c3698266ea2ead45b19ed993040b69",
+  "software": "three.js",
+  "software_version": "0.188.0",
+  "created_at": "2026-12-28T19:13:23.536Z"
+}

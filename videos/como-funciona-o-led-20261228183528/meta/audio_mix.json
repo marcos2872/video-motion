@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "provider": "boson-higgs-tts",
+  "voice": "persona:masculina",
+  "model": "higgs-tts-3.1",
+  "ducking": true,
+  "music": {
+    "source": "generated",
+    "license": "generated",
+    "commercial_use_allowed": true
+  },
+  "narration_wav": "videos/como-funciona-o-led-20261228183528/audio/narration.wav",
+  "music_wav": "videos/como-funciona-o-led-20261228183528/audio/music.wav",
+  "mix_wav": "videos/como-funciona-o-led-20261228183528/audio/mix.wav",
+  "stats": {
+    "duration_seconds": 69.8,
+    "mean_volume_db": -18.5,
+    "max_volume_db": -1.5,
+    "peak_level_db": -1.499683,
+    "flat_factor": 0
+  },
+  "narration_stats": {
+    "duration_seconds": 69.8,
+    "mean_volume_db": -28.5,
+    "max_volume_db": -8.3,
+    "peak_level_db": -8.318574,
+    "flat_factor": 0
+  },
+  "target_seconds": 69.8,
+  "createdAt": "2026-12-28T19:14:51.616Z"
+}

@@ -1,0 +1,947 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-funciona-o-led-20261228183528",
+  "profile": "standard",
+  "passed": true,
+  "score": 100,
+  "pass_threshold": 80,
+  "critical_failures": [],
+  "failures": [],
+  "breakdown": {
+    "factual": {
+      "score": 30,
+      "max": 30,
+      "checks": [
+        {
+          "id": "fact_check_passed",
+          "ok": true
+        },
+        {
+          "id": "sources_traceable",
+          "ok": true
+        },
+        {
+          "id": "no_placeholder_sources",
+          "ok": true
+        }
+      ]
+    },
+    "clarity": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "script_sections_valid",
+          "ok": true
+        },
+        {
+          "id": "subtitles_valid",
+          "ok": true
+        },
+        {
+          "id": "captions_cover_narration",
+          "ok": true
+        }
+      ]
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "previews_not_blank",
+          "ok": true
+        },
+        {
+          "id": "video_frames_not_blank",
+          "ok": true
+        },
+        {
+          "id": "video_no_brightness_flashes",
+          "ok": true
+        },
+        {
+          "id": "safe_area_clear",
+          "ok": true
+        },
+        {
+          "id": "scenes_animated",
+          "ok": true
+        }
+      ]
+    },
+    "audio": {
+      "score": 10,
+      "max": 10,
+      "checks": [
+        {
+          "id": "audio_not_silent",
+          "ok": true
+        },
+        {
+          "id": "audio_no_clipping",
+          "ok": true
+        },
+        {
+          "id": "audio_sync",
+          "ok": true
+        }
+      ]
+    },
+    "assets": {
+      "score": 15,
+      "max": 15,
+      "checks": [
+        {
+          "id": "svg_assets_valid",
+          "ok": true
+        },
+        {
+          "id": "cad_assets_valid",
+          "ok": true
+        },
+        {
+          "id": "asset_licenses_known",
+          "ok": true
+        },
+        {
+          "id": "asset_hashes_match",
+          "ok": true
+        },
+        {
+          "id": "registry_approved",
+          "ok": true
+        }
+      ]
+    },
+    "format": {
+      "score": 5,
+      "max": 5,
+      "checks": [
+        {
+          "id": "video_exists",
+          "ok": true
+        },
+        {
+          "id": "video_decodes",
+          "ok": true
+        },
+        {
+          "id": "video_format_matches_spec",
+          "ok": true
+        },
+        {
+          "id": "video_duration_matches_timeline",
+          "ok": true
+        },
+        {
+          "id": "video_duration_in_target_tolerance",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "fact_check_passed",
+      "ok": true,
+      "detail": "{\"total\":10,\"supported\":10,\"partially_supported\":0,\"disputed\":0,\"unsupported\":0,\"critical_unsupported\":0,\"approved\":false}",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "sources_traceable",
+      "ok": true,
+      "detail": "4 fontes com título/URL/data/trecho",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "no_placeholder_sources",
+      "ok": true,
+      "detail": "nenhuma fonte placeholder",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "script_sections_valid",
+      "ok": true,
+      "detail": "5 seções de roteiro",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "subtitles_valid",
+      "ok": true,
+      "detail": "10 legendas SRT/VTT sincronizadas dentro de 69.8s",
+      "group": "clarity",
+      "critical": true
+    },
+    {
+      "id": "captions_cover_narration",
+      "ok": true,
+      "detail": "10/10 sentenças",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "svg_assets_valid",
+      "ok": true,
+      "detail": "[]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "cad_assets_valid",
+      "ok": true,
+      "detail": "n/a (nenhuma cena CAD)",
+      "group": "assets",
+      "critical": false
+    },
+    {
+      "id": "asset_licenses_known",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_002_p3d\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_003_p3d\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_004_p3d\",\"licenseOk\":true}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "asset_hashes_match",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_002_p3d\",\"hashOk\":true},{\"asset_id\":\"asset_scene_003_p3d\",\"hashOk\":true},{\"asset_id\":\"asset_scene_004_p3d\",\"hashOk\":true}]",
+      "group": "assets",
+      "critical": false
+    },
+    {
+      "id": "registry_approved",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_002_p3d\",\"registryOk\":true},{\"asset_id\":\"asset_scene_003_p3d\",\"registryOk\":true},{\"asset_id\":\"asset_scene_004_p3d\",\"registryOk\":true}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "audio_not_silent",
+      "ok": true,
+      "detail": "{\"mix\":{\"duration_seconds\":69.8,\"mean_volume_db\":-18.5,\"max_volume_db\":-1.5,\"peak_level_db\":-1.499683,\"flat_factor\":0},\"narration\":{\"duration_seconds\":69.8,\"mean_volume_db\":-28.5,\"max_volume_db\":-8.3,\"peak_level_db\":-8.318574,\"flat_factor\":0}}",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_no_clipping",
+      "ok": true,
+      "detail": "{\"peak\":-1.499683,\"max\":-1.5,\"flat\":0}",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_sync",
+      "ok": true,
+      "detail": "mix=69.8s timeline=69.8s",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "previews_exist",
+      "ok": true,
+      "detail": "1123716,934010,1043455,1032790,943779",
+      "group": "visual",
+      "critical": true
+    },
+    {
+      "id": "previews_not_blank",
+      "ok": true,
+      "detail": "[{\"yavg\":28.5544,\"ymax\":255},{\"yavg\":35.6975,\"ymax\":252},{\"yavg\":39.4622,\"ymax\":255},{\"yavg\":39.8155,\"ymax\":255},{\"yavg\":24.9343,\"ymax\":237}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "safe_area_clear",
+      "ok": true,
+      "detail": "[{\"top\":{\"yavg\":15.1614,\"ymax\":17},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.0498,\"ymax\":23},\"right\":{\"yavg\":18.0494,\"ymax\":23}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4075,\"ymax\":22}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4075,\"ymax\":22}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":17.4073,\"ymax\":22},\"right\":{\"yavg\":17.4075,\"ymax\":22}},{\"top\":{\"yavg\":16.4538,\"ymax\":19},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":18.6427,\"ymax\":24},\"right\":{\"yavg\":18.6415,\"ymax\":24}}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "scenes_animated",
+      "ok": true,
+      "detail": "[{\"scene_id\":\"scene_001\",\"ok\":true,\"detail\":\"motion graphics\"},{\"scene_id\":\"scene_002\",\"ok\":true,\"detail\":\"procedural-orbit-v1 (core,ring,satellite)\"},{\"scene_id\":\"scene_003\",\"ok\":true,\"detail\":\"procedural-orbit-v1 (core,ring,satellite)\"},{\"scene_id\":\"scene_004\",\"ok\":true,\"detail\":\"procedural-orbit-v1 (core,ring,satellite)\"},{\"scene_id\":\"scene_005\",\"ok\":true,\"detail\":\"motion graphics\"}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "video_exists",
+      "ok": true,
+      "detail": "/home/marcos/Projetos/video-motion/videos/como-funciona-o-led-20261228183528/video.mp4",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_decodes",
+      "ok": true,
+      "detail": "ffmpeg decode ok",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_format_matches_spec",
+      "ok": true,
+      "detail": "video=h264 1080x1920 @30 audio=aac",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_matches_timeline",
+      "ok": true,
+      "detail": "video=69.8s timeline=69.8s",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_in_target_tolerance",
+      "ok": true,
+      "detail": "video=69.8s target=60s tol=±15.0s",
+      "group": "format",
+      "critical": false
+    },
+    {
+      "id": "video_frames_not_blank",
+      "ok": true,
+      "detail": "frames=70 minYMax=250 avgY=35.4",
+      "group": "visual",
+      "critical": true
+    },
+    {
+      "id": "video_no_brightness_flashes",
+      "ok": true,
+      "detail": "maxDeltaY=16.3",
+      "group": "visual",
+      "critical": false
+    }
+  ],
+  "explainability": "Score determinístico por critério; falha crítica reprova independentemente do score.",
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "O diodo emissor de luz (sigla LED, em inglês: light-emitting diode), é um diodo semicondutor que emite luz quando percorrido por corrente elétrica, fenômeno chamado eletroluminescência.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Os LEDs, comparados às lâmpadas incandescentes, fornecem mais luz por watt, duram mais e acendem e apagam rapidamente.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Eletroluminescência",
+          "url": "https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Quando circula corrente pelo LED, cada carga de condução que atravessa a interface no LED perde uma energia correspondente à energia de um fóton.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "Substituindo alguns dos seus átomos por outros em um processo chamado de dopagem, é possível controlar a cor emitida pelo dispositivo, ou seja, a composição do LED afeta a cor da luz emitida.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "O que é LED? — Brasil Escola",
+          "url": "https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm",
+          "author_or_org": "Brasil Escola",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "O LED é formado por uma junção P-N.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "Quando a junção é polarizada diretamente, elétrons e lacunas se recombinam e parte da energia liberada é emitida na forma de fótons.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "A cor emitida depende do material semicondutor empregado.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "O nitreto de gálio é usado nos LEDs azuis.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "A luz branca pode ser obtida com um LED azul que excita um material fosforescente, ou pela combinação de LEDs vermelhos, verdes e azuis (RGB).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "Para produzir a mesma quantidade de luz, consome menos eletricidade que as lâmpadas incandescentes e fluorescentes equivalentes.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Lâmpada LED",
+          "url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-28",
+      "title": "Diodo emissor de luz",
+      "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+      "author_or_org": "Wikipédia",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-extract+fetch_content",
+      "excerpt": "O diodo emissor de luz (sigla LED, em inglês: light-emitting diode), é um diodo semicondutor que emite luz quando percorrido por corrente elétrica, fenômeno chamado eletroluminescência. A cor emitida depende do material semicondutor empregado.\n\nO LED é formado por uma junção P-N. Quando a junção é polarizada diretamente, elétrons e lacunas se recombinam e parte da energia liberada é emitida na forma de fótons. A luz emitida é quase monocromática, e ocupa uma banda espectral estreita, porém mais larga que a de um laser. Quando circula corrente pelo LED, cada carga de condução que atravessa a interface no LED perde uma energia correspondente à energia de um fóton. Assim, a cor da luz emitida pelo LED dependerá do semicondutor usado.\n\nO material dopante de uma área do semicondutor contém átomos com um elétron a menos na camada de valência em relação ao material semicondutor. Na ligação, os íons desse material dopante removem elétrons de valência do semicondutor, deixando \"lacunas\" (ou buracos), fazendo com que o semicondutor torne-se do tipo P. Na outra área do semicondutor, o material dopante contém átomos com um elétron a mais do que o semicondutor puro em sua camada de valência. Portanto, na ligação, esse elétron fica disponível sob a forma de elétron livre, formando o semicondutor do tipo N.\n\nO comprimento de onda da luz emitida depende da largura da banda proibida do material da junção. A cor depende do cristal semicondutor e das impurezas usadas na fabricação. O arsenieto de gálio emite radiação infravermelha, a liga de arsenieto-fosfeto de gálio permite a emissão vermelha e o nitreto de gálio é usado nos LEDs azuis. A luz branca pode ser obtida com um LED azul que excita um material fosforescente, ou pela combinação de LEDs vermelhos, verdes e azuis (RGB).\n\nA queda de tensão direta vai de cerca de 1,6 V a pouco mais de 3 V, conforme a cor."
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-28",
+      "title": "Lâmpada LED",
+      "url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+      "author_or_org": "Wikipédia",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-extract",
+      "excerpt": "Para produzir a mesma quantidade de luz, consome menos eletricidade que as lâmpadas incandescentes e fluorescentes equivalentes. A quantidade de luz produzida por unidade de potência elétrica é expressa pela eficácia luminosa, medida em lúmens por watt (lm/W). Em 2026, as lâmpadas mais eficientes disponíveis comercialmente superavam 200 lm/W. Lâmpadas LED de boa qualidade duram várias vezes mais que incandescentes e fluorescentes compactas, embora seu fluxo luminoso diminua com o uso.\n\nPara funcionar na rede elétrica, as lâmpadas precisam de um circuito eletrônico de alimentação, cujas perdas tornam a eficiência da lâmpada inferior à dos chips de LED que utiliza.\n\nEm 1993, os primeiros LEDs azuis de alto brilho, desenvolvidos por cientistas liderados por Shuji Nakamura, chegaram ao mercado e tornaram possível produzir luz branca intensa combinando a luz azul com materiais luminóforos. Em análise publicada em março de 2026, a Agência Internacional de Energia estimava que, em 2024, cerca de 70% das lâmpadas em uso nos domicílios do mundo já eram de LED."
+    },
+    {
+      "source_id": "src_003",
+      "accessed_at": "2026-12-28",
+      "title": "O que é LED? — Brasil Escola",
+      "url": "https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm",
+      "author_or_org": "Brasil Escola",
+      "license": {
+        "type": "reference",
+        "source_url": "https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch",
+      "excerpt": "A palavra LED vem do inglês light emitting diode, que, na língua portuguesa, significa diodo emissor de luz. É um dispositivo capaz de emitir luz de forma eficiente e econômica.\n\nDiferentemente do laser, o LED não emite luz monocromática, mas uma faixa pequena de determinadas cores.\n\nOs LEDs são feitos de materiais semicondutores. Substituindo alguns dos seus átomos por outros em um processo chamado de dopagem, é possível controlar a cor emitida pelo dispositivo, ou seja, a composição do LED afeta a cor da luz emitida.\n\nEsses dispositivos normalmente operam com tensões elétricas entre 1,5 V e 3,3 V.\n\nAs diversas vantagens do uso de LEDs estão ligadas à sua popularização. Essa popularização deve-se a alguns fatores, como: Baixo consumo de energia elétrica, em relação às lâmpadas convencionais incandescentes e às lâmpadas fluorescentes. Alto rendimento, ou seja, baixa dissipação de energia. Essa tecnologia é produzida com materiais semicondutores, como o silício, causando menos impactos na natureza do que as tradicionais lâmpadas de mercúrio. Vida útil mais longa, podendo ultrapassar facilmente 100 mil horas de uso."
+    },
+    {
+      "source_id": "src_004",
+      "accessed_at": "2026-12-28",
+      "title": "Eletroluminescência",
+      "url": "https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia",
+      "author_or_org": "Wikipédia",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "fetch_content",
+      "excerpt": "Eletroluminescência (EL) é um fenômeno óptico e elétrico durante o qual um material emite luz em resposta a uma corrente elétrica que o atravessa, ou a um forte campo elétrico. Deve distinguir-se a emissão de luz por causa da temperatura (incandescência) e por causa da ação de produtos químicos (quimioluminescência).\n\nNa emissão por injeção, usada nos LEDs, a luz resulta da recombinação de elétrons e lacunas em uma junção PN. Quando o diodo é polarizado diretamente, os elétrons passam a níveis de energia mais baixos e liberam a diferença na forma de fótons. A cor emitida depende dos elementos e da estrutura cristalina do semicondutor.\n\nOs LEDs, comparados às lâmpadas incandescentes, fornecem mais luz por watt, duram mais e acendem e apagam rapidamente."
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset_scene_002_p3d",
+      "asset_type": "procedural_3d",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://threejs.org/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:4b337f88a22423e7cdd11d15c164e4cad5a539614cabf628504fac26d233080a"
+    },
+    {
+      "asset_id": "asset_scene_003_p3d",
+      "asset_type": "procedural_3d",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://threejs.org/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:2dd3bb18c62a62145ae1cb7fa5d56ac9c672adad87b080a0851d1c7d935456ad"
+    },
+    {
+      "asset_id": "asset_scene_004_p3d",
+      "asset_type": "procedural_3d",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": "https://threejs.org/",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:149280b815fb5b3854f7002293c83fa18869cf355fdd402c5de5fa84cd789076"
+    }
+  ],
+  "subtitles": {
+    "count": 10,
+    "srt": "audio/captions.srt",
+    "vtt": "audio/captions.vtt"
+  },
+  "audio": {
+    "mix": {
+      "duration_seconds": 69.8,
+      "mean_volume_db": -18.5,
+      "max_volume_db": -1.5,
+      "peak_level_db": -1.499683,
+      "flat_factor": 0
+    },
+    "narration": {
+      "duration_seconds": 69.8,
+      "mean_volume_db": -28.5,
+      "max_volume_db": -8.3,
+      "peak_level_db": -8.318574,
+      "flat_factor": 0
+    }
+  },
+  "video": {
+    "duration": 69.8,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "audio": {
+      "present": true,
+      "codec": "aac"
+    }
+  },
+  "video_frames": {
+    "yavg": [
+      28.3839,
+      28.3177,
+      28.3687,
+      28.5454,
+      27.8393,
+      28.34,
+      28.3029,
+      28.0505,
+      35.7856,
+      35.6797,
+      35.4109,
+      35.2097,
+      34.9876,
+      35.1092,
+      35.0333,
+      35.1784,
+      35.5263,
+      35.4095,
+      35.4934,
+      35.6452,
+      35.8139,
+      35.9753,
+      35.9295,
+      35.9394,
+      36.1741,
+      36.6564,
+      36.4867,
+      38.2396,
+      38.567,
+      38.447,
+      38.4582,
+      38.144,
+      38.6552,
+      38.6619,
+      38.8759,
+      39.2228,
+      39.2253,
+      38.8471,
+      37.7064,
+      39.2104,
+      39.29,
+      39.6158,
+      40.041,
+      40.2437,
+      40.2115,
+      40.1441,
+      39.9502,
+      40.0882,
+      40.3921,
+      37.9456,
+      39.0092,
+      38.5572,
+      38.679,
+      38.2003,
+      40.1885,
+      39.8173,
+      39.6336,
+      39.878,
+      40.3047,
+      40.2193,
+      39.858,
+      40.052,
+      23.7504,
+      24.8353,
+      24.8351,
+      24.8351,
+      24.8367,
+      24.8367,
+      24.8367,
+      23.8871
+    ],
+    "ymax": [
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      250,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255
+    ],
+    "count": 70
+  },
+  "previews": {
+    "paths": [
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-o-led-20261228183528/frames/scene_001.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-o-led-20261228183528/frames/scene_002.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-o-led-20261228183528/frames/scene_003.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-o-led-20261228183528/frames/scene_004.png",
+      "/home/marcos/Projetos/video-motion/videos/como-funciona-o-led-20261228183528/frames/scene_005.png"
+    ],
+    "borders": [
+      {
+        "top": {
+          "yavg": 15.1614,
+          "ymax": 17
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 18.0498,
+          "ymax": 23
+        },
+        "right": {
+          "yavg": 18.0494,
+          "ymax": 23
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.4073,
+          "ymax": 22
+        },
+        "right": {
+          "yavg": 17.4075,
+          "ymax": 22
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.4073,
+          "ymax": 22
+        },
+        "right": {
+          "yavg": 17.4075,
+          "ymax": 22
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 17.4073,
+          "ymax": 22
+        },
+        "right": {
+          "yavg": 17.4075,
+          "ymax": 22
+        }
+      },
+      {
+        "top": {
+          "yavg": 16.4538,
+          "ymax": 19
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 18.6427,
+          "ymax": 24
+        },
+        "right": {
+          "yavg": 18.6415,
+          "ymax": 24
+        }
+      }
+    ]
+  },
+  "timeline": {
+    "total_frames": 2094,
+    "total_seconds": 69.8
+  },
+  "evaluated_at": "2026-12-28T19:22:08.133Z"
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_003_p3d_v2",
+  "asset_type": "procedural_3d",
+  "source_method": "generated",
+  "source_project": "como-funciona-uma-lente-antirreflexo-20261228202244",
+  "source_files": [
+    "assets/procedural/scene_003_3d.json"
+  ],
+  "render_files": [
+    "assets/procedural/scene_003_3d.json"
+  ],
+  "units": "3d_scene",
+  "tags": [
+    "3d",
+    "procedural",
+    "threejs",
+    "scene_003"
+  ],
+  "subject": "Como funciona uma lente antirreflexo",
+  "software": "three.js",
+  "software_version": "0.188.0",
+  "parameters": {
+    "topic": "Como funciona uma lente antirreflexo",
+    "scene_id": "scene_003",
+    "title": "Como as partes trabalham",
+    "overlays": [
+      {
+        "type": "title",
+        "text": "Na prática"
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Antirreflexo",
+          "Lente",
+          "Tratamento"
+        ]
+      },
+      {
+        "type": "source",
+        "text": "como funciona o antirreflexo em uma lente · lentes antirreflexo"
+      }
+    ],
+    "motion_id": "procedural-orbit-v1",
+    "generator": "procedural-threejs-v1"
+  },
+  "license": {
+    "type": "generated",
+    "source_url": "https://threejs.org/",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "procedural_scene_valid": true,
+    "deterministic": true,
+    "visual_review": "passed"
+  },
+  "provenance": {
+    "generator": "apps/remotion/src/full/FullProject.tsx",
+    "scene_id": "scene_003",
+    "keywords": [
+      {
+        "type": "title",
+        "text": "Na prática"
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Antirreflexo",
+          "Lente",
+          "Tratamento"
+        ]
+      },
+      {
+        "type": "source",
+        "text": "como funciona o antirreflexo em uma lente · lentes antirreflexo"
+      }
+    ]
+  },
+  "hash": "sha256:a48b8ff590f1d3c8843a9c5e828774df6991ecce411b2ef7c97517e5ab3d0dc6",
+  "parameters_hash": "28e298d9eabf376b54a435b82dc7bbe04159ff554326c5cc8cd873b6748c5c5e"
+}

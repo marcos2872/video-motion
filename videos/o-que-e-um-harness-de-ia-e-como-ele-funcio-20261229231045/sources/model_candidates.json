@@ -1,0 +1,20 @@
+[
+  {
+    "source": "sketchfab",
+    "uid": "7c2b04715cb44387b78c35bd0b2bbde3",
+    "title": "Àngela",
+    "url": "https://sketchfab.com/3d-models/none-7c2b04715cb44387b78c35bd0b2bbde3",
+    "author_or_org": "albertluna",
+    "license": {
+      "type": "CC Attribution",
+      "source_url": null,
+      "commercial_use_allowed": true,
+      "attribution_required": true
+    },
+    "format": "glb",
+    "face_count": 4146,
+    "downloadable": true,
+    "download_requires_auth": true,
+    "has_api_token": false
+  }
+]

@@ -9,6 +9,7 @@ import { theme, backdropStyle } from "../theme/theme";
 import type { Scene } from "../types";
 import { fadeStyle } from "../motion/utils";
 import { SceneChrome } from "../components/SceneChrome";
+import { BrushlessPanel, brushlessVariant, commutationStep, pwmDuty, BRUSHLESS_VARIANT_TAG, BRUSHLESS_VARIANT_SUBTITLE } from "../components/BrushlessPanel";
 
 const MM = 0.001;
 const PLANE_Z = 60 * MM;
@@ -97,9 +98,11 @@ const BRUSHLESS_TARGET = new THREE.Vector3(0, 0, 0);
 
 export const CadScene: React.FC<{ scene: Scene; index: number; total: number; extend?: number }> = ({ scene, index, total, extend = 0 }) => {
   const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
   const sceneGlb = useGlb(scene.cadAsset || "");
   const motion = (scene.motion || {}) as MotionSpec;
   const isBrushless = motion.motion_id === "brushless-rotor-v1";
+  const variant = isBrushless ? brushlessVariant(scene) : null;
   const crankSpec = motion.components?.crankshaft || {};
   const rotorSpec = motion.components?.rotor || {};
   const params = motion.components?.piston?.parameters || {};
@@ -112,13 +115,51 @@ export const CadScene: React.FC<{ scene: Scene; index: number; total: number; ex
   const angleRad = degreesToRadians(angleDeg);
   const kin = isBrushless ? null : sliderCrank({ thetaRad: angleRad, crankRadiusMm: crankRadius, rodLengthMm: rodLength });
   const fade = interpolate(frame, [0, 14], [0, 1], { extrapolateRight: "clamp" });
+  const { step, high, low } = commutationStep(angleDeg);
+  const dutyPct = Math.round(pwmDuty(progress) * 100);
+  const phaseNames = ["A", "B", "C"];
   const labels = isBrushless
-    ? [
-        ["Rotor", `${angleDeg.toFixed(0)}° (Z)`],
-        ["Ímãs", "8 polos N/S"],
-        ["Estator", "12 bobinas 3φ"],
-        ["Eixo", "rotação em Z"],
-      ]
+    ? variant === "brushes"
+      ? [
+          ["Escovas", "contato físico"],
+          ["Atrito", "desgaste"],
+          ["Brushless", "sem escovas"],
+          ["ESC", "comutação eletrônica"],
+        ]
+      : variant === "parts"
+        ? [
+            ["Estator", "12 bobinas fixas"],
+            ["Rotor", "8 ímãs N/S"],
+            ["Entreferro", "sem contato"],
+            ["Eixo", `${angleDeg.toFixed(0)}° em Z`],
+          ]
+        : variant === "field"
+          ? [
+              ["Rotor", `${angleDeg.toFixed(0)}° (Z)`],
+              ["Polos", "4 pares N/S"],
+              ["Sequência", `${step + 1}/6 · ${phaseNames[high]}+ / ${phaseNames[low]}−`],
+              ["Campo", "puxa os ímãs"],
+            ]
+          : variant === "bridge"
+            ? [
+                ["Fases", "A · B · C"],
+                ["MOSFETs", "6 em 3 pares"],
+                ["Comutação", `${step + 1}/6 · ${phaseNames[high]}+ / ${phaseNames[low]}−`],
+                ["Rotor", `${angleDeg.toFixed(0)}° (Z)`],
+              ]
+            : variant === "sensorless"
+              ? [
+                  ["Rotor", `${angleDeg.toFixed(0)}° (Z)`],
+                  ["Posição", "BEMF na fase desligada"],
+                  ["Acelerador", `${dutyPct}% PWM`],
+                  ["Chaveamento", `${4 + Math.floor(progress * 5)} pulsos`],
+                ]
+              : [
+                  ["Eficiência", "alta"],
+                  ["Ruído", "baixo"],
+                  ["Vida útil", "rolamentos"],
+                  ["Aplicações", "drones · RC"],
+                ]
     : [
         ["Virabrequim", `${angleDeg.toFixed(0)}° (Z)`],
         ["Pistão", `${kin?.pistonPin.y.toFixed(1)} mm em Y`],
@@ -129,14 +170,17 @@ export const CadScene: React.FC<{ scene: Scene; index: number; total: number; ex
     <AbsoluteFill style={{ backgroundColor: theme.bg, color: theme.ink, ...fadeStyle(frame, scene.duration_frames, "dissolve", extend) }}>
       <div style={{ position: "absolute", inset: 0, ...backdropStyle() }} />
       <SceneChrome
-        eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · ${isBrushless ? "3D MOTOR BRUSHLESS" : "BUILD123D → GLB → R3F"}`}
+        eyebrow={`CENA ${String(index + 1).padStart(2, "0")}/${String(total).padStart(2, "0")} · ${isBrushless && variant ? `3D MOTOR BRUSHLESS · ${BRUSHLESS_VARIANT_TAG[variant]}` : "BUILD123D → GLB → R3F"}`}
         title={scene.title}
-        subtitle={isBrushless ? "Geometria 3D build123d/OpenCascade com rotor e ímãs girando por frame." : "Geometria CAD em milímetros animada por frame com slider_crank."}
+        subtitle={isBrushless && variant ? BRUSHLESS_VARIANT_SUBTITLE[variant] : "Geometria CAD em milímetros animada por frame com slider_crank."}
         frame={frame}
         durationInFrames={scene.duration_frames}
         fadeIn
       />
-      <AbsoluteFill style={{ top: 330, bottom: 430 }}>
+      {isBrushless && variant ? (
+        <BrushlessPanel variant={variant} frame={frame} fps={fps} progress={progress} angleDeg={angleDeg} />
+      ) : null}
+      <AbsoluteFill style={{ top: isBrushless ? 368 : 330, bottom: 430 }}>
         {sceneGlb ? (
           <ThreeCanvas
             width={1080}
@@ -164,9 +208,9 @@ export const CadScene: React.FC<{ scene: Scene; index: number; total: number; ex
         ) : null}
       </AbsoluteFill>
       <div style={{ position: "absolute", left: 72, right: 72, bottom: 310, opacity: fade }}>
-        <div style={{ border: `2px solid ${theme.line}`, background: "rgba(17,23,34,.92)", borderRadius: 24, padding: "22px 28px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px 24px" }}>
+        <div style={{ border: `2px solid ${theme.line}`, background: "rgba(17,23,34,.92)", borderRadius: 24, padding: "22px 28px", display: "grid", gridTemplateColumns: "1fr 1fr", gap: isBrushless ? "10px 44px" : "10px 24px" }}>
           {labels.map(([label, value]) => (
-            <div key={label} style={{ display: "flex", justifyContent: "space-between", fontFamily: theme.monoFont, fontSize: 24 }}>
+            <div key={label} style={{ display: "flex", justifyContent: "space-between", fontFamily: theme.monoFont, fontSize: isBrushless ? 21 : 24, gap: 10 }}>
               <span style={{ color: theme.dim }}>{label.toUpperCase()}</span>
               <span style={{ color: theme.ink }}>{value}</span>
             </div>

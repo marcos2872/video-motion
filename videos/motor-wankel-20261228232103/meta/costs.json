@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "currency": "BRL",
+  "budget_limit": null,
+  "total": 0.011382,
+  "by_currency": {
+    "USD": 0.011382
+  },
+  "by_category": {
+    "tts_narration": 0.011382
+  },
+  "entries": [
+    {
+      "at": "2026-12-28T23:44:19.226Z",
+      "category": "tts_narration",
+      "provider": "boson-higgs-tts",
+      "units": 813,
+      "unit": "chars",
+      "cost": 0.011382,
+      "currency": "USD",
+      "meta": {
+        "model": "higgs-tts-3.1",
+        "voice": "persona:masculina",
+        "requests": 9
+      }
+    }
+  ]
+}

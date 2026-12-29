@@ -13,6 +13,7 @@ import { routeAsset } from "../domains/assets/asset_router.mjs";
 import { AssetRegistry } from "../domains/assets/asset_registry.mjs";
 import { factCheckScript, generateScript, planStoryboard, researchTopic } from "../domains/editorial/editorial.mjs";
 import { buildBeatSheet } from "../domains/editorial/beats.mjs";
+import { applyWankelBeats, applyWankelPlan } from "../domains/editorial/wankel_plan.mjs";
 import { loadStyleTokens, resolveVisualStyle } from "../domains/styles/index.mjs";
 import { loadDotEnv } from "../core/env.mjs";
 import { hashDirectory, hashInput, sha256File } from "../core/hash.mjs";
@@ -271,6 +272,7 @@ async function main() {
     },
     fn: async () => {
       const sheet = buildBeatSheet({ project, script });
+      applyWankelBeats(sheet, { project, script });
       writeJson(beatsPath, sheet);
       logger.info("beats_complete", `${sheet.beats.length} beats · estilo ${styleName}`);
       return [relRoot(beatsPath)];
@@ -295,6 +297,7 @@ async function main() {
     },
     fn: async () => {
       const result = planStoryboard({ project, script, research, router: { routeAsset } });
+      applyWankelPlan({ storyboard: result, project, script, router: { routeAsset } });
       result.style = styleName;
       result.beats = beatSheet.beats;
       result.scenes = result.scenes.map((scene) => ({
@@ -311,6 +314,7 @@ async function main() {
           accessed_at: s.accessed_at, license: s.license,
         })),
         mechanism: result.mechanism,
+        visual_kind: result.visual_kind || null,
       };
       writeJson(join(PROJECT_DIR, "project.json"), updatedProject);
       logger.info("storyboard_complete", `${result.scenes.length} cenas roteadas`);
@@ -384,6 +388,7 @@ async function main() {
         anatomy: sha256File(join(ROOT, "src/domains/assets/svg/anatomy_build.mjs")),
         anatomy_adapter: sha256File(join(ROOT, "src/domains/assets/svg/anatomy_adapter.mjs")),
         svg_template: sha256File(join(ROOT, "src/domains/assets/svg/template.mjs")),
+        svg_wankel: sha256File(join(ROOT, "src/domains/assets/svg/wankel.mjs")),
         svg_adapter: sha256File(join(ROOT, "src/domains/assets/svg/adapter.mjs")),
         cad: sha256File(join(ROOT, "src/domains/assets/cad/build_model.py")),
         cad_runner: sha256File(join(ROOT, "src/domains/assets/cad/runner.mjs")),
@@ -469,7 +474,13 @@ async function main() {
             title: titleOverlay,
             subtitle: scene.title,
             bullets,
-            generator_hash: sha256File(join(ROOT, "src/domains/assets/svg/template.mjs")),
+            // Hash the whole SVG generator chain: template.mjs dispatches to the topic-specific
+            // builders (wankel.mjs / injection.mjs), so any change there must invalidate reuse.
+            generator_hash: hashInput({
+              template: sha256File(join(ROOT, "src/domains/assets/svg/template.mjs")),
+              wankel: sha256File(join(ROOT, "src/domains/assets/svg/wankel.mjs")),
+              injection: sha256File(join(ROOT, "src/domains/assets/svg/injection.mjs")),
+            }),
           };
           const parametersHash = hashInput({ asset_type: "svg", software: "svg-template", software_version: "svg-template-1.0", parameters: params });
           const lineage = `asset_${scene.scene_id}_svg`;
@@ -872,6 +883,9 @@ async function main() {
       mix: sha256File(join(narDir, "mix.wav")),
       style: sha256File(join(ROOT, "templates/styles", `${styleName}.json`)),
       remotion: remotionSourceHash(),
+      // Regenerated scene assets (SVG/CAD/procedural) must invalidate the public copies
+      // and therefore the preview/render stills that hash them.
+      scene_assets: hashDirectory(join(PROJECT_DIR, "assets")).hash,
     },
     fn: async () => {
       const pid = project.project_id;

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_brushless_rig",
+  "source_project": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+  "provenance": {
+    "cad_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259_cad_brushless_motor_v1",
+    "tool": {
+      "library": "build123d",
+      "version": "0.15.0",
+      "kernel": "OpenCascade"
+    },
+    "runtime": "build123d nativo (venv .venv)",
+    "parameters": {
+      "motor_outer_diameter_mm": 96,
+      "motor_length_mm": 70,
+      "stator_outer_diameter_mm": 72,
+      "stator_inner_diameter_mm": 54,
+      "rotor_diameter_mm": 52,
+      "rotor_length_mm": 48,
+      "shaft_diameter_mm": 12,
+      "magnet_count": 8,
+      "slot_count": 12
+    },
+    "created_at": "2026-12-29T00:46:35+00:00"
+  },
+  "parameters": {
+    "cad_spec_hash": "e6c5958a6f76201b7626e588b9dd2b501a9fd88e7c71d4db4d440e2fa816e44a",
+    "worker_script_hash": "619b26220e2b890d0a4647c5ccadf4367704666ae6527804ec94d29d5d79da6e",
+    "runner_hash": "f43fbdd37c4606e84558924aa8ff31dd67500d2beefa0c616ecfd0b4086f9181",
+    "requirements_hash": "5e4638950c98ad7856423b8d496a54f3d90057833f133340fca5ccde8bdf8bba"
+  },
+  "parameters_hash": "a95a97858c41a3f59129586ca812a718e7481e3aa1cc759b5b9da8e3d3ecbe66",
+  "software": "build123d",
+  "software_version": "0.15.0",
+  "created_at": "2026-12-29T00:46:36.019Z"
+}

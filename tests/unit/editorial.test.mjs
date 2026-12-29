@@ -96,6 +96,27 @@ test("generic topic routes explanation scenes to svg_diagram instead of CAD", ()
   assert.ok(explanation.assets[0].startsWith("asset_scene_"));
 });
 
+test("injection topic routes every scene to topic-specific SVG diagrams", () => {
+  const injectionProject = { ...project, topic: "Como funciona a injeção eletrônica" };
+  const injectionResearch = {
+    ...researchFixture,
+    topic: injectionProject.topic,
+    sources: [{
+      ...researchFixture.sources[0],
+      title: "Injeção eletrônica",
+      excerpt: "A injeção eletrônica usa sensores e uma ECU para controlar os bicos injetores e adaptar a mistura de ar e combustível no motor a combustão. O tempo de injeção define a quantidade de combustível entregue ao motor.",
+    }],
+  };
+  const script = buildOfflineScript({ project: injectionProject, research: injectionResearch });
+  const storyboard = planStoryboard({ project: injectionProject, script, research: injectionResearch, router: { routeAsset } });
+  assert.equal(storyboard.visual_kind, "injection");
+  assert.equal(storyboard.mechanism, false);
+  assert.ok(storyboard.scenes.every((s) => s.visual_strategy === "svg_diagram" && s.asset_plan.kind === "svg_template" && s.asset_plan.generator === "injection_diagram"));
+  assert.equal(storyboard.scenes[0].asset_plan.variant, "hook");
+  assert.equal(storyboard.scenes.at(-1).asset_plan.variant, "recap");
+  assert.ok(!/piston_rig|piston-cycle|asset_piston/.test(JSON.stringify(storyboard.scenes)));
+});
+
 test("critical unsupported claim blocks fact check", () => {
   const script = buildOfflineScript({ project, research: researchFixture });
   script.claims.push({

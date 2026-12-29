@@ -1,0 +1,1750 @@
+{
+  "schema_version": "1.0",
+  "project_id": "motor-wankel-20261228232103",
+  "topic": "Motor Wankel",
+  "visual_style": "mechanical_cutaway",
+  "status": "COMPLETED",
+  "generated_at": "2026-12-29T00:14:35.371Z",
+  "video": {
+    "path": "videos/motor-wankel-20261228232103/video.mp4",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 74.1,
+    "duration_frames": 2223,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "deliverables": [
+    {
+      "id": "video",
+      "path": "videos/motor-wankel-20261228232103/video.mp4",
+      "sha256": "417a163a67198293c8775f853f1ea073ede7b84bfdaebc8b0912c96474c3df8f",
+      "size": 31167845
+    },
+    {
+      "id": "audio_mix",
+      "path": "videos/motor-wankel-20261228232103/audio/mix.wav",
+      "sha256": "00cf91ba26de507a7ba2b88fb5a48de173a18be356f953858610014dfb4a63cc",
+      "size": 14227278
+    },
+    {
+      "id": "narration",
+      "path": "videos/motor-wankel-20261228232103/audio/narration.wav",
+      "sha256": "5f825ba33d9712833b8aea9dd3ec1335e702a1b4bc5d4ac6ee2da7935aac3ad2",
+      "size": 14227278
+    },
+    {
+      "id": "subtitles_srt",
+      "path": "videos/motor-wankel-20261228232103/audio/captions.srt",
+      "sha256": "3ca82f112791f5b5ffa50bc49528682a6224839a0f0f4e37d5e35df12326aa0d",
+      "size": 1145
+    },
+    {
+      "id": "subtitles_vtt",
+      "path": "videos/motor-wankel-20261228232103/audio/captions.vtt",
+      "sha256": "4cccbedcde45980efca7580d18ded1690866606eba953abb58463f3536102f90",
+      "size": 1153
+    },
+    {
+      "id": "quality_report",
+      "path": "videos/motor-wankel-20261228232103/meta/quality-report.json",
+      "sha256": "037d6c1dee03c72bedacc88c299191789a79aa3885e587e5bca8133e3a407c9e",
+      "size": 62355
+    },
+    {
+      "id": "quality_md",
+      "path": "videos/motor-wankel-20261228232103/quality.md",
+      "sha256": "d1ab5afc146330f4c95dd8285c3d91b04b60183e83646ced46da9bca8c0725e3",
+      "size": 4627
+    },
+    {
+      "id": "research_brief",
+      "path": "videos/motor-wankel-20261228232103/meta/research.json",
+      "sha256": "7ddbed9f577e3638a1acd37d91c08192cd9c4b2bfccb66d4d3b4e9f69439eaeb",
+      "size": 25530
+    },
+    {
+      "id": "research_md",
+      "path": "videos/motor-wankel-20261228232103/research.md",
+      "sha256": "93fc184d755c7353b625885ae87105892fcef8291fd9350dfa72e5fee68f7436",
+      "size": 22287
+    },
+    {
+      "id": "script",
+      "path": "videos/motor-wankel-20261228232103/meta/script.json",
+      "sha256": "b9f1307cf20e0d52d5f9bac9569974493c9cff52f139c7659f28e49fc45d17a6",
+      "size": 25325
+    },
+    {
+      "id": "script_md",
+      "path": "videos/motor-wankel-20261228232103/script.md",
+      "sha256": "ed0d425cf50286462e91fbbb989a65e4de971a5337b5ad2cec02962955ab3cca",
+      "size": 6639
+    },
+    {
+      "id": "fact_check",
+      "path": "videos/motor-wankel-20261228232103/meta/fact-check.json",
+      "sha256": "8bfdef70d8b16392781f5beb29633b7bedfa85f3cddd79502a33d0373e1c7213",
+      "size": 20877
+    },
+    {
+      "id": "fact_check_md",
+      "path": "videos/motor-wankel-20261228232103/fact-check.md",
+      "sha256": "76a4bc49babc46b881708ab6f7f1879bee8e6f170a40b2c6eabac271c3877dda",
+      "size": 5791
+    },
+    {
+      "id": "beats",
+      "path": "videos/motor-wankel-20261228232103/meta/beats.json",
+      "sha256": "d89f8cc00e9faf6be147ce1f4f4a2a410ce45c8c6c3929f962b76fee4c8d5336",
+      "size": 8757
+    },
+    {
+      "id": "beats_md",
+      "path": "videos/motor-wankel-20261228232103/beats.md",
+      "sha256": "2454a04d82021df4ffe63d375a98f51fa4a530d3ac474efc8de1eee17c7e0968",
+      "size": 2204
+    },
+    {
+      "id": "storyboard",
+      "path": "videos/motor-wankel-20261228232103/meta/storyboard.json",
+      "sha256": "fa948be97ac7004f39c0665e5e8bd0187556d891eb64884c1b45a1b5c1c942f5",
+      "size": 42664
+    },
+    {
+      "id": "storyboard_md",
+      "path": "videos/motor-wankel-20261228232103/storyboard.md",
+      "sha256": "713a911ee99b74dcbd29cd332558d7b87f271ac42f22c6465016e312c87a1393",
+      "size": 12841
+    },
+    {
+      "id": "preview_1",
+      "path": "videos/motor-wankel-20261228232103/frames/scene_001.png",
+      "sha256": "13afafe022bd2a155c087db193e005d50b7bc489570283ee58c3c33a2fd7873c",
+      "size": 831969
+    },
+    {
+      "id": "preview_2",
+      "path": "videos/motor-wankel-20261228232103/frames/scene_002.png",
+      "sha256": "a4c0636a00414691d23260c6caaadb06de82ed55b158148243252ddb013d718c",
+      "size": 862387
+    },
+    {
+      "id": "preview_3",
+      "path": "videos/motor-wankel-20261228232103/frames/scene_003.png",
+      "sha256": "5271111002fdaafe64b6a0d9e3a4aba991ff675c28b6e8fcc90bb4c5fb1ec8a0",
+      "size": 850050
+    },
+    {
+      "id": "preview_4",
+      "path": "videos/motor-wankel-20261228232103/frames/scene_004.png",
+      "sha256": "a49eda77a0aa9ba5a3842b5f337193d37e334a0db2cce8b7569594e84e95fce2",
+      "size": 888507
+    },
+    {
+      "id": "preview_5",
+      "path": "videos/motor-wankel-20261228232103/frames/scene_005.png",
+      "sha256": "340da77f646d9750089dc16ef55b22096f453903db72d84171dc71dcdc28aa14",
+      "size": 885756
+    },
+    {
+      "id": "preview_6",
+      "path": "videos/motor-wankel-20261228232103/frames/scene_006.png",
+      "sha256": "e06162878debc516edb37c8603b88e34845f7e0dce2bf9d4c66c9bd3fd80fd78",
+      "size": 885628
+    },
+    {
+      "id": "preview_7",
+      "path": "videos/motor-wankel-20261228232103/frames/scene_007.png",
+      "sha256": "1fb88f4014382c096ab3bc63f09865583273f2a16651458ec0cbf561fde1c2da",
+      "size": 847282
+    }
+  ],
+  "assets": [
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_scene_001_svg_v4",
+      "lineage": "asset_scene_001_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Motor Wankel",
+      "tags": [
+        "svg",
+        "diagram",
+        "scene_001"
+      ],
+      "units": "px",
+      "scale": "1:1",
+      "software": "svg-template",
+      "software_version": "svg-template-1.0",
+      "parameters": {
+        "topic": "Motor Wankel",
+        "scene_id": "scene_001",
+        "title": "Motor Wankel",
+        "subtitle": "Abertura",
+        "bullets": [],
+        "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+      },
+      "parameters_hash": "11df6971c8f880967cfcf2a758c41d8b2ae984dc334a634ff6b10e166e7b85f1",
+      "source_method": "generated",
+      "source_project": "motor-wankel-20261228232103",
+      "reused_by_projects": [
+        "motor-wankel-20261228232103"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/svg/scene_001_diagram.svg"
+      ],
+      "render_files": [
+        "assets/svg/scene_001_diagram.svg",
+        "assets/svg/scene_001_diagram.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 176314,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:e8e0ebfa055645d691355e87b7f4e241b984bdc3c02c1e9e96a0d63d65f54de0",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-29T00:01:08.474Z",
+      "updated_at": "2026-12-29T00:01:08.474Z",
+      "library_path": "asset-library/asset_scene_001_svg_v4"
+    },
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_scene_002_svg_v6",
+      "lineage": "asset_scene_002_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Motor Wankel",
+      "tags": [
+        "svg",
+        "diagram",
+        "scene_002"
+      ],
+      "units": "px",
+      "scale": "1:1",
+      "software": "svg-template",
+      "software_version": "svg-template-1.0",
+      "parameters": {
+        "topic": "Motor Wankel",
+        "scene_id": "scene_002",
+        "title": "Rotor + carcaça",
+        "subtitle": "Rotor e carcaça",
+        "bullets": [
+          "Triângulo de Reuleaux",
+          "Carcaça epitrocoidal",
+          "Forma de oito"
+        ],
+        "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+      },
+      "parameters_hash": "046b46501c8933b7da2a078e8a894a4393ea48609b3b2e0df111b3c56836c8e0",
+      "source_method": "generated",
+      "source_project": "motor-wankel-20261228232103",
+      "reused_by_projects": [
+        "motor-wankel-20261228232103"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/svg/scene_002_diagram.svg"
+      ],
+      "render_files": [
+        "assets/svg/scene_002_diagram.svg",
+        "assets/svg/scene_002_diagram.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 192045,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:8fec7810c14e06760efdb506437b29bd399df7f975d52ac2697ceb11d6ec6439",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-29T00:01:09.886Z",
+      "updated_at": "2026-12-29T00:01:09.886Z",
+      "library_path": "asset-library/asset_scene_002_svg_v6"
+    },
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_scene_003_svg_v5",
+      "lineage": "asset_scene_003_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Motor Wankel",
+      "tags": [
+        "svg",
+        "diagram",
+        "scene_003"
+      ],
+      "units": "px",
+      "scale": "1:1",
+      "software": "svg-template",
+      "software_version": "svg-template-1.0",
+      "parameters": {
+        "topic": "Motor Wankel",
+        "scene_id": "scene_003",
+        "title": "Eixo excêntrico",
+        "subtitle": "Eixo excêntrico",
+        "bullets": [
+          "1 volta do rotor",
+          "3 voltas do eixo",
+          "3 explosões"
+        ],
+        "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+      },
+      "parameters_hash": "4b3209d958b64c3f9f1062fc7a5771a8b9c93791ce0a10fc19232c65f4bb08ac",
+      "source_method": "generated",
+      "source_project": "motor-wankel-20261228232103",
+      "reused_by_projects": [
+        "motor-wankel-20261228232103"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/svg/scene_003_diagram.svg"
+      ],
+      "render_files": [
+        "assets/svg/scene_003_diagram.svg",
+        "assets/svg/scene_003_diagram.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 175123,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:7b8612700ef0f96ad17d4da4b013291787801e860c68fdc32aa5222aa334ba24",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-29T00:01:11.350Z",
+      "updated_at": "2026-12-29T00:01:11.350Z",
+      "library_path": "asset-library/asset_scene_003_svg_v5"
+    },
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_scene_004_svg_v5",
+      "lineage": "asset_scene_004_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Motor Wankel",
+      "tags": [
+        "svg",
+        "diagram",
+        "scene_004"
+      ],
+      "units": "px",
+      "scale": "1:1",
+      "software": "svg-template",
+      "software_version": "svg-template-1.0",
+      "parameters": {
+        "topic": "Motor Wankel",
+        "scene_id": "scene_004",
+        "title": "4 tempos, 3 câmaras",
+        "subtitle": "Quatro tempos, três câmaras",
+        "bullets": [
+          "Admissão",
+          "Compressão",
+          "Combustão",
+          "Exaustão"
+        ],
+        "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+      },
+      "parameters_hash": "70798c88c81bf94fbcdef2475d7b19c8dee8e6dfdc085b89a4c9738f2f42073f",
+      "source_method": "generated",
+      "source_project": "motor-wankel-20261228232103",
+      "reused_by_projects": [
+        "motor-wankel-20261228232103"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/svg/scene_004_diagram.svg"
+      ],
+      "render_files": [
+        "assets/svg/scene_004_diagram.svg",
+        "assets/svg/scene_004_diagram.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 196009,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:361270de53a89385553621d7031ce69ea3307b3d6a67bf9a86d7df5e5e0f272a",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-29T00:01:12.796Z",
+      "updated_at": "2026-12-29T00:01:12.796Z",
+      "library_path": "asset-library/asset_scene_004_svg_v5"
+    },
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_scene_005_svg_v4",
+      "lineage": "asset_scene_005_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Motor Wankel",
+      "tags": [
+        "svg",
+        "diagram",
+        "scene_005"
+      ],
+      "units": "px",
+      "scale": "1:1",
+      "software": "svg-template",
+      "software_version": "svg-template-1.0",
+      "parameters": {
+        "topic": "Motor Wankel",
+        "scene_id": "scene_005",
+        "title": "Wankel x motor a pistão",
+        "subtitle": "Wankel x motor a pistão",
+        "bullets": [
+          "Menos peças móveis",
+          "Mais suave e leve",
+          "Mais potência e torque",
+          "Acima de 8.000 rpm"
+        ],
+        "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+      },
+      "parameters_hash": "e648ab678e81e42e8d8c06e62b41956abc333b2ccfcc806c6a84dc4031be0c57",
+      "source_method": "generated",
+      "source_project": "motor-wankel-20261228232103",
+      "reused_by_projects": [
+        "motor-wankel-20261228232103"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/svg/scene_005_diagram.svg"
+      ],
+      "render_files": [
+        "assets/svg/scene_005_diagram.svg",
+        "assets/svg/scene_005_diagram.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 184198,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:a01590d3ea8a4cbf2e74b2b0f10a4e230bb58c3da42bb0a02e1dd1cba65f918d",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-29T00:01:13.931Z",
+      "updated_at": "2026-12-29T00:01:13.931Z",
+      "library_path": "asset-library/asset_scene_005_svg_v4"
+    },
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_scene_006_svg_v4",
+      "lineage": "asset_scene_006_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Motor Wankel",
+      "tags": [
+        "svg",
+        "diagram",
+        "scene_006"
+      ],
+      "units": "px",
+      "scale": "1:1",
+      "software": "svg-template",
+      "software_version": "svg-template-1.0",
+      "parameters": {
+        "topic": "Motor Wankel",
+        "scene_id": "scene_006",
+        "title": "Desvantagens",
+        "subtitle": "Desvantagens",
+        "bullets": [
+          "Alto consumo",
+          "Emissões de HC",
+          "Selos do ápice"
+        ],
+        "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+      },
+      "parameters_hash": "357cf64dbe756261fb37b3bc595a46c1a6f5ef6cb14c1fd856ce2075ca30b3b2",
+      "source_method": "generated",
+      "source_project": "motor-wankel-20261228232103",
+      "reused_by_projects": [
+        "motor-wankel-20261228232103"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/svg/scene_006_diagram.svg"
+      ],
+      "render_files": [
+        "assets/svg/scene_006_diagram.svg",
+        "assets/svg/scene_006_diagram.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 207909,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:edc6b2743cc4f477af5a9d81b680f03d3efebcf8802c3362bd8b527bc2b453ef",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-29T00:01:15.105Z",
+      "updated_at": "2026-12-29T00:01:15.105Z",
+      "library_path": "asset-library/asset_scene_006_svg_v4"
+    },
+    {
+      "schema_version": "1.0",
+      "asset_id": "asset_scene_007_svg_v4",
+      "lineage": "asset_scene_007_svg",
+      "version": "1",
+      "asset_type": "svg",
+      "subject": "Motor Wankel",
+      "tags": [
+        "svg",
+        "diagram",
+        "scene_007"
+      ],
+      "units": "px",
+      "scale": "1:1",
+      "software": "svg-template",
+      "software_version": "svg-template-1.0",
+      "parameters": {
+        "topic": "Motor Wankel",
+        "scene_id": "scene_007",
+        "title": "Wankel hoje",
+        "subtitle": "Wankel hoje",
+        "bullets": [
+          "RX-8 até 2012",
+          "Gerador auxiliar em híbridos"
+        ],
+        "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+      },
+      "parameters_hash": "1c6d08c8891c00f1813a7d469186f24a6a93ba8a2aa31830a9e6cc92c8ecca52",
+      "source_method": "generated",
+      "source_project": "motor-wankel-20261228232103",
+      "reused_by_projects": [
+        "motor-wankel-20261228232103"
+      ],
+      "reused_count": 0,
+      "source_files": [
+        "assets/svg/scene_007_diagram.svg"
+      ],
+      "render_files": [
+        "assets/svg/scene_007_diagram.svg",
+        "assets/svg/scene_007_diagram.preview.png"
+      ],
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "validation": {
+        "svg_valid": true,
+        "xml_well_formed": true,
+        "sanitized": true,
+        "viewBox": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "hasViewBox": true,
+        "noScripts": true,
+        "noEventHandlers": true,
+        "noExternalRefs": true,
+        "vectorPaths": true,
+        "preview_bytes": 170164,
+        "visual_review": "passed"
+      },
+      "hash": "sha256:6655e8e13cb3de8383b1d4cad0a03afb5d527b2ae0ff6b85c60d9ff736fa9dc5",
+      "status": "APPROVED",
+      "quarantine_reason": null,
+      "created_at": "2026-12-29T00:01:16.486Z",
+      "updated_at": "2026-12-29T00:01:16.486Z",
+      "library_path": "asset-library/asset_scene_007_svg_v4"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-28",
+      "title": "Motor Wankel",
+      "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+      "author_or_org": "pt.wikipedia.org",
+      "excerpt": "Nota: Se procura motores alternativos com pistões em disposição radial, veja motor radial. Motor wankel Motor Wankel. Tipo motor rotativo editar - editar código-fonte - editar Wikidata Motor Wankel - é um motor rotativo de combustão interna, inventado por Felix Wankel, que utiliza rotores com formato semelhante ao de um triângulo em vez dos pistões dos motores alternativos convencionais. Wankel concebeu seu motor rotativo por volta de 1924 e obteve sua primeira carta patente em 1933. Durante a década de 1940, dedicou-se a melhorar o seu projeto. Ainda nas décadas de 1950 e 1960, houve um esforço considerável no desenvolvimento de motores rotativos. Eram particularmente interessantes por funcionar de um modo suave e silencioso, devido à simplicidade de seu mecanismo, e também pelo número reduzido de peças, comparado com os motores alternativos a pistão. Diferentemente dos motores com cilindro \"Cilindro (motor)\") e pistão, o motor Wankel não utiliza o princípio da biela e manivela. Ele não produz nenhum movimento alternativo, por isso tem um funcionamento mais suave, com menos atrito, menos vibração e mais silencioso. O conjunto inclui também um número reduzido de peças. Estas vantagens o tornam uma atraente solução técnica que encontra uma vasta gama de aplicações em todas as áreas de transportes (carros, motocicletas e aeronaves). As maiores dificuldades em sua aplicação em larga escala são a vedação interna entre as câmaras, baixa durabilidade e alto consumo de combustível, porém vem sendo aprimorado devido aos recursos do controle eletrônico e novas tecnologias de fabricação. Em 2009, no setor automobilístico, a Mazda era o único fabricante que ainda incorporava esses motores em seus veículos. Em 22 de junho de 2012, a Mazda fabricou seu último motor Wankel tradicional como tracionador de um veículo; assim, o motor parou de ser fabricado, já que a Mazda era a única fabricante que o usava.[\\[1\\]](#citenote-1)[\\[2\\]](#citenote-2) Após a interrupção da produção em larga escala no setor automotivo convencional, o motor Wankel continuou a ser estudado e utilizado em aplicações específicas. A partir da década de 2020, a Mazda anunciou o retorno do motor Wankel em configurações híbridas, atuando como gerador auxiliar (range extender) em veículos elétricos. [\\[3\\]](#citenote-3) Em janeiro de 2023 a Mazda anunciou no Salão do Automóvel de Bruxelas o SUV compacto MX",
+      "license": {
+        "type": "reference",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-28",
+      "title": "magica em video e assim que um motor wankel funciona",
+      "url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+      "author_or_org": "quatrorodas.abril.com.br",
+      "excerpt": "Motores Wankel têm menos peças móveis que um motor convencional (Reprodução/Youtube) Continua após publicidade Motores Wankel têm menos peças móveis que um motor convencional (Reprodução/Youtube) Motores wankel – ou rotativos – não são novos, mas sempre impressionaram pelas suas características. Com rotor em vez de pistões, este motor é menor e gera mais potência que os convencionais, de ciclo Otto. Em vez de pistões e bielas, eles possuem um ou mais rotores, cujo formato é de um triângulo com faces abauladas. Esses rotores giram em um eixo e se arrastam pela parede da carcaça, que é oca e tem forma ovalada parecida com a de um oito. É complicado explicar, mas o vídeo do canal Warped Perception, que já havia mostrado a combustão em um motor convencional, mostra claramente o funcionamento. Não se trata de um motor da alemã NSU, nem de um Mazda, mas sim de um pequeno motor rotativo usado em aeromodelismo. A escala é reduzida, mas o princípio é o mesmo. Continua após a publicidade \\[youtube=https://www.youtube.com/watch?v=pCteBhr4dGY&w=740&h=430\\] O vídeo começa explicando os quatro tempos de funcionamento dos motores Wankel. São os mesmos: admissão, compressão, explosão (ignição) e escapamento. No entanto, acontecem de forma completamente diferente. Graças a uma tampa transparente é possível ver cada um desses tempos em câmera lenta. Continua após a publicidade Não há válvulas de admissão. A mistura ar-combustível é admitida pela janela de admissão, através da pressão negativa gerada pelo movimento do motor. Essa mistura é deslocada para outra face da carcaça e comprimida, e em seguida, em uma outra face, é inflamada pela vela de ignição. Por fim, os gases são expulsos pela janela de escape. O movimento circular que o rotor faz é transmitido para um um eixo excêntrico parecido com um virabrequim, que envia a energia para a caixa de câmbio. Vantagens e desvantagens Os motores Wankel possuem menos peças móveis, o que faz com que sejam menos ruidosos. Por não ter pistões invertendo o movimento, é mais suave. O rendimento específico também é bom: no RX-7, o motor 1.3 de dois rotores e dois turbocompressores gerava 280 cavalos. Continua após a publicidade Criado em 1973, o motor 13B serviu de base para os motores Wankel da Mazda por quase 40 anos (Divulgação/Mazda) Entre as desvantagens dos Wankel estão a pouca elasticidade (ou seja, potência e torque aparecem em r",
+      "license": {
+        "type": "reference",
+        "source_url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      },
+      "retrieved_via": "web-search:auto+fetch"
+    },
+    {
+      "source_id": "src_003",
+      "accessed_at": "2026-12-28",
+      "title": "Motor de combustão interna",
+      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Motor de combustão interna é uma máquina térmica que transforma a energia proveniente de uma reação química em energia mecânica. O processo de conversão dá-se através de ciclos termodinâmicos que envolvem expansão, compressão e mudança de temperatura dos gases. A sua criação se dá durante o processo da Revolução Industrial no século XVIII, período em que ocorrem as transições e a introdução dos novos processos de manufatura. No ano de 1860 que surgiu a ideia de construir uma máquina que utilizasse o benzeno como combustível se concretizando apenas em 1866, realizada pelo engenheiro e físico alemão Nicolaus Otto o qual determinou o ciclo teórico sob que trabalha o motor de explosão, conhecido como ciclo Otto.\nSão considerados motores de combustão interna aqueles que utilizam os próprios gases de combustão como fluido de trabalho, ou seja, são estes gases que realizam os processos de compressão, aumento de temperatura (queima), expansão e finalmente exaustão.\nEste tipo de motor distingue-se dos ciclos de combustão externa, nos quais os processos de combustão ocorrem externamente ao motor (motor a vácuo, Stirling, etc.). Neste caso, os gases de combustão transferem calor a um segundo fluído que funciona como fluído de trabalho, como ocorre nos ciclos Rankine. Os motores de combustão externa, teoricamente, seriam mais eficientes.\nMotores de combustão interna também são popularmente chamados motores de explosão. Esta denominação, apesar de frequente, não é tecnicamente correta. De fato, o que ocorre no interior das câmaras de combustão não é uma explosão de gases. O que impulsiona os pistões é o aumento da pressão interna da câmara, decorrente da combustão (queima controlada com frente de chama). O que se pode chamar explosão (queima descontrolada sem frente de chama definida) é uma detonação dos gases, que deve ser evitada nos motores de combustão interna, com o objetivo de proporcionar maior durabilidade dos mesmos e menores taxas de emissão de poluentes atmosféricos provenientes da dissociação de pinogênio nitrogênio.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_004",
+      "accessed_at": "2026-12-28",
+      "title": "Felix Wankel",
+      "url": "https://pt.wikipedia.org/wiki/Felix_Wankel",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Felix Heinrich Wankel (Lahr, Alemanha, 13 de agosto de 1902 — Heidelberg, 9 de outubro de 1988) foi um engenheiro alemão, criador do motor rotativo conhecido por motor Wankel.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Felix_Wankel",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_005",
+      "accessed_at": "2026-12-28",
+      "title": "Mazda",
+      "url": "https://pt.wikipedia.org/wiki/Mazda",
+      "author_or_org": "Wikipédia",
+      "excerpt": "Mazda, oficialmente Mazda Motor Corporation, em japonês マツダ株式会社, Matsuda Kabushiki gaisha, é uma fabricante multinacional japonesa de veículos automotores, sediada em Fuchū, na prefeitura de Hiroshima, no Japão. A empresa foi fundada em 30 de janeiro de 1920, com o nome Toyo Cork Kogyo Co., Ltd., como uma fábrica de produtos de cortiça. Jujiro Matsuda, que assumiu a presidência em 1921, foi responsável por sua transformação em fabricante de veículos. A revista automobilística canadense Guide de l'auto, em texto de 2008, atribui a Matsuda e a seus investidores a aquisição da Abemaki Tree Cork Company. Em 1927, passou a se chamar Toyo Kogyo Co., Ltd. e, em 1931, iniciou a produção de veículos.\nA Mazda empregou o motor Wankel em automóveis, reuniu tecnologias de motores, transmissões e chassis sob a marca Skyactiv e adotou a linguagem de design Kodo. No automobilismo, venceu as 24 Horas de Le Mans em 1991 com o Mazda 787B, equipado com motor rotativo. A Ford manteve uma parceria com a Mazda de 1974 a 2015 e tornou-se uma de suas principais acionistas a partir de 1979. Outras parcerias incluem Toyota, Nissan, Isuzu, Suzuki e Kia Motors. No exercício fiscal encerrado em março de 2023, produziu 1,1 milhão de veículos em todo o mundo. No exercício fiscal encerrado em março de 2024, a produção foi de 1.219.139 veículos.\nNo exercício fiscal encerrado em março de 2026, a companhia produziu 1.164.718 veículos e comercializou 1.222.531 unidades em todo o mundo.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Mazda",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      },
+      "retrieved_via": "wikipedia-api-search"
+    },
+    {
+      "source_id": "src_006",
+      "accessed_at": "2026-12-28",
+      "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+      "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+      "author_or_org": "Redação (Canaltech)",
+      "excerpt": "O motor Wankel, nomeado em homenagem ao seu inventor Felix Wankel, substitui os pistões e cilindros tradicionais por um design radicalmente diferente. Seu funcionamento baseia-se em poucos componentes móveis, o que resulta em uma operação com menos vibração e mais compacta.\n\nOs componentes essenciais são:\n- Rotor: uma peça triangular com lados convexos (semelhante a um triângulo de Reuleaux) que gira dentro da carcaça.\n- Carcaça (ou Estator): com um formato interno epitrocoidal (semelhante a um \"oito\" ovalado), onde o rotor se move.\n- Eixo Excêntrico: equivalente ao virabrequim de um motor a pistão, ele transfere o movimento do rotor para o sistema de transmissão.\n\nO ciclo de quatro tempos (admissão, compressão, combustão e exaustão) ocorre de forma contínua e simultânea em três câmaras separadas, formadas entre as faces do rotor e a parede interna da carcaça. Para cada rotação completa do rotor, o eixo excêntrico gira três vezes, resultando em três explosões por volta do rotor.\n\nVantagens de desempenho:\n1. Alta relação potência-peso: por ser compacto e ter poucas peças móveis, o motor Wankel era significativamente mais leve e menor que um motor a pistão de potência equivalente.\n2. Suavidade de operação: a entrega de potência era quase isenta de vibrações.\n3. Altas rotações (RPM): a capacidade de girar acima de 8.000 ou 9.000 RPM.\n\nDesvantagens:\n- Alto consumo de combustível: a forma longa e móvel da câmara de combustão resultava em uma queima menos eficiente, levando a um consumo consideravelmente maior.\n- Elevadas emissões de poluentes: a queima incompleta gerava altos níveis de hidrocarbonetos (HC) não queimados no escapamento.\n- Consumo de óleo: o projeto exigia a injeção de uma pequena quantidade de óleo na câmara para lubrificar os selos do rotor.\n- Durabilidade e manutenção: os selos do ápice do rotor (apex seals) eram um ponto crítico de desgaste, sujeitos a altas temperaturas e atrito.\n\nA dificuldade em conciliar o motor com metas de emissões e consumo levou a Mazda a descontinuar o RX-8 em 2012, o último carro de produção em massa a usar um motor Wankel como propulsor principal.",
+      "license": {
+        "type": "reference",
+        "commercial_use_allowed": false,
+        "attribution_required": true,
+        "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+      },
+      "retrieved_via": "fetch (complemento manual)"
+    },
+    {
+      "source_id": "src_007",
+      "accessed_at": "2026-12-28",
+      "title": "Wankel engine (English Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wankel_engine",
+      "author_or_org": "Wikipédia (en)",
+      "excerpt": "The Wankel engine is a type of pistonless rotary internal combustion engine. The Wankel engine's rotor is similar in shape to a Reuleaux triangle, with the sides having less curvature. In the KKM type, the rotor spins inside a figure-eight-like epitrochoidal housing around a fixed gear. The midpoint of the rotor moves in a circle around the output shaft, rotating the shaft via a cam.\n\nThe rotor spins around the center of the eccentric lobe and around the axis of the eccentric shaft in a hula hoop-like fashion, resulting in the rotor making one complete revolution for every three revolutions of the eccentric shaft. Torque is taken from the eccentric shaft.\n\nIn its basic gasoline-fuelled form, both the KKM and DKM Wankel engines have lower thermal efficiency and higher exhaust emissions relative to the typical four-stroke reciprocating engine. The advantages of compact design, smoothness, lower weight, and fewer parts over reciprocating internal combustion engines make Wankel engines suited for applications such as chainsaws, auxiliary power units, aircraft, personal watercraft, snowmobiles, motorcycles, racing cars, and automotive range extenders.\n\nThe Wankel engine has a spinning eccentric power take-off shaft with an eccentric lobe around which the rotor revolves. The rotor's crown gear has one and a half times the number of teeth as the gear that is fixed to the housing (a 2:3 gear ratio). The rotor and housing constantly form three moving working chambers. The rotor does not make contact with its housing, so seals at the rotor's apices press against the housing's periphery to prevent pressure loss. The increase in pressure from combustion pushes against the rotor face, in turn transferring force to the eccentric part of the output shaft.\n\nAll practical Wankel engines are Otto cycle (four-stroke) engines, with each of the three rotor faces undergoing its own intake, compression, expansion, and exhaust cycles. Wankel engines have a much lower degree of irregularity relative to reciprocating engines, leading to much smoother operation. The eccentric output shaft lacks the stress-related contours of a reciprocating engine's crankshaft. In practice, automotive Wankel engines are not operated at much higher output shaft speeds than reciprocating piston engines of similar output. Wankel engines in auto racing are operated at speeds up to 10,000 rpm.\n\nThe four strokes of a four-stroke Wankel occur at fixed locations, causing a very uneven thermal load on the rotor housing. Hardened steel synchronizing gears are used for extended operation above 7,000 or 8,000 rpm. Early closing of the intake port increases low-end torque, but reduces high-end torque; late closing reduces low-end torque while increasing torque at high engine speeds.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "commercial_use_allowed": true,
+        "attribution_required": true,
+        "source_url": "https://en.wikipedia.org/wiki/Wankel_engine"
+      },
+      "retrieved_via": "fetch (complemento manual)"
+    },
+    {
+      "source_id": "src_008",
+      "accessed_at": "2026-12-28",
+      "title": "Motor Wankel (pt) — seção de funcionamento e ciclo",
+      "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+      "author_or_org": "Wikipédia (pt)",
+      "excerpt": "Esse motor consiste essencialmente em uma câmara cujo formato interno se aproxima da forma de um oito. Dentro dela, um rotor mais ou menos triangular — o pistão do motor — gira excentricamente com relação ao eixo principal, que equivale ao virabrequim dos motores a pistões. As formas destes dois elementos são tais que enquanto os cantos do pistão estão sempre equidistantes das paredes da câmara — e muito próximos a elas, formando uma vedação — eles sucessivamente aumentam e diminuem o espaço entre os lados convexos do triângulo — o rotor — e as paredes da câmara.\n\nAssim, se uma mistura for injetada numa das câmaras, quando está aumentando de tamanho, será comprimida na redução subsequente de volume, enquanto o rotor, ou pistão, gira. Deste modo, o ciclo clássico de quatro tempos — admissão, compressão, explosão e exaustão — é produzido e, além disso, as três faces do rotor estão em três fases diferentes do ciclo, ao mesmo tempo.\n\nAssim como a forma das câmaras de combustão do motor Wankel previnem a pré-detonação, ela também leva à combustão incompleta da mistura ar-combustível, fazendo com que os hidrocarbonetos não queimados sejam liberados no escape. A Mazda conseguiu evitar o custo de catalisador enriquecendo a mistura ar-combustível e aumentando o número de hidrocarbonetos não queimados no escape até que uma combustão completa pudesse acontecer em um \"reator térmico\" (uma câmara expandida aberta na tubulação de escape), produzindo assim um escape limpo com o custo de um ligeiro aumento no consumo de combustível.\n\nVantagens do motor Wankel sobre os motores a pistão convencional: não existem vibrações devido ao fato de que só há um movimento rotativo; tem poucos componentes e é bem menor. Além disso ele gera mais potência e mais torque que um motor \"convencional\" de mesma cilindrada. Isso porque cada lado de seu rotor encontra-se em uma fase do ciclo, gerando mais explosões por volta do eixo virabrequim do que um motor a pistão.\n\nO projeto de Wankel baseava-se em uma estrutura de movimentos epicicloidais de um rotor sobre um eixo. Um rotor trilobular: um triângulo com as faces abauladas, girando no interior de uma carcaça oca com forma ovalada.\n\nConsumo e emissões ainda altos em relação aos concorrentes levaram a Mazda a interromper a venda do RX-7 nos principais mercados mundiais entre 1995 e 1996. Por ser bastante leve e compacto, podendo ser montado completamente atrás do eixo dianteiro, o motor permitia ótima distribuição de peso.\n\nAlém do setor automotivo, motores rotativos seguem sendo empregados em aplicações como geradores estacionários, veículos aéreos não tripulados e projetos experimentais, devido à sua elevada relação potência-peso e funcionamento contínuo.",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "commercial_use_allowed": true,
+        "attribution_required": true,
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel"
+      },
+      "retrieved_via": "fetch (complemento manual, mesma URL de src_001)"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "O motor Wankel, nomeado em homenagem ao seu inventor Felix Wankel, substitui os pistões e cilindros tradicionais por um design radicalmente diferente.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Rotor: Uma peça triangular com lados convexos (semelhante a um triângulo de Reuleaux) que gira dentro da carcaça.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Carcaça (ou Estator): Com um formato interno epitrocoidal (semelhante a um \"oito\" ovalado), onde o rotor se move.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "Dentro dela, um rotor mais ou menos triangular gira excentricamente com relação ao eixo principal, que equivale ao virabrequim dos motores a pistões.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_008",
+          "title": "Motor Wankel (pt) — seção de funcionamento e ciclo",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "commercial_use_allowed": true,
+            "attribution_required": true,
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "Eixo Excêntrico: Equivalente ao virabrequim de um motor a pistão, ele transfere o movimento do rotor para o sistema de transmissão.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "Para cada rotação completa do rotor, o eixo excêntrico gira três vezes, resultando em três explosões por volta do rotor.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "O ciclo de quatro tempos (admissão, compressão, combustão e exaustão) ocorre de forma contínua e simultânea em três câmaras separadas, formadas entre as faces do rotor e a parede interna da carcaça.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "Não há válvulas de admissão. A mistura ar-combustível é admitida pela janela de admissão, através da pressão negativa gerada pelo movimento do motor.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "magica em video e assim que um motor wankel funciona",
+          "url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+          "author_or_org": "quatrorodas.abril.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "Os motores Wankel possuem menos peças móveis, o que faz com que sejam menos ruidosos. Por não ter pistões invertendo o movimento, é mais suave.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "magica em video e assim que um motor wankel funciona",
+          "url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+          "author_or_org": "quatrorodas.abril.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "não existem vibrações devido ao fato de que só há um movimento rotativo; tem poucos componentes e é bem menor. Além disso ele gera mais potência e mais torque que um motor \"convencional\" de mesma cilindrada.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_008",
+          "title": "Motor Wankel (pt) — seção de funcionamento e ciclo",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "commercial_use_allowed": true,
+            "attribution_required": true,
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "Diferentemente dos motores com cilindro e pistão, o motor Wankel não utiliza o princípio da biela e manivela.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor Wankel",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "pt.wikipedia.org",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_012",
+      "text": "Com rotor em vez de pistões, este motor é menor e gera mais potência que os convencionais, de ciclo Otto.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "magica em video e assim que um motor wankel funciona",
+          "url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+          "author_or_org": "quatrorodas.abril.com.br",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_013",
+      "text": "Alta relação potência-peso: por ser compacto e ter poucas peças móveis, o motor Wankel era significativamente mais leve e menor que um motor a pistão de potência equivalente.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_014",
+      "text": "Altas rotações (RPM): a capacidade de girar acima de 8.000 ou 9.000 RPM.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_015",
+      "text": "Alto consumo de combustível: a forma longa e móvel da câmara de combustão resultava em uma queima menos eficiente, levando a um consumo consideravelmente maior.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_016",
+      "text": "Elevadas emissões de poluentes: a queima incompleta gerava altos níveis de hidrocarbonetos (HC) não queimados no escapamento.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_017",
+      "text": "Consumo de óleo: o projeto exigia a injeção de uma pequena quantidade de óleo na câmara para lubrificar os selos do rotor.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_018",
+      "text": "Durabilidade e manutenção: os selos do ápice do rotor (apex seals) eram um ponto crítico de desgaste, sujeitos a altas temperaturas e atrito.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_019",
+      "text": "A dificuldade em conciliar o motor com metas de emissões e consumo levou a Mazda a descontinuar o RX-8 em 2012, o último carro de produção em massa a usar um motor Wankel como propulsor principal.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+          "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+          "author_or_org": "Redação (Canaltech)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "commercial_use_allowed": false,
+            "attribution_required": true,
+            "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_020",
+      "text": "A partir da década de 2020, a Mazda anunciou o retorno do motor Wankel em configurações híbridas, atuando como gerador auxiliar (range extender) em veículos elétricos.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Motor Wankel",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "pt.wikipedia.org",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_021",
+      "text": "The rotor spins around the center of the eccentric lobe and around the axis of the eccentric shaft in a hula hoop-like fashion.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_007",
+          "title": "Wankel engine (English Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Wankel_engine",
+          "author_or_org": "Wikipédia (en)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "commercial_use_allowed": true,
+            "attribution_required": true,
+            "source_url": "https://en.wikipedia.org/wiki/Wankel_engine"
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_022",
+      "text": "as três faces do rotor estão em três fases diferentes do ciclo, ao mesmo tempo.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_008",
+          "title": "Motor Wankel (pt) — seção de funcionamento e ciclo",
+          "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+          "author_or_org": "Wikipédia (pt)",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "commercial_use_allowed": true,
+            "attribution_required": true,
+            "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel"
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "fact_check": {
+    "total": 22,
+    "supported": 22,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "narration": {
+    "schema_version": "1.0",
+    "provider": "boson-higgs-tts",
+    "engine": "higgs-tts-3.1",
+    "voice": "persona:masculina",
+    "voice_label": "Masculina (pt-BR nativo)",
+    "persona": "masculina",
+    "reference_source": "persona:masculina",
+    "prosody": "pitch_low",
+    "tempo": 1.22,
+    "language": "por",
+    "model": "higgs-tts-3.1",
+    "parameters": {
+      "speed_wpm": null
+    },
+    "fallback_reason": null,
+    "total_chars": 813,
+    "total_sentences": 9,
+    "total_duration_seconds": 66.662,
+    "estimated_cost": 0.011382,
+    "cost_currency": "USD",
+    "usage": {
+      "requests": 9,
+      "input_chars": 813,
+      "audio_bytes": 3200496
+    },
+    "createdAt": "2026-12-28T23:44:19.225Z"
+  },
+  "audio": {
+    "schema_version": "1.0",
+    "provider": "boson-higgs-tts",
+    "voice": "persona:masculina",
+    "model": "higgs-tts-3.1",
+    "ducking": true,
+    "music": {
+      "source": "generated",
+      "license": "generated",
+      "commercial_use_allowed": true
+    },
+    "sfx": {
+      "cues": 14,
+      "mix": "videos/motor-wankel-20261228232103/audio/sfx/mix.wav",
+      "kit": "generated"
+    },
+    "narration_wav": "videos/motor-wankel-20261228232103/audio/narration.wav",
+    "music_wav": "videos/motor-wankel-20261228232103/audio/music.wav",
+    "mix_wav": "videos/motor-wankel-20261228232103/audio/mix.wav",
+    "stats": {
+      "duration_seconds": 74.1,
+      "mean_volume_db": -16.7,
+      "max_volume_db": -1.5,
+      "peak_level_db": -1.498423,
+      "flat_factor": 0
+    },
+    "narration_stats": {
+      "duration_seconds": 74.1,
+      "mean_volume_db": -28.3,
+      "max_volume_db": -8.9,
+      "peak_level_db": -8.866678,
+      "flat_factor": 0
+    },
+    "target_seconds": 74.1,
+    "createdAt": "2026-12-28T23:44:28.450Z"
+  },
+  "subtitles": {
+    "srt": "audio/captions.srt",
+    "vtt": "audio/captions.vtt",
+    "count": 9
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "duration_frames": 201,
+      "visual_strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "assets": [
+        "asset_scene_001_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_002",
+      "title": "Rotor e carcaça",
+      "duration_frames": 303,
+      "visual_strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "assets": [
+        "asset_scene_002_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "title": "Eixo excêntrico",
+      "duration_frames": 283,
+      "visual_strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "assets": [
+        "asset_scene_003_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "title": "Quatro tempos, três câmaras",
+      "duration_frames": 337,
+      "visual_strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "assets": [
+        "asset_scene_004_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_005",
+      "title": "Wankel x motor a pistão",
+      "duration_frames": 437,
+      "visual_strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "assets": [
+        "asset_scene_005_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_006",
+      "title": "Desvantagens",
+      "duration_frames": 284,
+      "visual_strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "assets": [
+        "asset_scene_006_svg"
+      ]
+    },
+    {
+      "scene_id": "scene_007",
+      "title": "Wankel hoje",
+      "duration_frames": 378,
+      "visual_strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "assets": [
+        "asset_scene_007_svg"
+      ]
+    }
+  ],
+  "quality": {
+    "score": 100,
+    "passed": true,
+    "failures": [],
+    "report": "videos/motor-wankel-20261228232103/meta/quality-report.json"
+  },
+  "costs": {
+    "schema_version": "1.0",
+    "currency": "BRL",
+    "budget_limit": null,
+    "total": 0.011382,
+    "by_currency": {
+      "USD": 0.011382
+    },
+    "by_category": {
+      "tts_narration": 0.011382
+    },
+    "entries": [
+      {
+        "at": "2026-12-28T23:44:19.226Z",
+        "category": "tts_narration",
+        "provider": "boson-higgs-tts",
+        "units": 813,
+        "unit": "chars",
+        "cost": 0.011382,
+        "currency": "USD",
+        "meta": {
+          "model": "higgs-tts-3.1",
+          "voice": "persona:masculina",
+          "requests": 9
+        }
+      }
+    ]
+  },
+  "metrics": {
+    "schema_version": "1.0",
+    "tasks": {
+      "research_project": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 16455,
+        "last_ms": 5252,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "draft_script": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 7,
+        "last_ms": 7,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "fact_check_script": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 5,
+        "last_ms": 5,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "design_beats": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 5,
+        "last_ms": 3,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "create_storyboard": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 12,
+        "last_ms": 6,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "plan_scene_assets": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 4,
+        "last_ms": 2,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "produce_scene_assets": {
+        "runs": 6,
+        "failures": 0,
+        "total_ms": 26992,
+        "last_ms": 15,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "tts_narration": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 21786,
+        "last_ms": 21786,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "align_timeline": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 8,
+        "last_ms": 8,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "assemble_audio": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 9146,
+        "last_ms": 9146,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "prepare_remotion_assets": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 21,
+        "last_ms": 12,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "render_scene_previews": {
+        "runs": 2,
+        "failures": 0,
+        "total_ms": 115462,
+        "last_ms": 57730,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "render_video": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 338220,
+        "last_ms": 338220,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "run_quality_checks": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 23973,
+        "last_ms": 23973,
+        "last_status": "skipped",
+        "last_attempt": 1
+      },
+      "package_delivery": {
+        "runs": 1,
+        "failures": 0,
+        "total_ms": 0,
+        "last_ms": 0,
+        "last_status": "started"
+      }
+    },
+    "retries": 0,
+    "task_runs": 26,
+    "task_failures": 0,
+    "task_skips": 115,
+    "cache_hits": 115,
+    "cache_misses": 0,
+    "updated_at": "2026-12-29T00:14:35.369Z",
+    "render_ms": 337953,
+    "render_ms_per_frame": 152.03
+  },
+  "environment": {
+    "schema_version": "1.0",
+    "platform": "linux",
+    "versions": {
+      "node": "v22.24.0",
+      "npm": "10.9.9",
+      "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+      "chrome": "Google Chrome 159.0.8154.112",
+      "python": "Python 3.15.2",
+      "remotion": "4.0.552",
+      "three": "0.188.0",
+      "build123d": "0.15.0 (venv local .venv)",
+      "harness": ".pi local harness + launcher ./pi (global plugins, project skills)",
+      "visual_style": "mechanical_cutaway",
+      "tts_provider": "boson-higgs-tts",
+      "boson_model": "higgs-tts-3.1",
+      "boson_voice": "persona:masculina (pt-BR nativo)",
+      "boson_prosody": "pitch_low"
+    },
+    "anatomy_skill": {
+      "path": ".pi/skills/anatomy",
+      "license": "MIT",
+      "source": "https://github.com/wheresryan22/anatomy",
+      "kit_hash": "191412b65d6d96008eec511b028deeeabe57a39d2a32a45884852634cb8dbd2d"
+    },
+    "limitations": [
+      "Narração usa sempre Boson AI Higgs TTS (voz pt-BR nativa; sem fallback: falha explícita se o áudio não puder ser gerado); faixas de música são sintéticas determinísticas.",
+      "Pesquisa usa agente web via pi-web-access MCP (Exa/degoog/DuckDuckGo conforme disponível) + múltiplas páginas da Wikipédia + busca de candidatos 3D no Sketchfab; allowlist permanece para fontes configuradas; pipeline LLM é opcional via LLM_BASE_URL/LLM_MODEL.",
+      "Pesquisa/fact-check por LLM é opcional; o verificador padrão é determinístico por sobreposição com as fontes.",
+      "CAD usa build123d nativo em venv local .venv (sem Docker/Podman); render local (Chromium/Remotion + FFmpeg); sem banco de dados nem dashboard; saída organizada em videos/<id>/.",
+      "Subagentes/skills/plugins ficam no harness local .pi/ e são carregados pelo Pi via ./pi ou pi --approve."
+    ]
+  },
+  "timeline": {
+    "total_frames": 2223,
+    "total_seconds": 74.1,
+    "scene_timings": [
+      {
+        "scene_id": "scene_001",
+        "start_frame": 0,
+        "end_frame": 201,
+        "start_seconds": 0,
+        "end_seconds": 6.7,
+        "duration_frames": 201,
+        "duration_seconds": 6.7
+      },
+      {
+        "scene_id": "scene_002",
+        "start_frame": 201,
+        "end_frame": 504,
+        "start_seconds": 6.7,
+        "end_seconds": 16.8,
+        "duration_frames": 303,
+        "duration_seconds": 10.1
+      },
+      {
+        "scene_id": "scene_003",
+        "start_frame": 504,
+        "end_frame": 787,
+        "start_seconds": 16.8,
+        "end_seconds": 26.2333,
+        "duration_frames": 283,
+        "duration_seconds": 9.4333
+      },
+      {
+        "scene_id": "scene_004",
+        "start_frame": 787,
+        "end_frame": 1124,
+        "start_seconds": 26.2333,
+        "end_seconds": 37.4667,
+        "duration_frames": 337,
+        "duration_seconds": 11.2333
+      },
+      {
+        "scene_id": "scene_005",
+        "start_frame": 1124,
+        "end_frame": 1561,
+        "start_seconds": 37.4667,
+        "end_seconds": 52.0333,
+        "duration_frames": 437,
+        "duration_seconds": 14.5667
+      },
+      {
+        "scene_id": "scene_006",
+        "start_frame": 1561,
+        "end_frame": 1845,
+        "start_seconds": 52.0333,
+        "end_seconds": 61.5,
+        "duration_frames": 284,
+        "duration_seconds": 9.4667
+      },
+      {
+        "scene_id": "scene_007",
+        "start_frame": 1845,
+        "end_frame": 2223,
+        "start_seconds": 61.5,
+        "end_seconds": 74.1,
+        "duration_frames": 378,
+        "duration_seconds": 12.6
+      }
+    ]
+  }
+}

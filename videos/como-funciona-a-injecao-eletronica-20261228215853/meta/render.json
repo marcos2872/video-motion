@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "composition": "VideoProject",
+  "project_id": "como-funciona-a-injecao-eletronica-20261228215853",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_frames": 2123,
+  "duration_seconds": 70.7667,
+  "renderer": "Remotion",
+  "remotion_version": "4.0.552",
+  "three_version": "0.188.0",
+  "chromium": "/usr/bin/google-chrome",
+  "gl": "angle",
+  "codec": "h264",
+  "audio_codec": "aac",
+  "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
+  "render_ms": 246439,
+  "ms_per_frame": 116.08,
+  "raw": {
+    "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/renders/project_raw.mp4",
+    "sha256": "eb8b4f805bb521923fcc1372ce83217026c2d891cb3a390b0a264668693d28fa"
+  },
+  "final": {
+    "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/video.mp4",
+    "sha256": "6b03d33606105e2340f2f9259507100d93628539be1763d9c2c71d241fa1aebd"
+  },
+  "previews": [
+    {
+      "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_001.png",
+      "sha256": "93221d8b27bfc589f36cec078dc105a0ff3442076bd70fb4e663317c89657e70"
+    },
+    {
+      "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_002.png",
+      "sha256": "8dee25cfd1dc65193e2ccf97fba6ff25daf29e5831c4647eb391794330377ad2"
+    },
+    {
+      "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_003.png",
+      "sha256": "43d7d377b6faef3c08ad4ddc236dcaafc44a592619c9afc278a4f5f565f73fb4"
+    },
+    {
+      "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_004.png",
+      "sha256": "fceb2c69e47cd7de593eb1fb75233f1311fb697719fd17d96ad077fb7829c7f6"
+    },
+    {
+      "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_005.png",
+      "sha256": "3dac031371256a78d897d64151ac1f202469e83b178575114e00b3cbb09f13b4"
+    },
+    {
+      "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_006.png",
+      "sha256": "eda6e0d05eb63fc8daf50b29d176d25fec024277ec398ebcddf035cfff119a62"
+    },
+    {
+      "path": "videos/como-funciona-a-injecao-eletronica-20261228215853/frames/scene_007.png",
+      "sha256": "173c1f67dea83403234b188e7effcfac2a2747004e8f84deffd1e8a302542e10"
+    }
+  ],
+  "createdAt": "2026-12-28T23:13:50.798Z"
+}

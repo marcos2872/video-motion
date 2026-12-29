@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_piston_svg_v3",
+  "lineage": "asset_piston_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como funciona a injeção eletrônica",
+  "tags": [
+    "svg",
+    "anatomy",
+    "piston",
+    "mechanism"
+  ],
+  "units": "px",
+  "scale": "1px = 1 unidade isométrica",
+  "software": "anatomy-skill",
+  "software_version": "kit-1.0",
+  "parameters": {
+    "topic": "Como funciona a injeção eletrônica",
+    "generator_hash": "18bfa215870cc7a82f7c6801e29291eccbb840d2e310cc1e9d384e7a45d73dab",
+    "theme_hash": "46c4e976dd46dba733ef95622bdb0ade4faa811b84e5da0f67d810dffc3e071d"
+  },
+  "parameters_hash": "36c85426c58e0ca15bb5480bb5d97f5a348cc17e998b90b042e97f13ee433ea7",
+  "source_method": "generated",
+  "source_project": "como-funciona-a-injecao-eletronica-20261228215853",
+  "reused_by_projects": [
+    "como-funciona-a-injecao-eletronica-20261228215853"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/piston_rig.svg"
+  ],
+  "render_files": [
+    "exports/piston_rig.svg",
+    "exports/piston_rig.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://github.com/wheresryan22/anatomy",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 107958,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:8fda0394c246558637079427ad665dcd11ed9319e8060337b183d4148cd7291e",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T22:46:50.441Z",
+  "updated_at": "2026-12-28T22:46:50.441Z"
+}

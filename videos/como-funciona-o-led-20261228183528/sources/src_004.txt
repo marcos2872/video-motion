@@ -1,0 +1,8 @@
+Eletroluminescência
+https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia
+
+Eletroluminescência (EL) é um fenômeno óptico e elétrico durante o qual um material emite luz em resposta a uma corrente elétrica que o atravessa, ou a um forte campo elétrico. Deve distinguir-se a emissão de luz por causa da temperatura (incandescência) e por causa da ação de produtos químicos (quimioluminescência).
+
+Na emissão por injeção, usada nos LEDs, a luz resulta da recombinação de elétrons e lacunas em uma junção PN. Quando o diodo é polarizado diretamente, os elétrons passam a níveis de energia mais baixos e liberam a diferença na forma de fótons. A cor emitida depende dos elementos e da estrutura cristalina do semicondutor.
+
+Os LEDs, comparados às lâmpadas incandescentes, fornecem mais luz por watt, duram mais e acendem e apagam rapidamente.

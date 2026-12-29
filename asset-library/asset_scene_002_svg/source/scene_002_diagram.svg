@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Corte de lente biconvexa com raios incidentes, reflexão parcial de cerca de 4% por face e luz transmitida.">
+<rect width="1000" height="1000" fill="#0B0F17"/>
+<path d="M60 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M140 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M220 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M300 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M380 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M460 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M540 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M620 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M700 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M780 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M860 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M940 140 V890" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 160 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 240 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 320 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 400 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 480 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 560 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 640 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 720 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 800 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<path d="M60 880 H940" stroke="#1c2636" stroke-width="1" opacity="0.30"/>
+<rect x="24" y="24" width="952" height="952" rx="34" fill="#111722" stroke="#263247" stroke-width="2"/>
+<text x="64" y="88" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="2.4" fill="#FFB454">CORTE DA LENTE · AR → VIDRO</text>
+<text x="64" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F2EDE3">Reflexão superficial</text>
+<path d="M620 230 Q 500 410 620 590 Q 740 410 620 230 Z" fill="rgba(127,178,255,0.14)" stroke="#7fb2ff" stroke-width="4"/>
+<path d="M620 262 Q 556 410 620 558" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="3"/>
+<text x="620" y="628" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" fill="#9BA9BC">lente de vidro (corte)</text>
+<path d="M90 250 L566 350" fill="none" stroke="#FFB454" stroke-width="5" stroke-linecap="round" stroke-dasharray="24 16" opacity="1" data-anim="flow" data-dash="24 16" data-flow="250"/>
+<path d="M90 310 L560 410" fill="none" stroke="#FFB454" stroke-width="5" stroke-linecap="round" stroke-dasharray="24 16" opacity="1" data-anim="flow" data-dash="24 16" data-flow="250"/>
+<path d="M90 370 L566 470" fill="none" stroke="#FFB454" stroke-width="5" stroke-linecap="round" stroke-dasharray="24 16" opacity="1" data-anim="flow" data-dash="24 16" data-flow="250"/>
+<path d="M562.0 348.0 L548.3 350.9 L551.2 339.0 Z" fill="#FFB454"/>
+<circle cx="566" cy="350" r="7" fill="#FFB454" opacity="0.9" data-anim="pulse" data-delay="0.15" data-period="1.6" data-min="0.35"/>
+<path d="M556.0 408.0 L542.3 410.9 L545.2 399.0 Z" fill="#FFB454"/>
+<circle cx="560" cy="410" r="7" fill="#FFB454" opacity="0.9" data-anim="pulse" data-delay="0.15" data-period="1.6" data-min="0.35"/>
+<path d="M562.0 468.0 L548.3 470.9 L551.2 459.0 Z" fill="#FFB454"/>
+<circle cx="566" cy="470" r="7" fill="#FFB454" opacity="0.9" data-anim="pulse" data-delay="0.15" data-period="1.6" data-min="0.35"/>
+<text x="86" y="214" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="600" fill="#FFB454">luz incidente</text>
+<path d="M566 350 L260 239" fill="none" stroke="#ff8a5c" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 12" opacity="1" data-anim="flow" data-dash="14 12" data-flow="190"/>
+<path d="M560 410 L240 295" fill="none" stroke="#ff8a5c" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 12" opacity="1" data-anim="flow" data-dash="14 12" data-flow="190"/>
+<path d="M566 470 L260 359" fill="none" stroke="#ff8a5c" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 12" opacity="1" data-anim="flow" data-dash="14 12" data-flow="190"/>
+<path d="M260.0 239.0 L272.9 237.7 L269.1 248.3 Z" fill="#ff8a5c"/>
+<path d="M240.0 295.0 L252.9 293.7 L249.1 304.3 Z" fill="#ff8a5c"/>
+<path d="M260.0 359.0 L272.9 357.7 L269.1 368.3 Z" fill="#ff8a5c"/>
+<text x="86" y="174" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="600" fill="#ff8a5c">≈4% refletida por face</text>
+<path d="M566 350 L920 364" fill="none" stroke="#9be0a8" stroke-width="4" stroke-linecap="round" stroke-dasharray="24 14" opacity="0.92" data-anim="flow" data-dash="24 14" data-flow="220"/>
+<path d="M560 410 L920 410" fill="none" stroke="#9be0a8" stroke-width="4" stroke-linecap="round" stroke-dasharray="24 14" opacity="0.92" data-anim="flow" data-dash="24 14" data-flow="220"/>
+<path d="M566 470 L920 456" fill="none" stroke="#9be0a8" stroke-width="4" stroke-linecap="round" stroke-dasharray="24 14" opacity="0.92" data-anim="flow" data-dash="24 14" data-flow="220"/>
+<path d="M916.0 364.0 L904.3 366.5 L906.8 356.3 Z" fill="#9be0a8"/>
+<path d="M916.0 410.0 L905.2 415.2 L905.2 404.8 Z" fill="#9be0a8"/>
+<path d="M916.0 456.0 L906.8 463.7 L904.3 453.5 Z" fill="#9be0a8"/>
+<text x="770" y="312" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="600" fill="#9be0a8">luz transmitida</text>
+<rect x="60" y="700" width="880" height="220" rx="24" fill="#121A26" stroke="#263247" stroke-width="2"/>
+<text x="96" y="748" font-family="ui-monospace, Menlo, monospace" font-size="19" letter-spacing="2" fill="#FFB454">SEM TRATAMENTO</text>
+<text x="96" y="826" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#FFB454">≈4%</text>
+<text x="96" y="868" font-family="ui-sans-serif, system-ui, sans-serif" font-size="23" fill="#9BA9BC">por face (ar/vidro)</text>
+<path d="M430 724 V892" stroke="#263247" stroke-width="2"/>
+<text x="466" y="748" font-family="ui-monospace, Menlo, monospace" font-size="19" letter-spacing="2" fill="#ff8a5c">DUAS FACES</text>
+<text x="466" y="826" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#ff8a5c">≈8%</text>
+<text x="466" y="868" font-family="ui-sans-serif, system-ui, sans-serif" font-size="23" fill="#9BA9BC">perdidos por reflexão</text>
+<g data-anim="pulse" data-delay="0.0" data-period="2.1" data-min="0.55"><rect x="742" y="756" width="164" height="50" rx="14" fill="rgba(255,138,92,0.14)" stroke="#ff8a5c" stroke-width="2"/><text x="824" y="789" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="21" font-weight="650" fill="#ff8a5c">reflexo extra</text></g>
+<text x="96" y="906" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#5A6A7E">lente convencional · ~92% de transmissão</text>
+</svg>

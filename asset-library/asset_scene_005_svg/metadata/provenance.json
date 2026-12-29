@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_005_svg",
+  "source_project": "como-funciona-a-injecao-eletronica-20261228215853",
+  "provenance": {
+    "generator": "src/domains/assets/svg/template.mjs",
+    "scene_id": "scene_005",
+    "created_at": "2026-12-28T23:03:43.211Z"
+  },
+  "parameters": {
+    "topic": "Como funciona a injeção eletrônica",
+    "scene_id": "scene_005",
+    "title": "Malha fechada",
+    "subtitle": "Sonda lambda e catalisador",
+    "bullets": [
+      "Sonda lambda",
+      "Correção do pulso",
+      "Catalisador de 3 vias"
+    ],
+    "generator_hash": "a8317c3e0ad44c4e5dde01e1b26d1dc0bc921e9e1bb9b928b458de8e3e4790f0"
+  },
+  "parameters_hash": "b39d97c1c3a4704f720fd01e131dda416351242a17b232f22bc6c500fe46ab76",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "created_at": "2026-12-28T23:03:43.215Z"
+}

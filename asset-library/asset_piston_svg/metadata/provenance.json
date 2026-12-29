@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_piston_svg",
+  "source_project": "como-funciona-a-injecao-eletronica-20261228215853",
+  "provenance": {
+    "generator": ".pi/skills/anatomy (kit/iso-kit.mjs + kit/lathe.mjs)",
+    "skill": "anatomy",
+    "license": "MIT",
+    "brief": "Ilustração isométrica de corte para o tema: Como funciona a injeção eletrônica",
+    "input_hash": "25dc628e16f84862734ec8c392ff4ab17e2f2888c5e2915404e776a4276aa365",
+    "created_at": "2026-12-28T22:36:01.523Z"
+  },
+  "parameters": {
+    "topic": "Como funciona a injeção eletrônica",
+    "generator_hash": "18bfa215870cc7a82f7c6801e29291eccbb840d2e310cc1e9d384e7a45d73dab",
+    "theme_hash": "57d8785e012df6bcaedbfb5601ea9f1bfde640a305ed193a6298315a4e5ba987"
+  },
+  "parameters_hash": "43c8a81218fbe967b39abec2b2d294a046904eef51e3785505f010232c2522de",
+  "software": "anatomy-skill",
+  "software_version": "kit-1.0",
+  "created_at": "2026-12-28T22:36:01.526Z"
+}

@@ -78,7 +78,7 @@
       "failures": 0,
       "total_ms": 301,
       "last_ms": 10,
-      "last_status": "completed",
+      "last_status": "skipped",
       "last_attempt": 1
     },
     "render_scene_previews": {
@@ -125,10 +125,10 @@
   "retries": 0,
   "task_runs": 184,
   "task_failures": 0,
-  "task_skips": 529,
-  "cache_hits": 529,
+  "task_skips": 544,
+  "cache_hits": 544,
   "cache_misses": 0,
-  "updated_at": "2026-12-28T22:51:46.658Z",
+  "updated_at": "2026-12-28T22:52:58.399Z",
   "render_ms": 165315,
   "render_ms_per_frame": 121.38
 }

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "provider": "boson-higgs-tts",
+  "voice": "persona:masculina",
+  "model": "higgs-tts-3.1",
+  "ducking": true,
+  "music": {
+    "source": "generated",
+    "license": "generated",
+    "commercial_use_allowed": true
+  },
+  "sfx": {
+    "cues": 14,
+    "mix": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/sfx/mix.wav",
+    "kit": "generated"
+  },
+  "narration_wav": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/narration.wav",
+  "music_wav": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/music.wav",
+  "mix_wav": "videos/como-funciona-a-injecao-eletronica-20261228215853/audio/mix.wav",
+  "stats": {
+    "duration_seconds": 70.73,
+    "mean_volume_db": -16.6,
+    "max_volume_db": -1.5,
+    "peak_level_db": -1.499683,
+    "flat_factor": 0
+  },
+  "narration_stats": {
+    "duration_seconds": 70.77,
+    "mean_volume_db": -29,
+    "max_volume_db": -9.2,
+    "peak_level_db": -9.247933,
+    "flat_factor": 0
+  },
+  "target_seconds": 70.7667,
+  "createdAt": "2026-12-28T23:04:34.621Z"
+}

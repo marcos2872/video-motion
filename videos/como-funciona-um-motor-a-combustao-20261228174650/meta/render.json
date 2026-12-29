@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "composition": "VideoProject",
+  "project_id": "como-funciona-um-motor-a-combustao-20261228174650",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_frames": 3726,
+  "duration_seconds": 124.2,
+  "renderer": "Remotion",
+  "remotion_version": "4.0.552",
+  "three_version": "0.188.0",
+  "chromium": "/usr/bin/google-chrome",
+  "gl": "angle",
+  "codec": "h264",
+  "audio_codec": "aac",
+  "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
+  "render_ms": 398879,
+  "ms_per_frame": 107.05,
+  "raw": {
+    "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/renders/project_raw.mp4",
+    "sha256": "f02690b3be5b03f7365505e88ce0b65defdaf27fff29358bd088a44e44d6ae1c"
+  },
+  "final": {
+    "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/video.mp4",
+    "sha256": "11395e459e069b6df3301944b2baee5ff9fb8d537f34a8a58d927ec4f22f5468"
+  },
+  "previews": [
+    {
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_001.png",
+      "sha256": "3563f3247999185a4402238736afe27fc22a81970152332d8d472186b509553a"
+    },
+    {
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_002.png",
+      "sha256": "2d4eafd3b48f36877511a625b7945002991c2a6982b9abcb0067d95481931ede"
+    },
+    {
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_003.png",
+      "sha256": "fc5e61043408603bd2695121408f14aa0917eab0364335cc6b9aec153a26536d"
+    },
+    {
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_004.png",
+      "sha256": "e264444cd77a27e616d2b186371114af2c5f03a7b77fb00ade76d5bc7882effa"
+    },
+    {
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_005.png",
+      "sha256": "43f274e7b84dbbf0eafa675a701a42b543991f8b99aa0d083044ce1023c78cb9"
+    },
+    {
+      "path": "videos/como-funciona-um-motor-a-combustao-20261228174650/frames/scene_006.png",
+      "sha256": "0fbf1230100e5bec4caaedb997a0c04ef92597df0138aab0abad4f3f425efdb4"
+    }
+  ],
+  "createdAt": "2026-12-28T17:55:11.308Z"
+}

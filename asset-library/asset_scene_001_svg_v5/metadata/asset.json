@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_001_svg_v5",
+  "lineage": "asset_scene_001_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como é feito o hidrogênio líquido",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_001"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_001",
+    "title": "Hidrogênio líquido: −253 °C",
+    "subtitle": "850× menos volume",
+    "bullets": [],
+    "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+  },
+  "parameters_hash": "8d10ccaf7dc345e34dc7b7e0cfae67833c16b1857afc9d497c85a7c50afde274",
+  "source_method": "generated",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "reused_by_projects": [
+    "como-e-feito-o-hidrogenio-liquido-20261229022553"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_001_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_001_diagram.svg",
+    "exports/scene_001_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 57038,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:8877271f9e7cfff9b41eefcacf2c71e738dd7dc161767def31c020fb3c4ef5be",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-29T02:42:40.200Z",
+  "updated_at": "2026-12-29T02:42:40.200Z"
+}

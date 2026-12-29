@@ -1,0 +1,2033 @@
+{
+  "schema_version": "1.0",
+  "project_id": "motor-wankel-20261228232103",
+  "topic": "Motor Wankel",
+  "language": "pt-BR",
+  "audience": "público geral",
+  "tone": "educativo e direto",
+  "visual_style": "mechanical_cutaway",
+  "visual_mode": "mixed",
+  "target_duration_seconds": 60,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "container": "mp4"
+  },
+  "aspect_ratio": "9:16",
+  "autonomy": "automatic",
+  "budget": {
+    "currency": "BRL",
+    "max_total": null
+  },
+  "quality_profile": "standard",
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "narration_segment_id": "voice_001",
+      "narration_text": "E se um motor não tivesse pistões? O Wankel usa um rotor triangular.",
+      "narration_sentences": [
+        "E se um motor não tivesse pistões?",
+        "O Wankel usa um rotor triangular."
+      ],
+      "duration_frames": 201,
+      "learning_objective": "Apresentar o tema: Motor Wankel",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_001_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "wankel_diagram",
+        "asset_id": "asset_scene_001_svg",
+        "variant": "hook"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_cutaway"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "wankel-hook-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 201,
+        "fps": 30,
+        "components": {
+          "eccentric_shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "driver": "progress",
+            "start_degrees": 0,
+            "end_degrees": 540,
+            "center": "shaft_axis"
+          },
+          "eccentric_lobe": {
+            "type": "orbit_rotation",
+            "axis": "z",
+            "driver": "eccentric_shaft",
+            "eccentricity": "e",
+            "orbit_radius_px": 28
+          },
+          "rotor": {
+            "type": "planetary_rotation",
+            "axis": "z",
+            "center": "eccentric_lobe",
+            "orbit_turns": 1.5,
+            "local_turns": -1,
+            "world_turns": 0.5,
+            "ratio": "1:3",
+            "direction": "same_as_shaft",
+            "geometry": "reuleaux_triangle_in_epitrochoid"
+          },
+          "apex_seals": {
+            "type": "rotation_follow",
+            "follows": "rotor",
+            "highlight": "pulse"
+          },
+          "spark": {
+            "type": "pulse",
+            "period_cycles": 3,
+            "min_opacity": 0.12
+          },
+          "rotation_arrow": {
+            "type": "flow",
+            "path": "rotation_arrow",
+            "speed_px_s": 80
+          }
+        },
+        "camera": {
+          "type": "static_cutaway",
+          "view": "epitrochoid_transverse_section"
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Motor Wankel"
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001",
+        "claim_002"
+      ],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "wankel": {
+        "variant": "hook",
+        "mechanism": "wankel_rotary_epitrochoid",
+        "rotor": "reuleaux_triangle",
+        "housing": "two_lobe_epitrochoid",
+        "chambers": 3,
+        "strokes": 4,
+        "shaft_to_rotor_ratio": "3:1",
+        "shaft_turns": 1.5,
+        "animation_hooks": [
+          "data-anim=spin",
+          "data-anim=pulse",
+          "data-anim=flow"
+        ],
+        "summary": "Corte transversal do Wankel girando: rotor de Reuleaux em carcaça epitrocoidal, sem pistões."
+      },
+      "beat_ids": [
+        "beat_001",
+        "beat_002"
+      ],
+      "narration_start_seconds": 0.45,
+      "narration_end_seconds": 6.124,
+      "narration_sentences_timed": [
+        {
+          "text": "E se um motor não tivesse pistões?",
+          "start_seconds": 0.45,
+          "end_seconds": 3.3299
+        },
+        {
+          "text": "O Wankel usa um rotor triangular.",
+          "start_seconds": 3.4899,
+          "end_seconds": 6.1239
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "Rotor e carcaça",
+      "narration_segment_id": "voice_002",
+      "narration_text": "O rotor é quase um triângulo de Reuleaux, de lados convexos, girando numa carcaça epitrocoidal em forma de oito.",
+      "narration_sentences": [
+        "O rotor é quase um triângulo de Reuleaux, de lados convexos, girando numa carcaça epitrocoidal em forma de oito."
+      ],
+      "duration_frames": 303,
+      "learning_objective": "Explicar: Rotor + carcaça",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_002_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "wankel_diagram",
+        "asset_id": "asset_scene_002_svg",
+        "variant": "rotor_housing"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_cutaway"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "wankel-rotor_housing-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 303,
+        "fps": 30,
+        "components": {
+          "eccentric_shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "driver": "progress",
+            "start_degrees": 0,
+            "end_degrees": 540,
+            "center": "shaft_axis"
+          },
+          "eccentric_lobe": {
+            "type": "orbit_rotation",
+            "axis": "z",
+            "driver": "eccentric_shaft",
+            "eccentricity": "e",
+            "orbit_radius_px": 28
+          },
+          "rotor": {
+            "type": "planetary_rotation",
+            "axis": "z",
+            "center": "eccentric_lobe",
+            "orbit_turns": 1.5,
+            "local_turns": -1,
+            "world_turns": 0.5,
+            "ratio": "1:3",
+            "direction": "same_as_shaft",
+            "geometry": "reuleaux_triangle_in_epitrochoid"
+          },
+          "apex_seals": {
+            "type": "rotation_follow",
+            "follows": "rotor",
+            "highlight": "pulse"
+          },
+          "contour_guide": {
+            "type": "flow",
+            "path": "epitrochoid_contour",
+            "speed_px_s": 70
+          },
+          "mini_rotor": {
+            "type": "rotation",
+            "axis": "z",
+            "turns": 1.5,
+            "driver": "progress"
+          },
+          "mini_housing": {
+            "type": "flow",
+            "path": "mini_epitrochoid_contour",
+            "speed_px_s": 60
+          }
+        },
+        "camera": {
+          "type": "static_cutaway",
+          "view": "epitrochoid_transverse_section"
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Rotor + carcaça"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Triângulo de Reuleaux",
+            "Carcaça epitrocoidal",
+            "Forma de oito"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor Wankel · magica em video e assim que um motor wankel funciona"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_002",
+        "claim_003"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "wankel": {
+        "variant": "rotor_housing",
+        "mechanism": "wankel_rotary_epitrochoid",
+        "rotor": "reuleaux_triangle",
+        "housing": "two_lobe_epitrochoid",
+        "chambers": 3,
+        "strokes": 4,
+        "shaft_to_rotor_ratio": "3:1",
+        "shaft_turns": 1.5,
+        "animation_hooks": [
+          "data-anim=spin",
+          "data-anim=pulse",
+          "data-anim=flow"
+        ],
+        "summary": "Rotor de Reuleaux (lados convexos) + carcaça epitrocoidal em forma de oito; contorno e rotor animados."
+      },
+      "beat_ids": [
+        "beat_003"
+      ],
+      "narration_start_seconds": 7.15,
+      "narration_end_seconds": 16.244,
+      "narration_sentences_timed": [
+        {
+          "text": "O rotor é quase um triângulo de Reuleaux, de lados convexos, girando numa carcaça epitrocoidal em forma de oito.",
+          "start_seconds": 7.15,
+          "end_seconds": 16.2439
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "Eixo excêntrico",
+      "narration_segment_id": "voice_003",
+      "narration_text": "O eixo excêntrico equivale ao virabrequim: num bambolê, o rotor gira em volta dele, uma volta do rotor para três do eixo.",
+      "narration_sentences": [
+        "O eixo excêntrico equivale ao virabrequim: num bambolê, o rotor gira em volta dele, uma volta do rotor para três do eixo."
+      ],
+      "duration_frames": 283,
+      "learning_objective": "Explicar: Eixo excêntrico",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_003_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "wankel_diagram",
+        "asset_id": "asset_scene_003_svg",
+        "variant": "eccentric_shaft"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_cutaway"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "wankel-eccentric_shaft-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 283,
+        "fps": 30,
+        "components": {
+          "eccentric_shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "driver": "progress",
+            "start_degrees": 0,
+            "end_degrees": 1080,
+            "center": "shaft_axis"
+          },
+          "eccentric_lobe": {
+            "type": "orbit_rotation",
+            "axis": "z",
+            "driver": "eccentric_shaft",
+            "eccentricity": "e",
+            "orbit_radius_px": 28
+          },
+          "rotor": {
+            "type": "planetary_rotation",
+            "axis": "z",
+            "center": "eccentric_lobe",
+            "orbit_turns": 3,
+            "local_turns": -2,
+            "world_turns": 1,
+            "ratio": "1:3",
+            "direction": "same_as_shaft",
+            "geometry": "reuleaux_triangle_in_epitrochoid"
+          },
+          "apex_seals": {
+            "type": "rotation_follow",
+            "follows": "rotor",
+            "highlight": "pulse"
+          },
+          "spark": {
+            "type": "pulse",
+            "period_cycles": 3,
+            "min_opacity": 0.06
+          },
+          "rotor_dial": {
+            "type": "rotation",
+            "axis": "z",
+            "turns": 1,
+            "driver": "progress"
+          },
+          "shaft_dial": {
+            "type": "rotation",
+            "axis": "z",
+            "turns": 3,
+            "driver": "progress"
+          },
+          "orbit_guide": {
+            "type": "static_guide",
+            "shape": "circle",
+            "radius": "e"
+          },
+          "explosion_markers": {
+            "type": "pulse",
+            "period_cycles": 3,
+            "count": 3,
+            "sequential": true
+          }
+        },
+        "camera": {
+          "type": "static_cutaway",
+          "view": "epitrochoid_transverse_section"
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Eixo excêntrico"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "1 volta do rotor",
+            "3 voltas do eixo",
+            "3 explosões"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor Wankel · magica em video e assim que um motor wankel funciona"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_004",
+        "claim_005",
+        "claim_006",
+        "claim_021"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "wankel": {
+        "variant": "eccentric_shaft",
+        "mechanism": "wankel_rotary_epitrochoid",
+        "rotor": "reuleaux_triangle",
+        "housing": "two_lobe_epitrochoid",
+        "chambers": 3,
+        "strokes": 4,
+        "shaft_to_rotor_ratio": "3:1",
+        "shaft_turns": 3,
+        "animation_hooks": [
+          "data-anim=spin",
+          "data-anim=pulse",
+          "data-anim=flow"
+        ],
+        "summary": "Eixo excêntrico: rotor orbita o lóbulo em bambolê; 1 volta do rotor = 3 do eixo = 3 explosões."
+      },
+      "beat_ids": [
+        "beat_004"
+      ],
+      "narration_start_seconds": 17.25,
+      "narration_end_seconds": 25.68,
+      "narration_sentences_timed": [
+        {
+          "text": "O eixo excêntrico equivale ao virabrequim: num bambolê, o rotor gira em volta dele, uma volta do rotor para três do eixo.",
+          "start_seconds": 17.25,
+          "end_seconds": 25.6797
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "Quatro tempos, três câmaras",
+      "narration_segment_id": "voice_004",
+      "narration_text": "Nas três câmaras, admissão, compressão, combustão e exaustão acontecem ao mesmo tempo, em fases diferentes, sem válvulas de admissão.",
+      "narration_sentences": [
+        "Nas três câmaras, admissão, compressão, combustão e exaustão acontecem ao mesmo tempo, em fases diferentes, sem válvulas de admissão."
+      ],
+      "duration_frames": 337,
+      "learning_objective": "Explicar: 4 tempos, 3 câmaras",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_004_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "wankel_diagram",
+        "asset_id": "asset_scene_004_svg",
+        "variant": "four_strokes"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_cutaway"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "wankel-four_strokes-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 337,
+        "fps": 30,
+        "components": {
+          "eccentric_shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "driver": "progress",
+            "start_degrees": 0,
+            "end_degrees": 540,
+            "center": "shaft_axis"
+          },
+          "eccentric_lobe": {
+            "type": "orbit_rotation",
+            "axis": "z",
+            "driver": "eccentric_shaft",
+            "eccentricity": "e",
+            "orbit_radius_px": 28
+          },
+          "rotor": {
+            "type": "planetary_rotation",
+            "axis": "z",
+            "center": "eccentric_lobe",
+            "orbit_turns": 1.5,
+            "local_turns": -1,
+            "world_turns": 0.5,
+            "ratio": "1:3",
+            "direction": "same_as_shaft",
+            "geometry": "reuleaux_triangle_in_epitrochoid"
+          },
+          "apex_seals": {
+            "type": "rotation_follow",
+            "follows": "rotor",
+            "highlight": "pulse"
+          },
+          "phase_arcs": {
+            "type": "pulse+flow",
+            "phases": [
+              "admissao",
+              "compressao",
+              "combustao",
+              "exaustao"
+            ],
+            "period_cycles": 2.4
+          },
+          "intake_flow": {
+            "type": "flow",
+            "path": "intake_window",
+            "speed_px_s": 75
+          },
+          "exhaust_flow": {
+            "type": "flow",
+            "path": "exhaust_window",
+            "speed_px_s": 62
+          },
+          "spark": {
+            "type": "pulse",
+            "period_cycles": 3,
+            "min_opacity": 0.08
+          },
+          "phase_badges": {
+            "type": "pulse",
+            "count": 4,
+            "period_cycles": 2.4
+          }
+        },
+        "camera": {
+          "type": "static_cutaway",
+          "view": "epitrochoid_transverse_section"
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "4 tempos, 3 câmaras"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Admissão",
+            "Compressão",
+            "Combustão",
+            "Exaustão"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor Wankel · magica em video e assim que um motor wankel funciona"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_007",
+        "claim_008",
+        "claim_022"
+      ],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "wankel": {
+        "variant": "four_strokes",
+        "mechanism": "wankel_rotary_epitrochoid",
+        "rotor": "reuleaux_triangle",
+        "housing": "two_lobe_epitrochoid",
+        "chambers": 3,
+        "strokes": 4,
+        "shaft_to_rotor_ratio": "3:1",
+        "shaft_turns": 1.5,
+        "animation_hooks": [
+          "data-anim=spin",
+          "data-anim=pulse",
+          "data-anim=flow"
+        ],
+        "summary": "Três câmaras em fases distintas: admissão, compressão, combustão e exaustão simultâneas, sem válvulas."
+      },
+      "beat_ids": [
+        "beat_005"
+      ],
+      "narration_start_seconds": 26.683,
+      "narration_end_seconds": 36.913,
+      "narration_sentences_timed": [
+        {
+          "text": "Nas três câmaras, admissão, compressão, combustão e exaustão acontecem ao mesmo tempo, em fases diferentes, sem válvulas de admissão.",
+          "start_seconds": 26.6833,
+          "end_seconds": 36.9129
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_005",
+      "title": "Wankel x motor a pistão",
+      "narration_segment_id": "voice_005",
+      "narration_text": "Sem bielas, tem menos peças móveis, gira mais suave, passa de 8.000 rpm e gera mais potência e torque que um convencional de mesma cilindrada.",
+      "narration_sentences": [
+        "Sem bielas, tem menos peças móveis, gira mais suave, passa de 8.000 rpm e gera mais potência e torque que um convencional de mesma cilindrada."
+      ],
+      "duration_frames": 437,
+      "learning_objective": "Explicar: Wankel x motor a pistão",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_005_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "wankel_diagram",
+        "asset_id": "asset_scene_005_svg",
+        "variant": "vs_piston"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_cutaway"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "wankel-vs_piston-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 437,
+        "fps": 30,
+        "components": {
+          "eccentric_shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "driver": "progress",
+            "start_degrees": 0,
+            "end_degrees": 540,
+            "center": "shaft_axis"
+          },
+          "eccentric_lobe": {
+            "type": "orbit_rotation",
+            "axis": "z",
+            "driver": "eccentric_shaft",
+            "eccentricity": "e",
+            "orbit_radius_px": 28
+          },
+          "rotor": {
+            "type": "planetary_rotation",
+            "axis": "z",
+            "center": "eccentric_lobe",
+            "orbit_turns": 1.5,
+            "local_turns": -1,
+            "world_turns": 0.5,
+            "ratio": "1:3",
+            "direction": "same_as_shaft",
+            "geometry": "reuleaux_triangle_in_epitrochoid"
+          },
+          "apex_seals": {
+            "type": "rotation_follow",
+            "follows": "rotor",
+            "highlight": "pulse"
+          },
+          "piston_reference": {
+            "type": "oscillate",
+            "axis": "y",
+            "driver": "progress",
+            "turns": 3,
+            "amplitude_px": 30,
+            "role": "comparison_only"
+          },
+          "crankshaft_reference": {
+            "type": "rotation",
+            "axis": "z",
+            "driver": "progress",
+            "turns": 3,
+            "role": "comparison_only"
+          },
+          "wankel_flow_wave": {
+            "type": "flow",
+            "path": "smooth_rotation_wave",
+            "speed_px_s": 60
+          }
+        },
+        "camera": {
+          "type": "static_cutaway",
+          "view": "epitrochoid_transverse_section"
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Wankel x motor a pistão"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Menos peças móveis",
+            "Mais suave e leve",
+            "Mais potência e torque",
+            "Acima de 8.000 rpm"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor Wankel · magica em video e assim que um motor wankel funciona"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_009",
+        "claim_010",
+        "claim_011",
+        "claim_012",
+        "claim_013",
+        "claim_014"
+      ],
+      "section_id": "sec_005",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "wankel": {
+        "variant": "vs_piston",
+        "mechanism": "wankel_rotary_epitrochoid",
+        "rotor": "reuleaux_triangle",
+        "housing": "two_lobe_epitrochoid",
+        "chambers": 3,
+        "strokes": 4,
+        "shaft_to_rotor_ratio": "3:1",
+        "shaft_turns": 1.5,
+        "animation_hooks": [
+          "data-anim=spin",
+          "data-anim=pulse",
+          "data-anim=flow"
+        ],
+        "summary": "Comparativo: pistão alternativo (referência) x rotor Wankel contínuo; menos peças, mais suave, 8.000+ rpm."
+      },
+      "beat_ids": [
+        "beat_006"
+      ],
+      "narration_start_seconds": 37.917,
+      "narration_end_seconds": 51.46,
+      "narration_sentences_timed": [
+        {
+          "text": "Sem bielas, tem menos peças móveis, gira mais suave, passa de 8.000 rpm e gera mais potência e torque que um convencional de mesma cilindrada.",
+          "start_seconds": 37.9166,
+          "end_seconds": 51.4601
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_006",
+      "title": "Desvantagens",
+      "narration_segment_id": "voice_006",
+      "narration_text": "Em troca, consome mais combustível e óleo, emite hidrocarbonetos não queimados e os selos do ápice desgastam rápido.",
+      "narration_sentences": [
+        "Em troca, consome mais combustível e óleo, emite hidrocarbonetos não queimados e os selos do ápice desgastam rápido."
+      ],
+      "duration_frames": 284,
+      "learning_objective": "Explicar: Desvantagens",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_006_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "wankel_diagram",
+        "asset_id": "asset_scene_006_svg",
+        "variant": "disadvantages"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_cutaway"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "wankel-disadvantages-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 284,
+        "fps": 30,
+        "components": {
+          "eccentric_shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "driver": "progress",
+            "start_degrees": 0,
+            "end_degrees": 540,
+            "center": "shaft_axis"
+          },
+          "eccentric_lobe": {
+            "type": "orbit_rotation",
+            "axis": "z",
+            "driver": "eccentric_shaft",
+            "eccentricity": "e",
+            "orbit_radius_px": 28
+          },
+          "rotor": {
+            "type": "planetary_rotation",
+            "axis": "z",
+            "center": "eccentric_lobe",
+            "orbit_turns": 1.5,
+            "local_turns": -1,
+            "world_turns": 0.5,
+            "ratio": "1:3",
+            "direction": "same_as_shaft",
+            "geometry": "reuleaux_triangle_in_epitrochoid"
+          },
+          "apex_seals": {
+            "type": "rotation_follow",
+            "follows": "rotor",
+            "highlight": "pulse"
+          },
+          "apex_seal_heat": {
+            "type": "pulse",
+            "period_cycles": 2.2,
+            "min_opacity": 0.3,
+            "per_apex": 3
+          },
+          "oil_droplets": {
+            "type": "pulse+flow",
+            "path": "oil_injection",
+            "period_cycles": 2.6
+          },
+          "oil_injection": {
+            "type": "flow",
+            "path": "intake_window",
+            "speed_px_s": 66
+          },
+          "hc_exhaust": {
+            "type": "flow",
+            "path": "exhaust_window",
+            "speed_px_s": 56
+          },
+          "gauges": {
+            "type": "pulse",
+            "period_cycles": 2.6,
+            "count": 3
+          }
+        },
+        "camera": {
+          "type": "static_cutaway",
+          "view": "epitrochoid_transverse_section"
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Desvantagens"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Alto consumo",
+            "Emissões de HC",
+            "Selos do ápice"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Motor Wankel · magica em video e assim que um motor wankel funciona"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_015",
+        "claim_016",
+        "claim_017",
+        "claim_018"
+      ],
+      "section_id": "sec_006",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "wankel": {
+        "variant": "disadvantages",
+        "mechanism": "wankel_rotary_epitrochoid",
+        "rotor": "reuleaux_triangle",
+        "housing": "two_lobe_epitrochoid",
+        "chambers": 3,
+        "strokes": 4,
+        "shaft_to_rotor_ratio": "3:1",
+        "shaft_turns": 1.5,
+        "animation_hooks": [
+          "data-anim=spin",
+          "data-anim=pulse",
+          "data-anim=flow"
+        ],
+        "summary": "Selos do ápice com atrito/calor, consumo de óleo e combustível, HC não queimados no escape."
+      },
+      "beat_ids": [
+        "beat_007"
+      ],
+      "narration_start_seconds": 52.483,
+      "narration_end_seconds": 60.92,
+      "narration_sentences_timed": [
+        {
+          "text": "Em troca, consome mais combustível e óleo, emite hidrocarbonetos não queimados e os selos do ápice desgastam rápido.",
+          "start_seconds": 52.4833,
+          "end_seconds": 60.9201
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_007",
+      "title": "Wankel hoje",
+      "narration_segment_id": "voice_007",
+      "narration_text": "Um rotor, três câmaras, quatro tempos. O RX-8 saiu de linha em 2012; hoje o Wankel volta como gerador auxiliar em híbridos.",
+      "narration_sentences": [
+        "Um rotor, três câmaras, quatro tempos.",
+        "O RX-8 saiu de linha em 2012; hoje o Wankel volta como gerador auxiliar em híbridos."
+      ],
+      "duration_frames": 378,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_007_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "wankel_diagram",
+        "asset_id": "asset_scene_007_svg",
+        "variant": "recap"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_cutaway"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "wankel-recap-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 378,
+        "fps": 30,
+        "components": {
+          "eccentric_shaft": {
+            "type": "rotation",
+            "axis": "z",
+            "driver": "progress",
+            "start_degrees": 0,
+            "end_degrees": 540,
+            "center": "shaft_axis"
+          },
+          "eccentric_lobe": {
+            "type": "orbit_rotation",
+            "axis": "z",
+            "driver": "eccentric_shaft",
+            "eccentricity": "e",
+            "orbit_radius_px": 28
+          },
+          "rotor": {
+            "type": "planetary_rotation",
+            "axis": "z",
+            "center": "eccentric_lobe",
+            "orbit_turns": 1.5,
+            "local_turns": -1,
+            "world_turns": 0.5,
+            "ratio": "1:3",
+            "direction": "same_as_shaft",
+            "geometry": "reuleaux_triangle_in_epitrochoid"
+          },
+          "apex_seals": {
+            "type": "rotation_follow",
+            "follows": "rotor",
+            "highlight": "pulse"
+          },
+          "wheels_reference": {
+            "type": "rotation",
+            "axis": "z",
+            "turns": 3,
+            "driver": "progress"
+          },
+          "energy_flow": {
+            "type": "flow",
+            "path": "wankel_battery_motor_wheels",
+            "speed_px_s": 70
+          },
+          "timeline_flow": {
+            "type": "flow",
+            "path": "timeline_2012_hoje",
+            "speed_px_s": 48
+          }
+        },
+        "camera": {
+          "type": "static_cutaway",
+          "view": "epitrochoid_transverse_section"
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Wankel hoje"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "RX-8 até 2012",
+            "Gerador auxiliar em híbridos"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [
+        "claim_019",
+        "claim_020"
+      ],
+      "section_id": "sec_007",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "wankel": {
+        "variant": "recap",
+        "mechanism": "wankel_rotary_epitrochoid",
+        "rotor": "reuleaux_triangle",
+        "housing": "two_lobe_epitrochoid",
+        "chambers": 3,
+        "strokes": 4,
+        "shaft_to_rotor_ratio": "3:1",
+        "shaft_turns": 1.5,
+        "animation_hooks": [
+          "data-anim=spin",
+          "data-anim=pulse",
+          "data-anim=flow"
+        ],
+        "summary": "Síntese 1 rotor / 3 câmaras / 4 tempos, RX-8 até 2012 e retorno como gerador auxiliar em híbridos."
+      },
+      "beat_ids": [
+        "beat_008",
+        "beat_009"
+      ],
+      "narration_start_seconds": 61.95,
+      "narration_end_seconds": 73.525,
+      "narration_sentences_timed": [
+        {
+          "text": "Um rotor, três câmaras, quatro tempos.",
+          "start_seconds": 61.95,
+          "end_seconds": 65.5591
+        },
+        {
+          "text": "O RX-8 saiu de linha em 2012; hoje o Wankel volta como gerador auxiliar em híbridos.",
+          "start_seconds": 65.7191,
+          "end_seconds": 73.5251
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "title": "Motor Wankel",
+      "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+      "author_or_org": "pt.wikipedia.org",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "reference",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_002",
+      "title": "magica em video e assim que um motor wankel funciona",
+      "url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+      "author_or_org": "quatrorodas.abril.com.br",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "reference",
+        "source_url": "https://quatrorodas.abril.com.br/noticias/magica-em-video-e-assim-que-um-motor-wankel-funciona/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_003",
+      "title": "Motor de combustão interna",
+      "url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+      "author_or_org": "Wikipédia",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_de_combust%C3%A3o_interna",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_004",
+      "title": "Felix Wankel",
+      "url": "https://pt.wikipedia.org/wiki/Felix_Wankel",
+      "author_or_org": "Wikipédia",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Felix_Wankel",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_005",
+      "title": "Mazda",
+      "url": "https://pt.wikipedia.org/wiki/Mazda",
+      "author_or_org": "Wikipédia",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Mazda",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_006",
+      "title": "Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu",
+      "url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/",
+      "author_or_org": "Redação (Canaltech)",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "reference",
+        "commercial_use_allowed": false,
+        "attribution_required": true,
+        "source_url": "https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/"
+      }
+    },
+    {
+      "source_id": "src_007",
+      "title": "Wankel engine (English Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wankel_engine",
+      "author_or_org": "Wikipédia (en)",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "commercial_use_allowed": true,
+        "attribution_required": true,
+        "source_url": "https://en.wikipedia.org/wiki/Wankel_engine"
+      }
+    },
+    {
+      "source_id": "src_008",
+      "title": "Motor Wankel (pt) — seção de funcionamento e ciclo",
+      "url": "https://pt.wikipedia.org/wiki/Motor_Wankel",
+      "author_or_org": "Wikipédia (pt)",
+      "accessed_at": "2026-12-28",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "commercial_use_allowed": true,
+        "attribution_required": true,
+        "source_url": "https://pt.wikipedia.org/wiki/Motor_Wankel"
+      }
+    }
+  ],
+  "mechanism": true,
+  "visual_kind": "wankel",
+  "captions": [
+    {
+      "index": 0,
+      "scene_id": "scene_001",
+      "text": "E se um motor não tivesse pistões?",
+      "start_seconds": 0.45,
+      "end_seconds": 3.3299,
+      "words": [
+        {
+          "text": "E",
+          "start_seconds": 0.45,
+          "end_seconds": 0.6968
+        },
+        {
+          "text": "se",
+          "start_seconds": 0.6968,
+          "end_seconds": 0.9437
+        },
+        {
+          "text": "um",
+          "start_seconds": 0.9437,
+          "end_seconds": 1.1905
+        },
+        {
+          "text": "motor",
+          "start_seconds": 1.1905,
+          "end_seconds": 1.6842
+        },
+        {
+          "text": "não",
+          "start_seconds": 1.6842,
+          "end_seconds": 2.0134
+        },
+        {
+          "text": "tivesse",
+          "start_seconds": 2.0134,
+          "end_seconds": 2.6716
+        },
+        {
+          "text": "pistões?",
+          "start_seconds": 2.6716,
+          "end_seconds": 3.3299
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "scene_id": "scene_001",
+      "text": "O Wankel usa um rotor triangular.",
+      "start_seconds": 3.4899,
+      "end_seconds": 6.1239,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 3.4899,
+          "end_seconds": 3.7223
+        },
+        {
+          "text": "Wankel",
+          "start_seconds": 3.7223,
+          "end_seconds": 4.2646
+        },
+        {
+          "text": "usa",
+          "start_seconds": 4.2646,
+          "end_seconds": 4.5745
+        },
+        {
+          "text": "um",
+          "start_seconds": 4.5745,
+          "end_seconds": 4.8069
+        },
+        {
+          "text": "rotor",
+          "start_seconds": 4.8069,
+          "end_seconds": 5.2717
+        },
+        {
+          "text": "triangular.",
+          "start_seconds": 5.2717,
+          "end_seconds": 6.1239
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_002",
+      "text": "O rotor é quase um triângulo de Reuleaux, de lados convexos, girando numa carcaça epitrocoidal em forma de oito.",
+      "start_seconds": 7.15,
+      "end_seconds": 16.2439,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 7.15,
+          "end_seconds": 7.3936
+        },
+        {
+          "text": "rotor",
+          "start_seconds": 7.3936,
+          "end_seconds": 7.8808
+        },
+        {
+          "text": "é",
+          "start_seconds": 7.8808,
+          "end_seconds": 8.1243
+        },
+        {
+          "text": "quase",
+          "start_seconds": 8.1243,
+          "end_seconds": 8.6115
+        },
+        {
+          "text": "um",
+          "start_seconds": 8.6115,
+          "end_seconds": 8.8551
+        },
+        {
+          "text": "triângulo",
+          "start_seconds": 8.8551,
+          "end_seconds": 9.6671
+        },
+        {
+          "text": "de",
+          "start_seconds": 9.6671,
+          "end_seconds": 9.9106
+        },
+        {
+          "text": "Reuleaux,",
+          "start_seconds": 9.9106,
+          "end_seconds": 10.6414
+        },
+        {
+          "text": "de",
+          "start_seconds": 10.6414,
+          "end_seconds": 10.885
+        },
+        {
+          "text": "lados",
+          "start_seconds": 10.885,
+          "end_seconds": 11.3722
+        },
+        {
+          "text": "convexos,",
+          "start_seconds": 11.3722,
+          "end_seconds": 12.1029
+        },
+        {
+          "text": "girando",
+          "start_seconds": 12.1029,
+          "end_seconds": 12.7525
+        },
+        {
+          "text": "numa",
+          "start_seconds": 12.7525,
+          "end_seconds": 13.1585
+        },
+        {
+          "text": "carcaça",
+          "start_seconds": 13.1585,
+          "end_seconds": 13.808
+        },
+        {
+          "text": "epitrocoidal",
+          "start_seconds": 13.808,
+          "end_seconds": 14.8636
+        },
+        {
+          "text": "em",
+          "start_seconds": 14.8636,
+          "end_seconds": 15.1072
+        },
+        {
+          "text": "forma",
+          "start_seconds": 15.1072,
+          "end_seconds": 15.5943
+        },
+        {
+          "text": "de",
+          "start_seconds": 15.5943,
+          "end_seconds": 15.8379
+        },
+        {
+          "text": "oito.",
+          "start_seconds": 15.8379,
+          "end_seconds": 16.2439
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_003",
+      "text": "O eixo excêntrico equivale ao virabrequim: num bambolê, o rotor gira em volta dele, uma volta do rotor para três do eixo.",
+      "start_seconds": 17.25,
+      "end_seconds": 25.6797,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 17.25,
+          "end_seconds": 17.4607
+        },
+        {
+          "text": "eixo",
+          "start_seconds": 17.4607,
+          "end_seconds": 17.812
+        },
+        {
+          "text": "excêntrico",
+          "start_seconds": 17.812,
+          "end_seconds": 18.5847
+        },
+        {
+          "text": "equivale",
+          "start_seconds": 18.5847,
+          "end_seconds": 19.2169
+        },
+        {
+          "text": "ao",
+          "start_seconds": 19.2169,
+          "end_seconds": 19.4277
+        },
+        {
+          "text": "virabrequim:",
+          "start_seconds": 19.4277,
+          "end_seconds": 20.2706
+        },
+        {
+          "text": "num",
+          "start_seconds": 20.2706,
+          "end_seconds": 20.5516
+        },
+        {
+          "text": "bambolê,",
+          "start_seconds": 20.5516,
+          "end_seconds": 21.1136
+        },
+        {
+          "text": "o",
+          "start_seconds": 21.1136,
+          "end_seconds": 21.3244
+        },
+        {
+          "text": "rotor",
+          "start_seconds": 21.3244,
+          "end_seconds": 21.7458
+        },
+        {
+          "text": "gira",
+          "start_seconds": 21.7458,
+          "end_seconds": 22.0971
+        },
+        {
+          "text": "em",
+          "start_seconds": 22.0971,
+          "end_seconds": 22.3078
+        },
+        {
+          "text": "volta",
+          "start_seconds": 22.3078,
+          "end_seconds": 22.7293
+        },
+        {
+          "text": "dele,",
+          "start_seconds": 22.7293,
+          "end_seconds": 23.0805
+        },
+        {
+          "text": "uma",
+          "start_seconds": 23.0805,
+          "end_seconds": 23.3615
+        },
+        {
+          "text": "volta",
+          "start_seconds": 23.3615,
+          "end_seconds": 23.783
+        },
+        {
+          "text": "do",
+          "start_seconds": 23.783,
+          "end_seconds": 23.9938
+        },
+        {
+          "text": "rotor",
+          "start_seconds": 23.9938,
+          "end_seconds": 24.4152
+        },
+        {
+          "text": "para",
+          "start_seconds": 24.4152,
+          "end_seconds": 24.7665
+        },
+        {
+          "text": "três",
+          "start_seconds": 24.7665,
+          "end_seconds": 25.1177
+        },
+        {
+          "text": "do",
+          "start_seconds": 25.1177,
+          "end_seconds": 25.3285
+        },
+        {
+          "text": "eixo.",
+          "start_seconds": 25.3285,
+          "end_seconds": 25.6797
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_004",
+      "text": "Nas três câmaras, admissão, compressão, combustão e exaustão acontecem ao mesmo tempo, em fases diferentes, sem válvulas de admissão.",
+      "start_seconds": 26.6833,
+      "end_seconds": 36.9129,
+      "words": [
+        {
+          "text": "Nas",
+          "start_seconds": 26.6833,
+          "end_seconds": 27.0005
+        },
+        {
+          "text": "três",
+          "start_seconds": 27.0005,
+          "end_seconds": 27.397
+        },
+        {
+          "text": "câmaras,",
+          "start_seconds": 27.397,
+          "end_seconds": 28.0314
+        },
+        {
+          "text": "admissão,",
+          "start_seconds": 28.0314,
+          "end_seconds": 28.7451
+        },
+        {
+          "text": "compressão,",
+          "start_seconds": 28.7451,
+          "end_seconds": 29.6174
+        },
+        {
+          "text": "combustão",
+          "start_seconds": 29.6174,
+          "end_seconds": 30.4104
+        },
+        {
+          "text": "e",
+          "start_seconds": 30.4104,
+          "end_seconds": 30.6483
+        },
+        {
+          "text": "exaustão",
+          "start_seconds": 30.6483,
+          "end_seconds": 31.362
+        },
+        {
+          "text": "acontecem",
+          "start_seconds": 31.362,
+          "end_seconds": 32.1549
+        },
+        {
+          "text": "ao",
+          "start_seconds": 32.1549,
+          "end_seconds": 32.3928
+        },
+        {
+          "text": "mesmo",
+          "start_seconds": 32.3928,
+          "end_seconds": 32.8686
+        },
+        {
+          "text": "tempo,",
+          "start_seconds": 32.8686,
+          "end_seconds": 33.3444
+        },
+        {
+          "text": "em",
+          "start_seconds": 33.3444,
+          "end_seconds": 33.5823
+        },
+        {
+          "text": "fases",
+          "start_seconds": 33.5823,
+          "end_seconds": 34.0581
+        },
+        {
+          "text": "diferentes,",
+          "start_seconds": 34.0581,
+          "end_seconds": 34.9304
+        },
+        {
+          "text": "sem",
+          "start_seconds": 34.9304,
+          "end_seconds": 35.2476
+        },
+        {
+          "text": "válvulas",
+          "start_seconds": 35.2476,
+          "end_seconds": 35.9613
+        },
+        {
+          "text": "de",
+          "start_seconds": 35.9613,
+          "end_seconds": 36.1992
+        },
+        {
+          "text": "admissão.",
+          "start_seconds": 36.1992,
+          "end_seconds": 36.9129
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_005",
+      "text": "Sem bielas, tem menos peças móveis, gira mais suave, passa de 8.000 rpm e gera mais potência e torque que um convencional de mesma cilindrada.",
+      "start_seconds": 37.9166,
+      "end_seconds": 51.4601,
+      "words": [
+        {
+          "text": "Sem",
+          "start_seconds": 37.9166,
+          "end_seconds": 38.3036
+        },
+        {
+          "text": "bielas,",
+          "start_seconds": 38.3036,
+          "end_seconds": 38.9807
+        },
+        {
+          "text": "tem",
+          "start_seconds": 38.9807,
+          "end_seconds": 39.3677
+        },
+        {
+          "text": "menos",
+          "start_seconds": 39.3677,
+          "end_seconds": 39.9481
+        },
+        {
+          "text": "peças",
+          "start_seconds": 39.9481,
+          "end_seconds": 40.5286
+        },
+        {
+          "text": "móveis,",
+          "start_seconds": 40.5286,
+          "end_seconds": 41.2057
+        },
+        {
+          "text": "gira",
+          "start_seconds": 41.2057,
+          "end_seconds": 41.6894
+        },
+        {
+          "text": "mais",
+          "start_seconds": 41.6894,
+          "end_seconds": 42.1731
+        },
+        {
+          "text": "suave,",
+          "start_seconds": 42.1731,
+          "end_seconds": 42.7536
+        },
+        {
+          "text": "passa",
+          "start_seconds": 42.7536,
+          "end_seconds": 43.334
+        },
+        {
+          "text": "de",
+          "start_seconds": 43.334,
+          "end_seconds": 43.6242
+        },
+        {
+          "text": "8.000",
+          "start_seconds": 43.6242,
+          "end_seconds": 44.1079
+        },
+        {
+          "text": "rpm",
+          "start_seconds": 44.1079,
+          "end_seconds": 44.4949
+        },
+        {
+          "text": "e",
+          "start_seconds": 44.4949,
+          "end_seconds": 44.7851
+        },
+        {
+          "text": "gera",
+          "start_seconds": 44.7851,
+          "end_seconds": 45.2688
+        },
+        {
+          "text": "mais",
+          "start_seconds": 45.2688,
+          "end_seconds": 45.7525
+        },
+        {
+          "text": "potência",
+          "start_seconds": 45.7525,
+          "end_seconds": 46.6231
+        },
+        {
+          "text": "e",
+          "start_seconds": 46.6231,
+          "end_seconds": 46.9134
+        },
+        {
+          "text": "torque",
+          "start_seconds": 46.9134,
+          "end_seconds": 47.5905
+        },
+        {
+          "text": "que",
+          "start_seconds": 47.5905,
+          "end_seconds": 47.9775
+        },
+        {
+          "text": "um",
+          "start_seconds": 47.9775,
+          "end_seconds": 48.2677
+        },
+        {
+          "text": "convencional",
+          "start_seconds": 48.2677,
+          "end_seconds": 49.5253
+        },
+        {
+          "text": "de",
+          "start_seconds": 49.5253,
+          "end_seconds": 49.8155
+        },
+        {
+          "text": "mesma",
+          "start_seconds": 49.8155,
+          "end_seconds": 50.396
+        },
+        {
+          "text": "cilindrada.",
+          "start_seconds": 50.396,
+          "end_seconds": 51.4601
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "scene_id": "scene_006",
+      "text": "Em troca, consome mais combustível e óleo, emite hidrocarbonetos não queimados e os selos do ápice desgastam rápido.",
+      "start_seconds": 52.4833,
+      "end_seconds": 60.9201,
+      "words": [
+        {
+          "text": "Em",
+          "start_seconds": 52.4833,
+          "end_seconds": 52.7015
+        },
+        {
+          "text": "troca,",
+          "start_seconds": 52.7015,
+          "end_seconds": 53.1379
+        },
+        {
+          "text": "consome",
+          "start_seconds": 53.1379,
+          "end_seconds": 53.7197
+        },
+        {
+          "text": "mais",
+          "start_seconds": 53.7197,
+          "end_seconds": 54.0834
+        },
+        {
+          "text": "combustível",
+          "start_seconds": 54.0834,
+          "end_seconds": 54.9562
+        },
+        {
+          "text": "e",
+          "start_seconds": 54.9562,
+          "end_seconds": 55.1743
+        },
+        {
+          "text": "óleo,",
+          "start_seconds": 55.1743,
+          "end_seconds": 55.538
+        },
+        {
+          "text": "emite",
+          "start_seconds": 55.538,
+          "end_seconds": 55.9744
+        },
+        {
+          "text": "hidrocarbonetos",
+          "start_seconds": 55.9744,
+          "end_seconds": 57.1381
+        },
+        {
+          "text": "não",
+          "start_seconds": 57.1381,
+          "end_seconds": 57.429
+        },
+        {
+          "text": "queimados",
+          "start_seconds": 57.429,
+          "end_seconds": 58.1563
+        },
+        {
+          "text": "e",
+          "start_seconds": 58.1563,
+          "end_seconds": 58.3745
+        },
+        {
+          "text": "os",
+          "start_seconds": 58.3745,
+          "end_seconds": 58.5927
+        },
+        {
+          "text": "selos",
+          "start_seconds": 58.5927,
+          "end_seconds": 59.0291
+        },
+        {
+          "text": "do",
+          "start_seconds": 59.0291,
+          "end_seconds": 59.2473
+        },
+        {
+          "text": "ápice",
+          "start_seconds": 59.2473,
+          "end_seconds": 59.6837
+        },
+        {
+          "text": "desgastam",
+          "start_seconds": 59.6837,
+          "end_seconds": 60.411
+        },
+        {
+          "text": "rápido.",
+          "start_seconds": 60.411,
+          "end_seconds": 60.9201
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "scene_id": "scene_007",
+      "text": "Um rotor, três câmaras, quatro tempos.",
+      "start_seconds": 61.95,
+      "end_seconds": 65.5591,
+      "words": [
+        {
+          "text": "Um",
+          "start_seconds": 61.95,
+          "end_seconds": 62.2508
+        },
+        {
+          "text": "rotor,",
+          "start_seconds": 62.2508,
+          "end_seconds": 62.8523
+        },
+        {
+          "text": "três",
+          "start_seconds": 62.8523,
+          "end_seconds": 63.3535
+        },
+        {
+          "text": "câmaras,",
+          "start_seconds": 63.3535,
+          "end_seconds": 64.1556
+        },
+        {
+          "text": "quatro",
+          "start_seconds": 64.1556,
+          "end_seconds": 64.8573
+        },
+        {
+          "text": "tempos.",
+          "start_seconds": 64.8573,
+          "end_seconds": 65.5591
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "scene_id": "scene_007",
+      "text": "O RX-8 saiu de linha em 2012; hoje o Wankel volta como gerador auxiliar em híbridos.",
+      "start_seconds": 65.7191,
+      "end_seconds": 73.5251,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 65.7191,
+          "end_seconds": 65.9979
+        },
+        {
+          "text": "RX-8",
+          "start_seconds": 65.9979,
+          "end_seconds": 66.3696
+        },
+        {
+          "text": "saiu",
+          "start_seconds": 66.3696,
+          "end_seconds": 66.8342
+        },
+        {
+          "text": "de",
+          "start_seconds": 66.8342,
+          "end_seconds": 67.113
+        },
+        {
+          "text": "linha",
+          "start_seconds": 67.113,
+          "end_seconds": 67.6706
+        },
+        {
+          "text": "em",
+          "start_seconds": 67.6706,
+          "end_seconds": 67.9494
+        },
+        {
+          "text": "2012;",
+          "start_seconds": 67.9494,
+          "end_seconds": 68.414
+        },
+        {
+          "text": "hoje",
+          "start_seconds": 68.414,
+          "end_seconds": 68.8787
+        },
+        {
+          "text": "o",
+          "start_seconds": 68.8787,
+          "end_seconds": 69.1575
+        },
+        {
+          "text": "Wankel",
+          "start_seconds": 69.1575,
+          "end_seconds": 69.808
+        },
+        {
+          "text": "volta",
+          "start_seconds": 69.808,
+          "end_seconds": 70.3655
+        },
+        {
+          "text": "como",
+          "start_seconds": 70.3655,
+          "end_seconds": 70.8302
+        },
+        {
+          "text": "gerador",
+          "start_seconds": 70.8302,
+          "end_seconds": 71.5736
+        },
+        {
+          "text": "auxiliar",
+          "start_seconds": 71.5736,
+          "end_seconds": 72.41
+        },
+        {
+          "text": "em",
+          "start_seconds": 72.41,
+          "end_seconds": 72.6887
+        },
+        {
+          "text": "híbridos.",
+          "start_seconds": 72.6887,
+          "end_seconds": 73.5251
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "total_frames": 2223,
+    "total_seconds": 74.1,
+    "scene_timings": [
+      {
+        "scene_id": "scene_001",
+        "start_frame": 0,
+        "end_frame": 201,
+        "start_seconds": 0,
+        "end_seconds": 6.7,
+        "duration_frames": 201,
+        "duration_seconds": 6.7
+      },
+      {
+        "scene_id": "scene_002",
+        "start_frame": 201,
+        "end_frame": 504,
+        "start_seconds": 6.7,
+        "end_seconds": 16.8,
+        "duration_frames": 303,
+        "duration_seconds": 10.1
+      },
+      {
+        "scene_id": "scene_003",
+        "start_frame": 504,
+        "end_frame": 787,
+        "start_seconds": 16.8,
+        "end_seconds": 26.2333,
+        "duration_frames": 283,
+        "duration_seconds": 9.4333
+      },
+      {
+        "scene_id": "scene_004",
+        "start_frame": 787,
+        "end_frame": 1124,
+        "start_seconds": 26.2333,
+        "end_seconds": 37.4667,
+        "duration_frames": 337,
+        "duration_seconds": 11.2333
+      },
+      {
+        "scene_id": "scene_005",
+        "start_frame": 1124,
+        "end_frame": 1561,
+        "start_seconds": 37.4667,
+        "end_seconds": 52.0333,
+        "duration_frames": 437,
+        "duration_seconds": 14.5667
+      },
+      {
+        "scene_id": "scene_006",
+        "start_frame": 1561,
+        "end_frame": 1845,
+        "start_seconds": 52.0333,
+        "end_seconds": 61.5,
+        "duration_frames": 284,
+        "duration_seconds": 9.4667
+      },
+      {
+        "scene_id": "scene_007",
+        "start_frame": 1845,
+        "end_frame": 2223,
+        "start_seconds": 61.5,
+        "end_seconds": 74.1,
+        "duration_frames": 378,
+        "duration_seconds": 12.6
+      }
+    ]
+  },
+  "narration": {
+    "provider": "boson-higgs-tts",
+    "voice": "persona:masculina",
+    "engine": "higgs-tts-3.1",
+    "total_seconds": 66.662
+  }
+}

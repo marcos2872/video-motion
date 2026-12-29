@@ -1,0 +1,26 @@
+Você conhece o motor rotativo Wankel? Veja como funciona e porque sumiu
+https://canaltech.com.br/carros/voce-conhece-o-motor-rotativo-wankel-veja-como-funciona-e-porque-sumiu/
+Autor/Organização: Redação (Canaltech) · Publicado em: 2025-09-14 · Acessado em: 2026-12-28
+Licença: reference (comercial: não, atribuição: sim)
+
+O motor Wankel, nomeado em homenagem ao seu inventor Felix Wankel, substitui os pistões e cilindros tradicionais por um design radicalmente diferente. Seu funcionamento baseia-se em poucos componentes móveis, o que resulta em uma operação com menos vibração e mais compacta.
+
+Os componentes essenciais são:
+- Rotor: uma peça triangular com lados convexos (semelhante a um triângulo de Reuleaux) que gira dentro da carcaça.
+- Carcaça (ou Estator): com um formato interno epitrocoidal (semelhante a um "oito" ovalado), onde o rotor se move.
+- Eixo Excêntrico: equivalente ao virabrequim de um motor a pistão, ele transfere o movimento do rotor para o sistema de transmissão.
+
+O ciclo de quatro tempos (admissão, compressão, combustão e exaustão) ocorre de forma contínua e simultânea em três câmaras separadas, formadas entre as faces do rotor e a parede interna da carcaça. Para cada rotação completa do rotor, o eixo excêntrico gira três vezes, resultando em três explosões por volta do rotor.
+
+Vantagens de desempenho:
+1. Alta relação potência-peso: por ser compacto e ter poucas peças móveis, o motor Wankel era significativamente mais leve e menor que um motor a pistão de potência equivalente.
+2. Suavidade de operação: a entrega de potência era quase isenta de vibrações.
+3. Altas rotações (RPM): a capacidade de girar acima de 8.000 ou 9.000 RPM.
+
+Desvantagens:
+- Alto consumo de combustível: a forma longa e móvel da câmara de combustão resultava em uma queima menos eficiente, levando a um consumo consideravelmente maior.
+- Elevadas emissões de poluentes: a queima incompleta gerava altos níveis de hidrocarbonetos (HC) não queimados no escapamento.
+- Consumo de óleo: o projeto exigia a injeção de uma pequena quantidade de óleo na câmara para lubrificar os selos do rotor.
+- Durabilidade e manutenção: os selos do ápice do rotor (apex seals) eram um ponto crítico de desgaste, sujeitos a altas temperaturas e atrito.
+
+A dificuldade em conciliar o motor com metas de emissões e consumo levou a Mazda a descontinuar o RX-8 em 2012, o último carro de produção em massa a usar um motor Wankel como propulsor principal.

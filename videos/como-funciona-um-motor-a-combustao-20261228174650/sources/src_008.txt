@@ -1,0 +1,5 @@
+Motor a diesel
+https://pt.wikipedia.org/wiki/Motor_a_diesel
+
+O motor diesel (e não motor a diesel) é um dispositivo mecânico de combustão interna, no qual a ignição do combustível é gerada pela elevação da temperatura do ar no cilindro, devido à compressão mecânica; por isso é chamado de motor de ignição por compressão. Isso contrasta com os motores que usam vela de ignição da mistura ar-combustível, como os motores a gasolina, etanol ou gás.
+Foi batizado em homenagem a Rudolf Diesel.

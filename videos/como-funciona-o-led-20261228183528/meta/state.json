@@ -1,0 +1,744 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-funciona-o-led-20261228183528",
+  "current_state": "COMPLETED",
+  "tasks": {
+    "research_project": {
+      "task_id": "como-funciona-o-led-20261228183528:research_project",
+      "task_name": "research_project",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:research_project:1ab0cc4630d3e10c",
+      "input_hash": "1ab0cc4630d3e10c228eb564b1fc15fe3e29b79c5529295db0b5f86c5de11fce",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T19:00:51.758Z",
+      "finished_at": "2026-12-28T19:00:57.147Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/research.json",
+          "sha256": "5c52f871ccd8fd0e78625c5d9b81fa3d52a2294b791039ed0fd151f249ab0df0",
+          "size": 12097
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/sources/src_001.txt",
+          "sha256": "446a87540550cd9a7792737d76352b7614a2d6ea9a3f6c06c5ce255bb19c2855",
+          "size": 2007
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/sources/src_002.txt",
+          "sha256": "cff0d4f0faef1394470cabc044c655151cda75dc9718a52495d949ca711227ba",
+          "size": 1155
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/sources/src_003.txt",
+          "sha256": "40a10dfc698deb08cd4c0c91bf41499de479e9e788ea9d453d693c075ef8fc73",
+          "size": 1262
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/sources/src_004.txt",
+          "sha256": "d24ac07ce0d79edb5bce076c6759dffa2c2d4723e5b4f00985438afb8581928b",
+          "size": 868
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/sources/model_candidates.json",
+          "sha256": "d3bd166c50d26b61585399e6d2fe6e24be6b399ce9c6897b9e7f0a4bc0654d7e",
+          "size": 3209
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T18:35:41.491Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T18:35:49.415Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T19:00:51.758Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:00:57.147Z"
+        }
+      ],
+      "duration_ms": 5387,
+      "cost": 0
+    },
+    "draft_script": {
+      "task_id": "como-funciona-o-led-20261228183528:draft_script",
+      "task_name": "draft_script",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:draft_script:3d378ef93461d9e6",
+      "input_hash": "3d378ef93461d9e677ff583388170ec9ee1a487f6428c8e5ea7b8f2a353f6501",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T19:10:37.016Z",
+      "finished_at": "2026-12-28T19:10:37.024Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/script.json",
+          "sha256": "bfd7400e2e93ce2b21cf7c65a648d32934a7d47e26e9495ecb8ec1bb60d8e9b6",
+          "size": 11756
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:07:23.832Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:07:23.842Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T19:10:37.016Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:10:37.024Z"
+        }
+      ],
+      "duration_ms": 6,
+      "cost": 0
+    },
+    "fact_check_script": {
+      "task_id": "como-funciona-o-led-20261228183528:fact_check_script",
+      "task_name": "fact_check_script",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:fact_check_script:00a2853a0f73ade1",
+      "input_hash": "00a2853a0f73ade1eb114afe88a584c07e1847029f60613ac435007a16fb7731",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T19:12:39.648Z",
+      "finished_at": "2026-12-28T19:12:39.654Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/fact-check.json",
+          "sha256": "68e6c65995fcced27883c3adbe623d3f63ca01ec289ec3456a1d60bc4136f883",
+          "size": 8313
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:10:37.034Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:10:37.037Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T19:12:39.648Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:12:39.654Z"
+        }
+      ],
+      "duration_ms": 5,
+      "cost": 0
+    },
+    "create_storyboard": {
+      "task_id": "como-funciona-o-led-20261228183528:create_storyboard",
+      "task_name": "create_storyboard",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:create_storyboard:42f4b73c3923845b",
+      "input_hash": "42f4b73c3923845b2038161058213c8806356ed3e170e2476077045cd29daff5",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:13:18.985Z",
+      "finished_at": "2026-12-28T19:13:18.989Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/storyboard.json",
+          "sha256": "190f91bcace390c74cdc3ac6c003d8ded03e7f2afc813cff7ddab81c0943da82",
+          "size": 13565
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:13:18.985Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:13:18.989Z"
+        }
+      ],
+      "duration_ms": 3,
+      "cost": 0
+    },
+    "plan_scene_assets": {
+      "task_id": "como-funciona-o-led-20261228183528:plan_scene_assets",
+      "task_name": "plan_scene_assets",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:plan_scene_assets:3ffefe9b53dd1735",
+      "input_hash": "3ffefe9b53dd1735d41e2c2017c314340535152af886c4c8d79fb34b36421307",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:13:18.998Z",
+      "finished_at": "2026-12-28T19:13:19.000Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/asset-plan.json",
+          "sha256": "e1a71c131b0acbd4e71b5518d7cff97f3c1b9287ff811b1496c375f14bdb500d",
+          "size": 4441
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:13:18.998Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:13:19.000Z"
+        }
+      ],
+      "duration_ms": 1,
+      "cost": 0
+    },
+    "produce_scene_assets": {
+      "task_id": "como-funciona-o-led-20261228183528:produce_scene_assets",
+      "task_name": "produce_scene_assets",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:produce_scene_assets:8ed26e668d3823ff",
+      "input_hash": "8ed26e668d3823ff20a90e18a53e93982fa43b92ca119dc6a6dbd4200fbdf7d6",
+      "status": "completed",
+      "attempts": 2,
+      "started_at": "2026-12-28T19:14:24.871Z",
+      "finished_at": "2026-12-28T19:14:24.876Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/assets/procedural/scene_002_3d.json",
+          "sha256": "4b337f88a22423e7cdd11d15c164e4cad5a539614cabf628504fac26d233080a",
+          "size": 562
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/asset_scene_002_p3d.json",
+          "sha256": "6ab38911bf2935dfdd4162c813635359446c67b21631c0f98e46f5f222a07e90",
+          "size": 1928
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/assets/procedural/scene_003_3d.json",
+          "sha256": "2dd3bb18c62a62145ae1cb7fa5d56ac9c672adad87b080a0851d1c7d935456ad",
+          "size": 555
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/asset_scene_003_p3d.json",
+          "sha256": "d3a199ef1cb8b1ee310c6a9df730e3ab330222334e977909fd6ed6126ce995af",
+          "size": 1921
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/assets/procedural/scene_004_3d.json",
+          "sha256": "149280b815fb5b3854f7002293c83fa18869cf355fdd402c5de5fa84cd789076",
+          "size": 531
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/asset_scene_004_p3d.json",
+          "sha256": "9a272f02a8112ed3a041ee1b805825c0691f7b3cda402cd3d36667f6f15a85e4",
+          "size": 1895
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:13:23.532Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:13:23.542Z"
+        },
+        {
+          "event": "started",
+          "attempt": 2,
+          "at": "2026-12-28T19:14:24.871Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:14:24.876Z"
+        }
+      ],
+      "duration_ms": 5,
+      "cost": 0
+    },
+    "tts_narration": {
+      "task_id": "como-funciona-o-led-20261228183528:tts_narration",
+      "task_name": "tts_narration",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:tts_narration:1fb5105e0e9a2f56",
+      "input_hash": "1fb5105e0e9a2f56c59ef9fc2acf193b31f46fd95bfebed13001e76ca9fd8b76",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:14:24.885Z",
+      "finished_at": "2026-12-28T19:14:43.393Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/timings.json",
+          "sha256": "561fd00fb4d726a9441fafa313da89f6b5f9a8824db264da52008bf976dd1a67",
+          "size": 4549
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/narration.json",
+          "sha256": "2f4b6af62be0104f22c170e13738a896bd0275942c716f6c525a9ef044d71808",
+          "size": 673
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_001_s01.wav",
+          "sha256": "dfc604322776cda9fb43941221daf2f4f29bc7fe2b8e7f277777a6ae71624ada",
+          "size": 192228
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_001_s02.wav",
+          "sha256": "6a5bfc928ca6336353d9c2450062dde7b7951c409e5b401a191d34fc1f09f771",
+          "size": 112250
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_002_s01.wav",
+          "sha256": "29645f4e1831601c99a47f29d16c37d9c55c58b5a895067cd3df366a26bd63b3",
+          "size": 380004
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_002_s02.wav",
+          "sha256": "7bc64da719d92e6175de4daaf2574e64d3b3245675c0a28c47effdd05a92081d",
+          "size": 456626
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_003_s01.wav",
+          "sha256": "e3438ad09ae9b6f5253e54c83749b74a16e067e021fce65928616e90b1bd314f",
+          "size": 247412
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_003_s02.wav",
+          "sha256": "3b5cfbaca73b2f4baf6d10f14eebac9c4d791a7b168f39e36b967b8e00777e1b",
+          "size": 313734
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_003_s03.wav",
+          "sha256": "0b06ef478fe842f300be628b30f5a0e50414beb7a1b6d0daf64211185ead4639",
+          "size": 476090
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_004_s01.wav",
+          "sha256": "5e0e849ffb1204a8f93556e9cfbb33324526ed4fe59e2c7afa6d9aa10a8c7a92",
+          "size": 184680
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_004_s02.wav",
+          "sha256": "5455336c8269d427733a9a9830d2dc75a16d67ac89d5624f90751c1c921be036",
+          "size": 382998
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/sentences/sec_005_s01.wav",
+          "sha256": "6ad36a05d814eba17c736a6624f1bdec49d6f2494d6855ee690639e200c3cd91",
+          "size": 324022
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:14:24.885Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:14:43.393Z"
+        }
+      ],
+      "duration_ms": 18495,
+      "cost": 0
+    },
+    "align_timeline": {
+      "task_id": "como-funciona-o-led-20261228183528:align_timeline",
+      "task_name": "align_timeline",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:align_timeline:47eb06026eade343",
+      "input_hash": "47eb06026eade343fbb4dd9a8cf9a1c53942d8fa84000b4440df2ff01118aa5a",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:14:43.406Z",
+      "finished_at": "2026-12-28T19:14:43.410Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/project.json",
+          "sha256": "1eb0a3413b95ed9625fee7329a2520a3b9d77537cd06bd19d59fbde8b1438a43",
+          "size": 18993
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/timeline.json",
+          "sha256": "709106b6aa974d3c67a8f030c9f1f789f1079777c12f65184664d1a0bd0de194",
+          "size": 6586
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/captions.srt",
+          "sha256": "ab7ab4f0b990ead34cec13fd3464127e1c47e6d50dd678c32962c956d9e327f2",
+          "size": 1136
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/captions.vtt",
+          "sha256": "76ed539a77b7e10f4afc0773565cdc92ad94b336c84f94484f6227c0de16366b",
+          "size": 1144
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/captions.json",
+          "sha256": "95a4dd86abcd61a33ac35e16b1aa7b725a786a3cb9983b04cacfc61c12ea4252",
+          "size": 2291
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:14:43.406Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:14:43.410Z"
+        }
+      ],
+      "duration_ms": 4,
+      "cost": 0
+    },
+    "assemble_audio": {
+      "task_id": "como-funciona-o-led-20261228183528:assemble_audio",
+      "task_name": "assemble_audio",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:assemble_audio:9fce2a55b0ca3158",
+      "input_hash": "9fce2a55b0ca315802fd5c402a520e5415473ce05fbe89e0f6469ec26f7ae54f",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:14:43.420Z",
+      "finished_at": "2026-12-28T19:14:51.780Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/narration.wav",
+          "sha256": "585cb0737d6c8261922f8f4e357d87dc612668d537ba09b83d337019df2b670b",
+          "size": 13401678
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/music.wav",
+          "sha256": "66cad69d2164ff447dd556d9ee8e5e83e23a5135643830b132d6c083fbde0ff7",
+          "size": 13401678
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/audio/mix.wav",
+          "sha256": "52f8c42fe295a702e530a9e50fcdbe19d7bf5ee55a47258863e395d032ae1c85",
+          "size": 13401678
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/audio_mix.json",
+          "sha256": "b8f9b65f0b15c846ba2d441862da3606cf0e4550db47bac44230e43e98d75840",
+          "size": 875
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:14:43.420Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:14:51.780Z"
+        }
+      ],
+      "duration_ms": 8196,
+      "cost": 0
+    },
+    "prepare_remotion_assets": {
+      "task_id": "como-funciona-o-led-20261228183528:prepare_remotion_assets",
+      "task_name": "prepare_remotion_assets",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:prepare_remotion_assets:01db526f448a2592",
+      "input_hash": "01db526f448a2592dcf895cc8bdc88f5945029b0c21a7aa81add443ee871d13e",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:15:42.820Z",
+      "finished_at": "2026-12-28T19:15:43.173Z",
+      "outputs": [
+        {
+          "path": "apps/remotion/public/assets/como-funciona-o-led-20261228183528/audio/mix.wav",
+          "sha256": "52f8c42fe295a702e530a9e50fcdbe19d7bf5ee55a47258863e395d032ae1c85",
+          "size": 13401678
+        },
+        {
+          "path": "apps/remotion/src/generated/active-project.json",
+          "sha256": "66f1ef5d20c14e572019c843b899ad0bd12cfa9a00dc5757e388b7e96eb917eb",
+          "size": 15624
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:15:42.820Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:15:43.173Z"
+        }
+      ],
+      "duration_ms": 2,
+      "cost": 0
+    },
+    "render_scene_previews": {
+      "task_id": "como-funciona-o-led-20261228183528:render_scene_previews",
+      "task_name": "render_scene_previews",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:render_scene_previews:d3801f6f70231e9f",
+      "input_hash": "d3801f6f70231e9fc9b0508c1956932a6d20949875e1bb2c564c3c0b3d58ff93",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:15:43.228Z",
+      "finished_at": "2026-12-28T19:16:24.191Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/frames/scene_001.png",
+          "sha256": "11c9ef3f70af4da0b662af1472608ef0e5b15f96a68c68d365f5152e552dcaf9",
+          "size": 1123716
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/frames/scene_002.png",
+          "sha256": "ecd24e20749d2dd8e236584a28dda5acf8c1527f7c58f06fd1ae43b965f2cdbd",
+          "size": 934010
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/frames/scene_003.png",
+          "sha256": "f046f973b5bb48d7d4d3f124f6c24299b7c3f7688e2d8301e9a8b09f9326b62e",
+          "size": 1043455
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/frames/scene_004.png",
+          "sha256": "af9c38dfd06fcfc9dcef79359152f4d7faa9e8a3c3d7931b1cdb8da8fb229ea8",
+          "size": 1032790
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/frames/scene_005.png",
+          "sha256": "afed9574785168c02db51d4a90922310231dfe08a15b1812b353b45b884f1a7d",
+          "size": 943779
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:15:43.228Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:16:24.191Z"
+        }
+      ],
+      "duration_ms": 40943,
+      "cost": 0
+    },
+    "render_video": {
+      "task_id": "como-funciona-o-led-20261228183528:render_video",
+      "task_name": "render_video",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:render_video:ab43313904ef9480",
+      "input_hash": "ab43313904ef94804dfd916bb275bc43707960ee1329164b6850b8914ffed121",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:17:35.330Z",
+      "finished_at": "2026-12-28T19:21:35.981Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/renders/project_raw.mp4",
+          "sha256": "37d96ac045ef8346f091bb5fd7f58bc449291974df3f646d9328cde01bfd36a1",
+          "size": 12646711
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/video.mp4",
+          "sha256": "c87a90a8647d1b538cc8ed18726fdfed22f318632b02e651efcc050e693a8845",
+          "size": 12652315
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/render.json",
+          "sha256": "5094a69962ae26a343f5b825bca7483e0309fe39408d6c80caa4d75db3c1e014",
+          "size": 1812
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:17:35.330Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:21:35.981Z"
+        }
+      ],
+      "duration_ms": 240546,
+      "cost": 0
+    },
+    "run_quality_checks": {
+      "task_id": "como-funciona-o-led-20261228183528:run_quality_checks",
+      "task_name": "run_quality_checks",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:run_quality_checks:b7e3bf55f39aa9cc",
+      "input_hash": "b7e3bf55f39aa9ccc0856b970b808b70dc3ff598197f69d3524cefc1d298c975",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:21:49.373Z",
+      "finished_at": "2026-12-28T19:22:08.134Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/quality-report.json",
+          "sha256": "d190f53262de5b9d3e264da7a59b31e8454b28f028c824f5501e7672444eca6a",
+          "size": 30237
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:21:49.373Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:22:08.134Z"
+        }
+      ],
+      "duration_ms": 18760,
+      "cost": 0
+    },
+    "package_delivery": {
+      "task_id": "como-funciona-o-led-20261228183528:package_delivery",
+      "task_name": "package_delivery",
+      "project_id": "como-funciona-o-led-20261228183528",
+      "idempotency_key": "como-funciona-o-led-20261228183528:package_delivery:10f2db340b2f9fd8",
+      "input_hash": "10f2db340b2f9fd8c4087f0bbf8de58f6a06fc4fcb3c1c0ff11e070a7a11281b",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-28T19:22:14.055Z",
+      "finished_at": "2026-12-28T19:22:14.256Z",
+      "outputs": [
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/meta/manifest.json",
+          "sha256": "16772f69e9119c25bd6c9e7d818391c0590dbb81009843816de9a19bc499fe4e",
+          "size": 37008
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/README.md",
+          "sha256": "bc8da02d03317e4b7ae11407c0b967ddeed15278827cb5c95bee36c119cb966e",
+          "size": 1972
+        },
+        {
+          "path": "videos/como-funciona-o-led-20261228183528/quality.md",
+          "sha256": "744ab721ead09669bb074db5d4dadeb07c9e30600966826f371a2f2531bdc492",
+          "size": 3547
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-28T19:22:14.055Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-28T19:22:14.256Z"
+        }
+      ],
+      "duration_ms": 199,
+      "cost": 0
+    }
+  },
+  "history": [
+    {
+      "state": "RESEARCHING",
+      "from": "CREATED",
+      "at": "2026-12-28T18:35:41.489Z",
+      "reason": "start task research_project"
+    },
+    {
+      "state": "SCRIPTING",
+      "from": "RESEARCHING",
+      "at": "2026-12-28T19:07:23.831Z",
+      "reason": "start task draft_script"
+    },
+    {
+      "state": "FACT_CHECKING",
+      "from": "SCRIPTING",
+      "at": "2026-12-28T19:10:37.033Z",
+      "reason": "start task fact_check_script"
+    },
+    {
+      "state": "STORYBOARDING",
+      "from": "FACT_CHECKING",
+      "at": "2026-12-28T19:13:18.984Z",
+      "reason": "start task create_storyboard"
+    },
+    {
+      "state": "ASSET_PLANNING",
+      "from": "STORYBOARDING",
+      "at": "2026-12-28T19:13:18.998Z",
+      "reason": "start task plan_scene_assets"
+    },
+    {
+      "state": "ASSET_PRODUCTION",
+      "from": "ASSET_PLANNING",
+      "at": "2026-12-28T19:13:23.531Z",
+      "reason": "start task produce_scene_assets"
+    },
+    {
+      "state": "SCENE_RENDERING",
+      "from": "ASSET_PRODUCTION",
+      "at": "2026-12-28T19:14:43.405Z",
+      "reason": "start task align_timeline"
+    },
+    {
+      "state": "EDITING",
+      "from": "SCENE_RENDERING",
+      "at": "2026-12-28T19:17:35.329Z",
+      "reason": "start task render_video"
+    },
+    {
+      "state": "QUALITY_CHECK",
+      "from": "EDITING",
+      "at": "2026-12-28T19:21:49.373Z",
+      "reason": "start task run_quality_checks"
+    },
+    {
+      "state": "PACKAGING",
+      "from": "QUALITY_CHECK",
+      "at": "2026-12-28T19:22:14.054Z",
+      "reason": "start task package_delivery"
+    },
+    {
+      "state": "COMPLETED",
+      "from": "PACKAGING",
+      "at": "2026-12-28T19:22:14.265Z",
+      "reason": "project delivery packaged"
+    }
+  ]
+}

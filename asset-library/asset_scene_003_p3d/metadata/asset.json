@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_003_p3d",
+  "lineage": "asset_scene_003_p3d",
+  "version": "1",
+  "asset_type": "procedural_3d",
+  "subject": "Como funciona o LED",
+  "tags": [
+    "3d",
+    "procedural",
+    "threejs",
+    "scene_003"
+  ],
+  "units": "3d_scene",
+  "scale": "1:1",
+  "software": "three.js",
+  "software_version": "0.188.0",
+  "parameters": {
+    "topic": "Como funciona o LED",
+    "scene_id": "scene_003",
+    "title": "A cor vem do material",
+    "overlays": [
+      {
+        "type": "title",
+        "text": "Materiais e cores"
+      },
+      {
+        "type": "bullets",
+        "items": [
+          "Material semicondutor",
+          "Dopagem",
+          "Nitreto de gálio",
+          "LED azul ou RGB"
+        ]
+      },
+      {
+        "type": "source",
+        "text": "Diodo emissor de luz · Lâmpada LED"
+      }
+    ],
+    "motion_id": "procedural-orbit-v1",
+    "generator": "procedural-threejs-v1"
+  },
+  "parameters_hash": "106b875c1a9abe3335ae584b25447c772f1aeef5d55cfe4b96c2118ae5a7f0a9",
+  "source_method": "generated",
+  "source_project": "como-funciona-o-led-20261228183528",
+  "reused_by_projects": [
+    "como-funciona-o-led-20261228183528"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_003_3d.json"
+  ],
+  "render_files": [
+    "exports/scene_003_3d.json"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": "https://threejs.org/",
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "procedural_scene_valid": true,
+    "deterministic": true,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:2dd3bb18c62a62145ae1cb7fa5d56ac9c672adad87b080a0851d1c7d935456ad",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-28T19:13:23.538Z",
+  "updated_at": "2026-12-28T19:13:23.538Z"
+}

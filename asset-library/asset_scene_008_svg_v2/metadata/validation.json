@@ -1,0 +1,30 @@
+{
+  "asset_id": "asset_scene_008_svg_v2",
+  "status": "APPROVED",
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "has_data_anim": true,
+    "required_hooks_present": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "animation_hooks": [
+      "pulse",
+      "spin",
+      "flow"
+    ],
+    "animation_count": 30,
+    "preview_bytes": 91370,
+    "visual_review": "passed"
+  }
+}

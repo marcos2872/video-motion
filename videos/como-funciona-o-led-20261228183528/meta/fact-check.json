@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0",
+  "script_id": "como-funciona-o-led-20261228183528_script_v1",
+  "verified_by": "deterministic-source-overlap-v1",
+  "blocked": false,
+  "blocking_claim_ids": [],
+  "summary": {
+    "total": 10,
+    "supported": 10,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "O diodo emissor de luz (sigla LED, em inglês: light-emitting diode), é um diodo semicondutor que emite luz quando percorrido por corrente elétrica, fenômeno chamado eletroluminescência.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Os LEDs, comparados às lâmpadas incandescentes, fornecem mais luz por watt, duram mais e acendem e apagam rapidamente.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Eletroluminescência",
+          "url": "https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Eletroluminesc%C3%AAncia",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Quando circula corrente pelo LED, cada carga de condução que atravessa a interface no LED perde uma energia correspondente à energia de um fóton.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "Substituindo alguns dos seus átomos por outros em um processo chamado de dopagem, é possível controlar a cor emitida pelo dispositivo, ou seja, a composição do LED afeta a cor da luz emitida.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "O que é LED? — Brasil Escola",
+          "url": "https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm",
+          "author_or_org": "Brasil Escola",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "reference",
+            "source_url": "https://brasilescola.uol.com.br/o-que-e/fisica/o-que-e-led.htm",
+            "commercial_use_allowed": false,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "O LED é formado por uma junção P-N.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "Quando a junção é polarizada diretamente, elétrons e lacunas se recombinam e parte da energia liberada é emitida na forma de fótons.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "A cor emitida depende do material semicondutor empregado.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "O nitreto de gálio é usado nos LEDs azuis.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "A luz branca pode ser obtida com um LED azul que excita um material fosforescente, ou pela combinação de LEDs vermelhos, verdes e azuis (RGB).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Diodo emissor de luz",
+          "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "Para produzir a mesma quantidade de luz, consome menos eletricidade que as lâmpadas incandescentes e fluorescentes equivalentes.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Lâmpada LED",
+          "url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+          "author_or_org": "Wikipédia",
+          "accessed_at": "2026-12-28",
+          "license": {
+            "type": "CC BY-SA 4.0",
+            "source_url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+            "commercial_use_allowed": true,
+            "attribution_required": true
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

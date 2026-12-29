@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "tasks": {
+    "research_project": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 7094,
+      "last_ms": 7094,
+      "last_status": "completed",
+      "last_attempt": 1
+    }
+  },
+  "retries": 0,
+  "task_runs": 1,
+  "task_failures": 0,
+  "task_skips": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "updated_at": "2026-12-29T23:11:06.185Z"
+}

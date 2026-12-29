@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259",
+  "topic": "Como funciona o motor brushless e o ESC",
+  "language": "pt-BR",
+  "style": "mechanical_cutaway",
+  "target_duration_seconds": 120,
+  "estimated_total_seconds": 123.76,
+  "beats": [
+    {
+      "beat_id": "beat_001",
+      "scene_id": "scene_001",
+      "section_id": "sec_001",
+      "section_role": "hook",
+      "role": "hook",
+      "narration": "O motor brushless não tem escovas.",
+      "on_screen_text": "Como funciona o motor brushless e o ESC",
+      "labels": [
+        "Brushless",
+        "Escovas",
+        "Motor"
+      ],
+      "emphasis_words": [
+        "brushless",
+        "escovas"
+      ],
+      "visual_kind": "kinetic_title",
+      "motion_action": "snap_reveal",
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 2.79,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_002",
+      "scene_id": "scene_001",
+      "section_id": "sec_001",
+      "section_role": "hook",
+      "role": "mechanism",
+      "narration": "Então como ele gira?",
+      "on_screen_text": "Então",
+      "labels": [
+        "Então"
+      ],
+      "emphasis_words": [
+        "então"
+      ],
+      "visual_kind": "kinetic_title",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 1.86,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_003",
+      "scene_id": "scene_001",
+      "section_id": "sec_001",
+      "section_role": "hook",
+      "role": "mechanism",
+      "narration": "A resposta está no ESC.",
+      "on_screen_text": "Resposta",
+      "labels": [
+        "Resposta"
+      ],
+      "emphasis_words": [
+        "resposta"
+      ],
+      "visual_kind": "kinetic_title",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 2.33,
+      "hold_frames": 18
+    },
+    {
+      "beat_id": "beat_004",
+      "scene_id": "scene_002",
+      "section_id": "sec_002",
+      "section_role": "explanation",
+      "role": "rule",
+      "narration": "No motor comum, as escovas levam corrente às bobinas enquanto o rotor gira, com contato físico.",
+      "on_screen_text": "Escovas: contato que desgasta",
+      "labels": [
+        "Corrente",
+        "Enquanto",
+        "Escovas"
+      ],
+      "emphasis_words": [
+        "corrente",
+        "enquanto"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "highlight_rule",
+      "camera": "pan_right",
+      "sfx": "click",
+      "transition": "dissolve",
+      "duration_seconds": 7.44,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_005",
+      "scene_id": "scene_002",
+      "section_id": "sec_002",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Isso gera atrito e desgaste.",
+      "on_screen_text": "Desgaste · Atrito",
+      "labels": [
+        "Desgaste",
+        "Atrito"
+      ],
+      "emphasis_words": [
+        "desgaste",
+        "atrito"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 2.33,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_006",
+      "scene_id": "scene_002",
+      "section_id": "sec_002",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "O brushless elimina esse contato: a comutação vira eletrônica — e aí entra o ESC.",
+      "on_screen_text": "Eletrônica · Brushless",
+      "labels": [
+        "Eletrônica",
+        "Brushless",
+        "Comutação"
+      ],
+      "emphasis_words": [
+        "eletrônica",
+        "brushless"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 6.98,
+      "hold_frames": 18
+    },
+    {
+      "beat_id": "beat_007",
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Duas partes: o estator, parado, com eletroímãs — bobinas que viram ímãs quando a corrente passa.",
+      "on_screen_text": "Estator + rotor",
+      "labels": [
+        "Eletroímãs",
+        "Corrente",
+        "Estator"
+      ],
+      "emphasis_words": [
+        "eletroímãs",
+        "corrente"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "dissolve",
+      "duration_seconds": 7.44,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_008",
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "E o rotor, com ímãs permanentes, que gira.",
+      "on_screen_text": "Permanentes · Rotor",
+      "labels": [
+        "Permanentes",
+        "Rotor"
+      ],
+      "emphasis_words": [
+        "permanentes",
+        "rotor"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 3.72,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_009",
+      "scene_id": "scene_003",
+      "section_id": "sec_003",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Inverter a corrente inverte a polaridade: o eletroímã atrai em vez de repelir.",
+      "on_screen_text": "Polaridade · Eletroímã",
+      "labels": [
+        "Polaridade",
+        "Eletroímã",
+        "Inverter"
+      ],
+      "emphasis_words": [
+        "polaridade",
+        "eletroímã"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 6.05,
+      "hold_frames": 18
+    },
+    {
+      "beat_id": "beat_010",
+      "scene_id": "scene_004",
+      "section_id": "sec_004",
+      "section_role": "explanation",
+      "role": "analogy",
+      "narration": "Energize uma bobina: o ímã do rotor se alinha e para.",
+      "on_screen_text": "Campo magnético girante",
+      "labels": [
+        "Energize",
+        "Bobina",
+        "Alinha"
+      ],
+      "emphasis_words": [
+        "energize",
+        "bobina"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "split_compare",
+      "camera": "orbit_slow",
+      "sfx": "pop",
+      "transition": "dissolve",
+      "duration_seconds": 5.12,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_011",
+      "scene_id": "scene_004",
+      "section_id": "sec_004",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Energize a próxima, depois a seguinte: o campo gira, e os ímãs do rotor correm atrás dele.",
+      "on_screen_text": "Energize · Seguinte",
+      "labels": [
+        "Energize",
+        "Seguinte",
+        "Próxima"
+      ],
+      "emphasis_words": [
+        "energize",
+        "seguinte"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 7.91,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_012",
+      "scene_id": "scene_004",
+      "section_id": "sec_004",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "É esse campo girante que o ESC cria.",
+      "on_screen_text": "Girante · Campo",
+      "labels": [
+        "Girante",
+        "Campo"
+      ],
+      "emphasis_words": [
+        "girante",
+        "campo"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 3.72,
+      "hold_frames": 18
+    },
+    {
+      "beat_id": "beat_013",
+      "scene_id": "scene_005",
+      "section_id": "sec_005",
+      "section_role": "explanation",
+      "role": "proof",
+      "narration": "Para isso, o ESC converte a corrente contínua da bateria em pulsos trifásicos.",
+      "on_screen_text": "6 MOSFETs = 3 fases",
+      "labels": [
+        "Trifásicos",
+        "Converte",
+        "Corrente"
+      ],
+      "emphasis_words": [
+        "trifásicos",
+        "converte"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_proof",
+      "camera": "zoom_in",
+      "sfx": "tick",
+      "transition": "dissolve",
+      "duration_seconds": 6.05,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_014",
+      "scene_id": "scene_005",
+      "section_id": "sec_005",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Seis transistores MOSFET, em três pares, ligam e desligam a energia nos três fios do motor, seguindo a sequência do microcontrolador.",
+      "on_screen_text": "Microcontrolador · Transistores",
+      "labels": [
+        "Microcontrolador",
+        "Transistores",
+        "Sequência"
+      ],
+      "emphasis_words": [
+        "microcontrolador",
+        "transistores"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 9.77,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_015",
+      "scene_id": "scene_006",
+      "section_id": "sec_006",
+      "section_role": "explanation",
+      "role": "rule",
+      "narration": "Mas o ESC precisa saber onde está o rotor.",
+      "on_screen_text": "Sensorless + PWM",
+      "labels": [
+        "Precisa",
+        "Saber",
+        "Rotor"
+      ],
+      "emphasis_words": [
+        "precisa",
+        "saber"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "highlight_rule",
+      "camera": "pan_right",
+      "sfx": "click",
+      "transition": "dissolve",
+      "duration_seconds": 4.19,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_016",
+      "scene_id": "scene_006",
+      "section_id": "sec_006",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Muitos fazem isso sem sensor: leem a indução na bobina desligada.",
+      "on_screen_text": "Desligada · Indução",
+      "labels": [
+        "Desligada",
+        "Indução",
+        "Muitos"
+      ],
+      "emphasis_words": [
+        "desligada",
+        "indução"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 5.12,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_017",
+      "scene_id": "scene_006",
+      "section_id": "sec_006",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "E a velocidade?",
+      "on_screen_text": "Velocidade",
+      "labels": [
+        "Velocidade"
+      ],
+      "emphasis_words": [
+        "velocidade"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 1.4,
+      "hold_frames": 18
+    },
+    {
+      "beat_id": "beat_018",
+      "scene_id": "scene_006",
+      "section_id": "sec_006",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "O sinal do acelerador vira frequência de chaveamento: mais acelerador, mais rápido os MOSFETs trocam.",
+      "on_screen_text": "Acelerador · Chaveamento",
+      "labels": [
+        "Acelerador",
+        "Chaveamento",
+        "Frequência"
+      ],
+      "emphasis_words": [
+        "acelerador",
+        "chaveamento"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 6.98,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_019",
+      "scene_id": "scene_007",
+      "section_id": "sec_007",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "O resultado é alta eficiência, menos ruído e vida longa: sem escovas para desgastar, a rotação fica apoiada só nos rolamentos.",
+      "on_screen_text": "Eficiência e aplicações",
+      "labels": [
+        "Eficiência",
+        "Rolamentos",
+        "Resultado"
+      ],
+      "emphasis_words": [
+        "eficiência",
+        "rolamentos"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "dissolve",
+      "duration_seconds": 9.77,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_020",
+      "scene_id": "scene_007",
+      "section_id": "sec_007",
+      "section_role": "explanation",
+      "role": "mechanism",
+      "narration": "Por isso estão em drones, aeromodelos, carrinhos, barcos, ventoinhas e ferramentas elétricas.",
+      "on_screen_text": "Aeromodelos · Ferramentas",
+      "labels": [
+        "Aeromodelos",
+        "Ferramentas",
+        "Ventoinhas"
+      ],
+      "emphasis_words": [
+        "aeromodelos",
+        "ferramentas"
+      ],
+      "visual_kind": "diagram_or_3d",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 5.58,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_021",
+      "scene_id": "scene_008",
+      "section_id": "sec_008",
+      "section_role": "conclusion",
+      "role": "payoff",
+      "narration": "Resumindo: bobinas fixas, ímãs girando, campos que se revezam e um ESC que comanda tudo no ritmo certo.",
+      "on_screen_text": "Resumo",
+      "labels": [
+        "Resumindo",
+        "Bobinas",
+        "Girando"
+      ],
+      "emphasis_words": [
+        "resumindo",
+        "bobinas"
+      ],
+      "visual_kind": "summary_card",
+      "motion_action": "assemble_summary",
+      "camera": "hold",
+      "sfx": "hit",
+      "transition": "dissolve",
+      "duration_seconds": 8.37,
+      "hold_frames": 12
+    },
+    {
+      "beat_id": "beat_022",
+      "scene_id": "scene_008",
+      "section_id": "sec_008",
+      "section_role": "conclusion",
+      "role": "mechanism",
+      "narration": "O acelerador só pede a velocidade; o ESC decide quando cada fase liga.",
+      "on_screen_text": "Acelerador · Velocidade",
+      "labels": [
+        "Acelerador",
+        "Velocidade",
+        "Decide"
+      ],
+      "emphasis_words": [
+        "acelerador",
+        "velocidade"
+      ],
+      "visual_kind": "summary_card",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 6.05,
+      "hold_frames": 15
+    },
+    {
+      "beat_id": "beat_023",
+      "scene_id": "scene_008",
+      "section_id": "sec_008",
+      "section_role": "conclusion",
+      "role": "mechanism",
+      "narration": "Sem escovas, quem comuta é ele.",
+      "on_screen_text": "Escovas · Comuta",
+      "labels": [
+        "Escovas",
+        "Comuta"
+      ],
+      "emphasis_words": [
+        "escovas",
+        "comuta"
+      ],
+      "visual_kind": "summary_card",
+      "motion_action": "animate_mechanism",
+      "camera": "orbit_slow",
+      "sfx": "whoosh",
+      "transition": "cut",
+      "duration_seconds": 2.79,
+      "hold_frames": 18
+    }
+  ]
+}

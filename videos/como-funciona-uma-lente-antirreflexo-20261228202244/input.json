@@ -1,0 +1,17 @@
+{
+  "topic": "Como funciona uma lente antirreflexo",
+  "target_duration_seconds": 60,
+  "visual_mode": "mixed",
+  "fps": 30,
+  "resolution": "1080x1920",
+  "audience": "Público geral curioso por ciência e tecnologia",
+  "tone": "Didático, claro e direto",
+  "language": "pt-BR",
+  "autonomy": "automatic",
+  "project_id": "como-funciona-uma-lente-antirreflexo-20261228202244",
+  "research": {},
+  "budget": {
+    "currency": "BRL",
+    "max_total": null
+  }
+}

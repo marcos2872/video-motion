@@ -1,0 +1,322 @@
+{
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "Abertura",
+      "narration_segment_id": "voice_001",
+      "narration_text": "Vamos entender como funciona uma lente antirreflexo em etapas simples.",
+      "narration_sentences": [
+        "Vamos entender como funciona uma lente antirreflexo em etapas simples."
+      ],
+      "duration_frames": 155,
+      "learning_objective": "Apresentar o tema: Como funciona uma lente antirreflexo",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "hook"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Como funciona uma lente antirreflexo"
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "O princípio",
+      "narration_segment_id": "voice_002",
+      "narration_text": "Na verdade, o antirreflexo é formado por camadas extremamente finas aplicadas sobre a lente, calculadas para interferir na luz refletida e diminuir sua intensidade. O antirreflexo é um dos tratamentos no panorama de tipos de lentes de óculos, que classifica as lentes por correção, material, tratamento e controle de luz.",
+      "narration_sentences": [
+        "Na verdade, o antirreflexo é formado por camadas extremamente finas aplicadas sobre a lente, calculadas para interferir na luz refletida e diminuir sua intensidade.",
+        "O antirreflexo é um dos tratamentos no panorama de tipos de lentes de óculos, que classifica as lentes por correção, material, tratamento e controle de luz."
+      ],
+      "duration_frames": 726,
+      "learning_objective": "Explicar: Os fundamentos",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_002_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "diagram_template",
+        "asset_id": "asset_scene_002_svg"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Os fundamentos"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Antirreflexo",
+            "Lentes",
+            "Extremamente"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "como funciona o antirreflexo em uma lente · lentes antirreflexo"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001",
+        "claim_002"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.8475,
+        "constraint": "flow_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "Como as partes trabalham",
+      "narration_segment_id": "voice_003",
+      "narration_text": "É por isso que lentes de alto índice, como 1.67 e 1.74, costumam se beneficiar bastante de um bom tratamento antirreflexo. O que é o tratamento antirreflexo (e por que não é uma lente separada) Uma dúvida comum de clientes no balcão: “lente antirreflexo” é um tipo diferente de lente?",
+      "narration_sentences": [
+        "É por isso que lentes de alto índice, como 1.67 e 1.74, costumam se beneficiar bastante de um bom tratamento antirreflexo.",
+        "O que é o tratamento antirreflexo (e por que não é uma lente separada) Uma dúvida comum de clientes no balcão: “lente antirreflexo” é um tipo diferente de lente?"
+      ],
+      "duration_frames": 726,
+      "learning_objective": "Explicar: Na prática",
+      "visual_strategy": "procedural_webgl",
+      "assets": [
+        "asset_scene_003_3d"
+      ],
+      "asset_plan": {
+        "kind": "procedural_3d",
+        "generator": "procedural_threejs",
+        "asset_id": "asset_scene_003_3d"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "procedural-orbit-v1",
+        "duration_frames": 726,
+        "fps": 30,
+        "components": {
+          "core": {
+            "type": "rotation",
+            "axis": "y",
+            "start_degrees": 0,
+            "end_degrees": 360
+          },
+          "ring": {
+            "type": "rotation",
+            "axis": "z",
+            "start_degrees": 0,
+            "end_degrees": 240
+          },
+          "satellite": {
+            "type": "rotation",
+            "axis": "x",
+            "start_degrees": 0,
+            "end_degrees": 180
+          }
+        },
+        "camera": {
+          "type": "orbit",
+          "start": [
+            0.6,
+            0.35,
+            0.65
+          ],
+          "end": [
+            0.5,
+            0.42,
+            0.55
+          ]
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Na prática"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Antirreflexo",
+            "Lente",
+            "Tratamento"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "como funciona o antirreflexo em uma lente · lentes antirreflexo"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_003",
+        "claim_004"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "procedural_webgl",
+        "score": 0.838,
+        "constraint": "components_preferred"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "Resumo",
+      "narration_segment_id": "voice_004",
+      "narration_text": "Agora você já pode explicar o princípio por trás do tema. Revise os pontos principais e note como cada etapa se conecta.",
+      "narration_sentences": [
+        "Agora você já pode explicar o princípio por trás do tema.",
+        "Revise os pontos principais e note como cada etapa se conecta."
+      ],
+      "duration_frames": 326,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "motion_graphics",
+      "assets": [],
+      "asset_plan": {
+        "kind": "motion_graphics",
+        "design": "outro"
+      },
+      "motion_2d": false,
+      "camera": {},
+      "motion": {},
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Pontos principais"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Antirreflexo",
+            "Lente",
+            "Tratamento"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "motion_graphics",
+        "score": 0.879,
+        "constraint": "flow_preferred"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "scene_id": "scene_001",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_002",
+      "strategy": "svg_diagram",
+      "score": 0.8475,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8475
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.8045
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    },
+    {
+      "scene_id": "scene_003",
+      "strategy": "procedural_webgl",
+      "score": 0.838,
+      "constraint": "components_preferred",
+      "candidates": [
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.838
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8115
+        },
+        {
+          "strategy": "cad_3d",
+          "score": 0.739
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (components_preferred); estratégia escolhida por pontuação ponderada entre as permitidas. Modo visual \"mixed\" fixou procedural_webgl."
+    },
+    {
+      "scene_id": "scene_004",
+      "strategy": "motion_graphics",
+      "score": 0.879,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "motion_graphics",
+          "score": 0.879
+        },
+        {
+          "strategy": "svg_diagram",
+          "score": 0.8275
+        },
+        {
+          "strategy": "anatomy_isometric",
+          "score": 0.82
+        }
+      ],
+      "reason": "Restrição obrigatória aplicada (flow_preferred); estratégia escolhida por pontuação ponderada entre as permitidas."
+    }
+  ],
+  "mechanism": false,
+  "visual_kind": "generic",
+  "visual_mode": "mixed"
+}

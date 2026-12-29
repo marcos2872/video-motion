@@ -1,0 +1,8 @@
+Lâmpada LED
+https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED
+
+Para produzir a mesma quantidade de luz, consome menos eletricidade que as lâmpadas incandescentes e fluorescentes equivalentes. A quantidade de luz produzida por unidade de potência elétrica é expressa pela eficácia luminosa, medida em lúmens por watt (lm/W). Em 2026, as lâmpadas mais eficientes disponíveis comercialmente superavam 200 lm/W. Lâmpadas LED de boa qualidade duram várias vezes mais que incandescentes e fluorescentes compactas, embora seu fluxo luminoso diminua com o uso.
+
+Para funcionar na rede elétrica, as lâmpadas precisam de um circuito eletrônico de alimentação, cujas perdas tornam a eficiência da lâmpada inferior à dos chips de LED que utiliza.
+
+Em 1993, os primeiros LEDs azuis de alto brilho, desenvolvidos por cientistas liderados por Shuji Nakamura, chegaram ao mercado e tornaram possível produzir luz branca intensa combinando a luz azul com materiais luminóforos. Em análise publicada em março de 2026, a Agência Internacional de Energia estimava que, em 2024, cerca de 70% das lâmpadas em uso nos domicílios do mundo já eram de LED.

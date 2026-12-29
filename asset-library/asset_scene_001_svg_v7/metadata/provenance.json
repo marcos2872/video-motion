@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_001_svg_v7",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "provenance": {
+    "generator": "videos/<id>/tools/build_svgs.mjs",
+    "scene_id": "scene_001",
+    "variant": "hook_850x",
+    "animation_hooks": [
+      "pulse",
+      "flow",
+      "oscillate"
+    ],
+    "created_at": "2026-12-29T02:46:08.658Z"
+  },
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_001",
+    "variant": "hook_850x",
+    "title": "Hidrogênio líquido: −253 °C",
+    "subtitle": "850× menos volume",
+    "bullets": [],
+    "generator": "hydrogen_liquefaction_svg_v1",
+    "generator_hash": "d1026779baa12cb63e4c23bebd5b7960b11b4c0abfdd40d2f28d42e38250fd69",
+    "plan_hash": "3b3d887a6d8e75cee441cfa618c27a4e17971dba24175ff7290543f4369eb986",
+    "theme_hash": "46c4e976dd46dba733ef95622bdb0ade4faa811b84e5da0f67d810dffc3e071d"
+  },
+  "parameters_hash": "4799d2233d58dc8e4c58da50e98fb3e770465a76998b0b883a8ccf7085220ae6",
+  "software": "svg-template",
+  "software_version": "hydrogen-liquefaction-svg-1.0",
+  "created_at": "2026-12-29T02:46:08.663Z"
+}

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="1 caminhão = 16 caminhões — Um caminhão criogênico com 3,6 t de LH₂ equivale a 16 caminhões de gás comprimido a 200 bar; rodas girando, fluxo ligando os caminhões e cadeia resfriar→comprimir→expandir→converter pulsando até 850× menos volume.">
+<defs>
+<linearGradient id="h2s8metal" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#142131"/><stop offset="0.22" stop-color="#657e9d"/><stop offset="0.46" stop-color="#2b3d55"/><stop offset="0.74" stop-color="#182739"/><stop offset="1" stop-color="#0b131f"/>
+</linearGradient>
+<linearGradient id="h2s8metalV" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#7b93b2"/><stop offset="0.42" stop-color="#3b4e67"/><stop offset="1" stop-color="#162232"/>
+</linearGradient>
+<linearGradient id="h2s8pipe" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#3d526d"/><stop offset="0.5" stop-color="#1b293b"/><stop offset="1" stop-color="#0a121d"/>
+</linearGradient>
+<linearGradient id="h2s8liquid" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#9fe9ff"/><stop offset="0.5" stop-color="#4ec4e8"/><stop offset="1" stop-color="#176c94"/>
+</linearGradient>
+<linearGradient id="h2s8warmCold" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#FFB454"/><stop offset="0.5" stop-color="#c9b06a"/><stop offset="1" stop-color="#8FE3FF"/>
+</linearGradient>
+<linearGradient id="h2s8coldWarm" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#8FE3FF"/><stop offset="0.55" stop-color="#7fb2ff"/><stop offset="1" stop-color="#9be0a8"/>
+</linearGradient>
+<linearGradient id="h2s8barAmber" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFD08A"/><stop offset="0.55" stop-color="#FFB454"/><stop offset="1" stop-color="#C97B22"/>
+</linearGradient>
+<linearGradient id="h2s8barBlue" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#9fd0ff"/><stop offset="0.55" stop-color="#7FB2FF"/><stop offset="1" stop-color="#2f63a8"/>
+</linearGradient>
+<radialGradient id="h2s8coldGlow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#8FE3FF" stop-opacity="0.55"/><stop offset="0.55" stop-color="#5FD4F0" stop-opacity="0.18"/><stop offset="1" stop-color="#5FD4F0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="h2s8amberGlow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#FFB454" stop-opacity="0.48"/><stop offset="0.55" stop-color="#FFB454" stop-opacity="0.15"/><stop offset="1" stop-color="#FFB454" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="h2s8hotGlow" cx="0.5" cy="0.6" r="0.55">
+  <stop offset="0" stop-color="#ffe09a" stop-opacity="0.7"/><stop offset="0.5" stop-color="#FF8A5C" stop-opacity="0.3"/><stop offset="1" stop-color="#FF8A5C" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1000" height="1000" fill="#0B0F17"/>
+<path d="M100 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M200 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M300 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M400 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M500 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M600 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M700 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M800 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M900 240 V900" stroke="#263247" stroke-width="1" opacity="0.26"/>
+<path d="M72 260 H928" stroke="#263247" stroke-width="1" opacity="0.22"/>
+<path d="M72 360 H928" stroke="#263247" stroke-width="1" opacity="0.22"/>
+<path d="M72 460 H928" stroke="#263247" stroke-width="1" opacity="0.22"/>
+<path d="M72 560 H928" stroke="#263247" stroke-width="1" opacity="0.22"/>
+<path d="M72 660 H928" stroke="#263247" stroke-width="1" opacity="0.22"/>
+<path d="M72 760 H928" stroke="#263247" stroke-width="1" opacity="0.22"/>
+<path d="M72 860 H928" stroke="#263247" stroke-width="1" opacity="0.22"/>
+<rect x="44" y="44" width="912" height="912" rx="34" fill="#111722" stroke="#263247" stroke-width="2"/>
+<text x="88" y="96" font-family="ui-monospace, Menlo, monospace" font-size="18" fill="#FFB454" letter-spacing="2.2">FECHAMENTO · LOGÍSTICA</text>
+<text x="88" y="150" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#F2EDE3">1 caminhão = 16 caminhões</text>
+<text x="88" y="188" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" fill="#9BA9BC">3,6 t de hidrogênio líquido equivalem a 16 caminhões de gás comprimido a 200 bar.</text>
+<path d="M88 210 H912" stroke="#263247" stroke-width="1.5" opacity="0.9"/>
+<text x="88" y="930" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#5A6A7E" letter-spacing="0.5">HIDROGÊNIO LÍQUIDO · LOGÍSTICA</text>
+<text x="912" y="930" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#5A6A7E" text-anchor="end" letter-spacing="0.8">3,6 t LH₂ · 200 bar · 850×</text>
+<rect x="86" y="234" width="824" height="466" rx="24" fill="#121A26" stroke="#263247" stroke-width="2"/>
+<text x="112" y="272" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#FFB454" letter-spacing="1.4">CAPACIDADE POR CAMINHÃO</text>
+<rect x="120" y="398" width="104" height="82" rx="14" fill="url(#h2s8metal)" stroke="#8FA3BF" stroke-width="2"/>
+<rect x="134" y="410" width="46" height="28" rx="6" fill="#0d1b2a" stroke="#33445C" stroke-width="2"/>
+<rect x="150" y="480" width="76" height="16" rx="6" fill="#33445C"/>
+<rect x="232" y="410" width="222" height="86" rx="43" fill="url(#h2s8metalV)" stroke="#D6E1F0" stroke-width="2.5"/>
+<rect x="266" y="424" width="154" height="58" rx="29" fill="url(#h2s8liquid)" opacity="0.82"/>
+<path d="M250 456 H448" stroke="#CFEFFF" stroke-width="3" opacity="0.55" data-anim="pulse" data-delay="0.1" data-period="2.4" data-min="0.4"/>
+<text x="343" y="462" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="800" fill="#090E16" text-anchor="middle">LH₂</text>
+<text x="343" y="526" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="800" fill="#8FE3FF" text-anchor="middle">3,6 t de LH₂</text>
+<text x="343" y="556" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" fill="#9BA9BC" text-anchor="middle">1 caminhão criogênico</text>
+<g data-anim="spin" data-cx="164" data-cy="496" data-turns="4"><circle cx="164" cy="496" r="16" fill="#0a111a" stroke="#D6E1F0" stroke-width="3"/><path d="M152 496 H176 M164 484 V508" stroke="#8FA3BF" stroke-width="2.5"/></g>
+<g data-anim="spin" data-cx="292" data-cy="496" data-turns="4"><circle cx="292" cy="496" r="16" fill="#0a111a" stroke="#D6E1F0" stroke-width="3"/><path d="M280 496 H304 M292 484 V508" stroke="#8FA3BF" stroke-width="2.5"/></g>
+<g data-anim="spin" data-cx="406" data-cy="496" data-turns="4"><circle cx="406" cy="496" r="16" fill="#0a111a" stroke="#D6E1F0" stroke-width="3"/><path d="M394 496 H418 M406 484 V508" stroke="#8FA3BF" stroke-width="2.5"/></g>
+<path d="M494 444 L538.3 444.0" fill="none" stroke="#FFB454" stroke-width="10" stroke-linecap="round" opacity="0.16"/><path d="M494 444 L538.3 444.0" fill="none" stroke="#FFB454" stroke-width="5" stroke-linecap="round" data-anim="flow" data-dash="8 8" data-flow="70" opacity="1"/><path d="M548.0 444.0 L536.4 438.2 L536.4 449.8 Z" fill="#FFB454"/>
+<text x="521" y="414" font-family="ui-sans-serif, system-ui, sans-serif" font-size="34" font-weight="800" fill="#FFB454" text-anchor="middle">=</text>
+<g data-anim="pulse" data-delay="0" data-period="2.6" data-min="0.38"><rect x="592" y="352" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="620" y="346" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="626" y1="360" x2="650" y2="360" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="606" cy="378" r="5" fill="#D6E1F0"/><circle cx="640" cy="378" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.11" data-period="2.6" data-min="0.38"><rect x="668" y="352" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="696" y="346" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="702" y1="360" x2="726" y2="360" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="682" cy="378" r="5" fill="#D6E1F0"/><circle cx="716" cy="378" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.22" data-period="2.6" data-min="0.38"><rect x="744" y="352" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="772" y="346" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="778" y1="360" x2="802" y2="360" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="758" cy="378" r="5" fill="#D6E1F0"/><circle cx="792" cy="378" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.33" data-period="2.6" data-min="0.38"><rect x="820" y="352" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="848" y="346" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="854" y1="360" x2="878" y2="360" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="834" cy="378" r="5" fill="#D6E1F0"/><circle cx="868" cy="378" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.44" data-period="2.6" data-min="0.38"><rect x="592" y="416" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="620" y="410" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="626" y1="424" x2="650" y2="424" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="606" cy="442" r="5" fill="#D6E1F0"/><circle cx="640" cy="442" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.55" data-period="2.6" data-min="0.38"><rect x="668" y="416" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="696" y="410" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="702" y1="424" x2="726" y2="424" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="682" cy="442" r="5" fill="#D6E1F0"/><circle cx="716" cy="442" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.66" data-period="2.6" data-min="0.38"><rect x="744" y="416" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="772" y="410" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="778" y1="424" x2="802" y2="424" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="758" cy="442" r="5" fill="#D6E1F0"/><circle cx="792" cy="442" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.77" data-period="2.6" data-min="0.38"><rect x="820" y="416" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="848" y="410" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="854" y1="424" x2="878" y2="424" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="834" cy="442" r="5" fill="#D6E1F0"/><circle cx="868" cy="442" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.88" data-period="2.6" data-min="0.38"><rect x="592" y="480" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="620" y="474" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="626" y1="488" x2="650" y2="488" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="606" cy="506" r="5" fill="#D6E1F0"/><circle cx="640" cy="506" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="0.99" data-period="2.6" data-min="0.38"><rect x="668" y="480" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="696" y="474" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="702" y1="488" x2="726" y2="488" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="682" cy="506" r="5" fill="#D6E1F0"/><circle cx="716" cy="506" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="1.1" data-period="2.6" data-min="0.38"><rect x="744" y="480" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="772" y="474" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="778" y1="488" x2="802" y2="488" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="758" cy="506" r="5" fill="#D6E1F0"/><circle cx="792" cy="506" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="1.21" data-period="2.6" data-min="0.38"><rect x="820" y="480" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="848" y="474" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="854" y1="488" x2="878" y2="488" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="834" cy="506" r="5" fill="#D6E1F0"/><circle cx="868" cy="506" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="1.32" data-period="2.6" data-min="0.38"><rect x="592" y="544" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="620" y="538" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="626" y1="552" x2="650" y2="552" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="606" cy="570" r="5" fill="#D6E1F0"/><circle cx="640" cy="570" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="1.43" data-period="2.6" data-min="0.38"><rect x="668" y="544" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="696" y="538" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="702" y1="552" x2="726" y2="552" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="682" cy="570" r="5" fill="#D6E1F0"/><circle cx="716" cy="570" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="1.54" data-period="2.6" data-min="0.38"><rect x="744" y="544" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="772" y="538" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="778" y1="552" x2="802" y2="552" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="758" cy="570" r="5" fill="#D6E1F0"/><circle cx="792" cy="570" r="5" fill="#D6E1F0"/></g>
+<g data-anim="pulse" data-delay="1.65" data-period="2.6" data-min="0.38"><rect x="820" y="544" width="26" height="22" rx="4" fill="#33445C" stroke="#8FA3BF" stroke-width="1.5"/><rect x="848" y="538" width="36" height="28" rx="10" fill="#0C131F" stroke="#FFB454" stroke-width="2"/><line x1="854" y1="552" x2="878" y2="552" stroke="#FFB454" stroke-width="2" opacity="0.65"/><circle cx="834" cy="570" r="5" fill="#D6E1F0"/><circle cx="868" cy="570" r="5" fill="#D6E1F0"/></g>
+<text x="740" y="632" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700" fill="#F2EDE3" text-anchor="middle">16 caminhões a 200 bar</text>
+<text x="740" y="662" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" fill="#9BA9BC" text-anchor="middle">gás comprimido</text>
+<text x="343" y="632" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17" fill="#9BA9BC" text-anchor="middle">líquido = mais carga útil</text>
+<rect x="86" y="722" width="824" height="156" rx="22" fill="#121A26" stroke="#263247" stroke-width="2"/>
+<text x="112" y="756" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#FFB454" letter-spacing="1.4">O PROCESSO EM 4 ETAPAS</text>
+<rect x="112" y="778" width="104" height="58" rx="16" fill="#0C131F" stroke="#263247" stroke-width="2" data-anim="pulse" data-delay="0" data-period="2.4" data-min="0.55"/>
+<text x="164" y="813" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600" fill="#F2EDE3" text-anchor="middle">resfriar</text>
+<path d="M220 807 L238.0 807.0" fill="none" stroke="#9BA9BC" stroke-width="8" stroke-linecap="round" opacity="0.16"/><path d="M220 807 L238.0 807.0" fill="none" stroke="#9BA9BC" stroke-width="3" stroke-linecap="round" data-anim="flow" data-dash="6 8" data-flow="52" opacity="1"/><path d="M244.0 807.0 L236.8 803.4 L236.8 810.6 Z" fill="#9BA9BC"/>
+<rect x="244" y="778" width="104" height="58" rx="16" fill="#0C131F" stroke="#263247" stroke-width="2" data-anim="pulse" data-delay="0.22" data-period="2.4" data-min="0.55"/>
+<text x="296" y="813" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600" fill="#F2EDE3" text-anchor="middle">comprimir</text>
+<path d="M352 807 L370.0 807.0" fill="none" stroke="#9BA9BC" stroke-width="8" stroke-linecap="round" opacity="0.16"/><path d="M352 807 L370.0 807.0" fill="none" stroke="#9BA9BC" stroke-width="3" stroke-linecap="round" data-anim="flow" data-dash="6 8" data-flow="52" opacity="1"/><path d="M376.0 807.0 L368.8 803.4 L368.8 810.6 Z" fill="#9BA9BC"/>
+<rect x="376" y="778" width="104" height="58" rx="16" fill="#0C131F" stroke="#263247" stroke-width="2" data-anim="pulse" data-delay="0.44" data-period="2.4" data-min="0.55"/>
+<text x="428" y="813" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600" fill="#F2EDE3" text-anchor="middle">expandir</text>
+<path d="M484 807 L502.0 807.0" fill="none" stroke="#9BA9BC" stroke-width="8" stroke-linecap="round" opacity="0.16"/><path d="M484 807 L502.0 807.0" fill="none" stroke="#9BA9BC" stroke-width="3" stroke-linecap="round" data-anim="flow" data-dash="6 8" data-flow="52" opacity="1"/><path d="M508.0 807.0 L500.8 803.4 L500.8 810.6 Z" fill="#9BA9BC"/>
+<rect x="508" y="778" width="104" height="58" rx="16" fill="#0C131F" stroke="#8FE3FF" stroke-width="2" data-anim="pulse" data-delay="0.66" data-period="2.4" data-min="0.55"/>
+<text x="560" y="813" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600" fill="#8FE3FF" text-anchor="middle">converter</text>
+<path d="M640 807 L668.5 807.0" fill="none" stroke="#FFB454" stroke-width="9" stroke-linecap="round" opacity="0.16"/><path d="M640 807 L668.5 807.0" fill="none" stroke="#FFB454" stroke-width="4" stroke-linecap="round" data-anim="flow" data-dash="7 9" data-flow="62" opacity="1"/><path d="M676.0 807.0 L667.0 802.6 L667.0 811.4 Z" fill="#FFB454"/>
+<rect x="690" y="768" width="196" height="80" rx="18" fill="#0C131F" stroke="#FFB454" stroke-width="2.5" data-anim="pulse" data-delay="0.2" data-period="2.2" data-min="0.55"/>
+<text x="788" y="808" font-family="ui-sans-serif, system-ui, sans-serif" font-size="38" font-weight="800" fill="#FFB454" text-anchor="middle">850×</text>
+<text x="788" y="834" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#F2EDE3" text-anchor="middle">menos volume</text>
+</svg>

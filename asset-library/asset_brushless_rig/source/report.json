@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "cad_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259_cad_brushless_motor_v1",
+  "units": "mm",
+  "model_type": "assembly",
+  "parameters": {
+    "motor_outer_diameter_mm": 96,
+    "motor_length_mm": 70,
+    "stator_outer_diameter_mm": 72,
+    "stator_inner_diameter_mm": 54,
+    "rotor_diameter_mm": 52,
+    "rotor_length_mm": 48,
+    "shaft_diameter_mm": 12,
+    "magnet_count": 8,
+    "slot_count": 12
+  },
+  "components": {
+    "housing": {
+      "label": "housing",
+      "volume_mm3": 89064.15,
+      "area_mm2": 33072.74,
+      "bbox_mm": {
+        "min": [
+          -48,
+          -48,
+          -35
+        ],
+        "max": [
+          48,
+          48,
+          35
+        ]
+      }
+    },
+    "stator_core": {
+      "label": "stator_core",
+      "volume_mm3": 82829.66,
+      "area_mm2": 22194.52,
+      "bbox_mm": {
+        "min": [
+          -36,
+          -36,
+          -31
+        ],
+        "max": [
+          36,
+          36,
+          31
+        ]
+      }
+    },
+    "stator_coils": {
+      "label": "stator_coils",
+      "volume_mm3": 51612,
+      "area_mm2": 23772,
+      "bbox_mm": {
+        "min": [
+          -42.75,
+          -42.75,
+          -23
+        ],
+        "max": [
+          42.75,
+          42.75,
+          23
+        ]
+      }
+    },
+    "rotor": {
+      "label": "rotor",
+      "volume_mm3": 101938.4,
+      "area_mm2": 12088.85,
+      "bbox_mm": {
+        "min": [
+          -26,
+          -26,
+          -24
+        ],
+        "max": [
+          26,
+          26,
+          24
+        ]
+      }
+    },
+    "magnets": {
+      "label": "magnets",
+      "volume_mm3": 22880,
+      "area_mm2": 13712,
+      "bbox_mm": {
+        "min": [
+          -29,
+          -29,
+          -22
+        ],
+        "max": [
+          29,
+          29,
+          22
+        ]
+      }
+    },
+    "shaft": {
+      "label": "shaft",
+      "volume_mm3": 11083.54,
+      "area_mm2": 3920.71,
+      "bbox_mm": {
+        "min": [
+          -6,
+          -6,
+          -49
+        ],
+        "max": [
+          6,
+          6,
+          49
+        ]
+      }
+    }
+  },
+  "expected_components": [
+    "housing",
+    "stator_core",
+    "stator_coils",
+    "rotor",
+    "magnets",
+    "shaft"
+  ],
+  "glb_nodes": [
+    "brushless_motor",
+    "housing",
+    "stator_core",
+    "stator_coils",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "rotor",
+    "magnets",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "shaft"
+  ],
+  "gltf": {
+    "node_count": 27,
+    "mesh_count": 24,
+    "material_count": 6
+  },
+  "assembly": {
+    "volume_mm3": 359407.75,
+    "area_mm2": 108760.81,
+    "bbox_mm": {
+      "min": [
+        -48,
+        -48,
+        -49
+      ],
+      "max": [
+        48,
+        48,
+        49
+      ]
+    }
+  },
+  "frame0": {
+    "rotor_angle_degrees": 0,
+    "rotor_axis": "z"
+  },
+  "validation": {
+    "geometry_valid": true,
+    "step_valid": true,
+    "glb_valid": true,
+    "expected_components_present": true,
+    "units": "mm",
+    "animatable_components_separated": [
+      "rotor",
+      "magnets",
+      "shaft"
+    ],
+    "dimensions_checked": true,
+    "visual_review": "pending_preview"
+  },
+  "files": {
+    "step": {
+      "path": "piston_rig.step",
+      "sha256": "4f3a51a49271cf4ed2cc7f22e60edc995534ca29c0a28cf36ba51c9f3375a46b"
+    },
+    "glb": {
+      "path": "piston_rig.glb",
+      "sha256": "14f34e507422d9f58504e9bdcbf972886a87b3a557cf162c3b6efa8a9b53dee3"
+    }
+  },
+  "generated_at": "2026-12-29T00:46:35+00:00",
+  "tool": {
+    "library": "build123d",
+    "version": "0.15.0",
+    "kernel": "OpenCascade"
+  }
+}

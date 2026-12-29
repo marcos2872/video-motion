@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_003_svg_v6",
+  "lineage": "asset_scene_003_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Como é feito o hidrogênio líquido",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_003"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Como é feito o hidrogênio líquido",
+    "scene_id": "scene_003",
+    "title": "Etapa 2 · 20 bar na caixa fria",
+    "subtitle": "20 bar na caixa fria",
+    "bullets": [
+      "~20 bar",
+      "Trocadores criogênicos"
+    ],
+    "generator_hash": "c5699dca08f878c9bc42caa2102d260650aa784b70c14118e1bf047d5ef3b9d4"
+  },
+  "parameters_hash": "ef4e01fafbb0afdcc2b90dbeaaf6ef40456d1db6707a82f1f9c54569305b0a44",
+  "source_method": "generated",
+  "source_project": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "reused_by_projects": [
+    "como-e-feito-o-hidrogenio-liquido-20261229022553"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "source/scene_003_diagram.svg"
+  ],
+  "render_files": [
+    "exports/scene_003_diagram.svg",
+    "exports/scene_003_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 54567,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:2fa04e2e0e023e1d4c1f2267afd289fee009519439a23efebbbc4923abd825c5",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-29T02:42:43.070Z",
+  "updated_at": "2026-12-29T02:42:43.070Z"
+}

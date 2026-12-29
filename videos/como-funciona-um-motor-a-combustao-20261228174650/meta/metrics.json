@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "tasks": {
+    "research_project": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 12640,
+      "last_ms": 12640,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "draft_script": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 19,
+      "last_ms": 19,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "fact_check_script": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 3,
+      "last_ms": 3,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "create_storyboard": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 3,
+      "last_ms": 3,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "plan_scene_assets": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 15,
+      "last_ms": 15,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "produce_scene_assets": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 4426,
+      "last_ms": 4426,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "tts_narration": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 20989,
+      "last_ms": 20989,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "align_timeline": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 5,
+      "last_ms": 5,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "assemble_audio": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 14385,
+      "last_ms": 14385,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "prepare_remotion_assets": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 55,
+      "last_ms": 55,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "render_scene_previews": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 42400,
+      "last_ms": 42400,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "render_video": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 399008,
+      "last_ms": 399008,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "run_quality_checks": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 29415,
+      "last_ms": 29415,
+      "last_status": "completed",
+      "last_attempt": 1
+    },
+    "package_delivery": {
+      "runs": 1,
+      "failures": 0,
+      "total_ms": 298,
+      "last_ms": 298,
+      "last_status": "completed",
+      "last_attempt": 1
+    }
+  },
+  "retries": 0,
+  "task_runs": 14,
+  "task_failures": 0,
+  "task_skips": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "updated_at": "2026-12-28T17:55:41.297Z",
+  "render_ms": 398879,
+  "render_ms_per_frame": 107.05
+}

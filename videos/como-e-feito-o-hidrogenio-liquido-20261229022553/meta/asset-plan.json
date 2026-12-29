@@ -1,0 +1,304 @@
+{
+  "schema_version": "1.0",
+  "project_id": "como-e-feito-o-hidrogenio-liquido-20261229022553",
+  "assets": [
+    {
+      "scene_id": "scene_001",
+      "asset_id": "asset_scene_001_svg",
+      "kind": "svg_template",
+      "generator": "hydrogen_liquefaction_diagram",
+      "lineage": "asset_scene_001_svg",
+      "strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred",
+        "reason": "Gás ocupa 850 volumes; líquido criogênico a −253 °C ocupa 1 volume. Fluxo animado gás→líquido, moléculas pulsando e termômetro oscilando. (override de roteamento: tema não é mecanismo de pistão; fluxo criogênico exige diagrama SVG animado)."
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_scene_001_svg_v9"
+    },
+    {
+      "scene_id": "scene_002",
+      "asset_id": "asset_scene_002_svg",
+      "kind": "svg_template",
+      "generator": "hydrogen_liquefaction_diagram",
+      "lineage": "asset_scene_002_svg",
+      "strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred",
+        "reason": "Ciclo fechado de N₂ pré-resfriando o H₂ em trocadores por contracorrente até 80 K; fluxo das linhas, compressor girando, trocadores pulsando e ponteiro de temperatura oscilando. (override de roteamento: tema não é mecanismo de pistão; fluxo criogênico exige diagrama SVG animado)."
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_scene_002_svg_v11"
+    },
+    {
+      "scene_id": "scene_003",
+      "asset_id": "asset_scene_003_svg",
+      "kind": "svg_template",
+      "generator": "hydrogen_liquefaction_diagram",
+      "lineage": "asset_scene_003_svg",
+      "strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred",
+        "reason": "Compressor centrífugo girando leva o gás a ~20 bar; gás percorre a caixa fria com isolamento a vácuo e trocadores criogênicos em contracorrente pulsando. (override de roteamento: tema não é mecanismo de pistão; fluxo criogênico exige diagrama SVG animado)."
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_scene_003_svg_v10"
+    },
+    {
+      "scene_id": "scene_004",
+      "asset_id": "asset_scene_004_svg",
+      "kind": "svg_template",
+      "generator": "hydrogen_liquefaction_diagram",
+      "lineage": "asset_scene_004_svg",
+      "strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred",
+        "reason": "Ciclo fechado de H₂: duas turbinas de expansão girando em contracorrente, fluxo percorrendo trocadores, gotas de LH₂ pulsando na liquefação a 20 K e marcador de temperatura oscilando entre 80 K e 20 K. (override de roteamento: tema não é mecanismo de pistão; fluxo criogênico exige diagrama SVG animado)."
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_scene_004_svg_v10"
+    },
+    {
+      "scene_id": "scene_005",
+      "asset_id": "asset_scene_005_svg",
+      "kind": "svg_template",
+      "generator": "hydrogen_liquefaction_diagram",
+      "lineage": "asset_scene_005_svg",
+      "strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred",
+        "reason": "Válvula JT com haste oscilando expande o líquido até a pressão do tanque com fluxo animado; abaixo, ciclo Claude com expansora girando para escala acima de 3 t/dia. (override de roteamento: tema não é mecanismo de pistão; fluxo criogênico exige diagrama SVG animado)."
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_scene_005_svg_v9"
+    },
+    {
+      "scene_id": "scene_006",
+      "asset_id": "asset_scene_006_svg",
+      "kind": "svg_template",
+      "generator": "hydrogen_liquefaction_diagram",
+      "lineage": "asset_scene_006_svg",
+      "strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred",
+        "reason": "Moléculas de orto-H₂ (spins paralelos) atravessam o leito catalítico pulsante e saem como para-H₂ (spins antiparalelos), com selo > 95% e alerta de boil-off sem conversão. (override de roteamento: tema não é mecanismo de pistão; fluxo criogênico exige diagrama SVG animado)."
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_scene_006_svg_v9"
+    },
+    {
+      "scene_id": "scene_007",
+      "asset_id": "asset_scene_007_svg",
+      "kind": "svg_template",
+      "generator": "hydrogen_liquefaction_diagram",
+      "lineage": "asset_scene_007_svg",
+      "strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred",
+        "reason": "Barras proporcionais de energia: 10–13 kWh/kg para liquefazer ao lado de 33,3 kWh/kg de conteúdo energético (LHV), com elétrons percorrendo as barras e faixa 10–13 pulsando. (override de roteamento: tema não é mecanismo de pistão; fluxo criogênico exige diagrama SVG animado)."
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_scene_007_svg_v9"
+    },
+    {
+      "scene_id": "scene_008",
+      "asset_id": "asset_scene_008_svg",
+      "kind": "svg_template",
+      "generator": "hydrogen_liquefaction_diagram",
+      "lineage": "asset_scene_008_svg",
+      "strategy": "svg_diagram",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred",
+        "reason": "Um caminhão criogênico com 3,6 t de LH₂ equivale a 16 caminhões de gás comprimido a 200 bar; rodas girando, fluxo ligando os caminhões e cadeia resfriar→comprimir→expandir→converter pulsando até 850× menos volume. (override de roteamento: tema não é mecanismo de pistão; fluxo criogênico exige diagrama SVG animado)."
+      },
+      "reuse_available": true,
+      "reusable_asset_id": "asset_scene_008_svg_v5"
+    }
+  ],
+  "decisions": [
+    {
+      "scene_id": "scene_001",
+      "strategy": "svg_diagram",
+      "score": 0.848,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.848
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.801
+        },
+        {
+          "strategy": "procedural_webgl",
+          "score": 0.702
+        }
+      ],
+      "reason": "Fluxo criogênico + temperatura + comparação de volumes: SVG técnico bespoke (hook_850x) com animação funcional flow/pulse/oscillate; rig de pistão e template genérico descartados."
+    },
+    {
+      "scene_id": "scene_002",
+      "strategy": "svg_diagram",
+      "score": 0.848,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.848
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.801
+        },
+        {
+          "strategy": "procedural_webgl",
+          "score": 0.702
+        }
+      ],
+      "reason": "Fluxo criogênico + temperatura + comparação de volumes: SVG técnico bespoke (precool_n2) com animação funcional flow/spin/pulse/oscillate; rig de pistão e template genérico descartados."
+    },
+    {
+      "scene_id": "scene_003",
+      "strategy": "svg_diagram",
+      "score": 0.848,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.848
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.801
+        },
+        {
+          "strategy": "procedural_webgl",
+          "score": 0.702
+        }
+      ],
+      "reason": "Fluxo criogênico + temperatura + comparação de volumes: SVG técnico bespoke (compress_coldbox) com animação funcional spin/flow/pulse/oscillate; rig de pistão e template genérico descartados."
+    },
+    {
+      "scene_id": "scene_004",
+      "strategy": "svg_diagram",
+      "score": 0.848,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.848
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.801
+        },
+        {
+          "strategy": "procedural_webgl",
+          "score": 0.702
+        }
+      ],
+      "reason": "Fluxo criogênico + temperatura + comparação de volumes: SVG técnico bespoke (h2_cycle) com animação funcional spin/flow/pulse/oscillate; rig de pistão e template genérico descartados."
+    },
+    {
+      "scene_id": "scene_005",
+      "strategy": "svg_diagram",
+      "score": 0.848,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.848
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.801
+        },
+        {
+          "strategy": "procedural_webgl",
+          "score": 0.702
+        }
+      ],
+      "reason": "Fluxo criogênico + temperatura + comparação de volumes: SVG técnico bespoke (jt_claude) com animação funcional oscillate/flow/spin/pulse; rig de pistão e template genérico descartados."
+    },
+    {
+      "scene_id": "scene_006",
+      "strategy": "svg_diagram",
+      "score": 0.848,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.848
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.801
+        },
+        {
+          "strategy": "procedural_webgl",
+          "score": 0.702
+        }
+      ],
+      "reason": "Fluxo criogênico + temperatura + comparação de volumes: SVG técnico bespoke (ortho_para) com animação funcional flow/oscillate/pulse; rig de pistão e template genérico descartados."
+    },
+    {
+      "scene_id": "scene_007",
+      "strategy": "svg_diagram",
+      "score": 0.848,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.848
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.801
+        },
+        {
+          "strategy": "procedural_webgl",
+          "score": 0.702
+        }
+      ],
+      "reason": "Fluxo criogênico + temperatura + comparação de volumes: SVG técnico bespoke (energy_cost) com animação funcional flow/pulse/spin; rig de pistão e template genérico descartados."
+    },
+    {
+      "scene_id": "scene_008",
+      "strategy": "svg_diagram",
+      "score": 0.848,
+      "constraint": "flow_preferred",
+      "candidates": [
+        {
+          "strategy": "svg_diagram",
+          "score": 0.848
+        },
+        {
+          "strategy": "motion_graphics",
+          "score": 0.801
+        },
+        {
+          "strategy": "procedural_webgl",
+          "score": 0.702
+        }
+      ],
+      "reason": "Fluxo criogênico + temperatura + comparação de volumes: SVG técnico bespoke (truck_summary) com animação funcional spin/flow/pulse; rig de pistão e template genérico descartados."
+    }
+  ]
+}

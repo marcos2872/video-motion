@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "cad_id": "como-funciona-o-motor-brushless-e-o-esc-20261229003259_cad_brushless_motor_v1",
+  "units": "mm",
+  "model_type": "assembly",
+  "parameters": {
+    "motor_outer_diameter_mm": 96,
+    "motor_length_mm": 70,
+    "stator_outer_diameter_mm": 72,
+    "stator_inner_diameter_mm": 54,
+    "rotor_diameter_mm": 52,
+    "rotor_length_mm": 48,
+    "shaft_diameter_mm": 12,
+    "magnet_count": 8,
+    "slot_count": 12
+  },
+  "components": [
+    {
+      "component_id": "housing",
+      "part_type": "housing"
+    },
+    {
+      "component_id": "stator_core",
+      "part_type": "stator"
+    },
+    {
+      "component_id": "stator_coils",
+      "part_type": "coils",
+      "parameters": {
+        "slot_count": 12
+      }
+    },
+    {
+      "component_id": "rotor",
+      "part_type": "rotor"
+    },
+    {
+      "component_id": "magnets",
+      "part_type": "magnets",
+      "parameters": {
+        "magnet_count": 8
+      }
+    },
+    {
+      "component_id": "shaft",
+      "part_type": "shaft"
+    }
+  ],
+  "constraints": [
+    "rotor rotates about Z inside stator bore",
+    "stator coils are fixed in the housing",
+    "permanent magnets are attached to rotor surface"
+  ],
+  "exports": [
+    "step",
+    "glb"
+  ],
+  "validation_profile": "brushless_motor_educational"
+}

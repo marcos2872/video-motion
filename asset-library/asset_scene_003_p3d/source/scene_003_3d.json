@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "topic": "Como funciona o LED",
+  "scene_id": "scene_003",
+  "title": "A cor vem do material",
+  "overlays": [
+    {
+      "type": "title",
+      "text": "Materiais e cores"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Material semicondutor",
+        "Dopagem",
+        "Nitreto de gálio",
+        "LED azul ou RGB"
+      ]
+    },
+    {
+      "type": "source",
+      "text": "Diodo emissor de luz · Lâmpada LED"
+    }
+  ],
+  "motion_id": "procedural-orbit-v1",
+  "generator": "procedural-threejs-v1"
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "project_id": "o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045",
+  "current_state": "RESEARCHING",
+  "tasks": {
+    "research_project": {
+      "task_id": "o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045:research_project",
+      "task_name": "research_project",
+      "project_id": "o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045",
+      "idempotency_key": "o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045:research_project:2a0f95cda67b0279",
+      "input_hash": "2a0f95cda67b02796f0188d86429e926905eda825aa1ddf05cb4143b49ee8ae4",
+      "status": "completed",
+      "attempts": 1,
+      "started_at": "2026-12-29T23:10:59.039Z",
+      "finished_at": "2026-12-29T23:11:06.135Z",
+      "outputs": [
+        {
+          "path": "videos/o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/meta/research.json",
+          "sha256": "a9d255a9e02f0ec5f5fbfdd32a239dede9d8b0a5ab77717bb1c09310fa641a41",
+          "size": 14965
+        },
+        {
+          "path": "videos/o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/sources/src_001.txt",
+          "sha256": "7dc92cba9ca7cdbc8cea2be4b964032887bf408354b25040714c7a24a2ebcf9a",
+          "size": 2530
+        },
+        {
+          "path": "videos/o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/sources/src_002.txt",
+          "sha256": "a98f5d27f6a68083b797152d542b0af95a494a8a0770cf70c6e7637730e8f48d",
+          "size": 2563
+        },
+        {
+          "path": "videos/o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/sources/src_003.txt",
+          "sha256": "3820757e0998f4d5b317bb0328861487f4daf30af2d4aa2b72a72a7240cbf6d2",
+          "size": 2566
+        },
+        {
+          "path": "videos/o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/sources/src_004.txt",
+          "sha256": "f8a05ff3a8313bb36039af689033f539ae0abe507d5a464772fbf934cf530bfe",
+          "size": 1829
+        },
+        {
+          "path": "videos/o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/sources/src_005.txt",
+          "sha256": "b823062014f83b02e9eaadbf04f1516bfe527f883aab4d31da40acf319428106",
+          "size": 616
+        },
+        {
+          "path": "videos/o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/sources/src_006.txt",
+          "sha256": "d6f542449b3873bda4cf0040d29d1df21052f4779ad9fcde49f5cd552e2339d8",
+          "size": 1086
+        },
+        {
+          "path": "videos/o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/sources/model_candidates.json",
+          "sha256": "a550d1d595d643b28e02d66348e53100847b99edd86a7ed312fc3aba26f551bd",
+          "size": 518
+        }
+      ],
+      "error": null,
+      "history": [
+        {
+          "event": "started",
+          "attempt": 1,
+          "at": "2026-12-29T23:10:59.039Z"
+        },
+        {
+          "event": "completed",
+          "at": "2026-12-29T23:11:06.135Z"
+        }
+      ],
+      "duration_ms": 7094,
+      "cost": 0
+    }
+  },
+  "history": [
+    {
+      "state": "RESEARCHING",
+      "from": "CREATED",
+      "at": "2026-12-29T23:10:59.038Z",
+      "reason": "start task research_project"
+    }
+  ]
+}
