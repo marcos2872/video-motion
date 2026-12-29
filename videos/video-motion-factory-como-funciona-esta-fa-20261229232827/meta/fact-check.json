@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0",
+  "script_id": "video-motion-factory-como-funciona-esta-fa-20261229232827_script_v1",
+  "verified_by": "deterministic-source-overlap-v1",
+  "blocked": false,
+  "blocking_claim_ids": [],
+  "summary": {
+    "total": 20,
+    "supported": 20,
+    "partially_supported": 0,
+    "disputed": 0,
+    "unsupported": 0,
+    "critical_unsupported": 0
+  },
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Fábrica de vídeos educativos 2D/3D que roda como harness local do Pi neste repositório, sem dashboard, API ou banco de dados.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Entende o pedido/opções (duração alvo, modo visual mixed|2d|2d_animated|2d_anatomy|3d, estilo visual auto|tech_dark|warm_editorial|neon_grid|flat_editorial|mechanical_cutaway, fps, resolução, fontes).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Entenda o tema e as opções: duração alvo (target_duration_seconds, padrão 60), modo visual (mixed, 2d, 2d_animated, 2d_anatomy, 3d), estilo visual (visual_style: auto, tech_dark, warm_editorial, neon_grid, flat_editorial, mechanical_cutaway), fps (padrão 30), resolução (padrão 1080x1920), público, tom e fontes opcionais.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+          "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "Você conversa com o Pi, ele orquestra subagentes/skills/plugins locais do projeto e salva tudo organizado em videos/<id>/.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "Antes de pesquisar na web, consulte a biblioteca local com video_search (ou node scripts/video.mjs search \"<tema>\") para reaproveitar pesquisas/roteiros/estilos de vídeos anteriores em videos/.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+          "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "Consulta a biblioteca local (video_search), que faz busca lexical nos markdowns/fontes de videos/ — RAG simples em arquivos, sem banco.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "RAG local em arquivos: src/domains/projects/video_library.mjs pesquisa lexicalmente videos/<id>/{README,research,script,fact-check,beats,storyboard,quality}.md, sources/*.txt e project.json; videos/INDEX.md é o catálogo. Sem vetor DB/embeddings.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Arquitetura — harness local do Pi (docs/architecture.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+          "author_or_org": "Projeto video-motion (docs/architecture.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "video_create: cria videos/<slug>/ (tema, duração, modo visual, fps, resolução, fontes).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Skill video-factory — orquestração da fábrica local (.pi/skills/video-factory/SKILL.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+          "author_or_org": "Projeto video-motion (.pi/skills/video-factory)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "Crie o vídeo com video_create (grava videos/<slug>/, project.json, input.json, README.md e atualiza videos/INDEX.md).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+          "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "Delega via subagent:\n   - video-researcher → research (agente web via MCP + Wikipédia, fontes, candidatos 3D)\n   - video-writer → script (roteiro grounded, duração alvo)\n   - video-fact-checker → fact-check (bloqueia claim crítica sem suporte)\n   - video-visual → storyboard, assets (CAD nativo build123d em .venv, sem Docker)\n   - video-audio → audio (Boson TTS sempre com a voz do .env; sem fallback — falha explícita, timeline, legendas, mix)\n   - video-visual → previews (frames + revisão de animação)\n   - video-qa → render, quality, package",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "fact-check: verifica claims contra as fontes; claim crítica sem suporte bloqueia.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Operações — comandos, estágios e áudio Boson (docs/operations.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+          "author_or_org": "Projeto video-motion (docs/operations.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_012",
+      "text": "Factual (peso 30): fact_check_passed, sources_traceable, no_placeholder_sources.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Quality gates — dimensões, pesos e critérios (docs/quality-gates.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+          "author_or_org": "Projeto video-motion (docs/quality-gates.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_013",
+      "text": "Pipeline determinístico (estágios): Ordem das tarefas em src/pipeline/run.mjs: research_project → draft_script → fact_check_script → design_beats → create_storyboard → plan_scene_assets → produce_scene_assets → tts_narration → align_timeline → assemble_audio → prepare_remotion_assets → render_scene_previews → render_video → run_quality_checks → package_delivery.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Arquitetura — harness local do Pi (docs/architecture.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+          "author_or_org": "Projeto video-motion (docs/architecture.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_014",
+      "text": "Estágios são idempotentes por hash de entradas (checkpoint em meta/state.json); repetir um estágio reaproveita tarefas em cache.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_015",
+      "text": "O estado/cache é um JSON por vídeo (meta/state.json) com hash de entradas; os artefatos humano-legíveis são Markdown.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Arquitetura — harness local do Pi (docs/architecture.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+          "author_or_org": "Projeto video-motion (docs/architecture.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_016",
+      "text": "quality: 25 checks ponderados (factual/clareza/visual-animação/áudio/assets/formato) → quality.md + meta/quality-report.json.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Operações — comandos, estágios e áudio Boson (docs/operations.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+          "author_or_org": "Projeto video-motion (docs/operations.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_017",
+      "text": "Aprovação: score ≥ 80 e zero falhas críticas.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Quality gates — dimensões, pesos e critérios (docs/quality-gates.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+          "author_or_org": "Projeto video-motion (docs/quality-gates.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_018",
+      "text": "Layout de saída: videos/<id>/README.md, research.md, script.md, fact-check.md, storyboard.md, quality.md, video.mp4, audio/, frames/, assets/, sources/, meta/, logs/.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Skill video-factory — orquestração da fábrica local (.pi/skills/video-factory/SKILL.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+          "author_or_org": "Projeto video-motion (.pi/skills/video-factory)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_019",
+      "text": "Saída organizada somente em videos/<id>/: markdowns na raiz, audio/, frames/, assets/, video.mp4, meta/ e logs/.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+          "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_020",
+      "text": "Sem banco de dados/dashboard/Docker: tudo em arquivos na pasta do vídeo; CAD nativo em .venv, áudio sempre Boson TTS.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Skill video-factory — orquestração da fábrica local (.pi/skills/video-factory/SKILL.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+          "author_or_org": "Projeto video-motion (.pi/skills/video-factory)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

@@ -22,5 +22,1738 @@
     "max_total": null
   },
   "quality_profile": "standard",
-  "scenes": []
+  "scenes": [
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_001",
+      "title": "As rédeas do modelo",
+      "narration_segment_id": "voice_001",
+      "narration_text": "O modelo é o cavalo. O harness, as rédeas.",
+      "narration_sentences": [
+        "O modelo é o cavalo.",
+        "O harness, as rédeas."
+      ],
+      "duration_frames": 159,
+      "learning_objective": "Apresentar o tema: O que é um harness de IA e como ele funciona",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_001_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "harness_diagram",
+        "asset_id": "asset_scene_001_svg",
+        "variant": "hook"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_diagram"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "harness-hook-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 159,
+        "fps": 30,
+        "camera": {
+          "type": "static_diagram",
+          "view": "tech_dark_explainer"
+        },
+        "components": {
+          "reins_flow": {
+            "type": "flow",
+            "path": "harness_dial_to_bridle",
+            "speed_px_s": 70
+          },
+          "model_pulse": {
+            "type": "pulse",
+            "period_cycles": 3.2,
+            "min_opacity": 0.72
+          },
+          "harness_dial": {
+            "type": "spin",
+            "axis": "z",
+            "driver": "progress",
+            "turns": 2
+          },
+          "bottom_link_flow": {
+            "type": "flow",
+            "path": "model_to_harness_link",
+            "speed_px_s": 60
+          }
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "O que é um harness de IA?"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Modelo",
+            "Harness",
+            "Rédeas"
+          ]
+        }
+      ],
+      "transition_in": "cut",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_001",
+        "claim_002"
+      ],
+      "section_id": "sec_001",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "harness": {
+        "variant": "hook",
+        "topic_family": "ai_harness",
+        "animation_hooks": [
+          "data-anim=flow",
+          "data-anim=pulse",
+          "data-anim=spin"
+        ],
+        "summary": "Metáfora didática: modelo é o cavalo; harness são as rédeas que o conduzem (fluxo animado nas rédeas, pulso no modelo, mostrador girando no harness)."
+      },
+      "beat_ids": [
+        "beat_001",
+        "beat_002"
+      ],
+      "narration_start_seconds": 0.45,
+      "narration_end_seconds": 4.747,
+      "narration_sentences_timed": [
+        {
+          "text": "O modelo é o cavalo.",
+          "start_seconds": 0.45,
+          "end_seconds": 2.5897
+        },
+        {
+          "text": "O harness, as rédeas.",
+          "start_seconds": 2.7497,
+          "end_seconds": 4.7468
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_002",
+      "title": "Agente = modelo + harness",
+      "narration_segment_id": "voice_002",
+      "narration_text": "Um modelo de linguagem só devolve texto: não roda comando nem abre arquivo. O harness é a infraestrutura em volta dele: ferramentas, memória, permissões. Agente é modelo mais harness.",
+      "narration_sentences": [
+        "Um modelo de linguagem só devolve texto: não roda comando nem abre arquivo.",
+        "O harness é a infraestrutura em volta dele: ferramentas, memória, permissões.",
+        "Agente é modelo mais harness."
+      ],
+      "duration_frames": 475,
+      "learning_objective": "Explicar: Agente = modelo + harness",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_002_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "harness_diagram",
+        "asset_id": "asset_scene_002_svg",
+        "variant": "definition"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_diagram"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "harness-definition-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 475,
+        "fps": 30,
+        "camera": {
+          "type": "static_diagram",
+          "view": "tech_dark_explainer"
+        },
+        "components": {
+          "model_to_agent_flow": {
+            "type": "flow",
+            "path": "model_panel_to_agent",
+            "speed_px_s": 64
+          },
+          "harness_to_agent_flow": {
+            "type": "flow",
+            "path": "harness_panel_to_agent",
+            "speed_px_s": 64
+          },
+          "harness_items_pulse": {
+            "type": "pulse",
+            "count": 3,
+            "sequential": true,
+            "period_cycles": 3,
+            "items": [
+              "ferramentas",
+              "memoria",
+              "permissoes"
+            ]
+          },
+          "model_chip_spin": {
+            "type": "spin",
+            "axis": "z",
+            "driver": "progress",
+            "turns": 1
+          },
+          "model_panel_pulse": {
+            "type": "pulse",
+            "period_cycles": 3.2,
+            "min_opacity": 0.7
+          },
+          "equation_pulses": {
+            "type": "pulse",
+            "count": 3,
+            "sequential": true,
+            "period_cycles": 2.6
+          }
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Agente = modelo + harness"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ferramentas",
+            "Memória",
+            "Permissões"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Harness: o que é, como funciona e por que virou a palavra de 2026 · Como funciona o harness de um agente?"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_003",
+        "claim_004",
+        "claim_005"
+      ],
+      "section_id": "sec_002",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "harness": {
+        "variant": "definition",
+        "topic_family": "ai_harness",
+        "animation_hooks": [
+          "data-anim=flow",
+          "data-anim=pulse",
+          "data-anim=spin"
+        ],
+        "summary": "Equação visual Agente = Modelo + Harness: bloco do harness com Ferramentas, Memória e Permissões pulsando em sequência; modelo só devolve texto."
+      },
+      "beat_ids": [
+        "beat_003",
+        "beat_004",
+        "beat_005"
+      ],
+      "narration_start_seconds": 5.75,
+      "narration_end_seconds": 20.555,
+      "narration_sentences_timed": [
+        {
+          "text": "Um modelo de linguagem só devolve texto: não roda comando nem abre arquivo.",
+          "start_seconds": 5.75,
+          "end_seconds": 11.1994
+        },
+        {
+          "text": "O harness é a infraestrutura em volta dele: ferramentas, memória, permissões.",
+          "start_seconds": 11.3594,
+          "end_seconds": 17.5013
+        },
+        {
+          "text": "Agente é modelo mais harness.",
+          "start_seconds": 17.6613,
+          "end_seconds": 20.5555
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_003",
+      "title": "O loop",
+      "narration_segment_id": "voice_003",
+      "narration_text": "O ciclo: o harness envia contexto e ferramentas; o modelo pede uma ação; o harness valida, executa e devolve a saída; o modelo observa e repete.",
+      "narration_sentences": [
+        "O ciclo: o harness envia contexto e ferramentas; o modelo pede uma ação; o harness valida, executa e devolve a saída; o modelo observa e repete."
+      ],
+      "duration_frames": 388,
+      "learning_objective": "Explicar: Contexto → Ação → Execução → Resultado",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_003_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "harness_diagram",
+        "asset_id": "asset_scene_003_svg",
+        "variant": "loop"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_diagram"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "harness-loop-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 388,
+        "fps": 30,
+        "camera": {
+          "type": "static_diagram",
+          "view": "tech_dark_explainer"
+        },
+        "components": {
+          "cycle_flow": {
+            "type": "flow",
+            "path": "closed_cycle_track",
+            "speed_px_s": 76
+          },
+          "node_pulses": {
+            "type": "pulse",
+            "count": 5,
+            "sequential": true,
+            "period_cycles": 3,
+            "nodes": [
+              "contexto",
+              "modelo",
+              "acao",
+              "validacao",
+              "observacao"
+            ]
+          },
+          "orbit_ring": {
+            "type": "spin",
+            "axis": "z",
+            "driver": "progress",
+            "turns": 1
+          },
+          "hub_pulse": {
+            "type": "pulse",
+            "period_cycles": 3,
+            "min_opacity": 0.6
+          }
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Contexto → Ação → Execução → Resultado"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Contexto",
+            "Ferramenta",
+            "Resultado",
+            "Repetir"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Harness: o que é, como funciona e por que virou a palavra de 2026 · Como funciona o harness de um agente?"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_006",
+        "claim_007"
+      ],
+      "section_id": "sec_003",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "harness": {
+        "variant": "loop",
+        "topic_family": "ai_harness",
+        "animation_hooks": [
+          "data-anim=flow",
+          "data-anim=pulse",
+          "data-anim=spin"
+        ],
+        "summary": "Ciclo fechado Contexto → Modelo → Ação/Ferramenta → Validação/Execução → Observação → volta ao ciclo; trilha animada contínua e nós pulsando em ordem."
+      },
+      "beat_ids": [
+        "beat_006"
+      ],
+      "narration_start_seconds": 21.583,
+      "narration_end_seconds": 33.491,
+      "narration_sentences_timed": [
+        {
+          "text": "O ciclo: o harness envia contexto e ferramentas; o modelo pede uma ação; o harness valida, executa e devolve a saída; o modelo observa e repete.",
+          "start_seconds": 21.5833,
+          "end_seconds": 33.4909
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_004",
+      "title": "Sandbox e permissões",
+      "narration_segment_id": "voice_004",
+      "narration_text": "Rodar comando arbitrário é perigoso: a execução passa por um sandbox descartável, com validação de argumentos e aprovação humana. O modelo propõe; o ambiente controla.",
+      "narration_sentences": [
+        "Rodar comando arbitrário é perigoso: a execução passa por um sandbox descartável, com validação de argumentos e aprovação humana.",
+        "O modelo propõe; o ambiente controla."
+      ],
+      "duration_frames": 436,
+      "learning_objective": "Explicar: Sandbox e permissões",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_004_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "harness_diagram",
+        "asset_id": "asset_scene_004_svg",
+        "variant": "sandbox"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_diagram"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "harness-sandbox-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 436,
+        "fps": 30,
+        "camera": {
+          "type": "static_diagram",
+          "view": "tech_dark_explainer"
+        },
+        "components": {
+          "command_flow": {
+            "type": "flow",
+            "path": "model_to_gate_to_sandbox",
+            "speed_px_s": 70
+          },
+          "gate_checks_pulse": {
+            "type": "pulse",
+            "count": 3,
+            "sequential": true,
+            "period_cycles": 3,
+            "checks": [
+              "argumentos",
+              "permissoes",
+              "aprovacao_humana"
+            ]
+          },
+          "sandbox_gear_spin": {
+            "type": "spin",
+            "axis": "z",
+            "driver": "progress",
+            "turns": 2
+          },
+          "sandbox_boundary_pulse": {
+            "type": "pulse",
+            "period_cycles": 2.8,
+            "min_opacity": 0.55
+          },
+          "disposal_pulse": {
+            "type": "pulse",
+            "period_cycles": 2.4,
+            "min_opacity": 0.4
+          },
+          "quote_flow": {
+            "type": "flow",
+            "path": "model_proposes_to_environment_controls",
+            "speed_px_s": 62
+          }
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Sandbox e permissões"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Sandbox",
+            "Validação",
+            "Aprovação humana"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Harness: o que é, como funciona e por que virou a palavra de 2026 · Como funciona o harness de um agente?"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_008",
+        "claim_009",
+        "claim_010"
+      ],
+      "section_id": "sec_004",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "harness": {
+        "variant": "sandbox",
+        "topic_family": "ai_harness",
+        "animation_hooks": [
+          "data-anim=flow",
+          "data-anim=pulse",
+          "data-anim=spin"
+        ],
+        "summary": "Execução isolada em sandbox descartável, portão de validação/permissões/aprovação humana: o modelo propõe, o ambiente controla."
+      },
+      "beat_ids": [
+        "beat_007",
+        "beat_008"
+      ],
+      "narration_start_seconds": 34.517,
+      "narration_end_seconds": 48.038,
+      "narration_sentences_timed": [
+        {
+          "text": "Rodar comando arbitrário é perigoso: a execução passa por um sandbox descartável, com validação de argumentos e aprovação humana.",
+          "start_seconds": 34.5166,
+          "end_seconds": 44.7542
+        },
+        {
+          "text": "O modelo propõe; o ambiente controla.",
+          "start_seconds": 44.9142,
+          "end_seconds": 48.0375
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_005",
+      "title": "Sensores e avaliação",
+      "narration_segment_id": "voice_005",
+      "narration_text": "Depois de agir, sensores observam o resultado: testes, linters e verificadores de tipos corrigem o rumo. E avaliar um agente é testar harness e modelo juntos.",
+      "narration_sentences": [
+        "Depois de agir, sensores observam o resultado: testes, linters e verificadores de tipos corrigem o rumo.",
+        "E avaliar um agente é testar harness e modelo juntos."
+      ],
+      "duration_frames": 429,
+      "learning_objective": "Explicar: Sensores e evals",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_005_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "harness_diagram",
+        "asset_id": "asset_scene_005_svg",
+        "variant": "sensors"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_diagram"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "harness-sensors-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 429,
+        "fps": 30,
+        "camera": {
+          "type": "static_diagram",
+          "view": "tech_dark_explainer"
+        },
+        "components": {
+          "action_to_sensors_flow": {
+            "type": "flow",
+            "path": "action_to_sensor_bus",
+            "speed_px_s": 68
+          },
+          "sensor_pulses": {
+            "type": "pulse",
+            "count": 3,
+            "sequential": true,
+            "period_cycles": 3,
+            "sensors": [
+              "testes",
+              "linter",
+              "typecheck"
+            ]
+          },
+          "feedback_flow": {
+            "type": "flow",
+            "path": "sensors_back_to_action",
+            "speed_px_s": 72
+          },
+          "sync_spin": {
+            "type": "spin",
+            "axis": "z",
+            "driver": "progress",
+            "turns": 1
+          },
+          "eval_pulses": {
+            "type": "pulse",
+            "count": 3,
+            "sequential": true,
+            "period_cycles": 2.6
+          },
+          "eval_flow": {
+            "type": "flow",
+            "path": "harness_plus_model_to_eval",
+            "speed_px_s": 60
+          }
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Sensores e evals"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Testes",
+            "Linters",
+            "Evals"
+          ]
+        },
+        {
+          "type": "source",
+          "text": "Harness: o que é, como funciona e por que virou a palavra de 2026 · Como funciona o harness de um agente?"
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "dissolve",
+      "fact_claim_ids": [
+        "claim_011",
+        "claim_012",
+        "claim_013"
+      ],
+      "section_id": "sec_005",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "harness": {
+        "variant": "sensors",
+        "topic_family": "ai_harness",
+        "animation_hooks": [
+          "data-anim=flow",
+          "data-anim=pulse",
+          "data-anim=spin"
+        ],
+        "summary": "Após agir, sensores (testes, linter, typecheck) devolvem feedback e corrigem o rumo; avaliar harness + modelo juntos."
+      },
+      "beat_ids": [
+        "beat_009",
+        "beat_010"
+      ],
+      "narration_start_seconds": 49.05,
+      "narration_end_seconds": 62.317,
+      "narration_sentences_timed": [
+        {
+          "text": "Depois de agir, sensores observam o resultado: testes, linters e verificadores de tipos corrigem o rumo.",
+          "start_seconds": 49.0499,
+          "end_seconds": 57.0697
+        },
+        {
+          "text": "E avaliar um agente é testar harness e modelo juntos.",
+          "start_seconds": 57.2297,
+          "end_seconds": 62.3174
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "scene_id": "scene_006",
+      "title": "O que muda o produto",
+      "narration_segment_id": "voice_006",
+      "narration_text": "Trocar de modelo muda pouco; trocar o harness e o loop muda o produto. Agente é modelo mais harness.",
+      "narration_sentences": [
+        "Trocar de modelo muda pouco; trocar o harness e o loop muda o produto.",
+        "Agente é modelo mais harness."
+      ],
+      "duration_frames": 299,
+      "learning_objective": "Consolidar os pontos principais",
+      "visual_strategy": "svg_diagram",
+      "assets": [
+        "asset_scene_006_svg"
+      ],
+      "asset_plan": {
+        "kind": "svg_template",
+        "generator": "harness_diagram",
+        "asset_id": "asset_scene_006_svg",
+        "variant": "recap"
+      },
+      "motion_2d": true,
+      "camera": {
+        "type": "static_diagram"
+      },
+      "motion": {
+        "schema_version": "1.0",
+        "motion_id": "harness-recap-v1",
+        "renderer": "svg_inline_animated",
+        "duration_frames": 299,
+        "fps": 30,
+        "camera": {
+          "type": "static_diagram",
+          "view": "tech_dark_explainer"
+        },
+        "components": {
+          "synthesis_flow": {
+            "type": "flow",
+            "path": "model_harness_loop_to_agent",
+            "speed_px_s": 66
+          },
+          "block_pulses": {
+            "type": "pulse",
+            "count": 3,
+            "sequential": true,
+            "period_cycles": 2.8
+          },
+          "agent_gear_spin": {
+            "type": "spin",
+            "axis": "z",
+            "driver": "progress",
+            "turns": 1
+          },
+          "agent_pulse": {
+            "type": "pulse",
+            "period_cycles": 3.2,
+            "min_opacity": 0.62
+          },
+          "highlight_pulse": {
+            "type": "pulse",
+            "period_cycles": 2.8,
+            "min_opacity": 0.62
+          },
+          "highlight_flow": {
+            "type": "flow",
+            "path": "highlight_stripe",
+            "speed_px_s": 54
+          }
+        }
+      },
+      "overlays": [
+        {
+          "type": "title",
+          "text": "Agente = modelo + harness"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Harness",
+            "Loop",
+            "Resultado"
+          ]
+        }
+      ],
+      "transition_in": "dissolve",
+      "transition_out": "cut",
+      "fact_claim_ids": [
+        "claim_014"
+      ],
+      "section_id": "sec_006",
+      "router_decision": {
+        "strategy": "svg_diagram",
+        "score": 0.848,
+        "constraint": "flow_preferred"
+      },
+      "harness": {
+        "variant": "recap",
+        "topic_family": "ai_harness",
+        "animation_hooks": [
+          "data-anim=flow",
+          "data-anim=pulse",
+          "data-anim=spin"
+        ],
+        "summary": "Síntese Modelo + Harness + Loop com destaque: trocar o modelo muda pouco, trocar o harness e o loop muda o produto."
+      },
+      "beat_ids": [
+        "beat_011",
+        "beat_012"
+      ],
+      "narration_start_seconds": 63.35,
+      "narration_end_seconds": 72.311,
+      "narration_sentences_timed": [
+        {
+          "text": "Trocar de modelo muda pouco; trocar o harness e o loop muda o produto.",
+          "start_seconds": 63.3499,
+          "end_seconds": 69.2224
+        },
+        {
+          "text": "Agente é modelo mais harness.",
+          "start_seconds": 69.3824,
+          "end_seconds": 72.3115
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "title": "Harness: o que é, como funciona e por que virou a palavra de 2026",
+      "url": "https://www.alura.com.br/artigos/o-que-e-harness",
+      "author_or_org": "Alura (Fabrício Carraro)",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.alura.com.br/artigos/o-que-e-harness",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_002",
+      "title": "Como funciona o harness de um agente?",
+      "url": "https://www.kipperacademy.com.br/cursos/llms-agentes/harness-ciclo",
+      "author_or_org": "Kipper Academy (Fernanda Kipper)",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.kipperacademy.com.br/cursos/llms-agentes/harness-ciclo",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_003",
+      "title": "Engenharia de harness: o que é e para que serve",
+      "url": "https://www.alura.com.br/empresas/artigos/engenharia-de-harness",
+      "author_or_org": "Alura para Empresas (Athena Bastos)",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.alura.com.br/empresas/artigos/engenharia-de-harness",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_004",
+      "title": "Harness de agente de IA",
+      "url": "https://pt.wikipedia.org/wiki/Harness_de_agente_de_IA",
+      "author_or_org": "Wikipédia (colaboradores)",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "CC BY-SA 4.0",
+        "source_url": "https://pt.wikipedia.org/wiki/Harness_de_agente_de_IA",
+        "commercial_use_allowed": true,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_005",
+      "title": "Harness e loop — as duas camadas de um agente",
+      "url": "https://bassi.engineer/agent-harness/",
+      "author_or_org": "André Bassi",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://bassi.engineer/agent-harness/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_006",
+      "title": "Engenharia do arnês: o agente é o modelo mais o que o rodeia",
+      "url": "https://www.maximofn.com/pt-br/harness-engineering/",
+      "author_or_org": "MaximoFN (síntese de Addy Osmani)",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.maximofn.com/pt-br/harness-engineering/",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_007",
+      "title": "Demystifying evals for AI agents (traduzido do inglês)",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "author_or_org": "Anthropic",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    },
+    {
+      "source_id": "src_008",
+      "title": "Building effective agents (traduzido do inglês)",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "author_or_org": "Anthropic",
+      "accessed_at": "2026-12-29",
+      "license": {
+        "type": "reference",
+        "source_url": "https://www.anthropic.com/research/building-effective-agents",
+        "commercial_use_allowed": false,
+        "attribution_required": true
+      }
+    }
+  ],
+  "mechanism": false,
+  "visual_kind": "harness",
+  "captions": [
+    {
+      "index": 0,
+      "scene_id": "scene_001",
+      "text": "O modelo é o cavalo.",
+      "start_seconds": 0.45,
+      "end_seconds": 2.5897,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 0.45,
+          "end_seconds": 0.7291
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 0.7291,
+          "end_seconds": 1.3803
+        },
+        {
+          "text": "é",
+          "start_seconds": 1.3803,
+          "end_seconds": 1.6594
+        },
+        {
+          "text": "o",
+          "start_seconds": 1.6594,
+          "end_seconds": 1.9385
+        },
+        {
+          "text": "cavalo.",
+          "start_seconds": 1.9385,
+          "end_seconds": 2.5897
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "scene_id": "scene_001",
+      "text": "O harness, as rédeas.",
+      "start_seconds": 2.7497,
+      "end_seconds": 4.7468,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 2.7497,
+          "end_seconds": 3.035
+        },
+        {
+          "text": "harness,",
+          "start_seconds": 3.035,
+          "end_seconds": 3.7958
+        },
+        {
+          "text": "as",
+          "start_seconds": 3.7958,
+          "end_seconds": 4.0811
+        },
+        {
+          "text": "rédeas.",
+          "start_seconds": 4.0811,
+          "end_seconds": 4.7468
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_002",
+      "text": "Um modelo de linguagem só devolve texto: não roda comando nem abre arquivo.",
+      "start_seconds": 5.75,
+      "end_seconds": 11.1994,
+      "words": [
+        {
+          "text": "Um",
+          "start_seconds": 5.75,
+          "end_seconds": 5.9709
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 5.9709,
+          "end_seconds": 6.4864
+        },
+        {
+          "text": "de",
+          "start_seconds": 6.4864,
+          "end_seconds": 6.7073
+        },
+        {
+          "text": "linguagem",
+          "start_seconds": 6.7073,
+          "end_seconds": 7.4437
+        },
+        {
+          "text": "só",
+          "start_seconds": 7.4437,
+          "end_seconds": 7.6647
+        },
+        {
+          "text": "devolve",
+          "start_seconds": 7.6647,
+          "end_seconds": 8.2538
+        },
+        {
+          "text": "texto:",
+          "start_seconds": 8.2538,
+          "end_seconds": 8.6956
+        },
+        {
+          "text": "não",
+          "start_seconds": 8.6956,
+          "end_seconds": 8.9902
+        },
+        {
+          "text": "roda",
+          "start_seconds": 8.9902,
+          "end_seconds": 9.3584
+        },
+        {
+          "text": "comando",
+          "start_seconds": 9.3584,
+          "end_seconds": 9.9475
+        },
+        {
+          "text": "nem",
+          "start_seconds": 9.9475,
+          "end_seconds": 10.2421
+        },
+        {
+          "text": "abre",
+          "start_seconds": 10.2421,
+          "end_seconds": 10.6103
+        },
+        {
+          "text": "arquivo.",
+          "start_seconds": 10.6103,
+          "end_seconds": 11.1994
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_002",
+      "text": "O harness é a infraestrutura em volta dele: ferramentas, memória, permissões.",
+      "start_seconds": 11.3594,
+      "end_seconds": 17.5013,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 11.3594,
+          "end_seconds": 11.5987
+        },
+        {
+          "text": "harness",
+          "start_seconds": 11.5987,
+          "end_seconds": 12.2368
+        },
+        {
+          "text": "é",
+          "start_seconds": 12.2368,
+          "end_seconds": 12.4761
+        },
+        {
+          "text": "a",
+          "start_seconds": 12.4761,
+          "end_seconds": 12.7154
+        },
+        {
+          "text": "infraestrutura",
+          "start_seconds": 12.7154,
+          "end_seconds": 13.9119
+        },
+        {
+          "text": "em",
+          "start_seconds": 13.9119,
+          "end_seconds": 14.1512
+        },
+        {
+          "text": "volta",
+          "start_seconds": 14.1512,
+          "end_seconds": 14.6298
+        },
+        {
+          "text": "dele:",
+          "start_seconds": 14.6298,
+          "end_seconds": 15.0286
+        },
+        {
+          "text": "ferramentas,",
+          "start_seconds": 15.0286,
+          "end_seconds": 15.9858
+        },
+        {
+          "text": "memória,",
+          "start_seconds": 15.9858,
+          "end_seconds": 16.6239
+        },
+        {
+          "text": "permissões.",
+          "start_seconds": 16.6239,
+          "end_seconds": 17.5013
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_002",
+      "text": "Agente é modelo mais harness.",
+      "start_seconds": 17.6613,
+      "end_seconds": 20.5555,
+      "words": [
+        {
+          "text": "Agente",
+          "start_seconds": 17.6613,
+          "end_seconds": 18.3366
+        },
+        {
+          "text": "é",
+          "start_seconds": 18.3366,
+          "end_seconds": 18.626
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 18.626,
+          "end_seconds": 19.3013
+        },
+        {
+          "text": "mais",
+          "start_seconds": 19.3013,
+          "end_seconds": 19.7837
+        },
+        {
+          "text": "harness.",
+          "start_seconds": 19.7837,
+          "end_seconds": 20.5555
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_003",
+      "text": "O ciclo: o harness envia contexto e ferramentas; o modelo pede uma ação; o harness valida, executa e devolve a saída; o modelo observa e repete.",
+      "start_seconds": 21.5833,
+      "end_seconds": 33.4909,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 21.5833,
+          "end_seconds": 21.8247
+        },
+        {
+          "text": "ciclo:",
+          "start_seconds": 21.8247,
+          "end_seconds": 22.3074
+        },
+        {
+          "text": "o",
+          "start_seconds": 22.3074,
+          "end_seconds": 22.5488
+        },
+        {
+          "text": "harness",
+          "start_seconds": 22.5488,
+          "end_seconds": 23.1924
+        },
+        {
+          "text": "envia",
+          "start_seconds": 23.1924,
+          "end_seconds": 23.6752
+        },
+        {
+          "text": "contexto",
+          "start_seconds": 23.6752,
+          "end_seconds": 24.3993
+        },
+        {
+          "text": "e",
+          "start_seconds": 24.3993,
+          "end_seconds": 24.6407
+        },
+        {
+          "text": "ferramentas;",
+          "start_seconds": 24.6407,
+          "end_seconds": 25.6061
+        },
+        {
+          "text": "o",
+          "start_seconds": 25.6061,
+          "end_seconds": 25.8475
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 25.8475,
+          "end_seconds": 26.4107
+        },
+        {
+          "text": "pede",
+          "start_seconds": 26.4107,
+          "end_seconds": 26.813
+        },
+        {
+          "text": "uma",
+          "start_seconds": 26.813,
+          "end_seconds": 27.1348
+        },
+        {
+          "text": "ação;",
+          "start_seconds": 27.1348,
+          "end_seconds": 27.5371
+        },
+        {
+          "text": "o",
+          "start_seconds": 27.5371,
+          "end_seconds": 27.7785
+        },
+        {
+          "text": "harness",
+          "start_seconds": 27.7785,
+          "end_seconds": 28.4221
+        },
+        {
+          "text": "valida,",
+          "start_seconds": 28.4221,
+          "end_seconds": 28.9853
+        },
+        {
+          "text": "executa",
+          "start_seconds": 28.9853,
+          "end_seconds": 29.629
+        },
+        {
+          "text": "e",
+          "start_seconds": 29.629,
+          "end_seconds": 29.8703
+        },
+        {
+          "text": "devolve",
+          "start_seconds": 29.8703,
+          "end_seconds": 30.514
+        },
+        {
+          "text": "a",
+          "start_seconds": 30.514,
+          "end_seconds": 30.7554
+        },
+        {
+          "text": "saída;",
+          "start_seconds": 30.7554,
+          "end_seconds": 31.2381
+        },
+        {
+          "text": "o",
+          "start_seconds": 31.2381,
+          "end_seconds": 31.4795
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 31.4795,
+          "end_seconds": 32.0427
+        },
+        {
+          "text": "observa",
+          "start_seconds": 32.0427,
+          "end_seconds": 32.6863
+        },
+        {
+          "text": "e",
+          "start_seconds": 32.6863,
+          "end_seconds": 32.9277
+        },
+        {
+          "text": "repete.",
+          "start_seconds": 32.9277,
+          "end_seconds": 33.4909
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "scene_id": "scene_004",
+      "text": "Rodar comando arbitrário é perigoso: a execução passa por um sandbox descartável, com validação de argumentos e aprovação humana.",
+      "start_seconds": 34.5166,
+      "end_seconds": 44.7542,
+      "words": [
+        {
+          "text": "Rodar",
+          "start_seconds": 34.5166,
+          "end_seconds": 34.9891
+        },
+        {
+          "text": "comando",
+          "start_seconds": 34.9891,
+          "end_seconds": 35.6191
+        },
+        {
+          "text": "arbitrário",
+          "start_seconds": 35.6191,
+          "end_seconds": 36.4854
+        },
+        {
+          "text": "é",
+          "start_seconds": 36.4854,
+          "end_seconds": 36.7216
+        },
+        {
+          "text": "perigoso:",
+          "start_seconds": 36.7216,
+          "end_seconds": 37.4304
+        },
+        {
+          "text": "a",
+          "start_seconds": 37.4304,
+          "end_seconds": 37.6666
+        },
+        {
+          "text": "execução",
+          "start_seconds": 37.6666,
+          "end_seconds": 38.3754
+        },
+        {
+          "text": "passa",
+          "start_seconds": 38.3754,
+          "end_seconds": 38.8479
+        },
+        {
+          "text": "por",
+          "start_seconds": 38.8479,
+          "end_seconds": 39.1629
+        },
+        {
+          "text": "um",
+          "start_seconds": 39.1629,
+          "end_seconds": 39.3991
+        },
+        {
+          "text": "sandbox",
+          "start_seconds": 39.3991,
+          "end_seconds": 40.0292
+        },
+        {
+          "text": "descartável,",
+          "start_seconds": 40.0292,
+          "end_seconds": 40.9742
+        },
+        {
+          "text": "com",
+          "start_seconds": 40.9742,
+          "end_seconds": 41.2892
+        },
+        {
+          "text": "validação",
+          "start_seconds": 41.2892,
+          "end_seconds": 42.0767
+        },
+        {
+          "text": "de",
+          "start_seconds": 42.0767,
+          "end_seconds": 42.3129
+        },
+        {
+          "text": "argumentos",
+          "start_seconds": 42.3129,
+          "end_seconds": 43.1792
+        },
+        {
+          "text": "e",
+          "start_seconds": 43.1792,
+          "end_seconds": 43.4154
+        },
+        {
+          "text": "aprovação",
+          "start_seconds": 43.4154,
+          "end_seconds": 44.2029
+        },
+        {
+          "text": "humana.",
+          "start_seconds": 44.2029,
+          "end_seconds": 44.7542
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "scene_id": "scene_004",
+      "text": "O modelo propõe; o ambiente controla.",
+      "start_seconds": 44.9142,
+      "end_seconds": 48.0375,
+      "words": [
+        {
+          "text": "O",
+          "start_seconds": 44.9142,
+          "end_seconds": 45.1608
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 45.1608,
+          "end_seconds": 45.7361
+        },
+        {
+          "text": "propõe;",
+          "start_seconds": 45.7361,
+          "end_seconds": 46.3115
+        },
+        {
+          "text": "o",
+          "start_seconds": 46.3115,
+          "end_seconds": 46.558
+        },
+        {
+          "text": "ambiente",
+          "start_seconds": 46.558,
+          "end_seconds": 47.2978
+        },
+        {
+          "text": "controla.",
+          "start_seconds": 47.2978,
+          "end_seconds": 48.0375
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "scene_id": "scene_005",
+      "text": "Depois de agir, sensores observam o resultado: testes, linters e verificadores de tipos corrigem o rumo.",
+      "start_seconds": 49.0499,
+      "end_seconds": 57.0697,
+      "words": [
+        {
+          "text": "Depois",
+          "start_seconds": 49.0499,
+          "end_seconds": 49.5897
+        },
+        {
+          "text": "de",
+          "start_seconds": 49.5897,
+          "end_seconds": 49.821
+        },
+        {
+          "text": "agir,",
+          "start_seconds": 49.821,
+          "end_seconds": 50.2066
+        },
+        {
+          "text": "sensores",
+          "start_seconds": 50.2066,
+          "end_seconds": 50.9006
+        },
+        {
+          "text": "observam",
+          "start_seconds": 50.9006,
+          "end_seconds": 51.5946
+        },
+        {
+          "text": "o",
+          "start_seconds": 51.5946,
+          "end_seconds": 51.826
+        },
+        {
+          "text": "resultado:",
+          "start_seconds": 51.826,
+          "end_seconds": 52.5971
+        },
+        {
+          "text": "testes,",
+          "start_seconds": 52.5971,
+          "end_seconds": 53.1369
+        },
+        {
+          "text": "linters",
+          "start_seconds": 53.1369,
+          "end_seconds": 53.7538
+        },
+        {
+          "text": "e",
+          "start_seconds": 53.7538,
+          "end_seconds": 53.9852
+        },
+        {
+          "text": "verificadores",
+          "start_seconds": 53.9852,
+          "end_seconds": 55.0647
+        },
+        {
+          "text": "de",
+          "start_seconds": 55.0647,
+          "end_seconds": 55.2961
+        },
+        {
+          "text": "tipos",
+          "start_seconds": 55.2961,
+          "end_seconds": 55.7588
+        },
+        {
+          "text": "corrigem",
+          "start_seconds": 55.7588,
+          "end_seconds": 56.4528
+        },
+        {
+          "text": "o",
+          "start_seconds": 56.4528,
+          "end_seconds": 56.6841
+        },
+        {
+          "text": "rumo.",
+          "start_seconds": 56.6841,
+          "end_seconds": 57.0697
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "scene_id": "scene_005",
+      "text": "E avaliar um agente é testar harness e modelo juntos.",
+      "start_seconds": 57.2297,
+      "end_seconds": 62.3174,
+      "words": [
+        {
+          "text": "E",
+          "start_seconds": 57.2297,
+          "end_seconds": 57.5023
+        },
+        {
+          "text": "avaliar",
+          "start_seconds": 57.5023,
+          "end_seconds": 58.2291
+        },
+        {
+          "text": "um",
+          "start_seconds": 58.2291,
+          "end_seconds": 58.5016
+        },
+        {
+          "text": "agente",
+          "start_seconds": 58.5016,
+          "end_seconds": 59.1376
+        },
+        {
+          "text": "é",
+          "start_seconds": 59.1376,
+          "end_seconds": 59.4101
+        },
+        {
+          "text": "testar",
+          "start_seconds": 59.4101,
+          "end_seconds": 60.0461
+        },
+        {
+          "text": "harness",
+          "start_seconds": 60.0461,
+          "end_seconds": 60.7729
+        },
+        {
+          "text": "e",
+          "start_seconds": 60.7729,
+          "end_seconds": 61.0455
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 61.0455,
+          "end_seconds": 61.6814
+        },
+        {
+          "text": "juntos.",
+          "start_seconds": 61.6814,
+          "end_seconds": 62.3174
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "scene_id": "scene_006",
+      "text": "Trocar de modelo muda pouco; trocar o harness e o loop muda o produto.",
+      "start_seconds": 63.3499,
+      "end_seconds": 69.2224,
+      "words": [
+        {
+          "text": "Trocar",
+          "start_seconds": 63.3499,
+          "end_seconds": 63.913
+        },
+        {
+          "text": "de",
+          "start_seconds": 63.913,
+          "end_seconds": 64.1544
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 64.1544,
+          "end_seconds": 64.7175
+        },
+        {
+          "text": "muda",
+          "start_seconds": 64.7175,
+          "end_seconds": 65.1197
+        },
+        {
+          "text": "pouco;",
+          "start_seconds": 65.1197,
+          "end_seconds": 65.6024
+        },
+        {
+          "text": "trocar",
+          "start_seconds": 65.6024,
+          "end_seconds": 66.1655
+        },
+        {
+          "text": "o",
+          "start_seconds": 66.1655,
+          "end_seconds": 66.4068
+        },
+        {
+          "text": "harness",
+          "start_seconds": 66.4068,
+          "end_seconds": 67.0504
+        },
+        {
+          "text": "e",
+          "start_seconds": 67.0504,
+          "end_seconds": 67.2917
+        },
+        {
+          "text": "o",
+          "start_seconds": 67.2917,
+          "end_seconds": 67.5331
+        },
+        {
+          "text": "loop",
+          "start_seconds": 67.5331,
+          "end_seconds": 67.9353
+        },
+        {
+          "text": "muda",
+          "start_seconds": 67.9353,
+          "end_seconds": 68.3375
+        },
+        {
+          "text": "o",
+          "start_seconds": 68.3375,
+          "end_seconds": 68.5788
+        },
+        {
+          "text": "produto.",
+          "start_seconds": 68.5788,
+          "end_seconds": 69.2224
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "scene_id": "scene_006",
+      "text": "Agente é modelo mais harness.",
+      "start_seconds": 69.3824,
+      "end_seconds": 72.3115,
+      "words": [
+        {
+          "text": "Agente",
+          "start_seconds": 69.3824,
+          "end_seconds": 70.0659
+        },
+        {
+          "text": "é",
+          "start_seconds": 70.0659,
+          "end_seconds": 70.3588
+        },
+        {
+          "text": "modelo",
+          "start_seconds": 70.3588,
+          "end_seconds": 71.0422
+        },
+        {
+          "text": "mais",
+          "start_seconds": 71.0422,
+          "end_seconds": 71.5304
+        },
+        {
+          "text": "harness.",
+          "start_seconds": 71.5304,
+          "end_seconds": 72.3115
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "total_frames": 2186,
+    "total_seconds": 72.8667,
+    "scene_timings": [
+      {
+        "scene_id": "scene_001",
+        "start_frame": 0,
+        "end_frame": 159,
+        "start_seconds": 0,
+        "end_seconds": 5.3,
+        "duration_frames": 159,
+        "duration_seconds": 5.3
+      },
+      {
+        "scene_id": "scene_002",
+        "start_frame": 159,
+        "end_frame": 634,
+        "start_seconds": 5.3,
+        "end_seconds": 21.1333,
+        "duration_frames": 475,
+        "duration_seconds": 15.8333
+      },
+      {
+        "scene_id": "scene_003",
+        "start_frame": 634,
+        "end_frame": 1022,
+        "start_seconds": 21.1333,
+        "end_seconds": 34.0667,
+        "duration_frames": 388,
+        "duration_seconds": 12.9333
+      },
+      {
+        "scene_id": "scene_004",
+        "start_frame": 1022,
+        "end_frame": 1458,
+        "start_seconds": 34.0667,
+        "end_seconds": 48.6,
+        "duration_frames": 436,
+        "duration_seconds": 14.5333
+      },
+      {
+        "scene_id": "scene_005",
+        "start_frame": 1458,
+        "end_frame": 1887,
+        "start_seconds": 48.6,
+        "end_seconds": 62.9,
+        "duration_frames": 429,
+        "duration_seconds": 14.3
+      },
+      {
+        "scene_id": "scene_006",
+        "start_frame": 1887,
+        "end_frame": 2186,
+        "start_seconds": 62.9,
+        "end_seconds": 72.8667,
+        "duration_frames": 299,
+        "duration_seconds": 9.9667
+      }
+    ]
+  },
+  "narration": {
+    "provider": "boson-higgs-tts",
+    "voice": "persona:masculina",
+    "engine": "higgs-tts-3.1",
+    "total_seconds": 65.8
+  }
 }

@@ -12,4 +12,5 @@ Catálogo gerado automaticamente a partir das pastas em `videos/`. Pesquise com 
 | [como-funciona-uma-lente-antirreflexo-20261228202244](como-funciona-uma-lente-antirreflexo-20261228202244/README.md) | Como funciona uma lente antirreflexo | mixed | 60s | 65.5s | COMPLETED | 100 | 6 |
 | [demo-full](demo-full/README.md) | Como funciona um motor a combustão | mixed | 45s | 45.4s | COMPLETED | 100 | 6 |
 | [motor-wankel-20261228232103](motor-wankel-20261228232103/README.md) | Motor Wankel | mixed | 60s | 74.1s | COMPLETED | 100 | 8 |
-| [o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045](o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/README.md) | O que é um harness de IA e como ele funciona | mixed | 60s | —s | RESEARCHING | — | 6 |
+| [o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045](o-que-e-um-harness-de-ia-e-como-ele-funcio-20261229231045/README.md) | O que é um harness de IA e como ele funciona | mixed | 60s | 72.8667s | COMPLETED | 100 | 8 |
+| [video-motion-factory-como-funciona-esta-fa-20261229232827](video-motion-factory-como-funciona-esta-fa-20261229232827/README.md) | Video Motion Factory: como funciona esta fábrica local de vídeos com Pi | mixed | 60s | 64.8s | COMPLETED | 100 | 6 |

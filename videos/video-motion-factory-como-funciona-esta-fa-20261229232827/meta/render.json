@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "composition": "VideoProject",
+  "project_id": "video-motion-factory-como-funciona-esta-fa-20261229232827",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_frames": 1944,
+  "duration_seconds": 64.8,
+  "renderer": "Remotion",
+  "remotion_version": "4.0.552",
+  "three_version": "0.188.0",
+  "chromium": "/usr/bin/google-chrome",
+  "gl": "angle",
+  "codec": "h264",
+  "audio_codec": "aac",
+  "post_processed_by": "FFmpeg (copy video, AAC 192k, faststart)",
+  "render_ms": 323234,
+  "ms_per_frame": 166.27,
+  "raw": {
+    "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/renders/project_raw.mp4",
+    "sha256": "57bde9e86d928d2153bd22c820386521ad0252eeec29cf8ff714b1c98b41fd5a"
+  },
+  "final": {
+    "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/video.mp4",
+    "sha256": "acb50612c19fa31f3f37c77254200ceba6c8d48317bc2d84dcfe04e0f665f6f3"
+  },
+  "previews": [
+    {
+      "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_001.png",
+      "sha256": "68b2a23211832eedf7fd884a6e44f18d46407a13137caf72c078b4e5f417a278"
+    },
+    {
+      "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_002.png",
+      "sha256": "7e15c171a34b7e275ec304973da2251adc8a26369b210c10dc1894d3ce45269f"
+    },
+    {
+      "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_003.png",
+      "sha256": "da6178acf91b0fef8dd884528ec252e470bcf8383a251c1f873c75053e4da384"
+    },
+    {
+      "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_004.png",
+      "sha256": "a716a06e08dc0d9ce7d25e65b203a5c009eee544d4e97653b3384a184eee1567"
+    },
+    {
+      "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_005.png",
+      "sha256": "169fd193c964ae3346e59d613e3111412f38b1871d751ae0008bde09b6b0719c"
+    },
+    {
+      "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_006.png",
+      "sha256": "fca42d533cdb9695f2f1b265468b8e9e907a6981840ae1c31f90ae26782eeee4"
+    },
+    {
+      "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_007.png",
+      "sha256": "b4e3a2346b9103f82c0595376d99c993bf597eaa292bebc37087ca80c431507d"
+    },
+    {
+      "path": "videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_008.png",
+      "sha256": "770156fd7d591aefe395e48d53238e888ade3fc00edeba646656d4982823f1e3"
+    }
+  ],
+  "createdAt": "2026-12-29T23:55:27.662Z"
+}

@@ -8,12 +8,7 @@ node_modules/
 
 # mídia gerada pelos vídeos (manter apenas código e markdowns)
 apps/remotion/public/assets/
-videos/*/audio/
-videos/*/renders/
-videos/*/video.mp4
-videos/*/frames/
-videos/*/logs/
-videos/*/meta/audio-timeline.json
-videos/*/meta/timeline.json
+videos/
+!videos/INDEX.md
 
 asset-library/

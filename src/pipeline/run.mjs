@@ -14,6 +14,8 @@ import { AssetRegistry } from "../domains/assets/asset_registry.mjs";
 import { factCheckScript, generateScript, planStoryboard, researchTopic } from "../domains/editorial/editorial.mjs";
 import { buildBeatSheet } from "../domains/editorial/beats.mjs";
 import { applyWankelBeats, applyWankelPlan } from "../domains/editorial/wankel_plan.mjs";
+import { applyHarnessBeats, applyHarnessPlan } from "../domains/editorial/harness_plan.mjs";
+import { applyFactoryBeats, applyFactoryPlan } from "../domains/editorial/factory_plan.mjs";
 import { loadStyleTokens, resolveVisualStyle } from "../domains/styles/index.mjs";
 import { loadDotEnv } from "../core/env.mjs";
 import { hashDirectory, hashInput, sha256File } from "../core/hash.mjs";
@@ -273,6 +275,8 @@ async function main() {
     fn: async () => {
       const sheet = buildBeatSheet({ project, script });
       applyWankelBeats(sheet, { project, script });
+      applyHarnessBeats(sheet, { project, script });
+      applyFactoryBeats(sheet, { project, script });
       writeJson(beatsPath, sheet);
       logger.info("beats_complete", `${sheet.beats.length} beats · estilo ${styleName}`);
       return [relRoot(beatsPath)];
@@ -298,6 +302,8 @@ async function main() {
     fn: async () => {
       const result = planStoryboard({ project, script, research, router: { routeAsset } });
       applyWankelPlan({ storyboard: result, project, script, router: { routeAsset } });
+      applyHarnessPlan({ storyboard: result, project, script, router: { routeAsset } });
+      applyFactoryPlan({ storyboard: result, project, script, router: { routeAsset } });
       result.style = styleName;
       result.beats = beatSheet.beats;
       result.scenes = result.scenes.map((scene) => ({
@@ -389,6 +395,10 @@ async function main() {
         anatomy_adapter: sha256File(join(ROOT, "src/domains/assets/svg/anatomy_adapter.mjs")),
         svg_template: sha256File(join(ROOT, "src/domains/assets/svg/template.mjs")),
         svg_wankel: sha256File(join(ROOT, "src/domains/assets/svg/wankel.mjs")),
+        svg_harness: sha256File(join(ROOT, "src/domains/assets/svg/harness.mjs")),
+        harness_plan: sha256File(join(ROOT, "src/domains/editorial/harness_plan.mjs")),
+        svg_factory: sha256File(join(ROOT, "src/domains/assets/svg/factory.mjs")),
+        factory_plan: sha256File(join(ROOT, "src/domains/editorial/factory_plan.mjs")),
         svg_adapter: sha256File(join(ROOT, "src/domains/assets/svg/adapter.mjs")),
         cad: sha256File(join(ROOT, "src/domains/assets/cad/build_model.py")),
         cad_runner: sha256File(join(ROOT, "src/domains/assets/cad/runner.mjs")),
@@ -480,6 +490,8 @@ async function main() {
               template: sha256File(join(ROOT, "src/domains/assets/svg/template.mjs")),
               wankel: sha256File(join(ROOT, "src/domains/assets/svg/wankel.mjs")),
               injection: sha256File(join(ROOT, "src/domains/assets/svg/injection.mjs")),
+              harness: sha256File(join(ROOT, "src/domains/assets/svg/harness.mjs")),
+              factory: sha256File(join(ROOT, "src/domains/assets/svg/factory.mjs")),
             }),
           };
           const parametersHash = hashInput({ asset_type: "svg", software: "svg-template", software_version: "svg-template-1.0", parameters: params });

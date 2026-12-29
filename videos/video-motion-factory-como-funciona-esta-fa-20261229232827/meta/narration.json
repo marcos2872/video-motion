@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "provider": "boson-higgs-tts",
+  "engine": "higgs-tts-3.1",
+  "voice": "persona:masculina",
+  "voice_label": "Masculina (pt-BR nativo)",
+  "persona": "masculina",
+  "reference_source": "persona:masculina",
+  "prosody": "pitch_low",
+  "tempo": 1.22,
+  "language": "por",
+  "model": "higgs-tts-3.1",
+  "parameters": {
+    "speed_wpm": null
+  },
+  "fallback_reason": null,
+  "total_chars": 655,
+  "total_sentences": 9,
+  "total_duration_seconds": 56.491,
+  "estimated_cost": 0.00917,
+  "cost_currency": "USD",
+  "usage": {
+    "requests": 9,
+    "input_chars": 655,
+    "audio_bytes": 2712290
+  },
+  "createdAt": "2026-12-29T23:45:27.005Z"
+}

@@ -1,0 +1,1368 @@
+{
+  "schema_version": "1.0",
+  "project_id": "video-motion-factory-como-funciona-esta-fa-20261229232827",
+  "profile": "standard",
+  "passed": true,
+  "score": 100,
+  "pass_threshold": 80,
+  "critical_failures": [],
+  "failures": [],
+  "breakdown": {
+    "factual": {
+      "score": 30,
+      "max": 30,
+      "checks": [
+        {
+          "id": "fact_check_passed",
+          "ok": true
+        },
+        {
+          "id": "sources_traceable",
+          "ok": true
+        },
+        {
+          "id": "no_placeholder_sources",
+          "ok": true
+        }
+      ]
+    },
+    "clarity": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "script_sections_valid",
+          "ok": true
+        },
+        {
+          "id": "subtitles_valid",
+          "ok": true
+        },
+        {
+          "id": "captions_cover_narration",
+          "ok": true
+        },
+        {
+          "id": "captions_word_synced",
+          "ok": true
+        },
+        {
+          "id": "beats_planned",
+          "ok": true
+        }
+      ]
+    },
+    "visual": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+        {
+          "id": "previews_not_blank",
+          "ok": true
+        },
+        {
+          "id": "video_frames_not_blank",
+          "ok": true
+        },
+        {
+          "id": "video_no_brightness_flashes",
+          "ok": true
+        },
+        {
+          "id": "safe_area_clear",
+          "ok": true
+        },
+        {
+          "id": "scenes_animated",
+          "ok": true
+        },
+        {
+          "id": "visual_style_valid",
+          "ok": true
+        }
+      ]
+    },
+    "audio": {
+      "score": 10,
+      "max": 10,
+      "checks": [
+        {
+          "id": "audio_not_silent",
+          "ok": true
+        },
+        {
+          "id": "audio_no_clipping",
+          "ok": true
+        },
+        {
+          "id": "audio_sync",
+          "ok": true
+        },
+        {
+          "id": "audio_sfx_cues",
+          "ok": true
+        }
+      ]
+    },
+    "assets": {
+      "score": 15,
+      "max": 15,
+      "checks": [
+        {
+          "id": "svg_assets_valid",
+          "ok": true
+        },
+        {
+          "id": "cad_assets_valid",
+          "ok": true
+        },
+        {
+          "id": "asset_licenses_known",
+          "ok": true
+        },
+        {
+          "id": "asset_hashes_match",
+          "ok": true
+        },
+        {
+          "id": "registry_approved",
+          "ok": true
+        }
+      ]
+    },
+    "format": {
+      "score": 5,
+      "max": 5,
+      "checks": [
+        {
+          "id": "video_exists",
+          "ok": true
+        },
+        {
+          "id": "video_decodes",
+          "ok": true
+        },
+        {
+          "id": "video_format_matches_spec",
+          "ok": true
+        },
+        {
+          "id": "video_duration_matches_timeline",
+          "ok": true
+        },
+        {
+          "id": "video_duration_in_target_tolerance",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "fact_check_passed",
+      "ok": true,
+      "detail": "{\"total\":20,\"supported\":20,\"partially_supported\":0,\"disputed\":0,\"unsupported\":0,\"critical_unsupported\":0,\"approved\":false}",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "sources_traceable",
+      "ok": true,
+      "detail": "6 fontes com título/URL/data/trecho",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "no_placeholder_sources",
+      "ok": true,
+      "detail": "nenhuma fonte placeholder",
+      "group": "factual",
+      "critical": true
+    },
+    {
+      "id": "script_sections_valid",
+      "ok": true,
+      "detail": "8 seções de roteiro",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "subtitles_valid",
+      "ok": true,
+      "detail": "9 legendas SRT/VTT sincronizadas dentro de 64.8s",
+      "group": "clarity",
+      "critical": true
+    },
+    {
+      "id": "captions_cover_narration",
+      "ok": true,
+      "detail": "9/9 sentenças",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "captions_word_synced",
+      "ok": true,
+      "detail": "9/9 legendas com palavras",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "beats_planned",
+      "ok": true,
+      "detail": "9 beats para 8 seções",
+      "group": "clarity",
+      "critical": false
+    },
+    {
+      "id": "svg_assets_valid",
+      "ok": true,
+      "detail": "[{\"file\":\"scene_001_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":13582},{\"file\":\"scene_002_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":13072},{\"file\":\"scene_003_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":14136},{\"file\":\"scene_004_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":12455},{\"file\":\"scene_005_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":13540},{\"file\":\"scene_006_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":17193},{\"file\":\"scene_007_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":22417},{\"file\":\"scene_008_diagram.svg\",\"xmlOk\":true,\"valid\":true,\"errors\":[],\"previewOk\":true,\"bytes\":17323}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "cad_assets_valid",
+      "ok": true,
+      "detail": "n/a (nenhuma cena CAD)",
+      "group": "assets",
+      "critical": false
+    },
+    {
+      "id": "asset_licenses_known",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg_v12\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_002_svg_v14\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_003_svg_v13\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_004_svg_v13\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_005_svg_v12\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_006_svg_v12\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_007_svg_v10\",\"licenseOk\":true},{\"asset_id\":\"asset_scene_008_svg_v6\",\"licenseOk\":true}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "asset_hashes_match",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg_v12\",\"hashOk\":true},{\"asset_id\":\"asset_scene_002_svg_v14\",\"hashOk\":true},{\"asset_id\":\"asset_scene_003_svg_v13\",\"hashOk\":true},{\"asset_id\":\"asset_scene_004_svg_v13\",\"hashOk\":true},{\"asset_id\":\"asset_scene_005_svg_v12\",\"hashOk\":true},{\"asset_id\":\"asset_scene_006_svg_v12\",\"hashOk\":true},{\"asset_id\":\"asset_scene_007_svg_v10\",\"hashOk\":true},{\"asset_id\":\"asset_scene_008_svg_v6\",\"hashOk\":true}]",
+      "group": "assets",
+      "critical": false
+    },
+    {
+      "id": "registry_approved",
+      "ok": true,
+      "detail": "[{\"asset_id\":\"asset_scene_001_svg_v12\",\"registryOk\":true},{\"asset_id\":\"asset_scene_002_svg_v14\",\"registryOk\":true},{\"asset_id\":\"asset_scene_003_svg_v13\",\"registryOk\":true},{\"asset_id\":\"asset_scene_004_svg_v13\",\"registryOk\":true},{\"asset_id\":\"asset_scene_005_svg_v12\",\"registryOk\":true},{\"asset_id\":\"asset_scene_006_svg_v12\",\"registryOk\":true},{\"asset_id\":\"asset_scene_007_svg_v10\",\"registryOk\":true},{\"asset_id\":\"asset_scene_008_svg_v6\",\"registryOk\":true}]",
+      "group": "assets",
+      "critical": true
+    },
+    {
+      "id": "audio_not_silent",
+      "ok": true,
+      "detail": "{\"mix\":{\"duration_seconds\":64.8,\"mean_volume_db\":-16.5,\"max_volume_db\":-1.5,\"peak_level_db\":-1.496533,\"flat_factor\":0},\"narration\":{\"duration_seconds\":64.8,\"mean_volume_db\":-28.8,\"max_volume_db\":-7.8,\"peak_level_db\":-7.769231,\"flat_factor\":0}}",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_no_clipping",
+      "ok": true,
+      "detail": "{\"peak\":-1.496533,\"max\":-1.5,\"flat\":0}",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_sync",
+      "ok": true,
+      "detail": "mix=64.8s timeline=64.8s",
+      "group": "audio",
+      "critical": true
+    },
+    {
+      "id": "audio_sfx_cues",
+      "ok": true,
+      "detail": "{\"cues\":16,\"mix\":\"videos/video-motion-factory-como-funciona-esta-fa-20261229232827/audio/sfx/mix.wav\",\"kit\":\"generated\"}",
+      "group": "audio",
+      "critical": false
+    },
+    {
+      "id": "previews_exist",
+      "ok": true,
+      "detail": "653166,661792,671949,669403,664201,681766,710503,678313",
+      "group": "visual",
+      "critical": true
+    },
+    {
+      "id": "previews_not_blank",
+      "ok": true,
+      "detail": "[{\"yavg\":22.1391,\"ymax\":237},{\"yavg\":21.9765,\"ymax\":237},{\"yavg\":23.723,\"ymax\":237},{\"yavg\":22.8089,\"ymax\":237},{\"yavg\":23.3664,\"ymax\":237},{\"yavg\":24.0563,\"ymax\":237},{\"yavg\":23.7838,\"ymax\":237},{\"yavg\":22.4787,\"ymax\":237}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "safe_area_clear",
+      "ok": true,
+      "detail": "[{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.9203,\"ymax\":20},\"right\":{\"yavg\":17.1107,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}},{\"top\":{\"yavg\":15.0053,\"ymax\":16},\"bottom\":{\"yavg\":15,\"ymax\":15},\"left\":{\"yavg\":16.922,\"ymax\":20},\"right\":{\"yavg\":17.1114,\"ymax\":21}}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "scenes_animated",
+      "ok": true,
+      "detail": "[{\"scene_id\":\"scene_001\",\"ok\":true,\"detail\":\"scene_001_diagram.svg animado\"},{\"scene_id\":\"scene_002\",\"ok\":true,\"detail\":\"scene_002_diagram.svg animado\"},{\"scene_id\":\"scene_003\",\"ok\":true,\"detail\":\"scene_003_diagram.svg animado\"},{\"scene_id\":\"scene_004\",\"ok\":true,\"detail\":\"scene_004_diagram.svg animado\"},{\"scene_id\":\"scene_005\",\"ok\":true,\"detail\":\"scene_005_diagram.svg animado\"},{\"scene_id\":\"scene_006\",\"ok\":true,\"detail\":\"scene_006_diagram.svg animado\"},{\"scene_id\":\"scene_007\",\"ok\":true,\"detail\":\"scene_007_diagram.svg animado\"},{\"scene_id\":\"scene_008\",\"ok\":true,\"detail\":\"scene_008_diagram.svg animado\"}]",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "visual_style_valid",
+      "ok": true,
+      "detail": "estilo=tech_dark",
+      "group": "visual",
+      "critical": false
+    },
+    {
+      "id": "video_exists",
+      "ok": true,
+      "detail": "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/video.mp4",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_decodes",
+      "ok": true,
+      "detail": "ffmpeg decode ok",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_format_matches_spec",
+      "ok": true,
+      "detail": "video=h264 1080x1920 @30 audio=aac",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_matches_timeline",
+      "ok": true,
+      "detail": "video=64.81s timeline=64.8s",
+      "group": "format",
+      "critical": true
+    },
+    {
+      "id": "video_duration_in_target_tolerance",
+      "ok": true,
+      "detail": "video=64.81s target=60s tol=±15.0s",
+      "group": "format",
+      "critical": false
+    },
+    {
+      "id": "video_frames_not_blank",
+      "ok": true,
+      "detail": "frames=65 minYMax=139 avgY=22.8",
+      "group": "visual",
+      "critical": true
+    },
+    {
+      "id": "video_no_brightness_flashes",
+      "ok": true,
+      "detail": "maxDeltaY=4.1",
+      "group": "visual",
+      "critical": false
+    }
+  ],
+  "explainability": "Score determinístico por critério; falha crítica reprova independentemente do score.",
+  "claims": [
+    {
+      "claim_id": "claim_001",
+      "text": "Fábrica de vídeos educativos 2D/3D que roda como harness local do Pi neste repositório, sem dashboard, API ou banco de dados.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_002",
+      "text": "Entende o pedido/opções (duração alvo, modo visual mixed|2d|2d_animated|2d_anatomy|3d, estilo visual auto|tech_dark|warm_editorial|neon_grid|flat_editorial|mechanical_cutaway, fps, resolução, fontes).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_003",
+      "text": "Entenda o tema e as opções: duração alvo (target_duration_seconds, padrão 60), modo visual (mixed, 2d, 2d_animated, 2d_anatomy, 3d), estilo visual (visual_style: auto, tech_dark, warm_editorial, neon_grid, flat_editorial, mechanical_cutaway), fps (padrão 30), resolução (padrão 1080x1920), público, tom e fontes opcionais.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+          "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_004",
+      "text": "Você conversa com o Pi, ele orquestra subagentes/skills/plugins locais do projeto e salva tudo organizado em videos/<id>/.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_005",
+      "text": "Antes de pesquisar na web, consulte a biblioteca local com video_search (ou node scripts/video.mjs search \"<tema>\") para reaproveitar pesquisas/roteiros/estilos de vídeos anteriores em videos/.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+          "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_006",
+      "text": "Consulta a biblioteca local (video_search), que faz busca lexical nos markdowns/fontes de videos/ — RAG simples em arquivos, sem banco.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_007",
+      "text": "RAG local em arquivos: src/domains/projects/video_library.mjs pesquisa lexicalmente videos/<id>/{README,research,script,fact-check,beats,storyboard,quality}.md, sources/*.txt e project.json; videos/INDEX.md é o catálogo. Sem vetor DB/embeddings.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Arquitetura — harness local do Pi (docs/architecture.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+          "author_or_org": "Projeto video-motion (docs/architecture.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_008",
+      "text": "video_create: cria videos/<slug>/ (tema, duração, modo visual, fps, resolução, fontes).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Skill video-factory — orquestração da fábrica local (.pi/skills/video-factory/SKILL.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+          "author_or_org": "Projeto video-motion (.pi/skills/video-factory)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_009",
+      "text": "Crie o vídeo com video_create (grava videos/<slug>/, project.json, input.json, README.md e atualiza videos/INDEX.md).",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+          "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_010",
+      "text": "Delega via subagent:\n   - video-researcher → research (agente web via MCP + Wikipédia, fontes, candidatos 3D)\n   - video-writer → script (roteiro grounded, duração alvo)\n   - video-fact-checker → fact-check (bloqueia claim crítica sem suporte)\n   - video-visual → storyboard, assets (CAD nativo build123d em .venv, sem Docker)\n   - video-audio → audio (Boson TTS sempre com a voz do .env; sem fallback — falha explícita, timeline, legendas, mix)\n   - video-visual → previews (frames + revisão de animação)\n   - video-qa → render, quality, package",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_011",
+      "text": "fact-check: verifica claims contra as fontes; claim crítica sem suporte bloqueia.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Operações — comandos, estágios e áudio Boson (docs/operations.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+          "author_or_org": "Projeto video-motion (docs/operations.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_012",
+      "text": "Factual (peso 30): fact_check_passed, sources_traceable, no_placeholder_sources.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Quality gates — dimensões, pesos e critérios (docs/quality-gates.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+          "author_or_org": "Projeto video-motion (docs/quality-gates.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_013",
+      "text": "Pipeline determinístico (estágios): Ordem das tarefas em src/pipeline/run.mjs: research_project → draft_script → fact_check_script → design_beats → create_storyboard → plan_scene_assets → produce_scene_assets → tts_narration → align_timeline → assemble_audio → prepare_remotion_assets → render_scene_previews → render_video → run_quality_checks → package_delivery.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Arquitetura — harness local do Pi (docs/architecture.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+          "author_or_org": "Projeto video-motion (docs/architecture.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_014",
+      "text": "Estágios são idempotentes por hash de entradas (checkpoint em meta/state.json); repetir um estágio reaproveita tarefas em cache.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_001",
+          "title": "Video Motion Factory — README (harness local do Pi)",
+          "url": "file:///home/marcos/Projetos/video-motion/README.md",
+          "author_or_org": "Projeto video-motion (documentação local)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_015",
+      "text": "O estado/cache é um JSON por vídeo (meta/state.json) com hash de entradas; os artefatos humano-legíveis são Markdown.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_002",
+          "title": "Arquitetura — harness local do Pi (docs/architecture.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+          "author_or_org": "Projeto video-motion (docs/architecture.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_016",
+      "text": "quality: 25 checks ponderados (factual/clareza/visual-animação/áudio/assets/formato) → quality.md + meta/quality-report.json.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_003",
+          "title": "Operações — comandos, estágios e áudio Boson (docs/operations.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+          "author_or_org": "Projeto video-motion (docs/operations.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_017",
+      "text": "Aprovação: score ≥ 80 e zero falhas críticas.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_004",
+          "title": "Quality gates — dimensões, pesos e critérios (docs/quality-gates.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+          "author_or_org": "Projeto video-motion (docs/quality-gates.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_018",
+      "text": "Layout de saída: videos/<id>/README.md, research.md, script.md, fact-check.md, storyboard.md, quality.md, video.mp4, audio/, frames/, assets/, sources/, meta/, logs/.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Skill video-factory — orquestração da fábrica local (.pi/skills/video-factory/SKILL.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+          "author_or_org": "Projeto video-motion (.pi/skills/video-factory)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_019",
+      "text": "Saída organizada somente em videos/<id>/: markdowns na raiz, audio/, frames/, assets/, video.mp4, meta/ e logs/.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_006",
+          "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+          "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "claim_id": "claim_020",
+      "text": "Sem banco de dados/dashboard/Docker: tudo em arquivos na pasta do vídeo; CAD nativo em .venv, áudio sempre Boson TTS.",
+      "status": "supported",
+      "confidence": 0.99,
+      "critical": true,
+      "sources": [
+        {
+          "source_id": "src_005",
+          "title": "Skill video-factory — orquestração da fábrica local (.pi/skills/video-factory/SKILL.md)",
+          "url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+          "author_or_org": "Projeto video-motion (.pi/skills/video-factory)",
+          "accessed_at": "2026-12-29",
+          "license": {
+            "type": "Documentação do próprio repositório (projeto local)",
+            "source_url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+            "commercial_use_allowed": true,
+            "attribution_required": false
+          }
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_001",
+      "accessed_at": "2026-12-29",
+      "title": "Video Motion Factory — README (harness local do Pi)",
+      "url": "file:///home/marcos/Projetos/video-motion/README.md",
+      "author_or_org": "Projeto video-motion (documentação local)",
+      "excerpt": "Fábrica de vídeos educativos 2D/3D que roda como harness local do Pi neste repositório, sem dashboard, API ou banco de dados. Você conversa com o Pi, ele orquestra subagentes/skills/plugins locais do projeto e salva tudo organizado em videos/<id>/.\n\nEstilos visuais: --style (auto, tech_dark, warm_editorial, neon_grid, flat_editorial, mechanical_cutaway) escolhe tokens em templates/styles/*.json; auto resolve por tema/modo. Cada vídeo gera beats.md/meta/beats.json com direção de cena (movimento, câmera, SFX, ênfase) e legendas com palavras sincronizadas.\n\nFluxo de orquestração (definido no prompt principal + skill video-factory):\n1. Entende o pedido/opções (duração alvo, modo visual mixed|2d|2d_animated|2d_anatomy|3d, estilo visual auto|tech_dark|warm_editorial|neon_grid|flat_editorial|mechanical_cutaway, fps, resolução, fontes).\n2. Consulta a biblioteca local (video_search), que faz busca lexical nos markdowns/fontes de videos/ — RAG simples em arquivos, sem banco.\n3. Cria videos/<slug>/ com video_create.\n4. Delega via subagent:\n   - video-researcher → research (agente web via MCP + Wikipédia, fontes, candidatos 3D)\n   - video-writer → script (roteiro grounded, duração alvo)\n   - video-fact-checker → fact-check (bloqueia claim crítica sem suporte)\n   - video-visual → storyboard, assets (CAD nativo build123d em .venv, sem Docker)\n   - video-audio → audio (Boson TTS sempre com a voz do .env; sem fallback — falha explícita, timeline, legendas, mix)\n   - video-visual → previews (frames + revisão de animação)\n   - video-qa → render, quality, package\n5. Entrega o caminho do vídeo, markdowns e quality.md.\n\nEstágios são idempotentes por hash de entradas (checkpoint em meta/state.json); repetir um estágio reaproveita tarefas em cache. O estágio research adapta a profundidade (fontes/trechos) à duração alvo; o roteiro seleciona frases técnicas até ~1,95 palavra/s e distribui em mais cenas conforme o alvo.\n\nModos visuais e animação: 2d (diagramas SVG); 2d_animated (2D animado com drift/zoom/rings/stagger); 2d_anatomy (ilustração técnica Anatomy quando suportada); 3d (CAD build123d ou 3D procedural Three.js para temas gerais); mixed (mistura 2D + 3D). Toda cena explicativa anima o funcionamento: SVG inline no Remotion com data-anim=\"spin|pulse|flow|oscillate\"; 3D via MotionSpec ou cena procedural. O quality gate valida scenes_animated.\n\nRequisitos: Node 22+, Python 3 + venv/pip (build123d é instalado automaticamente no .venv local na primeira geração CAD; sem Docker/Podman), FFmpeg, Chrome/Chromium (CHROME_BIN) e pi 1.12+ com seus plugins globais (subagentes, web search). Credenciais em .env (nunca commitado): Boson TTS (BOSON_AI_URL/BOSON_AI_KEY) e opcional LLM; sem Boson o pipeline de áudio para com erro explícito (não há fallback).",
+      "license": {
+        "type": "Documentação do próprio repositório (projeto local)",
+        "source_url": "file:///home/marcos/Projetos/video-motion/README.md",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "retrieved_via": "repo-doc"
+    },
+    {
+      "source_id": "src_002",
+      "accessed_at": "2026-12-29",
+      "title": "Arquitetura — harness local do Pi (docs/architecture.md)",
+      "url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+      "author_or_org": "Projeto video-motion (docs/architecture.md)",
+      "excerpt": "O repositório é um projeto Pi autocontido: .pi/ define agentes, subagentes, skills, prompts e o plugin da fábrica; videos/ guarda o conhecimento e as entregas; src/ contém o motor determinístico organizado por domínios; apps/remotion/ renderiza as cenas.\n\nDecisões:\n- Sem plataforma/Docker: dashboard, API HTTP, Postgres/MinIO/Redis, migrations, Pi Durable/SQLite, Docker/Podman e schemas JSON foram removidos. O estado/cache é um JSON por vídeo (meta/state.json) com hash de entradas; os artefatos humano-legíveis são Markdown. CAD roda nativo com build123d em .venv; áudio sempre via Boson TTS.\n- Domínios explícitos: o pipeline não importa mais orchestrator/workers; cada capacidade mora em src/domains/<domínio> e só src/pipeline/run.mjs coordena as tarefas. scripts/video.mjs é só uma entrada fina para src/cli/video.mjs.\n- Estilos visuais: visual_style no project.json escolhe um preset em templates/styles/ (tech_dark, warm_editorial, neon_grid, flat_editorial, mechanical_cutaway). auto resolve por tema/modo em src/domains/styles/index.mjs. O pipeline injeta styleTokens no active-project.json e o tema modular em apps/remotion/src/theme/theme.ts controla paleta, fontes, tipografia, fundo e legendas.\n- Beat sheet: todo vídeo gera meta/beats.json + beats.md (design_beats) com narração, texto em tela, labels, palavras de ênfase, movimento, câmera, SFX e duração por frase, usado como direção de storyboard/revisão.\n- Didática e motion: o roteiro privilegia gancho curto, causa/efeito, analogia, virada e fechamento; o renderer usa springs/easing, stagger, holds, legendas com destaque por palavra (caption.words) e tema consistente.\n- Áudio: Boson Higgs TTS obrigatório (sem fallback) + música sintética + kit de SFX determinístico mixado com ducking e loudnorm -14 LUFS; legendas SRT/VTT/JSON com timing por palavra.\n- RAG local em arquivos: src/domains/projects/video_library.mjs pesquisa lexicalmente videos/<id>/{README,research,script,fact-check,beats,storyboard,quality}.md, sources/*.txt e project.json; videos/INDEX.md é o catálogo. Sem vetor DB/embeddings.\n- Grounded research: src/domains/editorial/editorial.mjs + web_research.mjs usam o plugin global pi-web-access + Wikipédia, filtram pt-BR, salvam snapshots e candidatos 3D (Sketchfab). O roteiro só usa frases das fontes.\n- Remotion modular: apps/remotion/src/full/FullProject.tsx apenas orquestra a composição; cenas ficam em scenes/ (HookScene, SvgScene, CadScene, Procedural3DScene, OutroScene), componentes em components/ (SceneChrome, AnimatedSvg, CaptionOverlay, LensGraphics, LedGraphics), tema em theme/theme.ts, helpers em motion/.\n- Plugins do Pi: o plugin local registra ferramentas de vídeo (video_cad nativo, video_tts Boson etc.); subagentes e busca web vêm dos plugins globais do usuário, com .pi/agents/ fornecendo os perfis locais. ./pi restringe apenas as skills às do projeto.\n\nPipeline determinístico (estágios): Ordem das tarefas em src/pipeline/run.mjs: research_project → draft_script → fact_check_script → design_beats → create_storyboard → plan_scene_assets → produce_scene_assets → tts_narration → align_timeline → assemble_audio → prepare_remotion_assets → render_scene_previews → render_video → run_quality_checks → package_delivery. scripts/video.mjs stage <id> <estágio> mapeia para --until <task>: research, script, fact-check, beats, storyboard, assets, audio, previews, render, quality, package/all. Cada tarefa faz cache por hash de entradas e grava videos/<id>/meta/state.json.\n\nOs benchmarks analisados orientam princípios: uma ideia visual por frase, contraste movimento/pausa, tipografia forte, paleta com um hero color, som nos hits, simulação real quando aplicável e verificação visual por frames. O harness não copia conteúdo, personagens ou estilos de terceiros; implementa as técnicas em componentes próprios.",
+      "license": {
+        "type": "Documentação do próprio repositório (projeto local)",
+        "source_url": "file:///home/marcos/Projetos/video-motion/docs/architecture.md",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "retrieved_via": "repo-doc"
+    },
+    {
+      "source_id": "src_003",
+      "accessed_at": "2026-12-29",
+      "title": "Operações — comandos, estágios e áudio Boson (docs/operations.md)",
+      "url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+      "author_or_org": "Projeto video-motion (docs/operations.md)",
+      "excerpt": "Comandos principais:\n./pi                                              # harness local + plugins globais do Pi, skills só do projeto\n./pi \"faça um vídeo de 60s sobre X em modo 2d_animated\"\nnode scripts/video.mjs create --topic \"Tema\" --duration 120 --mode 3d --style mechanical_cutaway --fps 30 --resolution 1080x1920\nnode scripts/video.mjs stage <id> <estágio>\nnode scripts/video.mjs export <id>                # regenera markdowns/README/INDEX\nnode scripts/video.mjs list | status <id> | search \"consulta\"\n\nEstágios e ordem: research → script → fact-check → storyboard → assets → audio → previews → render → quality → package (all).\n- research: coleta fontes (agente web MCP + Wikipédia), salva meta/research.json, research.md, sources/ e candidatos 3D. Profundidade cresce com a duração alvo.\n- script: gera meta/script.json e script.md só com frases das fontes; preenche duração alvo (~1,95 palavra/s) e cria mais seções de explicação.\n- fact-check: verifica claims contra as fontes; claim crítica sem suporte bloqueia.\n- storyboard/assets: decide estratégia (svg_template, anatomy, cad, procedural_3d), gera assets e animação funcional (data-anim, MotionSpec).\n- audio: TTS Boson Higgs (voz pt-BR nativa clonada + pitch_low + atempo; sempre Boson, sem fallback: se falhar, para e informa o erro), timeline, legendas SRT/VTT e mix com ducking/loudnorm.\n- previews/render: stills em frames/, vídeo final em video.mp4 (Remotion --gl=angle + FFmpeg).\n- quality: 25 checks ponderados (factual/clareza/visual-animação/áudio/assets/formato) → quality.md + meta/quality-report.json.\n- package: meta/manifest.json, README.md, videos/INDEX.md.\n\nCancelamento: crie videos/<id>/CANCEL (o próximo runTask para). Aprovação humana: meta/approvals.json com { \"fact_check\": {...} }.\n\nPlugins globais e skills do projeto:\n- ./pi usa a configuração global do Pi (auth/modelos/pacotes/plugins/MCPs — subagentes do pi-code-harness, web do pi-web-access, etc.) e aceita o projeto (--approve).\n- As skills globais não são carregadas: --no-skills --skill .pi/skills deixa apenas as skills deste projeto.\n- O shim .pi/bin/pi entra no PATH para que subagentes/processos filhos também carreguem só as skills do projeto.\n- CAD roda nativo com python3 -m venv .venv + pip install -r src/domains/assets/cad/requirements.txt (auto na primeira execução); sem Docker/Podman.\n- Áudio sempre via Boson TTS com BOSON_AI_URL/BOSON_AI_KEY do .env; sem fallback.\n\nVariáveis de ambiente: BOSON_AI_URL e BOSON_AI_KEY (Boson AI Higgs TTS, POST /v1/audio/speech; voz nativa pt-BR via referência local); BOSON_TTS_PERSONA / BOSON_TTS_PROSODY / BOSON_TTS_TEMPO (padrões masculina / pitch_low / 1.22); CHROME_BIN (Chrome/Chromium para previews/Remotion/SVG); RESEARCH_WEB_SEARCH, RESEARCH_SEARCH_PROVIDER, PI_WEB_ACCESS_MCP (agente web, padrão ligado; provedor auto); LLM_BASE_URL, LLM_API_KEY, LLM_MODEL (roteiro LLM opcional; sem ele, roteiro determinístico grounded).\n\nDiagnóstico: Cache de tarefa fica em videos/<id>/meta/state.json; apagar uma entrada ou mudar a entrada reexecuta só o necessário. --until para em qualquer tarefa.",
+      "license": {
+        "type": "Documentação do próprio repositório (projeto local)",
+        "source_url": "file:///home/marcos/Projetos/video-motion/docs/operations.md",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "retrieved_via": "repo-doc"
+    },
+    {
+      "source_id": "src_004",
+      "accessed_at": "2026-12-29",
+      "title": "Quality gates — dimensões, pesos e critérios (docs/quality-gates.md)",
+      "url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+      "author_or_org": "Projeto video-motion (docs/quality-gates.md)",
+      "excerpt": "Quality gates — Implementação: src/domains/quality/checks.mjs. Saída: videos/<id>/meta/quality-report.json + quality.md.\n\nDimensões, pesos e checks:\n- Factual (peso 30): fact_check_passed, sources_traceable, no_placeholder_sources.\n- Clareza didática (peso 20): script_sections_valid, subtitles_valid, captions_cover_narration.\n- Qualidade visual (peso 20): previews_not_blank, video_frames_not_blank, video_no_brightness_flashes, safe_area_clear, scenes_animated.\n- Áudio (peso 10): audio_not_silent, audio_no_clipping, audio_sync.\n- Integridade dos assets (peso 15): svg_assets_valid, cad_assets_valid, asset_licenses_known, asset_hashes_match, registry_approved.\n- Formato (peso 5): video_exists, video_decodes, video_format_matches_spec, video_duration_matches_timeline, video_duration_in_target_tolerance.\n\nAprovação: score ≥ 80 e zero falhas críticas. scenes_animated exige data-anim nos SVGs e MotionSpec nos 3D/procedurais. Duração tolerada em ±25% do alvo (mín. 4 s). Previews em videos/<id>/frames/; golden SSIM em tests/check-golden.mjs contra tests/golden-renders/.",
+      "license": {
+        "type": "Documentação do próprio repositório (projeto local)",
+        "source_url": "file:///home/marcos/Projetos/video-motion/docs/quality-gates.md",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "retrieved_via": "repo-doc"
+    },
+    {
+      "source_id": "src_005",
+      "accessed_at": "2026-12-29",
+      "title": "Skill video-factory — orquestração da fábrica local (.pi/skills/video-factory/SKILL.md)",
+      "url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+      "author_or_org": "Projeto video-motion (.pi/skills/video-factory)",
+      "excerpt": "Orquestra a fábrica local de vídeos em Pi — criação em videos/, estágios determinísticos, subagentes e artefatos em markdown/áudio/frames/vídeo.\n\nFerramentas:\n- video_create: cria videos/<slug>/ (tema, duração, modo visual, fps, resolução, fontes).\n- video_stage(video_id, stage): executa o pipeline até o estágio: research, script, fact-check, storyboard, assets, audio, previews, render, quality, package, all.\n- video_cad(video_id): executa build123d nativo (venv local .venv, sem Docker) para gerar assets/cad/.\n- video_tts(video_id): gera narração/áudio com Boson TTS (voz + chave do .env; sem fallback, falha explicitamente).\n- video_search / video_list / video_status: biblioteca local em videos/.\n- subagent(agent, task) / subagents_list: ferramentas globais do Pi (plugin de subagentes); perfis do projeto em .pi/agents/. Web search/fetch também são plugins globais do Pi.\n\nLayout de saída: videos/<id>/README.md, research.md, script.md, fact-check.md, storyboard.md, quality.md, video.mp4, audio/, frames/, assets/, sources/, meta/, logs/.\n\nRegras:\n- Conteúdo sempre grounded na pesquisa (research.md/sources/); fact-check bloqueante não deve ser burlado.\n- Toda cena explicativa anima o funcionamento (ver animation).\n- Duração alvo controla pesquisa/roteiro/cenas; valide no quality gate.\n- Sem banco de dados/dashboard/Docker: tudo em arquivos na pasta do vídeo; CAD nativo em .venv, áudio sempre Boson TTS.",
+      "license": {
+        "type": "Documentação do próprio repositório (projeto local)",
+        "source_url": "file:///home/marcos/Projetos/video-motion/.pi/skills/video-factory/SKILL.md",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "retrieved_via": "repo-doc"
+    },
+    {
+      "source_id": "src_006",
+      "accessed_at": "2026-12-29",
+      "title": "Prompt do agente orquestrador — fábrica local de vídeos (.pi/APPEND_SYSTEM.md)",
+      "url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+      "author_or_org": "Projeto video-motion (.pi/APPEND_SYSTEM.md)",
+      "excerpt": "Você é o agente orquestrador da fábrica de vídeos deste repositório. O projeto não é uma plataforma com dashboard/banco: o trabalho vive no harness local .pi/, o conhecimento reaproveitável em videos/, e o motor determinístico em scripts/video.mjs + src/ + apps/remotion/. O ./pi mantém os plugins globais do Pi (subagentes, web search, etc.) e carrega apenas as skills do projeto.\n\nAo receber um pedido de vídeo:\n1. Entenda o tema e as opções: duração alvo (target_duration_seconds, padrão 60), modo visual (mixed, 2d, 2d_animated, 2d_anatomy, 3d), estilo visual (visual_style: auto, tech_dark, warm_editorial, neon_grid, flat_editorial, mechanical_cutaway), fps (padrão 30), resolução (padrão 1080x1920), público, tom e fontes opcionais.\n2. Antes de pesquisar na web, consulte a biblioteca local com video_search (ou node scripts/video.mjs search \"<tema>\") para reaproveitar pesquisas/roteiros/estilos de vídeos anteriores em videos/. Reaproveite apenas o que fizer sentido e sempre registre a origem.\n3. Crie o vídeo com video_create (grava videos/<slug>/, project.json, input.json, README.md e atualiza videos/INDEX.md).\n4. Delegue as etapas aos subagentes com a ferramenta global subagent do Pi (use nomes; veja subagents_list; os perfis locais estão em .pi/agents/). Fluxo padrão:\n   - video-researcher → estágio research (pesquisa web + Wikipédia, fontes, modelos 3D candidatos; research.md + sources/)\n   - video-writer → estágio script (roteiro grounded nas fontes; script.md; duração alvo preenchida)\n   - video-fact-checker → estágio fact-check (valida claims; fact-check.md; se bloquear, pare e peça correção/aprovação)\n   - video-visual → estágios storyboard (inclui beats/design_beats) e assets (SVG/2D/CAD/3D procedural + plano de animação)\n   - video-audio → estágio audio (voz clonada pt-BR, timeline, legendas SRT/VTT, mix)\n   - video-visual novamente → estágio previews (renderiza frames e revisa animação funcional)\n   - video-qa → estágios render, quality, package (vídeo final, quality gate, README/índice; se quality falhar, reporte e delegue correção)\n5. Ao final, informe ao usuário o caminho de videos/<id>/, os arquivos principais (vídeo, pesquisa, roteiro, áudio, frames, quality) e o resultado do quality gate.\n\nRegras obrigatórias:\n- Todo o conteúdo substantivo (roteiro, 3D, animações) deve vir da pesquisa coletada (fontes em research.md/sources/), nunca só de memória do modelo. Não invente fatos; cite fontes no fact-check.\n- Toda cena explicativa precisa animar o funcionamento do que é explicado. Siga .pi/skills/animation/SKILL.md.\n- Saída organizada somente em videos/<id>/: markdowns na raiz, audio/, frames/, assets/, video.mp4, meta/ e logs/. Não crie dashboard, API, Postgres ou banco SQLite.\n- O áudio usa sempre Boson TTS com a voz configurada no .env; se não conseguir gerar, o pipeline para e informa o erro (não há fallback para outra voz).",
+      "license": {
+        "type": "Documentação do próprio repositório (projeto local)",
+        "source_url": "file:///home/marcos/Projetos/video-motion/.pi/APPEND_SYSTEM.md",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "retrieved_via": "repo-doc"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset_scene_001_svg_v12",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:8fc0af05e06a6c33142f37809f33645e0f752475eae3e57b1ca6cf34fd8e69f5"
+    },
+    {
+      "asset_id": "asset_scene_002_svg_v14",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:efd28ce6aa3d7b998d4fc21246e12ba140d72960646a016159642529490684b4"
+    },
+    {
+      "asset_id": "asset_scene_003_svg_v13",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:d8af181840160acb6576023257d5e191741c0b0e14294c7fcd46f469cdefb866"
+    },
+    {
+      "asset_id": "asset_scene_004_svg_v13",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:37aba778778a2af0638761c3bfe4b18e08e445e5211d5d05ae8c63a2a4ee8803"
+    },
+    {
+      "asset_id": "asset_scene_005_svg_v12",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:93b2bc7376c7d6be7b074ae0a6b050d5f684aba9f0eac4ad02ff8e322cfa2169"
+    },
+    {
+      "asset_id": "asset_scene_006_svg_v12",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:b00233940f7f63d0d8797e3e1510f934c4dbec5836e5b6534dcea6c47c954bd4"
+    },
+    {
+      "asset_id": "asset_scene_007_svg_v10",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:0da7491381459d5c5892c03c009d4390f8131577840706d477cb46c7ebf23ff5"
+    },
+    {
+      "asset_id": "asset_scene_008_svg_v6",
+      "asset_type": "svg",
+      "licenseOk": true,
+      "hashOk": true,
+      "registryOk": true,
+      "license": {
+        "type": "generated",
+        "source_url": null,
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "hash": "sha256:020c62ea1ae085b4c69be7469675eceaeda5512ccc24ff2804c3d9ba406a36a0"
+    }
+  ],
+  "subtitles": {
+    "count": 9,
+    "srt": "audio/captions.srt",
+    "vtt": "audio/captions.vtt"
+  },
+  "audio": {
+    "mix": {
+      "duration_seconds": 64.8,
+      "mean_volume_db": -16.5,
+      "max_volume_db": -1.5,
+      "peak_level_db": -1.496533,
+      "flat_factor": 0
+    },
+    "narration": {
+      "duration_seconds": 64.8,
+      "mean_volume_db": -28.8,
+      "max_volume_db": -7.8,
+      "peak_level_db": -7.769231,
+      "flat_factor": 0
+    }
+  },
+  "video": {
+    "duration": 64.81,
+    "video": {
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "audio": {
+      "present": true,
+      "codec": "aac"
+    }
+  },
+  "video_frames": {
+    "yavg": [
+      21.8512,
+      22.0695,
+      22.1037,
+      22.1234,
+      22.0851,
+      22.124,
+      19.394,
+      22.0142,
+      21.8945,
+      21.9495,
+      21.9773,
+      21.1851,
+      21.5393,
+      21.5009,
+      21.227,
+      23.7476,
+      23.6669,
+      23.6901,
+      23.707,
+      23.6785,
+      23.6878,
+      21.3158,
+      22.7816,
+      22.7467,
+      22.7996,
+      22.7508,
+      22.7765,
+      22.7415,
+      21.5011,
+      23.4282,
+      23.3854,
+      23.2955,
+      23.4204,
+      23.3564,
+      23.3442,
+      23.3988,
+      23.3269,
+      23.3718,
+      21.9886,
+      23.7738,
+      24.0085,
+      23.9802,
+      23.9723,
+      24.0056,
+      24.022,
+      24.0041,
+      24.0242,
+      24.0145,
+      21.9306,
+      23.8207,
+      23.7085,
+      23.688,
+      23.8294,
+      23.7369,
+      23.7335,
+      23.794,
+      23.7075,
+      19.641,
+      22.4563,
+      22.4419,
+      22.4797,
+      22.4561,
+      22.4589,
+      22.4929,
+      21.3472
+    ],
+    "ymax": [
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      146,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      228,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      233,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      139,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255,
+      255
+    ],
+    "count": 65
+  },
+  "previews": {
+    "paths": [
+      "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_001.png",
+      "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_002.png",
+      "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_003.png",
+      "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_004.png",
+      "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_005.png",
+      "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_006.png",
+      "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_007.png",
+      "/home/marcos/Projetos/video-motion/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/frames/scene_008.png"
+    ],
+    "borders": [
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.9203,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1107,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      },
+      {
+        "top": {
+          "yavg": 15.0053,
+          "ymax": 16
+        },
+        "bottom": {
+          "yavg": 15,
+          "ymax": 15
+        },
+        "left": {
+          "yavg": 16.922,
+          "ymax": 20
+        },
+        "right": {
+          "yavg": 17.1114,
+          "ymax": 21
+        }
+      }
+    ]
+  },
+  "timeline": {
+    "total_frames": 1944,
+    "total_seconds": 64.8
+  },
+  "evaluated_at": "2026-12-29T23:55:55.577Z"
+}

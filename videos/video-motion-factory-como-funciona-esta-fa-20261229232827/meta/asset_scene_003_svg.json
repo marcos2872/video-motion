@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "asset_scene_003_svg_v13",
+  "lineage": "asset_scene_003_svg",
+  "version": "1",
+  "asset_type": "svg",
+  "subject": "Video Motion Factory: como funciona esta fábrica local de vídeos com Pi",
+  "tags": [
+    "svg",
+    "diagram",
+    "scene_003"
+  ],
+  "units": "px",
+  "scale": "1:1",
+  "software": "svg-template",
+  "software_version": "svg-template-1.0",
+  "parameters": {
+    "topic": "Video Motion Factory: como funciona esta fábrica local de vídeos com Pi",
+    "scene_id": "scene_003",
+    "title": "video_search: busca lexical em videos/",
+    "subtitle": "Biblioteca local",
+    "bullets": [
+      "video_search",
+      "Markdowns",
+      "Sem banco"
+    ],
+    "generator_hash": "ac7c7cb9b4f8165b7c0ce23b6356ddddc0071331048d7cbf0f42b4101010d5cb"
+  },
+  "parameters_hash": "de39cf2c25ca5acf1846deeab3585d45821a909c3e7178a8454d59131cde108f",
+  "source_method": "generated",
+  "source_project": "video-motion-factory-como-funciona-esta-fa-20261229232827",
+  "reused_by_projects": [
+    "video-motion-factory-como-funciona-esta-fa-20261229232827"
+  ],
+  "reused_count": 0,
+  "source_files": [
+    "assets/svg/scene_003_diagram.svg"
+  ],
+  "render_files": [
+    "assets/svg/scene_003_diagram.svg",
+    "assets/svg/scene_003_diagram.preview.png"
+  ],
+  "license": {
+    "type": "generated",
+    "source_url": null,
+    "commercial_use_allowed": true,
+    "attribution_required": false
+  },
+  "validation": {
+    "svg_valid": true,
+    "xml_well_formed": true,
+    "sanitized": true,
+    "viewBox": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "hasViewBox": true,
+    "noScripts": true,
+    "noEventHandlers": true,
+    "noExternalRefs": true,
+    "vectorPaths": true,
+    "preview_bytes": 107209,
+    "visual_review": "passed"
+  },
+  "hash": "sha256:d8af181840160acb6576023257d5e191741c0b0e14294c7fcd46f469cdefb866",
+  "status": "APPROVED",
+  "quarantine_reason": null,
+  "created_at": "2026-12-29T23:43:39.492Z",
+  "updated_at": "2026-12-29T23:43:39.492Z",
+  "library_path": "asset-library/asset_scene_003_svg_v13"
+}
