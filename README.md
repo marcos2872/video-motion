@@ -2,6 +2,14 @@
 
 Fábrica de vídeos educativos 2D/3D que roda como **harness local do Pi** neste repositório, sem dashboard, API ou banco de dados. Você conversa com o Pi, ele orquestra subagentes/skills/plugins locais do projeto e salva tudo organizado em `videos/<id>/`.
 
+## Exemplo
+
+Vídeo gerado por este harness explicando como ele funciona (62,7 s, 1080×1920, quality gate 100/100):
+
+<video src="https://github.com/marcos2872/video-motion/raw/main/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/video.mp4" controls loop muted playsinline width="360"></video>
+
+[video.mp4](videos/video-motion-factory-como-funciona-esta-fa-20261229232827/video.mp4) · [quality.md](videos/video-motion-factory-como-funciona-esta-fa-20261229232827/quality.md)
+
 ## Estilos visuais
 
 `--style` (`auto`, `tech_dark`, `warm_editorial`, `neon_grid`, `flat_editorial`, `mechanical_cutaway`) escolhe tokens em `templates/styles/*.json`; `auto` resolve por tema/modo. Cada vídeo gera `beats.md`/`meta/beats.json` com direção de cena (movimento, câmera, SFX, ênfase) e legendas com palavras sincronizadas.
