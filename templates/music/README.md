@@ -20,3 +20,5 @@ obrigatória) usada como leito musical em todos os vídeos.
 | ID | Título | Gênero | Clima | BPM | Duração |
 |---|---|---|---|---|---|
 | creator-explainer-08 | Digital Compass | Explainer bed | Friendly | 106 | 2:00 |
+| tech-explainer-05 | Amber Circuit | Bright electronic pop | Curious | 120 | 1:00 |
+| tech-explainer-06 | Drifting Anthem | Bright electronic pop | Curious | 120 | 1:00 |
