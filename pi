@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Launcher do harness local do Pi.
-# - usa auth, modelos, plugins/extensões/MCPs GLOBAIS do Pi (subagentes, web search, etc.);
-# - carrega as skills/prompts/agentes/extensões locais de .pi/ (com --approve);
-# - remove as skills globais não usadas no projeto (ponytail, etc.) via --no-skills + --skill .pi/skills;
+# - usa auth/modelos do Pi instalado, mas isola o agent-dir (.pi/pi-isolated) para
+#   NÃO carregar plugins/extensões globais particulares;
+# - carrega os plugins do projeto declarados em .pi/settings.json (pi-code-harness
+#   vendorizado + pi-web-access local) e as skills/prompts/agentes de .pi/;
 # - instala um shim no PATH para que subagentes filhos também usem só as skills do projeto.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -32,6 +33,21 @@ if ! REAL_PI="$(resolve_real_pi "${PI_BIN:-pi}")"; then
   echo "./pi: não encontrei o binário real do Pi (defina PI_BIN com o caminho absoluto, ex.: PI_BIN=/caminho/do/pi)." >&2
   exit 127
 fi
+
+ISO_AGENT_DIR="$ROOT/.pi/pi-isolated"
+GLOBAL_AGENT_DIR="${PI_GLOBAL_AGENT_DIR:-$HOME/.pi/agent}"
+mkdir -p "$ISO_AGENT_DIR"
+chmod 700 "$ISO_AGENT_DIR" 2>/dev/null || true
+for f in auth.json models-store.json models.json; do
+  if [ -f "$GLOBAL_AGENT_DIR/$f" ]; then
+    cp -f "$GLOBAL_AGENT_DIR/$f" "$ISO_AGENT_DIR/$f"
+  fi
+done
+if [ -f "$ISO_AGENT_DIR/auth.json" ]; then chmod 600 "$ISO_AGENT_DIR/auth.json"; fi
+if [ -f "$GLOBAL_AGENT_DIR/settings.json" ]; then
+  node -e 'const fs=require("fs");const src=process.argv[1],dst=process.argv[2];const keys=["defaultProvider","defaultModel","defaultThinkingLevel","enabledModels"];const out={};try{const s=JSON.parse(fs.readFileSync(src,"utf8"));for(const k of keys)if(s[k]!==undefined)out[k]=s[k];}catch{}fs.writeFileSync(dst,JSON.stringify(out,null,2)+"\n");' "$GLOBAL_AGENT_DIR/settings.json" "$ISO_AGENT_DIR/settings.json" 2>/dev/null || true
+fi
+
 export VIDEO_PI_ROOT="$ROOT"
 export VIDEO_PI_REAL_BIN="$REAL_PI"
 export PATH="$ROOT/.pi/bin:$PATH"
@@ -46,4 +62,4 @@ if [ "${1:-}" = "mcp" ]; then
   exec "$REAL_PI" mcp "$@"
 fi
 
-exec "$REAL_PI" --approve --no-skills --skill "$ROOT/.pi/skills" "$@"
+exec "$REAL_PI" --agent-dir "$ISO_AGENT_DIR" --approve --no-skills --skill "$ROOT/.pi/skills" "$@"

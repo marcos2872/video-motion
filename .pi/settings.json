@@ -1,5 +1,9 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
   "enableSkillCommands": true,
-  "sessionDir": ".pi/sessions"
+  "sessionDir": ".pi/sessions",
+  "packages": [
+    "./vendor/pi-code-harness",
+    "npm:pi-web-access"
+  ]
 }

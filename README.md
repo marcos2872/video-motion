@@ -17,8 +17,11 @@ https://github.com/user-attachments/assets/2b24ea95-33c3-4972-9d90-2754c8fd8b70
 ## Uso rápido
 
 ```bash
-# Carrega o harness local com os plugins globais do Pi (subagentes/web) e apenas as skills do projeto
-./pi
+# Instala/atualiza o Pi, cria o .env (se não existir) e instala os plugins locais do projeto
+make init
+
+# Abre o Pi com o contexto deste projeto (ou use ./pi)
+make pi
 
 # ou direto com um pedido:
 ./pi "faça um vídeo de 120s sobre como funciona um motor brushless em 3D"
@@ -28,11 +31,14 @@ https://github.com/user-attachments/assets/2b24ea95-33c3-4972-9d90-2754c8fd8b70
 #   /videos [consulta]                          lista/pesquisa a biblioteca local
 ```
 
-O que o `./pi` faz:
-- usa a configuração global do Pi (auth, modelos, pacotes/plugins: subagentes do pi-code-harness, web search do pi-web-access, etc.) e aceita/trust do projeto local (`--approve`);
-- carrega **apenas as skills do projeto** (`.pi/skills`) via `--no-skills --skill`, removendo skills globais que atrapalham este ramo (ponytail etc.) e desativa a extensão ponytail (`PONYTAIL_DEFAULT_MODE=off`);
+O que o `./pi` (e `make pi`) faz:
+- usa auth/modelos do Pi instalado, mas isola o `agent-dir` em `.pi/pi-isolated`, então **não carrega plugins/extensões globais particulares** (funciona igual em outra máquina);
+- carrega os plugins locais declarados em `.pi/settings.json`: o `pi-code-harness` vendorizado em `.pi/vendor/pi-code-harness` e o `npm:pi-web-access` instalado no projeto (`.pi/npm/`) via `make init`;
+- carrega **apenas as skills do projeto** (`.pi/skills`) via `--no-skills --skill`, desativa a extensão ponytail (`PONYTAIL_DEFAULT_MODE=off`) e aceita/trust do projeto local (`--approve`);
 - coloca um shim `.pi/bin/pi` no `PATH` para que subprocessos/subagentes filhos também usem só as skills do projeto;
 - mantém prompts/agentes/extensões locais de `.pi/` (`/video`, `/videos`, plugin `video-factory`).
+
+O `make init` também copia `.env.example` para `.env` na primeira execução (e avisa para preencher `BOSON_AI_URL`, `BOSON_AI_KEY` e `CHROME_BIN`).
 
 ## Arquitetura em módulos
 
@@ -56,9 +62,12 @@ scripts/video.mjs → src/cli/video.mjs
 | Caminho | Papel |
 |---|---|
 | `.pi/APPEND_SYSTEM.md` | Prompt do **agente principal orquestrador** (fluxo, regras de grounded research, animação, saída em `videos/`) |
-| `.pi/agents/video-*.md` | Perfis de subagente (usados pelo plugin global de subagentes): `video-researcher`, `video-writer`, `video-fact-checker`, `video-visual`, `video-audio`, `video-qa` |
+| `.pi/agents/video-*.md` | Perfis de subagente (usados pelo plugin local de subagentes): `video-researcher`, `video-writer`, `video-fact-checker`, `video-visual`, `video-audio`, `video-qa` |
+| `.pi/vendor/pi-code-harness/` | Cópia vendorizada do harness pi-code (subagentes, `ask_user_question`, web-fetch, guard, browser-relay etc.), carregada como pacote local em `.pi/settings.json` |
+| `.pi/npm/` | Plugins da lib do Pi instalados localmente (`npm:pi-web-access` → `web_search`, `fetch_content`, `source_check`); gerado por `make init` |
+| `Makefile` | `make init` (instala/atualiza Pi, cria `.env`, instala plugins locais) e `make pi` (abre o Pi com o contexto local) |
 | `.pi/skills/` | Skills locais: `video-factory`, `video-library` (RAG local), `direction`, `style-direction`, `research`, `scripting`, `fact-check`, `storyboard`, `animation`, `audio`, `quality`, `anatomy`, `build123d`, `threejs`, `remotion` |
-| `.pi/extensions/video-factory/index.js` | Plugin Pi local: `video_create`, `video_stage`, `video_cad` (build123d nativo), `video_tts` (Boson obrigatório), `video_search`, `video_list`, `video_status`; subagentes/web vêm dos plugins globais do Pi |
+| `.pi/extensions/video-factory/index.js` | Plugin Pi local: `video_create`, `video_stage`, `video_cad` (build123d nativo), `video_tts` (Boson obrigatório), `video_search`, `video_list`, `video_status`; subagentes/web vêm dos plugins locais (`.pi/vendor/pi-code-harness` e `pi-web-access`) |
 | `.pi/prompts/` | Templates slash: `/video`, `/videos` |
 | `.pi/settings.json` | Settings do projeto (sessões em `.pi/sessions/`) |
 
@@ -127,7 +136,7 @@ Estágios são idempotentes por hash de entradas (checkpoint em `meta/state.json
 
 ## Requisitos
 
-Node 22+, Python 3 + `venv`/pip (build123d é instalado automaticamente no `.venv` local na primeira geração CAD; sem Docker/Podman), FFmpeg, Chrome/Chromium (`CHROME_BIN`) e `pi` 1.12+ com seus plugins globais (subagentes, web search). Credenciais em `.env` (nunca commitado): Boson TTS (`BOSON_AI_URL`/`BOSON_AI_KEY`) e opcional LLM; sem Boson o pipeline de áudio para com erro explícito (não há fallback).
+Node 22+, Python 3 + `venv`/pip (build123d é instalado automaticamente no `.venv` local na primeira geração CAD; sem Docker/Podman), FFmpeg, Chrome/Chromium (`CHROME_BIN`) e `pi` 1.12+ (os plugins `pi-code-harness` e `pi-web-access` são locais deste repositório; `make init` instala/atualiza tudo). Credenciais em `.env` (nunca commitado, criado pelo `make init` a partir de `.env.example`): Boson TTS (`BOSON_AI_URL`/`BOSON_AI_KEY`) e opcional LLM; sem Boson o pipeline de áudio para com erro explícito (não há fallback).
 
 ## Testes
 
