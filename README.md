@@ -6,7 +6,7 @@ Fábrica de vídeos educativos 2D/3D que roda como **harness local do Pi** neste
 
 Vídeo gerado por este harness explicando como ele funciona (62,7 s, 1080×1920, quality gate 100/100):
 
-<video src="https://github.com/marcos2872/video-motion/raw/main/videos/video-motion-factory-como-funciona-esta-fa-20261229232827/video.mp4" controls loop muted playsinline width="360"></video>
+https://github.com/user-attachments/assets/2b24ea95-33c3-4972-9d90-2754c8fd8b70
 
 [video.mp4](videos/video-motion-factory-como-funciona-esta-fa-20261229232827/video.mp4) · [quality.md](videos/video-motion-factory-como-funciona-esta-fa-20261229232827/quality.md)
 
