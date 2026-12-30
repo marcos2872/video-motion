@@ -8,7 +8,6 @@
   "default": "creator-explainer-08",
   "tracks": [
     { "id": "creator-explainer-08", "file": "creator-explainer-08.mp3", "title": "Digital Compass", "genre": "Explainer bed", "mood": "Friendly", "bpm": 106, "key": "B♭ major", "length": "2:00", "duration_seconds": 120 },
-    { "id": "tech-explainer-05", "file": "tech-explainer-05.mp3", "title": "Amber Circuit", "genre": "Bright electronic pop", "mood": "Curious", "bpm": 120, "key": "C minor", "length": "1:00", "duration_seconds": 60 },
     { "id": "tech-explainer-06", "file": "tech-explainer-06.mp3", "title": "Drifting Anthem", "genre": "Bright electronic pop", "mood": "Curious", "bpm": 120, "key": "D major", "length": "1:00", "duration_seconds": 60 }
   ]
 }
