@@ -6,6 +6,7 @@ import { defaultCadSpec, validateCadSpec, validateMotionSpec, validateProjectSpe
 import { generateAnatomyAsset } from "../domains/assets/svg/anatomy_adapter.mjs";
 import { alignTimeline, assembleAudio, audioStats, runTts, writeSubtitles } from "../domains/audio/pipeline.mjs";
 import { cuesFromTimeline } from "../domains/audio/sfx.mjs";
+import { resolveMusicTrack } from "../domains/audio/music.mjs";
 import { runFullQualityChecks } from "../domains/quality/checks.mjs";
 import { generateDiagramAsset } from "../domains/assets/svg/adapter.mjs";
 import { buildCadModel } from "../domains/assets/cad/runner.mjs";
@@ -840,15 +841,22 @@ async function main() {
   // 9. Audio assembly ---------------------------------------------------
   const timeline = JSON.parse(readFileSync(timelinePath, "utf8"));
   const audioMetaPath = join(PROJECT_DIR, "meta/audio_mix.json");
+  const musicTrack = resolveMusicTrack(ROOT);
   await executeTask({
     name: "assemble_audio",
     targetState: "SCENE_RENDERING",
     projectDir: PROJECT_DIR,
-    inputs: { timeline: sha256File(timelinePath), timings: sha256File(timingsPath), audio_pipeline: sha256File(join(ROOT, "src/domains/audio/pipeline.mjs")), sfx: sha256File(join(ROOT, "src/domains/audio/sfx.mjs")) },
+    inputs: {
+      timeline: sha256File(timelinePath),
+      timings: sha256File(timingsPath),
+      audio_pipeline: sha256File(join(ROOT, "src/domains/audio/pipeline.mjs")),
+      sfx: sha256File(join(ROOT, "src/domains/audio/sfx.mjs")),
+      music_track: sha256File(musicTrack.path),
+    },
     maxAttempts: 2,
     fn: async () => {
       const cues = cuesFromTimeline(timeline.scene_timings);
-      const audio = assembleAudio({ projectDir: PROJECT_DIR, sentenceTimeline: timeline.sentence_timeline, totalSeconds: timeline.total_seconds, cues });
+      const audio = assembleAudio({ projectDir: PROJECT_DIR, sentenceTimeline: timeline.sentence_timeline, totalSeconds: timeline.total_seconds, cues, musicTrack });
       const stats = audioStats(audio.mixPath);
       const narrationStats = audioStats(audio.narrationPath);
       writeJson(audioMetaPath, {
@@ -857,7 +865,16 @@ async function main() {
         voice: timings.voice,
         model: timings.engine,
         ducking: true,
-        music: { source: "generated", license: "generated", commercial_use_allowed: true },
+        music: {
+          source: "template",
+          track: musicTrack.id,
+          title: musicTrack.title,
+          file: `templates/music/${musicTrack.file}`,
+          license: musicTrack.license,
+          license_url: musicTrack.license_url,
+          source_url: musicTrack.source_url,
+          commercial_use_allowed: true,
+        },
         sfx: { cues: cues.length, mix: audio.sfxPath ? relRoot(audio.sfxPath) : null, kit: "generated" },
         narration_wav: relRoot(audio.narrationPath),
         music_wav: relRoot(audio.musicPath),

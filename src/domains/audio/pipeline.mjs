@@ -189,7 +189,8 @@ export function writeSubtitles({ projectDir, captions, totalSeconds }) {
   return { srtPath, vttPath, jsonPath };
 }
 
-export function assembleAudio({ projectDir, sentenceTimeline, totalSeconds, cues = [] }) {
+export function assembleAudio({ projectDir, sentenceTimeline, totalSeconds, cues = [], musicTrack }) {
+  if (!musicTrack?.path) throw new Error("Música de fundo ausente: configure templates/music/index.json ou VIDEO_MUSIC.");
   const narDir = join(projectDir, "audio");
   mkdirSync(narDir, { recursive: true });
   const narrationPath = join(narDir, "narration.wav");
@@ -214,10 +215,11 @@ export function assembleAudio({ projectDir, sentenceTimeline, totalSeconds, cues
   args.push("-filter_complex", chains.join(";"), "-map", "[out]", "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", "-t", String(totalSeconds), narrationPath);
   run("ffmpeg", args);
 
-  // 2. deterministic ambient music bed
-  const musicExpr = "0.045*(sin(2*PI*220*t)+0.6*sin(2*PI*277.18*t)+0.45*sin(2*PI*329.63*t)+0.25*sin(2*PI*440*t))*(0.72+0.28*sin(2*PI*0.08*t))";
+  // 2. background music bed from CC0 template library (looped, faded)
+  const fadeOut = Math.max(0, totalSeconds - 1.5);
   run("ffmpeg", [
-    "-y", "-v", "error", "-f", "lavfi", "-i", `aevalsrc=${musicExpr}:s=48000:d=${totalSeconds}`,
+    "-y", "-v", "error", "-stream_loop", "-1", "-i", musicTrack.path,
+    "-af", `atrim=0:${totalSeconds},afade=t=in:st=0:d=1,afade=t=out:st=${fadeOut}:d=1.5`,
     "-ac", "2", "-ar", "48000", "-c:a", "pcm_s16le", "-t", String(totalSeconds), musicPath,
   ]);
 
@@ -229,7 +231,7 @@ export function assembleAudio({ projectDir, sentenceTimeline, totalSeconds, cues
   run("ffmpeg", [
     "-y", "-v", "error", "-i", narrationPath, "-i", musicPath, ...sfxInputs,
     "-filter_complex",
-    `[1:a]volume=0.9[m];[0:a]asplit=2[narr][key];[m][key]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=300[duck];${sfxChain}[narr]${mixLabels}amix=${mixInputs}:normalize=0,alimiter=limit=0.92,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[out]`,
+    `[1:a]volume=0.05[m];[0:a]asplit=2[narr][key];[m][key]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=300[duck];${sfxChain}[narr]${mixLabels}amix=${mixInputs}:normalize=0,alimiter=limit=0.92,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[out]`,
     "-map", "[out]", "-ac", "2", "-ar", "48000", "-c:a", "pcm_s16le", "-t", String(totalSeconds), mixPath,
   ]);
   return { narrationPath, musicPath, mixPath, sfxPath };

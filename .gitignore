@@ -6,9 +6,8 @@ node_modules/
 .pi/sessions/
 .venv/
 
-# mídia gerada pelos vídeos (manter apenas código e markdowns)
-apps/remotion/public/assets/
+# saída gerada pelos vídeos e assets (só o harness vai para o Git)
 videos/
-!videos/INDEX.md
-
+apps/remotion/public/assets/
+apps/remotion/src/generated/
 asset-library/

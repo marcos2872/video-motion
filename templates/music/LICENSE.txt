@@ -1,0 +1,14 @@
+Kaino Free Asset Library - CC0 1.0 Universal (Public Domain Dedication)
+
+To the extent possible under law, Kainotomic has waived all copyright and related or
+neighbouring rights to the audio files in this library. You may copy, modify, distribute
+and use them, including for commercial purposes, without asking permission and without
+giving credit. Credit is appreciated but never required.
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+These files are provided as is, without warranty of any kind. We cannot guarantee that no
+file resembles an existing work. If you believe a file infringes your rights, please contact
+us via https://kaino.dev and we will remove it.
+
+Source: https://kaino.dev/library/music

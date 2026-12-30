@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "source": "Kaino Free Asset Library",
+  "source_url": "https://kaino.dev/library/music",
+  "attribution_required": false,
+  "default": "creator-explainer-02",
+  "tracks": [
+    { "id": "creator-explainer-02", "file": "creator-explainer-02.mp3", "title": "Digital Monsoon", "genre": "Explainer bed", "mood": "Focused", "bpm": 100, "key": "F major", "length": "1:30", "duration_seconds": 90 },
+    { "id": "creator-explainer-03", "file": "creator-explainer-03.mp3", "title": "Wild Monsoon", "genre": "Explainer bed", "mood": "Bright", "bpm": 116, "key": "C# major", "length": "1:30", "duration_seconds": 90 },
+    { "id": "creator-explainer-04", "file": "creator-explainer-04.mp3", "title": "Pale Haven", "genre": "Explainer bed", "mood": "Bright", "bpm": 116, "key": "D major", "length": "1:30", "duration_seconds": 90 },
+    { "id": "creator-explainer-05", "file": "creator-explainer-05.mp3", "title": "Silver Comet", "genre": "Explainer bed", "mood": "Curious", "bpm": 108, "key": "C major", "length": "1:00", "duration_seconds": 60 },
+    { "id": "creator-explainer-06", "file": "creator-explainer-06.mp3", "title": "Ivory Thunder", "genre": "Explainer bed", "mood": "Curious", "bpm": 108, "key": "D major", "length": "1:00", "duration_seconds": 60 },
+    { "id": "creator-explainer-07", "file": "creator-explainer-07.mp3", "title": "Golden Atlas", "genre": "Explainer bed", "mood": "Friendly", "bpm": 106, "key": "E♭ major", "length": "2:00", "duration_seconds": 120 },
+    { "id": "creator-explainer-08", "file": "creator-explainer-08.mp3", "title": "Digital Compass", "genre": "Explainer bed", "mood": "Friendly", "bpm": 106, "key": "B♭ major", "length": "2:00", "duration_seconds": 120 },
+    { "id": "tech-explainer-05", "file": "tech-explainer-05.mp3", "title": "Amber Circuit", "genre": "Bright electronic pop", "mood": "Curious", "bpm": 120, "key": "C minor", "length": "1:00", "duration_seconds": 60 },
+    { "id": "tech-explainer-06", "file": "tech-explainer-06.mp3", "title": "Drifting Anthem", "genre": "Bright electronic pop", "mood": "Curious", "bpm": 120, "key": "D major", "length": "1:00", "duration_seconds": 60 }
+  ]
+}
